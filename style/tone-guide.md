@@ -1,4 +1,4 @@
-# Tone guide: gravitas without melodrama (DRAFT for approval)
+# Tone guide: gravitas without melodrama (APPROVED 2026-12-06)
 
 **Medium:** reading app, Hindi first. Each tale is read page by page; each page holds one image and a short block of text. Video and audio are ignored for now.
 **North star:** the sources are what make it heavy. We never raise our voice. We put the evidence in front of the reader, slowly, and let them feel it.

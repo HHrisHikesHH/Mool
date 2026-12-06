@@ -1,4 +1,4 @@
-# Season 1: emotional design (DRAFT for approval)
+# Season 1: emotional design (APPROVED 2026-12-06)
 
 Plans only. No story text. Each row is a design decision for Step 9. Sourced lines are from the verified tables in the episode files.
 
