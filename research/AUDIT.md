@@ -3,6 +3,8 @@
 **What this is:** a list of problems, nothing fixed yet. Fixes happen in Steps 2–5.
 **Evidence rule:** "Our files" means line-level facts from `originals/` (cited). "Outside knowledge" means my general knowledge of the history, **not yet checked against sources**. Step 3 verifies each of those before any fix. Confidence: H high, M medium, L low.
 
+Episode numbers follow the bibles (spine has no numbers after ep 11).
+
 Files: `spine` = originals/story-spine.md, `S1..S4` = originals/bible-season1..4.md, `lib` = originals/research-library.md.
 
 ## A. The files contradict each other
@@ -73,7 +75,7 @@ All outside knowledge unless a line is cited. Verify in Step 3.
 | Pre-Indus and Sangam/Tamil sources | Not addressed |
 
 ### The library's ★ unknown figures
-Of 36 ★ figures in the library, **18 appear nowhere in the bibles**: Ajita Kesakambali, Akka Mahadevi, Ambapali, Punna, Soyrabai, Karmamela, Narayana Guru, Walangkar, Iyothee Thass, Harichand Thakur, Shahu Maharaj, Mangu Ram, Ramabai, Dakshayani Velayudhan, Birsa Munda, Baburao Bagul, Baby Kamble, Shantabai Kamble. Several more appear only once or twice (Payasi 1, Achhutanand 1, Khema 2). This breaks Story Rule 1 ("no one is left behind"). Step 4 decides who gets a scene, who gets a line, and who goes in an appendix.
+Of 35 ★ figures in the library, **18 appear nowhere in the bibles**: Ajita Kesakambali, Akka Mahadevi, Ambapali, Punna, Soyrabai, Karmamela, Narayana Guru, Walangkar, Iyothee Thass, Harichand Thakur, Shahu Maharaj, Mangu Ram, Ramabai, Dakshayani Velayudhan, Birsa Munda, Baburao Bagul, Baby Kamble, Shantabai Kamble. Several more appear only once or twice (Payasi 1, Achhutanand 1, Khema 2). This breaks Story Rule 1 ("no one is left behind"). Step 4 decides who gets a scene, who gets a line, and who goes in an appendix.
 
 ## E. Sakshi: where "passive witness" must change
 
