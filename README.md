@@ -1,3 +1,32 @@
-# MOOL
+# MŪL — Root. Origin.
 
-Story base. Scaffold arrives in the first PR.
+*Propaganda against propaganda.* A story of 5,000 years of Indian civilisation and how caste was built, told from primary sources, with the force of an epic.
+
+This repo is the **story base**: the single versioned source of truth for the spine, episodes, research, style, and (later) the finished story text and the reading app.
+
+## Current phase
+**Phase 0–1: rebuild the base.** No story writing yet. See [`PLAN.md`](PLAN.md).
+
+## Ground rules
+- Everything free except ChatGPT image generation (user has ChatGPT Go).
+- Medium for now: **reading app only**. Video and other media are revisited later.
+- Language: story base in English, reading text **Hindi first**, English later.
+- Audience: Bahujan readers first, everyone welcome.
+- Every scene is tagged `documented`, `inferred`, or `invented`. Emotion leads; sources make it hit harder, never softer.
+- Sakshi is an ordinary, non-magical dog lineage and a **fighter**, not a passive witness. The final reveal (the last dog found by a girl also named Sakshi) is never shown early.
+
+## Structure
+| Folder | What lives there |
+|---|---|
+| `series-notes/` | **Plain-language notes for you.** Start with `00-start-here.md` |
+| `decisions/` | Decision log: what was decided, when, why |
+| `originals/` | Frozen conversions of the first drafts |
+| `spine/` | The locked skeleton (v2), Sakshi, story rules |
+| `seasons/s1..s4/` | One file per episode, plus a season overview |
+| `research/` | Source library, gap list, unknown figures, fact-fix log |
+| `style/` | Tone guide, visual guide, ChatGPT prompt pack, character sheets |
+| `story/hi/`, `story/en/` | Finished reading text (later) |
+| `app/` | The reading app (later, own stack) |
+
+## How changes are tracked
+One topic per branch, one PR per step, merged only after your approval. Each merge adds a plain line to `series-notes/changelog.md`.
