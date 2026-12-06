@@ -1,6 +1,6 @@
-# Step 2 in plain words: what you are deciding
+# Step 2 in plain words: what you approved
 
-Full table: `decisions/step-2-canon-proposals.md`. These are my recommendations. Nothing is final until you approve.
+Approved by you on 6 Dec. Full table: `decisions/step-2-canon-proposals.md`.
 
 - **More episodes:** 22 becomes 25. New: the Poona Pact (Gandhi vs Ambedkar), "Many Rivers" (the South and the forest, with Birsa Munda), and the Constitution.
 - **The Manu hinge:** the Ashoka episode ends with the murder of the last Maurya king, then the Manu era begins.

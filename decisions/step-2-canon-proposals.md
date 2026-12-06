@@ -1,6 +1,6 @@
-# Step 2: canon decisions (PROPOSED, not yet approved)
+# Step 2: canon decisions (APPROVED 2026-12-06, all 12)
 
-Each decision has a recommendation. On approval, they move into `decisions/DECISIONS.md` and the spine v2 is drafted in Step 4. Nothing in the story changes in this step.
+Approved by Hrishikesh as recommended. They are recorded in `decisions/DECISIONS.md`; spine v2 is drafted in Step 4. Nothing in the story changes in this step.
 
 | # | Decision | Recommendation | Why |
 |---|---|---|---|
