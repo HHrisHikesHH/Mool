@@ -4,3 +4,4 @@
 - 2026-12-06: Step 2 proposals written (approved).
 - 2026-12-06: Step 3 first pass: slips checked, gap research started (waiting for your OK on the D5 correction).
 - 2026-12-06: Step 3 second pass: remaining figures and open slips researched.
+- 2026-12-06: Step 4 draft: 25-episode map and Season 1 beats (waiting for your approval).
