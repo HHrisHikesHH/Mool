@@ -3,3 +3,4 @@
 - 2026-12-06: Step 1 audit written (nothing in the story changed).
 - 2026-12-06: Step 2 proposals written (approved).
 - 2026-12-06: Step 3 first pass: slips checked, gap research started (waiting for your OK on the D5 correction).
+- 2026-12-06: Step 3 second pass: remaining figures and open slips researched.
