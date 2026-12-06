@@ -7,3 +7,4 @@
 - 2026-12-06: Step 4 draft: 25-episode map and Season 1 beats (approved).
 - 2026-12-06: Step 5: Season 1 restructured into five tagged episode files (waiting for your OK on two questions).
 - 2026-12-06: Step 5c Season 1 adversarial audit (research/S1-AUDIT.md, series-notes/07).
+- 2026-12-06: Season 1 audit fixes applied (J1–J6, Gargi true shape, Devadasi to ep 10).

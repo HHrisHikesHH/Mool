@@ -13,13 +13,13 @@ Built from the approved decisions D1–D12 (`decisions/step-2-canon-proposals.md
 | 2 | The Hymn and the Hierarchy | c. 1500–900 BCE | Dread, then Clarity | Rig Veda 10.90, 10.117 | Verse documented; use inferred; scene invented |
 | 3 | The Architecture of Permanent Power | 900–200 BCE | Cold anger | Shatapatha, Gautama Dharmashastra, Karma doctrine, Charvaka, Ajita | Charvaka and Ajita via opponents |
 | 4 | The Law | 200 BCE – 200 CE | Forensic horror | Manusmriti, Al-Biruni, Xuanzang | Verses documented; family invented; check dating of "bell" |
-| 5 | What They Did to Women | Vedic – 200 CE | Grief | RV 8.33.17, Ramayana, Mahabharata, Devadasi | Epics' later layers flagged |
+| 5 | What They Did to Women | Vedic – 200 CE | Grief | Gargi and Maitreyi (BU 3.6, 3.8, 2.4), RV 8.33.17, Sita, Draupadi | Epics = `tradition` |
 | **S2: The Refusals** | *Who said no, and what did it cost them* | 560 BCE – 1650 CE | | | |
 | 6 | The World Siddhartha Walked Into | 560–500 BCE | Burning clarity | Pali Canon; Ajita (cameo) | Tradition for life story |
 | 7 | The Words That Destroyed the Argument | 500–480 BCE | Exhilaration | Vasala, Assalayana, Sunita, Upali, Ambapali, Punna, Khema | Sunita, Upali documented |
 | 8 | The Empire That Looked at What It Had Done | 268–185 BCE | Grief into grace; closes on **the hinge** | Ashokan edicts; **Pushyamitra kills Brihadratha (c. 185 BCE)** | Hinge inferred; persecution = tradition; no Brahmin plot |
 | 9 | Nalanda: The World That Could Have Been | 5th–13th c. | Awe, slow grief | Xuanzang, Taranatha, Dharmasvamin | Library numbers corrected; Nalanda outlives 1193 |
-| 10 | The Counter-Revolution | 300–1200 | Cold strategy | Buddha as avatar, Shankara, Khilji | Shankara debates = tradition |
+| 10 | The Counter-Revolution | 300–1200 | Cold strategy | Buddha as avatar, Shankara, Khilji; **the Devadasi story** (temple dedication, moved from ep 5) | Shankara debates = tradition; Devadasi needs an academic source |
 | 11 | The Ones Who Refused to Come Back | 1200–1400 | Exile, dignity | Ambedkar's Untouchables (1948) | Shown as Ambedkar's argument |
 | 12 | The Poets Who Mocked the System Using Its Own Music | 1300–1650 | Fire, joy | Kabir, Ravidas, Chokhamela + Soyrabai + Karmamela, Akka Mahadevi, Tukaram, Mirabai, Bahinabai | Tukaram = tradition; Ravidas life = tradition |
 | **S3: The Modern Battle** | *How close did we come* | 1818 – 1956 | | | |
