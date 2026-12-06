@@ -6,7 +6,7 @@ Method: I fetched the pages named below. Mostly Wikipedia (it lists its own sour
 |---|---|---|---|---|
 | B1 | Palm leaves in the Vedic scene | **Confirmed** | Brahmi is securely dated from Ashoka (c. 250–232 BCE). Writing in the Vedic period is disputed; the mainstream view is that texts were oral. Palm-leaf writing is clearly out. Not a "composition session" with writing | [Brahmi](https://en.wikipedia.org/wiki/Brahmi_script) |
 | B2 | Conspiracy line | **Confirmed invented** | No source. The hymn sits in the latest layer of the Rigveda (10th book) and some scholars call it an interpolation. Jamison/Brereton call varna "a social ideal rather than a social reality" in the Rigveda. This supports D3 (a recited verse, not a plot) | [Purusha Sukta](https://en.wikipedia.org/wiki/Purusha_Sukta) |
-| B3 | "No evidence of caste at Indus" | Open | Not fetched; keep the safer wording | n/a |
+| B3 | "No evidence of caste at Indus" | **Confirmed** | Hierarchy is not settled; no palace or temple identified. See GAPS.md | [Mohenjo-daro](https://en.wikipedia.org/wiki/Mohenjo-daro) |
 | B4 | "Aryan migration confirmed by genetics" | **Corrected** | Genetics shows Steppe ancestry arriving in the 2nd millennium BCE (Narasimhan 2019); "Aryan" is a linguistic label. Ancestry mixing window 2200 BCE–100 CE | [Indo-Aryan migrations](https://en.wikipedia.org/wiki/Indo-Aryan_migrations) |
 | B5 | Rakhigarhi woman "genetic grandmother" | **Confirmed** | The genome has Iranian-related and SE Asian hunter-gatherer ancestry and no Steppe ancestry; it says nothing like "grandmother of most South Asians" | [Cell 2019, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6800651) |
 | B6 | Rig Veda 8.33.17, Sita | Open | Not fetched | n/a |
@@ -20,11 +20,11 @@ Method: I fetched the pages named below. Mostly Wikipedia (it lists its own sour
 | B14 | "Nine million manuscripts" | **Confirmed** | Total volumes unknown, estimated in the hundreds of thousands; Tibetan sources describe three buildings (Ratnasagara, Ratnodadhi, Ratnaranjaka) | [Nalanda](https://en.wikipedia.org/wiki/Nalanda) |
 | B15 | Vikramashila woman scholar | Invented | Keep tagged invented | n/a |
 | B16 | Khilji burns Nalanda 1193 | **Confirmed, with more** | Date around 1200 (or 1202). Ash layer found in 1920–21 digs. The Minhaj passage often cited actually describes **Odantapuri**. Nalanda continued at small scale: Dharmasvamin found it "largely damaged and deserted" c. 1235; students into the 13th century. Xuanzang's 10,000 may be exaggerated (Yijing says 3,000+) | [Nalanda](https://en.wikipedia.org/wiki/Nalanda) |
-| B17 | Shankara debates | Open | Not fetched; keep `tradition` | n/a |
-| B18 | "Broken Men" thesis | Open | Not fetched; present as Ambedkar's argument | n/a |
+| B17 | Shankara debates | **Confirmed** | Hagiographies 14th–17th c.; debates are legend | [Adi Shankara](https://en.wikipedia.org/wiki/Adi_Shankara) |
+| B18 | "Broken Men" thesis | Open | Thesis described accurately; scholarly critique not yet found. Say "Ambedkar's argument" | [The Leaflet](https://theleaflet.in/reading-ambedkar-in-2026/a-structure-not-a-prejudice-reading-ambedkars-the-untouchables) |
 | B19 | Kabir 1440–1518 | **Corrected** | Scholars split: **1398–1448** vs **1440–1518**. Written down only in the 17th century (Bijak); later interpolation is common. Say "c. 15th century" | [Kabir](https://en.wikipedia.org/wiki/Kabir) |
 | B20 | Death "six weeks later", book "completing" | **Corrected** | Died 6 Dec 1956, 53 days after 14 Oct. The manuscript was finished "shortly before his death" and published in 1957. The "lamp still on" is therefore **inferred** | [Buddha and His Dhamma](https://en.wikipedia.org/wiki/The_Buddha_and_His_Dhamma) |
-| B21 | "No palace walls" | Open | Not fetched | n/a |
+| B21 | "No palace walls" | **Corrected** | Raised citadel with halls exists; no palace or temple identified; Mohenjo-daro is c. 2500 BCE, not 3300 | [Mohenjo-daro](https://en.wikipedia.org/wiki/Mohenjo-daro) |
 | B22 | Shahu "funded London" | **Corrected** | Shahu's 1902 order reserved **50%**, not 26% as the library says. He gave Rs 2,500 to *Mooknayak* (1921) and chaired the 1920 conference with Ambedkar. No London funding on the page | [Shahu of Kolhapur](https://en.wikipedia.org/wiki/Shahu_of_Kolhapur) |
 
 ## New errors found while checking (library / bibles)
@@ -35,3 +35,6 @@ Method: I fetched the pages named below. Mostly Wikipedia (it lists its own sour
 
 ## Correction to an approved decision (needs your OK)
 **D5** said "he sinks his abhangas himself". The tradition says **he was forced to throw them in by Brahmins**, then fasted thirteen days until they came back. Proposed fix: D5 reads "shown as the Varkaris tell it: forced to throw them in, thirteen days of fasting, they return. Tagged `tradition`."
+
+## Library corrections found in the second pass
+Dakshayani Velayudhan's caste (Pulaya) and Birsa's age (24) are above. Added: Shahu 50% not 26%; Walangkar d. 1904 and a journal not a pamphlet; Karmamela is Chokhamela's son, not sister-in-law; Shantabai Kamble 1923–2023, not 1924–2012; Baby Kamble "first" is contested; Ambapali is not called a nun on the page; Mangu Ram's 4 lakh census figure and Ramabai's "Sanskrit was illegal" are unconfirmed.
