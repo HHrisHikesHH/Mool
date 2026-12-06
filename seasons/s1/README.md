@@ -10,7 +10,7 @@ One file per episode. Each lists every scene with its tag, the fix applied, and 
 - [tag-summary.md](tag-summary.md): counts and the open-check list
 - `season.md`: the approved beats
 
-## Reshuffle found while restructuring (needs your OK)
+## Reshuffle found while restructuring (approved)
 The first-draft bible and the approved S1 beats put some scenes in different episodes. I followed the **approved beats**:
 
 | Scene | Bible had it in | Now in |
@@ -18,4 +18,6 @@ The first-draft bible and the approved S1 beats put some scenes in different epi
 | Knowledge monopoly, karma, middleman economy ("Three Pillars") | Ep 2 | Ep 3 |
 | Manusmriti verses read aloud, the legal case | Ep 3 | Ep 4 |
 | Ashvamedha, Brihaspati/Charvaka | Ep 3 | Ep 3 (unchanged) |
-| Gargi and Maitreyi | Ep 5 | Ep 5 (see open question there) |
+| Gargi and Maitreyi | Ep 5 | Ep 5 (true shape, approved) |
+| Devadasi story | Ep 5 | **Ep 10** (approved) |
+| "Impure dog" beat | Ep 2 | Ep 3 |

@@ -1,15 +1,19 @@
-# Season 1 tag summary
+# Season 1 tag summary (generated from the tables in ep01–ep05)
 
-| Ep | Scenes | Mostly | Notable fixes |
-|---|---|---|---|
-| 1 | 7 | invented + documented archaeology | hierarchy and "2,000 years" wording; no London comparison |
-| 2 | 5 | inferred + invented | conspiracy and writing scene replaced by recited hymn |
-| 3 | 7 | documented laws, invented scenes | Phule/"buffoons" link removed; no writing scene for Charvaka |
-| 4 | 6 | documented laws, invented family | bell removed pending source; verse numbers to check |
-| 5 | 5 | text-based (`tradition`/documented), invented staging | Devadasi date; Gargi question |
+Counts are tag mentions in each scene's Tags column. One scene can carry more than one tag.
 
-## Open checks for Step 5b (primary texts)
-Manu verse numbers and wording (4.1); GDhS 12.4–5; Grihyasutras dating; RV 8.33.17; Charvaka phrases; the Ambattha Sutta; Devadasi 1934 vs 1947; the 2,000-years claim for IVC.
+| Ep | scenes | documented (prescribed) | documented (observed) | documented (by opponents) | documented | inferred | invented | tradition |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 7 | 0 | 4 | 0 | 0 | 3 | 4 | 0 |
+| 2 | 5 | 0 | 1 | 0 | 2 | 3 | 3 | 0 |
+| 3 | 7 | 4 | 0 | 2 | 1 | 4 | 3 | 1 |
+| 4 | 6 | 5 | 1 | 0 | 0 | 0 | 4 | 0 |
+| 5 | 5 | 0 | 0 | 0 | 2 | 2 | 3 | 2 |
 
-## Needs your decision
-Gargi and Maitreyi in ep 5, and where the Devadasi story sits (see `ep05.md`).
+## Rules for tags
+- `documented (prescribed)`: a law-text says what should happen. `documented (observed)`: archaeology or an eyewitness shows it. `documented (by opponents)`: known only through hostile later sources.
+- `tradition`: a story later believers told, including the epics and the saints' legends.
+- Every Sakshi moment is `invented`.
+
+## Open checks before Step 9
+Primary-text wording (Olivelle, Jamison/Brereton, Bühler); every page citation; Vikarna in the critical Mahabharata; Valmiki 7.43; Xuanzang and Al-Biruni passages; Manu 4.80 and 2.213–214; the Devadasi source (for ep 10).

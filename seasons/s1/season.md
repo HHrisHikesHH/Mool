@@ -30,13 +30,13 @@ Each episode lists: purpose, the beats (what happens, in order), what is documen
 ## Ep 4: The Law
 - **Purpose:** the Manusmriti shown through one family on one day. Emotion: forensic horror.
 - **Beats:** (1) a Shudra family at dawn; the father stands when the landlord enters; the son repeats it unprompted; (2) the daughter who has memorised verses from outside; (3) the quiet scene where a tutor tells her father what the law says; (4) the outcaste colony: broken pots, no shoes; (5) the legal dispute: a Shudra who struck back; the law's outcome shown; (6) the man who gives Sakshi a piece of dried bread.
-- **Tags:** the Manusmriti verses (2.31, 4.61, 5.130, 8.270–281, 8.374–376, 9.3, 10.51–56) = documented; Al-Biruni and Xuanzang corroboration = documented; the family = invented.
+- **Tags:** the Manusmriti verses (2.31, 4.61, 5.130, 8.270, 8.271, 8.279–281, 9.3, 10.50–56, 10.129) = documented; Al-Biruni and Xuanzang corroboration = documented; the family = invented.
 - **Open check:** the **bell** and other "announce yourself" markers. They are well attested in later periods; I could not confirm them for 200 BCE – 200 CE. Replace with Manu 10.51–56 provisions unless a source is found.
 - **Sakshi:** outside. **Stand:** she takes the bread back from a boy who snatched it and holds it until the man's hand takes it back.
 
 ## Ep 5: What They Did to Women
 - **Purpose:** hold the cost of the machine on women's lives. Emotion: grief and witness.
-- **Beats:** three braided stories: (a) a woman in the Vedic period and a verse used against her; (b) **Sita**: abandonment after the washerman's gossip; (c) **Draupadi** in the Sabha: the question no one answers; (d) the **Devadasi** girl told she is "chosen".
+- **Beats:** three braided stories: (a) **Gargi and Maitreyi** (true shape: warned, returns, concedes with irony), then a verse used against women, told by the narrator only; (b) **Sita**: abandonment after the washerman's gossip; (c) **Draupadi** in the Sabha: the question no one answers; (d) closes on Draupadi's room. The **Devadasi** story moved to ep 10 (approved J3).
 - **Tags:** the epics are texts, not records; scenes = invented; flagged that the Uttara Kanda is often seen as a later layer.
 - **Open check:** RV 8.33.17 wording (page failed to load).
 - **Sakshi:** at all three; sleeps outside the temple. **Stand:** she refuses to leave the girl's door.
