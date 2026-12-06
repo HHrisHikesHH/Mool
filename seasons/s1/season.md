@@ -1,4 +1,4 @@
-# Season 1: The Construction (DRAFT for approval)
+# Season 1: The Construction (APPROVED 2026-12-06)
 
 **Period:** c. 3300 BCE – 200 CE. **Tone:** archaeological, cold, forensic. **Palette:** ochre, dust, terracotta, firelight. **Why it goes first:** it shows readers the machine before they meet anyone who fought it, and it contains no spoiler for the ending.
 

@@ -1,4 +1,4 @@
-# MOOL spine v2 (DRAFT for approval)
+# MOOL spine v2 (APPROVED 2026-12-06)
 
 Built from the approved decisions D1–D12 (`decisions/step-2-canon-proposals.md`), the audit and the Step 3 research. Season 1 is detailed in `seasons/s1/season.md`. Seasons 2–4 are outlines only; they get the same treatment after S1 is approved.
 
