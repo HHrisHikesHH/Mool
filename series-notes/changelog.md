@@ -2,3 +2,4 @@
 - 2026-12-06: Repo scaffold created, first drafts imported unchanged.
 - 2026-12-06: Step 1 audit written (nothing in the story changed).
 - 2026-12-06: Step 2 proposals written (approved).
+- 2026-12-06: Step 3 first pass: slips checked, gap research started (waiting for your OK on the D5 correction).
