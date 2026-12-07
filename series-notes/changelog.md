@@ -9,6 +9,7 @@
 - 2026-12-06: Step 5c Season 1 adversarial audit (research/S1-AUDIT.md, series-notes/07).
 - 2026-12-06: Season 1 audit fixes applied (J1–J6, Gargi true shape, Devadasi to ep 10).
 - 2026-12-06: Step 5c audit calls J1–J6 approved (decisions/DECISIONS.md). Fixes applied to S1 files in the rebuild thread (PR 11).
+- 2026-12-06: Step 5e primary-text checks (research/S1-PRIMARY-CHECKS.md); open items listed there.
 - 2026-12-06: Step 6 draft: tone guide, Sakshi's fights, Season 1 emotional design (approved).
-- 2026-12-06: Step 7 draft: visual guide and ChatGPT pilot prompt pack for Ep 1 (waiting for your approval).
+- 2026-12-06: Step 7 draft: visual guide and ChatGPT pilot prompt pack for Ep 1 (approved).
 - 2026-12-08: APPROVED: Sakshi's five deaths (eps 3, 8, 13, 20, 23), each passing a 7-point justification test; S4 death = Kilvenmani (provisional; Sankar is the alternative). `style/sakshi-deaths.md`.
