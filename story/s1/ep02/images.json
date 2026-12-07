@@ -1,0 +1,54 @@
+{
+ "_readme": "Ep 2 image plan. See story/s1/ep01/images.json for the rules. Prompts are built into style/prompt-pack/ready/.",
+ "images": {
+  "opening": {
+   "kind": "ai",
+   "promptFile": "style/prompt-pack/ready/s1e02-opening.md",
+   "status": "needed"
+  },
+  "yajna": {
+   "kind": "ai",
+   "promptFile": "style/prompt-pack/ready/s1e02-yajna.md",
+   "status": "needed"
+  },
+  "hymn": {
+   "kind": "ai",
+   "promptFile": "style/prompt-pack/ready/s1e02-hymn.md",
+   "status": "needed"
+  },
+  "question": {
+   "kind": "ai",
+   "promptFile": "style/prompt-pack/ready/s1e02-question.md",
+   "status": "needed"
+  },
+  "quiet": {
+   "kind": "ai",
+   "promptFile": "style/prompt-pack/ready/s1e02-quiet.md",
+   "status": "needed"
+  },
+  "priest": {
+   "kind": "ai",
+   "promptFile": "style/prompt-pack/ready/s1e02-priest.md",
+   "status": "needed"
+  },
+  "edge": {
+   "kind": "ai",
+   "promptFile": "style/prompt-pack/ready/s1e02-edge.md",
+   "status": "needed"
+  },
+  "doorstep": {
+   "kind": "ai",
+   "promptFile": "style/prompt-pack/ready/s1e02-doorstep.md",
+   "status": "needed"
+  },
+  "photo-rigveda": {
+   "kind": "real",
+   "target": "A Rigveda manuscript page (Devanagari), any library",
+   "licence": "PD or CC BY/CC BY-SA only",
+   "credit": "",
+   "status": "needed",
+   "findAt": "https://commons.wikimedia.org/w/index.php?search=Rigveda+manuscript&ns6=1",
+   "why": "Shows the hymn is a text on a page"
+  }
+ }
+}

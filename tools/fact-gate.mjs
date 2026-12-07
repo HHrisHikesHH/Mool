@@ -32,7 +32,7 @@ for (const p of pages) {
   const blob = (p.text ?? []).join(' ') + ' ' + (p.note ?? '');
   for (const f of [...FORBIDDEN, ...REVEAL]) if (blob.includes(f)) errors.push(`${at}: forbidden phrase "${f}"`);
   const img = images[p.image];
-  if (img?.kind === 'real' && p.kind !== 'find' && p.kind !== 'reveal')
+  if (img?.kind === 'real' && p.kind !== 'find' && p.kind !== 'reveal' && p.kind !== 'source')
     errors.push(`${at}: real photo used on a story page; real photos belong on find or reveal pages`);
 }
 for (const [id, img] of Object.entries(images)) {

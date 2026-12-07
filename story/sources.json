@@ -29,5 +29,30 @@
     "citation": "V. Shinde et al., 'An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers', Cell 179 (2019)",
     "kind": "scientific-paper",
     "status": "pages-unchecked"
+  },
+  "rigveda-griffith": {
+    "citation": "Ralph T. H. Griffith (tr.), The Hymns of the Rigveda (1896); RV 10.90 and 10.117 text read via a Wikisource mirror (translator not named on the mirror page)",
+    "kind": "primary",
+    "status": "text-read-translator-unconfirmed"
+  },
+  "rigveda-jb2014": {
+    "citation": "Stephanie Jamison and Joel Brereton (tr.), The Rigveda: The Earliest Religious Poetry of India (Oxford University Press, 2014)",
+    "kind": "primary",
+    "status": "not-read"
+  },
+  "thapar2002": {
+    "citation": "Romila Thapar, Early India: From the Origins to AD 1300 (Penguin / University of California Press, 2002)",
+    "kind": "secondary",
+    "status": "pages-unchecked"
+  },
+  "basham1989": {
+    "citation": "A. L. Basham, The Origins and Development of Classical Hinduism (Oxford University Press, 1989); cited by Wikipedia (Shudra) for 'the term shudra appears only once in the Rigveda'; original not read",
+    "kind": "secondary",
+    "status": "via-wikipedia-unchecked"
+  },
+  "sharma1990": {
+    "citation": "R. S. Sharma, Shudras in Ancient India (Motilal Banarsidass, 1990); cited by Wikipedia (Shudra); original not read",
+    "kind": "secondary",
+    "status": "via-wikipedia-unchecked"
   }
 }
