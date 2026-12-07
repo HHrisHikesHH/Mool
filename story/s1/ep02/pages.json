@@ -32,7 +32,7 @@
    "image": "yajna",
    "tags": [
     "invented",
-    "documented-prescribed"
+    "documented-text"
    ],
    "sources": [
     "rigveda-jb2014",
@@ -50,7 +50,7 @@
    ],
    "image": "hymn",
    "tags": [
-    "documented-prescribed",
+    "documented-text",
     "invented"
    ],
    "sources": [
@@ -68,7 +68,7 @@
    ],
    "image": "hymn",
    "tags": [
-    "documented-prescribed"
+    "documented-text"
    ],
    "sources": [
     "rigveda-griffith"
@@ -85,7 +85,7 @@
    ],
    "image": "none",
    "tags": [
-    "documented-prescribed"
+    "documented-text"
    ],
    "sources": [
     "rigveda-griffith"
@@ -180,7 +180,7 @@
    ],
    "image": "none",
    "tags": [
-    "documented-prescribed"
+    "documented-text"
    ],
    "sources": [
     "rigveda-griffith"
@@ -197,7 +197,7 @@
    ],
    "image": "none",
    "tags": [
-    "documented-prescribed",
+    "documented-text",
     "inferred"
    ],
    "sources": [
@@ -280,7 +280,7 @@
    ],
    "image": "doorstep",
    "tags": [
-    "documented-observed"
+    "documented-text"
    ],
    "sources": [
     "basham1989",

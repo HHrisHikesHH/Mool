@@ -16,3 +16,4 @@
 - 2026-12-07: Ep 1 pilot draft: Hindi script (24 pages), image plan, fact gate (`series-notes/12-episode-1-pilot.md`).
 - 2026-12-07: Image workflow v2 (cinematic look, prompts generated from `style/prompt-pack/s1-prompts.json`, 74 ready files), Ep 1 gravitas check (`series-notes/13-…`).
 - 2026-12-07: Ep 2 Hindi script draft, 17 pages (`series-notes/14-episode-2-script.md`).
+- 2026-12-07: App design proposal and clickable mock (`design/APP-DESIGN.md`); `documented-text` tag added to the fact gate and Ep 2.
