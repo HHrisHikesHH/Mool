@@ -1,6 +1,23 @@
-# Sakshi's deaths and the real dead (PROPOSAL v2, 2026-12-07, awaiting approval)
+# Sakshi's deaths and the real dead (PROPOSAL v3, 2026-12-08, awaiting approval)
 
 Not canon until Hrishikesh approves. v2 is a second, independent round requested by the user. It replaces v1 (see "What changed from v1").
+
+## v3: spread across the whole series (2026-12-08)
+The user's note on v2 was that the deaths sit too heavily at the end: four of five fell in eps 16–24, and eps 4–15 (twelve episodes, about 2,000 years) had none. v3 places one death roughly every five episodes, gives each season at least one, and puts only one at the end.
+
+| Ep | Season | The loss | Hinge and source | Tag | Sakshi | Pups at |
+|---|---|---|---|---|---|---|
+| 3 | S1 | **Knowledge** | Gautama Dharmasutra 12.4–6 (unchanged from v2) | `documented (prescribed)` | Body (first death) | Ep 7: Upali, Sunita |
+| 8 | S2 | **Compassion as law** (NEW) | Ashoka's edicts, the only time a ruler wrote down remorse (Rock Edict XIII, Kalinga). The line ends when the general Pushyamitra kills the last Maurya, Brihadratha, before the army (`tradition`: Harshacharita, Puranas); the Ashvamedha follows (Ayodhya inscription, `documented (observed)`). This is the already approved Manu hinge at the end of ep 8. No persecution claim, no Brahmin plot | mixed, as noted | Body (a king dies) | Ep 9: Nalanda, people learning |
+| 13 | S3 | **Touch**, even by shadow (MOVED from 16) | Ambedkar, *Annihilation of Caste* §2: under the Peshwas the untouchable could not use the street "lest he should pollute the Hindu by his shadow"; in Poona he carried "a broom" from his waist and "an earthen pot hung around his neck… for holding his spit". Ep 16 ("no peon, no water") stays as a scene | `documented` (Ambedkar's account) | Gone next morning | **Ep 14, the same city: the Pune school, 1 Jan 1848** |
+| 20 | S3 | **A voice of one's own** | Poona Pact (unchanged from v2) | `documented` | Gone next morning | Ep 21: Article 17 |
+| 23 **or** 24 | S4 | **Justice** (Kilvenmani, 44 dead) **or Love** (Sankar, Udumalpet) | As in v2. Only one gets the death; the other stays a scene, with its dead named first | `documented (observed)` | Body | Ep 25 |
+
+Bodies: 3 (eps 3, 8, and the S4 one). Gaps: 5, 5, 7, 3–4 episodes.
+Still open: Rock Edict XIII wording and the Harshacharita passage on Brihadratha (not re-read today). AoC §2 was read today (ccnmtl.columbia.edu, section 2, para 8).
+
+---
+*v2 below is kept for the record.*
 
 ## The brief
 1. Show the real atrocities and deaths of Bahujans and oppressed people from sources, without stirring revenge. Do not shy away.
@@ -16,7 +33,7 @@ Not canon until Hrishikesh approves. v2 is a second, independent round requested
 6. **Her body is shown the first time she dies, and when real people die with her.** When an idea dies, she is simply gone the next morning, and we find the folded ear.
 7. The loss is named in one plain word on the Sources page, not on the death page. Every Sakshi death is tagged `invented`, and the loss carries its own tag.
 
-## The five (v2)
+## The five (v2, superseded by v3)
 Every source below was re-checked online on 2026-12-07. Items marked **Open** still need a print or primary reading.
 
 | # | Ep | The loss | Hinge and source | Tag | Real dead, named first | Sakshi | Pups at |

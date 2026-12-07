@@ -1,3 +1,17 @@
+# Note 11: Sakshi's deaths (proposal v3, 2026-12-08)
+
+v3 spreads the deaths out: one roughly every five episodes, with at least one per season.
+
+| Ep | What dies | Where it comes from | Pups at |
+|---|---|---|---|
+| 3 | Knowledge | Gautama 12.4–6 | ep 7 |
+| 8 | Compassion as law | Ashoka's remorse, then the last Maurya killed | ep 9 |
+| 13 | Touch, even by shadow | Peshwa Poona: pot and broom (Ambedkar, AoC §2) | ep 14, same city, the 1848 school |
+| 20 | A voice of one's own | Poona Pact | ep 21 |
+| 23 or 24 | Justice (Kilvenmani) or love (Sankar) | court records | ep 25 |
+
+v2 is kept below for the record.
+
 # Note 11: Sakshi's deaths (proposal v2, 2026-12-07)
 
 You asked for the real dead to be shown, and for Sakshi to die at key moments, standing for a loss, with pups as hope. A second, deeper round changed the list. Full detail: `style/sakshi-deaths.md`.
