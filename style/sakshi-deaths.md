@@ -2,6 +2,49 @@
 
 Not canon until Hrishikesh approves. v2 is a second, independent round requested by the user. It replaces v1 (see "What changed from v1").
 
+## Round 4: the justification test and a sweep of all 25 episodes (2026-12-08)
+The user's rule: **no death for the sake of it.** A loss earns Sakshi's death only if it passes all seven tests.
+
+| Test | Question |
+|---|---|
+| T1 Made by people | Was it done by a rule, an act or a verdict, not by nature or time? |
+| T2 A hinge | Did it change life for generations, or is it the text that did? |
+| T3 Fundamental | Is it a basic human thing (to know, to touch, to speak, to love), not a policy detail? |
+| T4 Sourced | Is there a primary text or record, with an honest tag? |
+| T5 A rising after | Does the series later show people rising, so the pups have somewhere to appear? |
+| T6 Within our rules | No saviour, no plot, nothing invented about recent named victims |
+| T7 Not a duplicate | Is it a different loss from the other deaths? |
+
+### v3 against the test
+| Ep | Loss | Result | Evidence re-checked this round |
+|---|---|---|---|
+| 3 | Knowledge | **Pass** | Gautama 12.4–6 (Bühler 1879). Caveat on the Sources page: a prescription, no record of it being carried out |
+| 8 | Compassion as law | **Pass** (weakest on T2: the link to the Manu era is `inferred`, as already approved) | Rock Edict XIII (Dhammika): "One hundred and fifty thousand were deported, one hundred thousand were killed… Beloved-of-the-Gods feels deep remorse." Harshacharita ch. VI (Cowell & Thomas 1897): "A base-born general, Pushpamitra, pounded his foolish Maurya master Brihadratha, having displayed his whole army on the pretext of manifesting his power." Bana calls him base-born, which further rules out a "Brahmin plot" reading. **Both now verified** |
+| 13 | Touch, even by shadow | **Pass** | AoC §2 para 8. **Open:** this is Ambedkar's account; a Peshwa-era record would be stronger (Russell 1916 reports the same) |
+| 20 | A voice of one's own | **Pass** | Pact text; Ambedkar's own words |
+| 23 / 24 | Justice / Love | **Pass** | As in v2. **Open:** the Kilvenmani High Court year |
+
+### Sweep: every other episode
+| Ep | Candidate loss | Verdict | Why |
+|---|---|---|---|
+| 1 | The city (Indus decline) | No | Fails T1: rivers and climate, `inferred` |
+| 2 | Purusha Sukta | No | Fails T7: it is the seed of all five, not a separate loss |
+| 4 | Equal worth | No | Fails T7: it is the sum of all five |
+| 5 | The question (Gargi) | No | Fails T2: she returns in BU 3.8. Women's freedom lives inside Love |
+| 6–7 | (rising eras) | No | This is where the pups live |
+| 9 | Nalanda | No | Fails T4/T6: the destruction is contested and easy to read communally |
+| 10 | **Shambuka: the right to seek God by your own effort** | Reserve, strong | Uttara Kanda (Gita Press 7.75–76): a Shudra ascetic beheaded by Rama so a Brahmin's son may live. Ambedkar cites it in AoC as proof that caste needs force. Fails T4 for a death (`tradition`, a later layer of the epic) and is close to T7 (Knowledge). Best as an ep 10 scene, told as "the story they told for 2,000 years" |
+| 11 | Broken Men | No | An argument, not a loss |
+| 12 | Belonging (Chokhamela) | No | Fails T4: legend |
+| 15 | **The land and the forest** (Birsa Munda) | Reserve, strongest | Passes T1–T7: died in Ranchi jail, 9 June 1900, aged about 24; land grabs and the 1882 Forest Act; the 1908 Chotanagpur Tenancy Act then barred tribal land transfers (a rising). Held back because it is two episodes after ep 13 and is a colonial land story more than a caste one. **The one real option for a sixth death, if you want one** |
+| 16, 18 | Water, the road | No | Fail T7: they are Touch, already ep 13 |
+| 19, 21 | Mahad, Article 17 | No | Risings: pups |
+| 22 | Ambedkar's death, 6 Dec 1956 | No | Fails T6 ("no saviours"). It is a grief scene, not Sakshi's death |
+| 23 | Laxmanpur-Bathe (1997) | No | Fails T7 (Justice, already Kilvenmani). Not checked this round |
+| 24 | Mourning (Hathras), sewer deaths, Rohith Vemula | No | Mourning is in reserve (a swap for Love); sewer deaths not checked; Vemula dismissed (disputed facts, safe-messaging) |
+
+**Result:** v3 stands as it is. No loss was missed that passes all seven tests and fits the spacing. Birsa Munda (ep 15) is the only candidate that passes every test, and it is offered as an optional sixth, not recommended.
+
 ## v3: spread across the whole series (2026-12-08)
 The user's note on v2 was that the deaths sit too heavily at the end: four of five fell in eps 16–24, and eps 4–15 (twelve episodes, about 2,000 years) had none. v3 places one death roughly every five episodes, gives each season at least one, and puts only one at the end.
 
@@ -14,7 +57,7 @@ The user's note on v2 was that the deaths sit too heavily at the end: four of fi
 | 23 **or** 24 | S4 | **Justice** (Kilvenmani, 44 dead) **or Love** (Sankar, Udumalpet) | As in v2. Only one gets the death; the other stays a scene, with its dead named first | `documented (observed)` | Body | Ep 25 |
 
 Bodies: 3 (eps 3, 8, and the S4 one). Gaps: 5, 5, 7, 3–4 episodes.
-Still open: Rock Edict XIII wording and the Harshacharita passage on Brihadratha (not re-read today). AoC §2 was read today (ccnmtl.columbia.edu, section 2, para 8).
+Rock Edict XIII and the Harshacharita passage were verified in round 4. AoC §2 was read today (ccnmtl.columbia.edu, section 2, para 8).
 
 ---
 *v2 below is kept for the record.*
