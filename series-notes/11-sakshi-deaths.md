@@ -1,4 +1,6 @@
-# Note 11: Sakshi's deaths (proposal v3, 2026-12-08)
+# Note 11: Sakshi's deaths (v3 APPROVED 2026-12-08)
+
+The Season 4 death is Kilvenmani (ep 23). This is provisional: you can switch it to Sankar (ep 24) at any time.
 
 v3 spreads the deaths out: one roughly every five episodes, with at least one per season.
 

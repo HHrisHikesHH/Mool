@@ -1,6 +1,8 @@
-# Sakshi's deaths and the real dead (PROPOSAL v3, 2026-12-08, awaiting approval)
+# Sakshi's deaths and the real dead (v3 APPROVED 2026-12-08)
 
-Not canon until Hrishikesh approves. v2 is a second, independent round requested by the user. It replaces v1 (see "What changed from v1").
+**Approved by Hrishikesh on 2026-12-08: v3.** The Season 4 death is **Kilvenmani (ep 23, justice)**, which is PROVISIONAL: it was the recommended option, and the user has not chosen between it and Sankar (ep 24, love). Sankar stays an ep 24 scene. The sections below v3 are kept for the record.
+
+v2 was a second, independent round requested by the user. It replaces v1 (see "What changed from v1").
 
 ## Round 4: the justification test and a sweep of all 25 episodes (2026-12-08)
 The user's rule: **no death for the sake of it.** A loss earns Sakshi's death only if it passes all seven tests.

@@ -45,5 +45,5 @@ She is an ordinary brown dog. She never kills a person. She is not magic and doe
 
 **Open question for you:** she is a fighter from ep 1, but readers may expect "faithful dog" sentimentality. The aim is that her bravery is small, physical and unsentimental. Say if you want her braver, or quieter.
 
-## Proposed: Sakshi dies (NOT approved; see `sakshi-deaths.md` v3)
-Five losses spread across the series: knowledge (ep 3), compassion as law (8), touch even by shadow (13), a voice of one's own (20), and justice (23) or love (24). Her body is shown in eps 3, 8 and the S4 one. Each death is tagged `invented`. A pup follows at the next rising.
+## Sakshi dies (APPROVED 2026-12-08; detail in `sakshi-deaths.md` v3)
+Five losses spread across the series: knowledge (ep 3), compassion as law (8), touch even by shadow (13), a voice of one's own (20), justice at Kilvenmani (23, provisional; the alternative is love, ep 24). Her body is shown in eps 3, 8 and 23. This replaces the ep 3 "loses a tooth" cost. Each death is tagged `invented`. A pup follows at the next rising.
