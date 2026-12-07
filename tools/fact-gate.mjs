@@ -36,6 +36,7 @@ for (const p of pages) {
     errors.push(`${at}: real photo used on a story page; real photos belong on find or reveal pages`);
 }
 for (const [id, img] of Object.entries(images)) {
+  if (img.kind === 'real' && !img.findAt && !img.sourceUrl) errors.push(`image ${id}: real image has no findAt or sourceUrl link`);
   if (img.kind === 'real' && img.status === 'ready' && !img.credit) errors.push(`image ${id}: ready real image has no credit`);
   if (img.status === 'ready' && !existsSync(join('app/public/art/s1e01', `${id}.webp`))) errors.push(`image ${id}: marked ready but file is missing`);
 }
