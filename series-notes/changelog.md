@@ -13,3 +13,4 @@
 - 2026-12-06: Step 6 draft: tone guide, Sakshi's fights, Season 1 emotional design (approved).
 - 2026-12-06: Step 7 draft: visual guide and ChatGPT pilot prompt pack for Ep 1 (approved).
 - 2026-12-08: APPROVED: Sakshi's five deaths (eps 3, 8, 13, 20, 23), each passing a 7-point justification test; S4 death = Kilvenmani (provisional; Sankar is the alternative). `style/sakshi-deaths.md`.
+- 2026-12-07: Ep 1 pilot draft: Hindi script (24 pages), image plan, fact gate (`series-notes/12-episode-1-pilot.md`).

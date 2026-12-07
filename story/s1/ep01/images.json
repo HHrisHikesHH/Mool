@@ -1,0 +1,125 @@
+{
+ "_readme": "Image plan for Ep 1. kind 'ai' = made in ChatGPT with the style anchor and character refs (prompt in style/prompt-pack/02-ep01-scenes.md unless 'prompt' is given here). kind 'real' = a free archival or museum photo from Wikimedia Commons (public domain or CC), credited. status: 'needed' until the file exists in app/public/art/s1e01/ with its credit filled in. Real-image file names are NOT yet chosen: the sandbox cannot reach Commons, so someone with access must pick and verify each file and licence. Every real image carries 'findAt', a Commons search link the reader sees under the page, so if the file ever fails to load the reader is still guided to real photos. Once a file is chosen, replace it with the file's own Commons page URL in 'sourceUrl' and fill 'credit'.",
+ "images": {
+  "eye-open": {
+   "kind": "ai",
+   "promptRef": "02-ep01-scenes.md: Close-up (opening version)",
+   "why": "Opening image, pairs with eye-fires",
+   "status": "needed"
+  },
+  "river": {
+   "kind": "ai",
+   "promptRef": "02-ep01-scenes.md: 1.1",
+   "why": "Sets the blue-green world that is lost",
+   "status": "needed"
+  },
+  "lane": {
+   "kind": "ai",
+   "promptRef": "02-ep01-scenes.md: 1.2",
+   "why": "The lane returns five times; same camera angle every time (used on p03, p05, p06, p15)",
+   "status": "needed"
+  },
+  "market": {
+   "kind": "ai",
+   "promptRef": "01-characters-s1.md: bead-maker; new scene",
+   "prompt": "A low market bench in morning light: a woman in her thirties threads orange carnelian beads, many bangles on her left arm, a balance with identical stone weights beside her, a child laughing at the edge of frame. Same painted style as the anchor.",
+   "why": "Beads and weights are the page's facts",
+   "status": "needed"
+  },
+  "pool": {
+   "kind": "ai",
+   "promptRef": "02-ep01-scenes.md: 1.3",
+   "why": "Shows the pool without claiming who could enter",
+   "status": "needed"
+  },
+  "workshop": {
+   "kind": "ai",
+   "promptRef": "02-ep01-scenes.md: 1.4",
+   "why": "Seal-carver scene; small bronze figure only as an object on the sill, no dancer drawn as a person, no young woman beside the dog",
+   "status": "needed"
+  },
+  "lane-return-4": {
+   "kind": "ai",
+   "promptRef": "02-ep01-scenes.md: 1.5",
+   "why": "Same angle as lane; the change is the whole point",
+   "status": "needed"
+  },
+  "dog-stands": {
+   "kind": "ai",
+   "promptRef": "new",
+   "prompt": "The mouth of the same mud-brick lane at dusk, doors sealed with mud behind. A lean brown dog with her left ear folded stands square in the lane's mouth, facing outward; in the far foreground low shapes of scavengers hesitate. An old woman is a small figure far behind, at a sealed door. Dust, ochre, one warm accent.",
+   "why": "Sakshi's first stand (J5)",
+   "status": "needed"
+  },
+  "old-woman-leaves": {
+   "kind": "ai",
+   "promptRef": "02-ep01-scenes.md: 1.6",
+   "why": "The clay toy leaves with her",
+   "status": "needed"
+  },
+  "brick-crack": {
+   "kind": "ai",
+   "promptRef": "new",
+   "prompt": "Close view of a dry brick drain channel, cracked and half full of sand, one brick split clean across; late warm light, empty lane blurred behind. Painted, muted, no people.",
+   "why": "Held silence; the page after the old woman leaves",
+   "status": "needed"
+  },
+  "fires": {
+   "kind": "ai",
+   "promptRef": "02-ep01-scenes.md: 1.7",
+   "why": "The warm light arrives, the palette shifts",
+   "status": "needed"
+  },
+  "eye-fires": {
+   "kind": "ai",
+   "promptRef": "02-ep01-scenes.md: Close-up (second version)",
+   "why": "Closing image, pairs with eye-open",
+   "status": "needed"
+  },
+  "photo-drain": {
+   "kind": "real",
+   "target": "A covered brick drain in a Mohenjo-daro street (Commons category: Mohenjo-daro)",
+   "licence": "PD or CC BY/CC BY-SA only",
+   "credit": "",
+   "status": "needed",
+   "why": "Proves the drains are real",
+   "findAt": "https://commons.wikimedia.org/w/index.php?search=Mohenjo-daro+drain+street&ns6=1"
+  },
+  "photo-greatbath": {
+   "kind": "real",
+   "target": "Great Bath, Mohenjo-daro, current ruin",
+   "licence": "PD or CC BY/CC BY-SA only",
+   "credit": "",
+   "status": "needed",
+   "why": "The raised pool today",
+   "findAt": "https://commons.wikimedia.org/w/index.php?search=Great+Bath+Mohenjo-daro&ns6=1"
+  },
+  "photo-dancinggirl": {
+   "kind": "real",
+   "target": "Dancing Girl bronze, National Museum, New Delhi",
+   "licence": "PD or CC BY/CC BY-SA only",
+   "credit": "",
+   "status": "needed",
+   "why": "The object, not a re-drawing",
+   "findAt": "https://commons.wikimedia.org/w/index.php?search=Dancing+Girl+Mohenjo-daro+bronze&ns6=1"
+  },
+  "photo-seal": {
+   "kind": "real",
+   "target": "Indus steatite seal with inscription and animal, any museum (not the Pashupati seal unless the page says so)",
+   "licence": "PD or CC BY/CC BY-SA only",
+   "credit": "",
+   "status": "needed",
+   "why": "The undeciphered script",
+   "findAt": "https://commons.wikimedia.org/w/index.php?search=Indus+seal+steatite+Mohenjo-daro&ns6=1"
+  },
+  "photo-mound": {
+   "kind": "real",
+   "target": "Wide view of the Mohenjo-daro mound and stupa today, empty ground",
+   "licence": "PD or CC BY/CC BY-SA only",
+   "credit": "",
+   "status": "needed",
+   "why": "The closing fact lands on the real empty site",
+   "findAt": "https://commons.wikimedia.org/w/index.php?search=Mohenjo-daro+stupa+mound&ns6=1"
+  }
+ }
+}
