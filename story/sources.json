@@ -1,0 +1,33 @@
+{
+  "_readme": "Source registry. A page may only cite ids that exist here. status: 'edition-checked' means we read the cited edition; 'pages-unchecked' means the work is right but page numbers are not yet verified (see research/S1-PRIMARY-CHECKS.md).",
+  "kenoyer1998": {
+    "citation": "J. M. Kenoyer, Ancient Cities of the Indus Valley Civilization (Oxford University Press / American Institute of Pakistan Studies, 1998)",
+    "kind": "secondary",
+    "status": "pages-unchecked"
+  },
+  "ratnagar2001": {
+    "citation": "Shereen Ratnagar, Understanding Harappa: Civilization in the Greater Indus Valley (Tulika, 2001)",
+    "kind": "secondary",
+    "status": "pages-unchecked"
+  },
+  "marshall1931": {
+    "citation": "John Marshall (ed.), Mohenjo-daro and the Indus Civilization (Arthur Probsthain, 1931)",
+    "kind": "excavation-report",
+    "status": "pages-unchecked"
+  },
+  "mackay1938": {
+    "citation": "E. J. H. Mackay, Further Excavations at Mohenjo-daro (Government of India, 1938)",
+    "kind": "excavation-report",
+    "status": "pages-unchecked"
+  },
+  "narasimhan2019": {
+    "citation": "V. Narasimhan et al., 'The formation of human populations in South and Central Asia', Science 365 (2019)",
+    "kind": "scientific-paper",
+    "status": "pages-unchecked"
+  },
+  "shinde2019": {
+    "citation": "V. Shinde et al., 'An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers', Cell 179 (2019)",
+    "kind": "scientific-paper",
+    "status": "pages-unchecked"
+  }
+}
