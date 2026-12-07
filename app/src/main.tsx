@@ -1,0 +1,23 @@
+import { createRoot } from 'react-dom/client';
+import '@fontsource/rozha-one/devanagari-400.css';
+import '@fontsource/rozha-one/latin-400.css';
+import '@fontsource/tiro-devanagari-hindi/devanagari-400.css';
+import '@fontsource/tiro-devanagari-hindi/latin-400.css';
+import '@fontsource/yatra-one/devanagari-400.css';
+import '@fontsource/yatra-one/latin-400.css';
+import '@fontsource/eczar/devanagari-400.css';
+import '@fontsource/eczar/devanagari-700.css';
+import '@fontsource/eczar/latin-400.css';
+import '@fontsource/khand/devanagari-600.css';
+import '@fontsource/khand/latin-600.css';
+import '@fontsource/mukta/devanagari-400.css';
+import '@fontsource/mukta/devanagari-700.css';
+import '@fontsource/mukta/latin-400.css';
+import '@fontsource/poppins/devanagari-500.css';
+import '@fontsource/poppins/latin-500.css';
+import '@fontsource/hind/devanagari-400.css';
+import '@fontsource/hind/latin-400.css';
+import './styles.css';
+import App from './App';
+
+createRoot(document.getElementById('root')!).render(<App />);
