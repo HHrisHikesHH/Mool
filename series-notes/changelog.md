@@ -14,3 +14,6 @@
 - 2026-12-06: Step 7 draft: visual guide and ChatGPT pilot prompt pack for Ep 1 (approved).
 - 2026-12-08: APPROVED: Sakshi's five deaths (eps 3, 8, 13, 20, 23), each passing a 7-point justification test; S4 death = Kilvenmani (provisional; Sankar is the alternative). `style/sakshi-deaths.md`.
 - 2026-12-07: Ep 1 pilot draft: Hindi script (24 pages), image plan, fact gate (`series-notes/12-episode-1-pilot.md`).
+- 2026-12-07: Image workflow v2 (cinematic look, prompts generated from `style/prompt-pack/s1-prompts.json`, 74 ready files), Ep 1 gravitas check (`series-notes/13-…`).
+- 2026-12-07: Ep 2 Hindi script draft, 17 pages (`series-notes/14-episode-2-script.md`).
+- 2026-12-07: App design proposal and clickable mock (`design/APP-DESIGN.md`); `documented-text` tag added to the fact gate and Ep 2.

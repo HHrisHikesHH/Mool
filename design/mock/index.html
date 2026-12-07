@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MŪL app: design proposal</title>
+<meta name="claude:search" content="Design proposal and clickable mock for MŪL, a Hindi reading app about 5,000 years of Indian history. It shows four season themes (fonts, colours, ornaments), the reader page types, a sources panel and three opening options. A phone-sized mock, a design review page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Serif+Devanagari:wght@400;600&family=Yatra+One&family=Eczar:wght@400;600&family=Khand:wght@500;700&family=Mukta:wght@400;600&family=Hind:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--page:#14110f;--ink:#e9e1d3;--mut:#9a8f7f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 "Hind",system-ui,sans-serif}
+header{padding:28px 20px 8px;max-width:1100px;margin:auto}
+h1{font:400 34px "Rozha One",serif;margin:0 0 6px;letter-spacing:.5px}
+h2{font:600 20px "Mukta",sans-serif;margin:40px 0 6px;color:#f0d9a8}
+p.lede{color:var(--mut);margin:0;max-width:62ch}
+section{max-width:1100px;margin:auto;padding:0 20px 8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.chip{border:1px solid #4a4238;background:#1d1915;color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer;font:600 14px "Mukta",sans-serif}
+.chip[aria-pressed=true]{background:#e9c97f;color:#1b1610;border-color:#e9c97f}
+.row{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start}
+.note{flex:1;min-width:260px;max-width:420px;color:#cfc6b6;font-size:15px}
+.note b{color:#f0d9a8}.note ul{padding-left:18px;margin:8px 0}.note li{margin:4px 0}
+/* phone */
+.phone{width:320px;height:620px;border-radius:34px;border:8px solid #2a241e;overflow:hidden;position:relative;flex:none;background:var(--bg);color:var(--tx);box-shadow:0 20px 60px #000a}
+.theme-s1{--bg:#2b2018;--bg2:#3a2b1f;--tx:#efe3cf;--mu:#b9a387;--ac:#e08a3c;--rule:#7a5436;--dh:"Rozha One",serif;--bh:"Tiro Devanagari Hindi",serif;--ui:"Mukta",sans-serif}
+.theme-s2{--bg:#101a33;--bg2:#17254a;--tx:#f1ead8;--mu:#a9b3cf;--ac:#f0a339;--rule:#c9a24a;--dh:"Yatra One",serif;--bh:"Eczar",serif;--ui:"Mukta",sans-serif}
+.theme-s3{--bg:#d9d4c7;--bg2:#cdc7b8;--tx:#1f1d1a;--mu:#5b564c;--ac:#a2412a;--rule:#1f1d1a;--dh:"Khand",sans-serif;--bh:"Mukta",sans-serif;--ui:"Khand",sans-serif}
+.theme-s4{--bg:#1a1f26;--bg2:#222a33;--tx:#e8edf2;--mu:#8e9aa8;--ac:#ffb454;--rule:#3d4856;--dh:"Poppins",sans-serif;--bh:"Hind",sans-serif;--ui:"Poppins",sans-serif}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column}
+.art{height:52%;position:relative;overflow:hidden;background:linear-gradient(#52606a,#c4894f 70%,#3a2b1f)}
+.art svg{width:100%;height:100%;display:block}
+.art .grain{position:absolute;inset:0;background-image:radial-gradient(#0003 1px,transparent 1.3px);background-size:4px 4px;mix-blend-mode:multiply;opacity:.5}
+.art .dust i{position:absolute;width:3px;height:3px;border-radius:50%;background:#f3d9a8;opacity:.7;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px) translateX(5px);opacity:.2}}
+.fade{position:absolute;left:0;right:0;bottom:-1px;height:60px;background:linear-gradient(transparent,var(--bg))}
+.txt{flex:1;padding:6px 20px 14px;position:relative;overflow:hidden}
+.txt p{font:400 17px/1.7 var(--bh);margin:0 0 10px}
+.chrome{display:flex;justify-content:space-between;align-items:center;padding:12px 16px 6px;font:600 12px var(--ui);color:var(--mu);letter-spacing:.06em}
+.dots{display:flex;gap:3px;height:6px;margin:0 16px}
+.dots i{flex:1;background:var(--rule);opacity:.35;border-radius:1px}.dots i.on{opacity:1;background:var(--ac)}
+.tag{position:absolute;right:14px;bottom:14px;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--ac);color:var(--ac);display:grid;place-items:center;font:700 14px var(--ui);background:var(--bg);cursor:pointer}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--bg2);border-top:2px solid var(--ac);padding:14px 18px 18px;transform:translateY(105%);transition:.3s;font:14px/1.5 var(--ui);z-index:5}
+.sheet.open{transform:none}
+.sheet h4{margin:0 0 4px;font:600 15px var(--ui);color:var(--ac)}
+.sheet small{color:var(--mu)}
+.badge{display:inline-block;padding:1px 8px;border-radius:99px;border:1px solid var(--ac);color:var(--ac);font-size:12px;margin-right:6px}
+.h{font:400 26px/1.25 var(--dh);margin:6px 0 8px;color:var(--tx)}
+.orn{height:14px;margin:4px 0 10px;opacity:.9}
+.s1 .orn{background:repeating-linear-gradient(90deg,var(--rule) 0 18px,transparent 18px 22px)}
+.s1 .orn2{height:10px;background:repeating-linear-gradient(90deg,var(--ac) 0 6px,transparent 6px 14px)}
+.silence .art{height:100%}
+.plate{margin:16px;border:2px solid var(--rule);padding:8px;background:var(--bg2);text-align:center}
+.plate .ph{height:190px;background:linear-gradient(135deg,#6b5a45,#a58a64,#4d3f30);display:grid;place-items:center;color:#2a2018;font:600 13px var(--ui);position:relative}
+.plate .lab{font:12px/1.4 var(--ui);color:var(--mu);margin-top:6px;text-align:left}
+.plate .lab a{color:var(--ac)}
+.verse{margin:24px 22px;padding:20px 16px;border-top:2px solid var(--ac);border-bottom:2px solid var(--ac);text-align:center}
+.verse p{font:400 20px/1.8 var(--bh);margin:0 0 6px}
+.reveal{padding:60px 24px;text-align:center}
+.reveal p{font:400 24px/1.6 var(--dh);margin:0 0 14px}
+/* s2 */
+.theme-s2 .orn{background:radial-gradient(circle at 7px 7px,var(--rule) 3px,transparent 3.5px) 0 0/22px 14px repeat-x}
+.theme-s2 .h{letter-spacing:.5px}
+/* s3 */
+.theme-s3 .orn{height:7px;border-top:3px solid var(--rule);border-bottom:1px solid var(--rule)}
+.theme-s3 .art{background:linear-gradient(#aaa49a,#8a857a)}
+.theme-s3 .h{text-transform:none;font-weight:700;letter-spacing:.3px;font-size:32px}
+.theme-s3 .stamp{display:inline-block;border:2px solid var(--ac);color:var(--ac);padding:1px 8px;font:700 12px var(--ui);transform:rotate(-3deg)}
+/* s4 */
+.theme-s4 .orn{height:1px;background:var(--rule);margin:12px 0}
+.theme-s4 .art{background:linear-gradient(#232a33,#10151a)}
+.theme-s4 .h{font-weight:600;font-size:22px}
+.win{position:absolute;width:22px;height:30px;background:var(--ac);right:56px;bottom:46px;box-shadow:0 0 30px 8px #ffb45466}
+/* opening */
+.opening{background:#0b0908;color:#eee;overflow:hidden}
+.opening .title{position:absolute;left:0;right:0;top:36%;text-align:center;opacity:0;font:400 64px "Rozha One",serif;animation:fi 1.4s 3.2s forwards}
+.opening .sub{position:absolute;left:0;right:0;top:55%;text-align:center;opacity:0;font:14px "Mukta";color:#b9a58a;letter-spacing:.2em;animation:fi 1.4s 4.4s forwards}
+@keyframes fi{to{opacity:1}}
+.strata{position:absolute;left:0;right:0;height:25%;top:0;animation:sl 3.4s ease-out forwards;transform:translateY(-100%)}
+.strata:nth-child(1){background:#1a1f26;animation-delay:0s}.strata:nth-child(2){background:#d9d4c7;top:25%;animation-delay:.3s}.strata:nth-child(3){background:#101a33;top:50%;animation-delay:.6s}.strata:nth-child(4){background:#2b2018;top:75%;animation-delay:.9s}
+@keyframes sl{to{transform:none}}
+.root{position:absolute;left:50%;top:0;width:2px;height:0;background:linear-gradient(#e9c97f,#e08a3c);box-shadow:0 0 8px #e08a3c;animation:gr 3s .4s ease-in forwards}
+@keyframes gr{to{height:100%}}
+.eyeo{position:absolute;left:50%;top:44%;width:200px;height:0;margin-left:-100px;border-radius:50%;background:radial-gradient(circle,#0a0705 22%,#5a371c 24%,#7a4b25 55%,#120b06 70%);animation:eo 2.6s 1s ease-out forwards;overflow:hidden}
+@keyframes eo{to{height:110px;margin-top:-55px}}
+.eyeo::after{content:"";position:absolute;left:30%;top:36%;width:40%;height:26%;background:linear-gradient(#7fa7a0,#c4894f);border-radius:2px;opacity:.7}
+.seal{position:absolute;left:50%;top:40%;width:120px;height:120px;margin:-60px;background:#a7623a;border-radius:4px;box-shadow:inset 0 0 20px #0008;animation:pr 1.2s .6s ease-in both;display:grid;place-items:center;font:700 40px "Rozha One";color:#5a2f1b}
+@keyframes pr{0%{transform:translateY(-300px) scale(1.6);opacity:0}70%{transform:none;opacity:1}85%{transform:scale(.96)}100%{transform:none}}
+.btnrow{display:flex;gap:8px;margin:8px 0}
+.map li{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #3b342c;padding:6px 9px;text-align:left;vertical-align:top}th{background:#211c17;color:#f0d9a8}
+@media(max-width:700px){.phone{width:100%;max-width:340px}}
+</style>
+</head>
+<body>
+<header>
+<h1>मूल · MŪL</h1>
+<p class="lede">A design proposal for the reading app. Phone-first, one theme per season, culture on show but always readable. Everything below is clickable. Painted images are placeholders drawn in code; the real ones come from ChatGPT.</p>
+</header>
+
+<section>
+<h2>1. One theme per season</h2>
+<p class="lede">A theme changes fonts, colours, ornaments, page-turn feel and the Sources panel. Pick a season and see the same reader page.</p>
+<div class="chips" id="seasons">
+<button class="chip" data-s="s1" aria-pressed="true">S1 · निर्माण · Clay &amp; brick</button>
+<button class="chip" data-s="s2" aria-pressed="false">S2 · इनकार · Edict &amp; lotus</button>
+<button class="chip" data-s="s3" aria-pressed="false">S3 · संग्राम · Handbill &amp; ink</button>
+<button class="chip" data-s="s4" aria-pressed="false">S4 · अधूरी लड़ाई · Concrete &amp; one window</button>
+</div>
+<div class="row">
+<div class="phone theme-s1" id="p1">
+<div class="screen">
+<div class="chrome"><span id="chL">S1 · एपिसोड 1</span><span>☰</span></div>
+<div class="dots" id="dots1"></div>
+<div class="art"><svg viewBox="0 0 300 190" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#46555f"/><stop offset=".62" stop-color="#d79a5b"/><stop offset="1" stop-color="#e7c58d"/></linearGradient><linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f9a93"/><stop offset="1" stop-color="#1f3b3b"/></linearGradient></defs><rect width="300" height="190" fill="url(#sk)"/><circle cx="196" cy="112" r="20" fill="#f6dba5" opacity=".85"/><g fill="#3b2a1d"><rect x="20" y="104" width="260" height="14"/><rect x="60" y="92" width="48" height="14"/><rect x="128" y="86" width="70" height="20"/><rect x="214" y="96" width="40" height="10"/></g><rect y="118" width="300" height="72" fill="url(#wt)"/><g stroke="#cfe3d9" stroke-opacity=".25"><path d="M0 130H300M0 146H300M0 164H300"/></g><g fill="#120d08"><circle cx="76" cy="170" r="4"/><rect x="73" y="171" width="6" height="12"/><ellipse cx="96" cy="178" rx="9" ry="4"/><circle cx="104" cy="173" r="3"/></g></svg><div class="grain"></div><div class="dust"><i style="left:20%;top:30%"></i><i style="left:55%;top:50%;animation-delay:1s"></i><i style="left:80%;top:22%;animation-delay:2s"></i><i style="left:35%;top:70%;animation-delay:3s"></i></div><div class="fade"></div></div>
+<div class="txt" id="t1"><div class="orn"></div><div class="h" id="h1">शहर ईंटों का है।</div><p id="b1">एक ही नाप की ईंटें, सीधी गलियाँ, गलियों के नीचे बहता पानी।</p><p id="b2">साढ़े चार हज़ार साल पहले की बात है।</p>
+<div class="tag" data-sheet="sheet1">स्रो</div></div>
+<div class="sheet" id="sheet1"><h4>इस पृष्ठ का स्रोत</h4><span class="badge" id="tg1">documented · observed</span><span class="badge">invented</span><p style="margin:8px 0 4px" id="sn1">शहर की ईंटें और सीधी गलियाँ पुरातात्त्विक रूप से मिली हैं। दृश्य हमारी रचना है।</p><small id="ss1">Kenoyer, Ancient Cities of the Indus Valley Civilization (1998) · पृष्ठ-संख्या अभी जाँचनी है</small></div>
+</div></div>
+<div class="note" id="note1"></div>
+</div>
+</section>
+
+<section>
+<h2>2. The page types in the reader</h2>
+<p class="lede">Every page is one of six kinds. The reader swipes up or taps; the progress strip at the top is a row of small marks, one per page.</p>
+<div class="chips" id="kinds"></div>
+<div class="row"><div class="phone theme-s1 s1" id="p2"><div class="screen" id="k2"></div></div><div class="note" id="note2"></div></div>
+</section>
+
+<section>
+<h2>3. Opening (you decide; my pick is B)</h2>
+<p class="lede">Shown once on first visit, skippable, about 5 seconds.</p>
+<div class="chips" id="opens"><button class="chip" data-o="A" aria-pressed="false">A · The eye opens</button><button class="chip" data-o="B" aria-pressed="true">B · The root through the layers</button><button class="chip" data-o="C" aria-pressed="false">C · The seal is pressed</button></div>
+<div class="row"><div class="phone opening" id="p3"><div id="o3"></div></div><div class="note" id="note3"></div></div>
+<div class="btnrow"><button class="chip" id="replay">Replay</button></div>
+</section>
+
+<section>
+<h2>4. Pages of the app</h2>
+<table><tr><th>Page</th><th>What it is</th></tr>
+<tr><td>द्वार · Gateway</td><td>Home. The four seasons as four gates, each in its own theme, with "continue reading". No girl, no ending anywhere.</td></tr>
+<tr><td>Season page</td><td>A cover painting, one-line promise, the era strip, and the episode list with a lock-free path (read in any order).</td></tr>
+<tr><td>Reader</td><td>The six page kinds above, swipe up, resume where you left, text size control.</td></tr>
+<tr><td>Sources panel</td><td>Bottom sheet from any page: its tag, what we know, what we invented, the book and edition, and a link when we cite a photo or text.</td></tr>
+<tr><td>काल-रेखा · Timeline</td><td>One long strip of 5,000 years with episodes pinned, tinted by season. Tap to jump.</td></tr>
+<tr><td>हम कैसे जानते हैं · How we know</td><td>The four tags explained, the method, the open checks, the credits for every photo, and one plain statement: this is our propaganda, for humanity, and it shows its sources.</td></tr>
+<tr><td>Settings</td><td>Text size, light/dark override, sound on/off. Saved on the device only. No accounts.</td></tr></table>
+</section>
+
+<section>
+<h2>5. What I will build first</h2>
+<p class="lede">Gateway, Season 1 page, the reader with all six page kinds, the Sources panel, and Season 1 and 2 themes, with Episodes 1 and 2 text. Missing images show a painted-code placeholder with the prompt name, so we see failures early. Timeline, How we know, and the S3 and S4 themes come right after.</p>
+</section>
+
+<script>
+const T={
+s1:{lab:"S1 · एपिसोड 1",h:"शहर ईंटों का है।",b1:"एक ही नाप की ईंटें, सीधी गलियाँ, गलियों के नीचे बहता पानी।",b2:"साढ़े चार हज़ार साल पहले की बात है।",tg:"documented · observed",sn:"शहर की ईंटें और सीधी गलियाँ पुरातात्त्विक रूप से मिली हैं। दृश्य हमारी रचना है।",ss:"Kenoyer (1998) · पृष्ठ-संख्या अभी जाँचनी है",
+note:"<b>Clay &amp; brick.</b><ul><li>Colours: ochre, terracotta, bone, charcoal. Amber is the one accent.</li><li>Fonts: <b>Rozha One</b> (carved headlines), <b>Tiro Devanagari Hindi</b> (body).</li><li>Ornament: brick-course rules, Indus seal borders, a row of drain-lines as the progress strip.</li><li>Feel: pages 'set' like a brick; dust drifts.</li></ul>"},
+s2:{lab:"S2 · एपिसोड 6",h:"ऋचा से पहले, प्रश्न।",b1:"नमूना: पाठ यहाँ आएगा। यह केवल रूप दिखाने के लिए है।",b2:"कमल की पंखुड़ियाँ, चक्र और स्तंभ-लेख इस थीम की सजावट होंगे।",tg:"sample",sn:"S2 की सामग्री अभी लिखी नहीं गई।",ss:"—",
+note:"<b>Edict &amp; lotus.</b> Season 2 text is not written yet, so this is a look test only.<ul><li>Colours: deep indigo, saffron, polished gold-grey.</li><li>Fonts: <b>Yatra One</b> (stone-edict headlines), <b>Eczar</b> (body).</li><li>Ornament: lotus-bead rules, an Ashokan pillar for the progress strip, wheel stamp for 'find' pages.</li><li>Feel: slower, symmetrical, like a carved rail.</li></ul>"},
+s3:{lab:"S3 · एपिसोड 13",h:"चवदार तालाब, 20 मार्च 1927",b1:"नमूना: पाठ यहाँ आएगा। यह केवल रूप दिखाने के लिए है।",b2:"अख़बारी काग़ज़, काली स्याही, हाथ से छपे पर्चे।",tg:"sample",sn:"S3 की सामग्री अभी लिखी नहीं गई।",ss:"—",
+note:"<b>Handbill &amp; ink.</b> Look test only.<ul><li>Colours: newsprint grey, black ink, red-brown stamp. Light theme.</li><li>Fonts: <b>Khand</b> (condensed press headlines), <b>Mukta</b> (body).</li><li>Ornament: double rules, halftone dots, rubber-stamp tags, real archival photos in a taped frame.</li><li>Feel: quick cuts, like turning a pamphlet.</li></ul>"},
+s4:{lab:"S4 · एपिसोड 22",h:"आज, एक खिड़की जल रही है।",b1:"नमूना: पाठ यहाँ आएगा। यह केवल रूप दिखाने के लिए है।",b2:"ठंडी रोशनी, कंक्रीट, और पूरे फ़्रेम में सिर्फ़ एक गर्म खिड़की।",tg:"sample",sn:"S4 की सामग्री अभी लिखी नहीं गई।",ss:"—",
+note:"<b>Concrete &amp; one window.</b> Look test only.<ul><li>Colours: cool concrete, screen blue, one warm window.</li><li>Fonts: <b>Poppins</b> (clean headlines), <b>Hind</b> (body).</li><li>Ornament: almost none, thin lines. Real photos dominate.</li><li>Feel: plain and quiet, on purpose.</li></ul>"}
+};
+const $=s=>document.querySelector(s);
+const p1=$("#p1");
+function setSeason(k){const t=T[k];p1.className="phone theme-"+k+" s"+k.slice(1);document.querySelectorAll("#seasons .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.s===k));
+$("#chL").textContent=t.lab;$("#h1").textContent=t.h;$("#b1").textContent=t.b1;$("#b2").textContent=t.b2;$("#tg1").textContent=t.tg;$("#sn1").textContent=t.sn;$("#ss1").textContent=t.ss;$("#note1").innerHTML=t.note;
+const art=$("#p1 .art");art.style.background=k==="s1"?"":k==="s2"?"linear-gradient(#0c1330,#2f3f7a 60%,#f0a339)":k==="s3"?"linear-gradient(#b9b3a6,#8a857a)":"linear-gradient(#232a33,#0e1318)";
+$("#p1 svg").style.opacity=k==="s1"?1:.25;
+document.querySelectorAll("#p1 .win").forEach(w=>w.remove());if(k==="s4"){const w=document.createElement("div");w.className="win";art.appendChild(w)}}
+document.querySelectorAll("#seasons .chip").forEach(c=>c.onclick=()=>setSeason(c.dataset.s));
+$("#dots1").innerHTML=Array.from({length:24},(_,i)=>`<i class="${i<2?"on":""}"></i>`).join("");
+document.querySelector(".tag").onclick=()=>$("#sheet1").classList.toggle("open");
+setSeason("s1");
+/* page kinds */
+const K={
+scene:{l:"Scene",n:"<b>Scene.</b> Painting on top, text below, one idea per page. Dust drifts; the image drifts slowly (a few percent) so it feels like a held breath. The small ring at the bottom right opens the Sources panel.",h:()=>`<div class="chrome"><span>S1 · एपिसोड 1</span><span>☰</span></div><div class="dots">${Array.from({length:24},(_,i)=>`<i class="${i<9?"on":""}"></i>`).join("")}</div><div class="art" style="height:48%;background:linear-gradient(#3a2b1f,#b2713d)"><svg viewBox="0 0 300 160" preserveAspectRatio="xMidYMid slice"><rect width="300" height="160" fill="#3a2b1f"/><path d="M110 0H190L230 160H70Z" fill="#c78a4d" opacity=".5"/><g fill="#120d08"><rect x="60" y="40" width="40" height="120"/><rect x="200" y="40" width="40" height="120"/></g><g fill="#120d08"><circle cx="150" cy="98" r="4"/><rect x="147" y="99" width="6" height="14"/></g></svg><div class="fade"></div></div><div class="txt"><div class="orn"></div><p>“यह पानी जाता कहाँ है?” प्रिया ने पूछा।</p><p>“शहर के बाहर।”</p><div class="tag">स्रो</div></div>`},
+silence:{l:"Silence",n:"<b>Silence.</b> Painting only, full bleed, no words. The reader holds the moment. Tap to go on. Used after the hardest line.",h:()=>`<div class="chrome" style="position:absolute;z-index:3;left:0;right:0"><span>S1 · एपिसोड 1</span><span></span></div><div class="art" style="height:100%;background:linear-gradient(#2a2018,#b2713d)"><svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice"><rect width="300" height="300" fill="#2a2018"/><rect y="200" width="300" height="100" fill="#4a3826"/><path d="M60 200L240 200L255 214L50 214Z" fill="#6e5236"/><path d="M148 200l8 14" stroke="#0e0a06" stroke-width="3"/></svg><div class="grain"></div></div>`},
+source:{l:"Source line",n:"<b>Source line.</b> A primary text, set apart with the season's ornament. Only the line, no commentary. The hymn or law is shown once, plainly.",h:()=>`<div class="chrome"><span>S1 · एपिसोड 2</span><span>☰</span></div><div class="verse"><p>‘ब्राह्मण उसका मुख था। दोनों भुजाओं से राजन्य बना।’</p><p>‘उसकी जाँघों से वैश्य। और उसके पाँवों से शूद्र उत्पन्न हुआ।’</p><small style="color:var(--mu);font:12px var(--ui)">ऋग्वेद 10.90.12 · हमारा हिंदी भावानुवाद</small></div><div class="tag">स्रो</div>`},
+find:{l:"Find card",n:"<b>Find card.</b> A real photo in a plate, like a museum label: what it is, the credit, and a link. If the file ever fails, the link still guides the reader to the real photograph.",h:()=>`<div class="chrome"><span>S1 · एपिसोड 1</span><span>☰</span></div><div class="plate"><div class="ph"><svg viewBox="0 0 200 190" style="position:absolute;inset:0;width:100%;height:100%"><path d="M0 170Q100 120 200 170V190H0Z" fill="#3a2b1f"/><rect x="40" y="100" width="120" height="40" fill="#5d4630"/><rect x="40" y="110" width="120" height="6" fill="#2b2018"/></svg><span style="position:relative">असली फ़ोटो यहाँ</span></div><div class="lab">मोहनजोदड़ो की एक ढकी हुई नाली।<br>श्रेय: <i>कलाकार, लाइसेंस</i> · <a href="#">Commons पर देखें ↗</a></div></div><div class="txt"><p style="font-size:15px">मोहनजोदड़ो की गलियों में पक्की, ढकी हुई नालियाँ मिली हैं।</p></div>`},
+reveal:{l:"Closing fact",n:"<b>Closing fact.</b> Every episode ends on one plain, surprising, sourced line, and stops. Then 'next episode'.",h:()=>`<div class="chrome"><span>S1 · एपिसोड 2</span><span>☰</span></div><div class="reveal"><div class="orn"></div><p>ऋग्वेद में ‘शूद्र’ शब्द एक ही बार आता है।</p><p>इसी ऋचा में।</p><div class="orn"></div><div style="margin-top:40px;font:600 13px var(--ui);color:var(--ac)">अगला एपिसोड →</div></div>`},
+sheet:{l:"Sources panel",n:"<b>Sources panel.</b> Slides up over any page. Shows the tag in plain words, what is invented, the source and its edition, and any link. It is the app's proof of honesty.",h:()=>`<div class="chrome"><span>S1 · एपिसोड 1</span><span>☰</span></div><div class="txt"><p style="opacity:.5">“यह पानी जाता कहाँ है?”…</p></div><div class="sheet open" style="max-height:80%"><h4>इस पृष्ठ का स्रोत</h4><span class="badge">documented · observed</span><span class="badge">invented</span><p style="margin:8px 0 6px">नालियाँ असली खोज हैं। संवाद हमारी रचना है।</p><small>Kenoyer (1998) · Ratnagar (2001)<br>पृष्ठ-संख्या: अभी जाँचनी है</small><p style="margin:10px 0 0"><span style="border-bottom:1px solid var(--ac)">पूरे एपिसोड के स्रोत देखें →</span></p></div>`}
+};
+$("#kinds").innerHTML=Object.entries(K).map(([k,v],i)=>`<button class="chip" data-k="${k}" aria-pressed="${i==0}">${v.l}</button>`).join("");
+function setKind(k){document.querySelectorAll("#kinds .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k===k));$("#k2").className="screen"+(k==="silence"?" silence":"");$("#k2").innerHTML=K[k].h();$("#note2").innerHTML=K[k].n}
+document.querySelectorAll("#kinds .chip").forEach(c=>c.onclick=()=>setKind(c.dataset.k));setKind("scene");
+/* opening */
+const O={A:{n:"<b>A · The eye opens.</b> Black screen, a brown dog's eye opens, a blue-green city sits in the iris, title forms. Simple, matches Ep 1's first image. Risk: it points at the dog from the very first second.",h:'<div class="eyeo"></div><div class="title">मूल</div><div class="sub">MŪL · जड़ · उद्गम</div>'},
+B:{n:"<b>B · The root through the layers.</b> Four season-coloured strata drop in. A single amber root grows down through all of them to the oldest layer, and the title forms. It says 'root' and previews the four themes. <b>My pick.</b>",h:'<div class="strata"></div><div class="strata"></div><div class="strata"></div><div class="strata"></div><div class="root"></div><div class="title">मूल</div><div class="sub">MŪL · जड़ · उद्गम</div>'},
+C:{n:"<b>C · The seal is pressed.</b> A clay seal presses into the dark and leaves the title. Most 'Indian-artefact' feel; the least about time.",h:'<div class="seal">मूल</div><div class="title" style="animation-delay:2s">मूल</div><div class="sub" style="animation-delay:3s">MŪL · जड़ · उद्गम</div>'}};
+let cur="B";function setO(k){cur=k;document.querySelectorAll("#opens .chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.o===k));$("#o3").innerHTML="";requestAnimationFrame(()=>{$("#o3").innerHTML=O[k].h});$("#note3").innerHTML=O[k].n}
+document.querySelectorAll("#opens .chip").forEach(c=>c.onclick=()=>setO(c.dataset.o));$("#replay").onclick=()=>setO(cur);setO("B");
+</script>
+</body>
+</html>

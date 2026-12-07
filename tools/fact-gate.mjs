@@ -9,8 +9,8 @@ const sources = JSON.parse(readFileSync('story/sources.json', 'utf8'));
 const pages = JSON.parse(readFileSync(join(dir, 'pages.json'), 'utf8')).pages;
 const images = JSON.parse(readFileSync(join(dir, 'images.json'), 'utf8')).images;
 
-const TAGS = new Set(['documented-prescribed', 'documented-observed', 'inferred', 'invented', 'tradition']);
-const NEEDS_SOURCE = new Set(['documented-prescribed', 'documented-observed', 'inferred', 'tradition']);
+const TAGS = new Set(['documented-prescribed', 'documented-observed', 'documented-text', 'inferred', 'invented', 'tradition']);
+const NEEDS_SOURCE = new Set(['documented-prescribed', 'documented-observed', 'documented-text', 'inferred', 'tradition']);
 // Phrases that must never reach reader text (audit B13, J2, A5, reveal rule 9).
 const FORBIDDEN = ['Priest-King', 'पुरोहित-राजा', 'पुजारी-राजा', 'College of Priests', 'शूद्रों के पूर्वज',
   'आक्रमण', 'Sahni', 'साहनी'];
@@ -32,7 +32,7 @@ for (const p of pages) {
   const blob = (p.text ?? []).join(' ') + ' ' + (p.note ?? '');
   for (const f of [...FORBIDDEN, ...REVEAL]) if (blob.includes(f)) errors.push(`${at}: forbidden phrase "${f}"`);
   const img = images[p.image];
-  if (img?.kind === 'real' && p.kind !== 'find' && p.kind !== 'reveal')
+  if (img?.kind === 'real' && p.kind !== 'find' && p.kind !== 'reveal' && p.kind !== 'source')
     errors.push(`${at}: real photo used on a story page; real photos belong on find or reveal pages`);
 }
 for (const [id, img] of Object.entries(images)) {
