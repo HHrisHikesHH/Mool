@@ -11,3 +11,4 @@
 - 2026-12-06: Step 5c audit calls J1–J6 approved (decisions/DECISIONS.md). Fixes applied to S1 files in the rebuild thread (PR 11).
 - 2026-12-06: Step 6 draft: tone guide, Sakshi's fights, Season 1 emotional design (approved).
 - 2026-12-06: Step 7 draft: visual guide and ChatGPT pilot prompt pack for Ep 1 (waiting for your approval).
+- 2026-12-07: Proposal: Sakshi's symbolic deaths and the real dead (waiting for your approval; `style/sakshi-deaths.md`).
