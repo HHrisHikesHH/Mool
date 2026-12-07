@@ -1,52 +1,64 @@
-# Sakshi's deaths and the real dead (PROPOSAL, 2026-12-07, awaiting approval)
+# Sakshi's deaths and the real dead (PROPOSAL v2, 2026-12-07, awaiting approval)
 
-Not canon until Hrishikesh approves. Once approved, the rules below are merged into `tone-guide.md` and `sakshi-fights.md`.
+Not canon until Hrishikesh approves. v2 is a second, independent round requested by the user. It replaces v1 (see "What changed from v1").
 
-## What the user asked for
-1. Show the real atrocities and deaths of Bahujans and oppressed people, from sources, without lighting a fire for revenge. History is shown, not softened.
-2. Sakshi dies at key moments. Her death stands for a **fundamental human loss**, not only for a massacre. After it the line survives through pups, which stand for hope.
-3. The user named equality, empathy and women's freedom as *examples only*. The field is open: any fundamental loss, if it is grounded in sources.
+## The brief
+1. Show the real atrocities and deaths of Bahujans and oppressed people from sources, without stirring revenge. Do not shy away.
+2. Sakshi dies at key moments. Each death stands for a **fundamental human loss**. Afterwards her pups survive, which means hope.
+3. The losses are not limited to the user's examples (equality, empathy, women's freedom). The only limit is that every one is grounded in sources.
 
-## Rules for every death (kept from the analysis the user approved)
-1. **People first.** Real names, numbers and the document come before the dog's death, never after.
-2. **Before and after, not the act.** We see the place the day before and the place the day after. The dog's death is not shown in close-up.
+## Rules for every death (from the analysis the user approved)
+1. **People first.** Real names, numbers and the document come before the dog, never after.
+2. **Before and after, not the act.** No close-up of any death, human or dog.
 3. **Show the system.** Who ordered it, who looked away, what the court said. Never blame a whole caste or community.
-4. **Invent nothing about named recent victims.** Only what courts, inquiries and the family have recorded.
-5. **Pups appear when people rise again, never in the death scene.** The first page of the next episode that shows people acting holds a pup with the folded left ear.
-6. **Each death names its loss in one plain word** on the sources page (not on the death page). The page itself stays silent (tone rule 9).
-7. Every Sakshi death is tagged `invented`. The loss it stands for carries its own tag.
+4. **Invent nothing about named recent victims.** Use only what courts, inquiries and the family put on record. The dog stays at a distance from real people.
+5. **Pups appear when people rise again,** never in the death scene.
+6. **Her body is shown the first time she dies, and when real people die with her.** When an idea dies, she is simply gone the next morning, and we find the folded ear.
+7. The loss is named in one plain word on the Sources page, not on the death page. Every Sakshi death is tagged `invented`, and the loss carries its own tag.
 
-## Candidates, checked
-Verified online this session (links in the section below) unless marked **open**.
+## The five (v2)
+Every source below was re-checked online on 2026-12-07. Items marked **Open** still need a print or primary reading.
 
-| # | The loss | Ep | The hinge and the source | Tag | Real people it pairs with | Status |
-|---|---|---|---|---|---|---|
-| A | **Equal worth** (equality before the law) | 4 | Manu 8.277 (punishment scaled by caste); 10.51–52 (Chandalas outside the village, dead people's clothes, broken dishes); 10.129 (a Shudra may not gather wealth). Date 2nd c. BCE to 2nd c. CE | `documented (prescribed)` | None. The family is invented, so the **verse numbers** come first | Verses 10.51–52, 10.129, 8.277 seen. **Open:** wording of 8.270, 8.279, 8.281 and Olivelle's text |
-| B | **A girl's own life** (freedom of the body) | 10 | Devadasi dedication: Thanjavur inscription of c. 400 women attached to the temple (11th c.); Bombay 1934 and Madras 1947 laws; "typically of a Dalit background" (Ramberg) | `documented (observed)` for the inscription and laws; scene `invented` | No named person. A real girl is never invented | Facts come from a summary page. **Open:** an academic source (Ramberg, Srinivasan) before it is used |
-| C | **Touch** (the child no one may touch, the water no one may give) | 16 | Ambedkar's school at Satara, 1901 onward: a separate gunny sack, "no peon, no water". His own account, *Waiting for a Visa* | `documented (observed)` (self-account) | Ambedkar as a child, who lives. The dead is the touch | **Open:** read the primary text. The Koregaon cart episode did not appear in the page I checked |
-| D | **A voice of one's own** (political independence) | 20 | Poona Pact signed 5 pm, 24 Sept 1932, Yerwada jail. Separate electorates lost; reserved seats kept (148 seats vs the Award's 71) | `documented` | No death of a person. Gandhi's fast is shown with both men as they were | **Open:** the 148 vs 71 comparison. One page contradicts itself (80 vs 71), so it is checked against the Pact text before use |
-| E | **Justice, and the country's attention** | 24 | Khairlanji, 29 Sept 2006: four of the Bhotmange family killed. Trial court (Bhandara, 15 and 24 Sept 2008): six sentenced to death. High Court, Nagpur, 14 July 2010: commuted to 25 years and held it was revenge, not caste. Early coverage left out caste; a government report implicated senior police; five policemen suspended | `documented (observed)` | **The four dead**, named from the court record: Surekha Bhotmange and three of her children. The CBI found no rape; early reports said otherwise, so we state only what the courts found | Facts seen. **Open:** the four names, ages and the present Supreme Court status |
+| # | Ep | The loss | Hinge and source | Tag | Real dead, named first | Sakshi | Pups at |
+|---|---|---|---|---|---|---|---|
+| 1 | 3 | **Knowledge**: to hear, to speak, to remember | Gautama Dharmasutra 12.4–6: if a Shudra listens to the Veda, "his ears shall be filled with (molten) tin or lac"; if he recites, "his tongue shall be cut out"; if he remembers, "his body shall be split in twain" (Bühler, SBE 2, 1879). It is a prescription, and we know of no record that it was carried out. The Sources page says so | `documented (prescribed)` | None | **Body shown** (her first death teaches the reader that the line can die) | Ep 7: Upali the barber and Sunita the sweeper join the Sangha; echoed at ep 14, the 1848 school |
+| 2 | 16 | **Touch** | Ambedkar, *Waiting for a Visa*: the 1901 Koregaon journey: cartmen, "not one of them was prepared to suffer being polluted"; water: "There is water on the hill… I have none"; school: "no peon, no water"; "no barber would consent to shave an untouchable" | `documented (observed)` (his own account) | None. The child lives; what dies is touch | Gone the next morning | Ep 19: Mahad, the people drink from the tank |
+| 3 | 20 | **A voice of one's own**: choosing your own representative | Poona Pact, 24 Sept 1932: 148 reserved provincial seats and 18% of central seats, but candidates face the general electorate (a panel of four, then the joint vote), so separate electorates end. Ambedkar: "I responded to the call of humanity and saved the life of Mr. Gandhi by agreeing to alter the Communal Award"; "no man was placed in a greater and graver dilemma than I was then" | `documented` | None. Nobody is a villain: a man chose between another man's life and his people's voice | Gone the next morning | Ep 21: the Constituent Assembly, Article 17 |
+| 4 | 23 | **Justice** (NEW: adds Kilvenmani to ep 23) | Kilvenmani, 25 Dec 1968: farm labourers asking for higher wages; 44 burnt alive in one hut (5 old men, 16 women, 23 children; the police and court count 42). In 1970 a sessions court gave the landlord 10 years. The High Court acquitted, saying it was "difficult to believe that they would walk bodily to the scene" (landowners; one owned a car) | `documented (observed)` | **The 44** | **Body shown**, among the dead | Same episode, later pages: the Dalit Panthers (1972) |
+| 5 | 24 | **Love**: the right to choose whom to love (women's freedom lies inside this one) | The chain: Manu 10.12 (the Chandala, "lowest of men", born of a Shudra and a Brahmin woman); Manu 9.3 (a woman "never fit for independence"); Ambedkar 1916: "the superposition of endogamy on exogamy means the creation of caste", kept up by sati, enforced widowhood and girl marriage; Ambedkar 1936: "The real remedy for breaking Caste is inter-marriage." The death: Sankar, a Dalit, 22, killed in daylight at the Udumalpet bus stand on 13 March 2016 (on CCTV); his wife Kausalya survived. Tiruppur court, 12 Dec 2017: six sentenced to death, her father among them. Madras High Court, 22 June 2020: father acquitted, five commuted to 25 years | `documented (prescribed)` for Manu; `documented (observed)` for 2016 | **Sankar** | **Body shown** | Same episode: Kausalya founds the Sankar Social Justice Trust and remarries in 2018, with Sankar's parents present. The pup stays at a distance, in the street |
 
-### Reserve (strong, not recommended for a death)
-| The loss | Ep | Why held back |
+**Bodies shown: 3 (eps 3, 23, 24).** That keeps the user's first limit of three while giving five losses.
+**Spacing:** S1 one, S2 none (S2 is the Refusals: it is where the pups live), S3 two, S4 two.
+
+## What changed from v1
+| v1 item | v2 verdict | Why |
 |---|---|---|
-| **The right to a shared God / belonging** | 12 | Chokhamela died when the Mangalvedha wall he helped build fell (tradition; no date). Beautiful, but `tradition`, not documented |
-| **Hope in a kind state** | 8 | Pushyamitra and the Maurya king Brihadratha. The Ayodhya inscription shows his Ashvamedha (`documented (observed)`); the killing and persecution are `inferred` / `tradition`, and historians (Thapar, Seldeslachts) doubt the persecution. Too easy to read as a Brahmin plot, which we ruled out |
-| **The question (reason)** | 5 | BU 3.6: "Don't ask too many questions, Gargi, or your head will shatter apart" (Olivelle). Documented, but Gargi returns in 3.8, and ep 5 should end on an open question |
-| **Learning** | 3 | Gautama Dharmasutra 12.4–6 (already in ep 3). Sits too near A and would double the weight in S1 |
+| Equal worth (ep 4) | **Moved to reserve** | Equality is not one loss: it is what all five add up to. Ep 4 stays the heaviest episode without a death, and a death in ep 3 and another in ep 4 would be too close |
+| A girl's own life, Devadasi (ep 10) | **Dismissed for that era** | Orr (*Donors, Devotees, and Daughters of God*, 2000) shows that Chola-era temple women were often property-owning donors with honoured ritual status; she rejects the "sacred prostitution" reading. The Dalit-girl dedication that Ramberg documents (*Given to the Goddess*, Duke 2014) is modern. A death in 300–1200 would misstate the source. **Flag for the audit thread: ep 10's Devadasi story has the same problem** |
+| Touch (ep 16) | **Confirmed**, now with Ambedkar's own words | Primary text read |
+| A voice of one's own (ep 20) | **Confirmed, reframed** | Pact text read. The "148 vs 71" comparison is dropped (71 not verified; one copy of the Pact even misprints Bombay as 25). Ambedkar's dilemma, in his words, carries it |
+| Justice: Khairlanji (ep 24) | **Replaced by Kilvenmani (ep 23)** | At Khairlanji the High Court did convict (25 years), while holding it was revenge, not caste. Kilvenmani is the clearer case of the system looking away. Khairlanji stays as an ep 24 scene |
+| (none) | **NEW: Knowledge (ep 3), Justice (ep 23), Love (ep 24)** | Knowledge is the oldest documented ban and is central to Phule and Ambedkar. Love is, by Ambedkar's own 1916 analysis, the engine of caste |
 
-## Spacing
-S1: A (ep 4) · S2: B (ep 10) · S3: C (ep 16), D (ep 20) · S4: E (ep 24). One per season at most, two in S3, with eight to ten episodes with none.
+## Reserve (strong, not chosen)
+| The loss | Ep | Note |
+|---|---|---|
+| Equal worth | 4 | See above |
+| The right to mourn your dead | 24 | Hathras 2020: a 19-year-old Dalit woman died on 29 Sept; police cremated her at about 2:30 am. The family says this was without their consent and that they were locked in (police deny it). Allahabad High Court: events "have shocked our conscience". On 2 Mar 2023 one man was convicted of culpable homicide and under the SC/ST Act, three were acquitted, and none was convicted of rape. A strong swap for Love if you prefer |
+| Belonging, a shared God | 12 | Chokhamela died under the Mangalvedha wall (legend) |
+| Hope in a kind state | 8 | Pushyamitra; the persecution is doubted by historians (Thapar, Seldeslachts) |
+| The question | 5 | BU 3.6, "Don't ask too many questions, Gargi, or your head will shatter apart" (Olivelle). She returns in 3.8 |
+| Free thought | 3 | Charvaka and Ajita survive only in their opponents' books. Not checked today |
 
-## Two things for the user to settle
-1. **How many deaths?** Earlier: three at most. Now: four or five symbolic ones. My suggestion: **five losses, but only three of them show her body** (A, D, E). In B and C she is simply not there the next morning and we find the folded ear. All five are still named on the sources page.
-2. **Time order.** Ep 5 and S2 go back before ep 4's date, so a pup after a death can sit in an *earlier* century. The fix is a date line on the first page of the pup's episode, since the line is mother to pup and not a single dog. This works as long as readers see it as a family, not a timeline.
+**Dismissed:** Rohith Vemula (2016) as a death pairing. His caste status is in dispute (May 2024 police closure report; reinvestigation sought), and a suicide needs safe-messaging care. His letter ("My birth is my fatal accident") may still be quoted in ep 24, under those rules.
 
-## Sources used today
-- Manu 10.51–52, 10.125, 10.129: sacred-texts.com/hin/manu/manu10.htm; 8.277 and 9.3 (with Medhatithi's reading that it concerns guarding): wisdomlib Medhatithi commentary pages
-- BU 3.6 (Olivelle 1996, via indianphilosophyblog.org)
-- Poona Pact: en.wikipedia.org/wiki/Poona_Pact (to be replaced by the Pact text)
-- Khairlanji: en.wikipedia.org/wiki/Khairlanji_massacre; Deccan Herald and IDSN copies of the 2010 verdict exist and should be read in full
-- Pushyamitra: en.wikipedia.org/wiki/Pushyamitra_Shunga
-- Devadasi, *Waiting for a Visa*, Chokhamela: their Wikipedia pages (secondary only)
-These are web summaries. Every `Open` item stays open until a print or primary source is read (the audit thread's job).
+## What this touches beyond style
+- **Ep 23** gains a Kilvenmani scene (map change).
+- **Ep 24 and 25:** if Sakshi dies in ep 24, the dog found in ep 25 is her pup, not the same old dog. This touches the ending, so nothing in ep 25 changes without the user's OK.
+- **Ep 3:** her first death replaces "loses a tooth".
+
+## Open checks (for the audit thread)
+Kilvenmani: the High Court year (1973 per Kandasamy's lecture, 1975 per Wikipedia) and the judgment text. Gautama 12.4–6 in Olivelle's wording. *Waiting for a Visa* page numbers (BAWS vol. 12). The Poona Pact Bombay figure (15 sums to 148). Udumalpet: Supreme Court status. The ep 10 Devadasi story against Orr.
+
+## Sources checked today
+Gautama 12.4–6: wisdomlib (Bühler 1879) · *Waiting for a Visa*: franpritchett.com/00ambedkar · Poona Pact text: constitutionofindia.net; Ambedkar, *What Congress and Gandhi Have Done…* ch. III (BAWS, archive.org) · Kilvenmani: en.wikipedia.org/wiki/Kilvenmani_massacre; Meena Kandasamy lecture, sanhati.com; Caravan (Mitta excerpt) · *Castes in India* (1916): franpritchett.com · *Annihilation of Caste* §20: ccnmtl.columbia.edu · Manu 10.12, 9.3: wisdomlib (Jha) · Udumalpet: en.wikipedia.org/wiki/Udumalai_Shankar_murder_case · Hathras: en.wikipedia.org/wiki/2020_Hathras_gang_rape_and_murder; LiveLaw · Orr: reviews.history.ac.uk/review/169 · Ramberg: dukeupress.edu · Vemula: en.wikipedia.org/wiki/Rohith_Vemula

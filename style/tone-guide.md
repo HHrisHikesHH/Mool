@@ -43,5 +43,5 @@ Short sentences with a spoken rhythm, like a katha told aloud. Avoid long Sanskr
 ## Review checklist for any drafted page
 1. Does it show an object before an idea? 2. Is there a held silence somewhere? 3. Is there a sourced line, and is it plain? 4. Is anyone speaking like a villain? (If yes, cut.) 5. Is Sakshi shown, not explained? 6. Does the ending give a fact, not a moral? 7. Is every claim tagged? 8. Does anything hint at the girl? (If yes, cut.)
 
-## Proposed: how the dead are shown (NOT approved; see `sakshi-deaths.md`)
-People first, before and after rather than the act, the system and not a whole caste, nothing invented about named recent victims, pups only when people rise again.
+## Proposed: how the dead are shown (NOT approved; see `sakshi-deaths.md` v2)
+People first; before and after, not the act; the system, never a whole caste; nothing invented about named recent victims; pups only when people rise again; her body is shown the first time and when real people die, otherwise she is simply gone.

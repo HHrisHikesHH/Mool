@@ -1,15 +1,15 @@
-# Note 11: Sakshi's deaths (proposal, 2026-12-07)
+# Note 11: Sakshi's deaths (proposal v2, 2026-12-07)
 
-You asked for the real dead to be shown, and for Sakshi to die at key moments, standing for a loss, with pups as hope. The full proposal is `style/sakshi-deaths.md`. In short:
+You asked for the real dead to be shown, and for Sakshi to die at key moments, standing for a loss, with pups as hope. A second, deeper round changed the list. Full detail: `style/sakshi-deaths.md`.
 
-| Ep | What dies | Where it comes from |
-|---|---|---|
-| 4 | Equal worth | Manu's punishment and "outside the village" verses |
-| 10 | A girl's own life | The Devadasi system |
-| 16 | Touch | Ambedkar's school: "no peon, no water" |
-| 20 | A voice of one's own | The Poona Pact, 24 Sept 1932 |
-| 24 | Justice, and the country's attention | Khairlanji, 2006 |
+| Ep | What dies | Where it comes from | Her body shown? |
+|---|---|---|---|
+| 3 | Knowledge | Gautama 12.4–6: molten tin in the ears for hearing the Veda | Yes (first time) |
+| 16 | Touch | Ambedkar: "no peon, no water" | No, she is gone |
+| 20 | A voice of one's own | Poona Pact 1932, Ambedkar's "graver dilemma" | No, she is gone |
+| 23 | Justice | Kilvenmani 1968, 44 burnt; the court acquitted | Yes, with the 44 |
+| 24 | Love | Manu 10.12 → Ambedkar → Sankar, Udumalpet 2016 | Yes, with Sankar |
 
-Held in reserve: belonging (Chokhamela), hope in a kind state (Pushyamitra), the question (Gargi), learning.
-
-**To settle:** three deaths seen, or five? My suggestion is five losses with three bodies shown. The real dead are always named first, and nothing is invented about them.
+**Out from v1:** equal worth (it is what all five add up to), Devadasi in ep 10 (wrong for that era, according to the scholarship), Khairlanji as the justice case (Kilvenmani is clearer).
+**Reserve:** the right to mourn (Hathras), belonging (Chokhamela), hope in a kind state, the question (Gargi), free thought.
+**Touches the ending:** if she dies in ep 24, the dog found in ep 25 is her pup. Nothing changes there without your OK.
