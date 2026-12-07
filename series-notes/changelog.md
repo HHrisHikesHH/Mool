@@ -10,3 +10,5 @@
 - 2026-12-06: Season 1 audit fixes applied (J1–J6, Gargi true shape, Devadasi to ep 10).
 - 2026-12-06: Step 5c audit calls J1–J6 approved (decisions/DECISIONS.md). Fixes applied to S1 files in the rebuild thread (PR 11).
 - 2026-12-06: Step 5e primary-text checks (research/S1-PRIMARY-CHECKS.md); open items listed there.
+- 2026-12-06: Step 6 draft: tone guide, Sakshi's fights, Season 1 emotional design (approved).
+- 2026-12-06: Step 7 draft: visual guide and ChatGPT pilot prompt pack for Ep 1 (approved).
