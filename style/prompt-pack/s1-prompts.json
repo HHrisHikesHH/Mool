@@ -342,7 +342,7 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [],
-   "scene": "a brick city at first light seen from the river; smoke from hundreds of hearths; a raised mound at one end; boats on the water",
+   "scene": "a brick city at first light seen from the river; smoke from hundreds of hearths; well ropes; boats on the water",
    "no": ""
   },
   "s1e01-p03": {
@@ -350,8 +350,10 @@
    "page": "p03",
    "orient": "tall",
    "eye": "epic",
-   "attach": [],
-   "scene": "a stack of fresh kiln-fired bricks, each the same size; a man's hand squaring one against another",
+   "attach": [
+    "mason"
+   ],
+   "scene": "a mason's broad hands squaring one fired brick against another; a stack of identical bricks behind",
    "no": ""
   },
   "s1e01-p04": {
@@ -376,7 +378,7 @@
     "priya",
     "sakshi-young"
    ],
-   "scene": "WIDE, the fixed camera down the lane: a mason kneeling at a half-built brick wall over a covered drain; a small girl at its edge; a brown puppy at her heels",
+   "scene": "WIDE, the fixed camera down the lane: the mason kneeling at a half-built brick wall over a covered drain; a small girl at its edge; a brown puppy at her heels",
    "no": ""
   },
   "s1e01-p06": {
@@ -388,7 +390,7 @@
     "mason",
     "priya"
    ],
-   "scene": "the mason not looking up, laying a brick; the girl crouching closer; the mason pointing his trowel down the lane",
+   "scene": "the mason not looking up, laying a brick; the girl crouching closer; the mason pointing his trowel down the lane at the covered drain",
    "no": ""
   },
   "s1e01-p07": {
@@ -396,8 +398,10 @@
    "page": "p07",
    "orient": "wide",
    "eye": "epic",
-   "attach": [],
-   "scene": "WIDE, cutaway: beneath the lane, covered brick drains running from every house into a bigger drain; water moving in the dark",
+   "attach": [
+    "lane"
+   ],
+   "scene": "the lane's walls in morning light, straight and true, neighbours at their doors",
    "no": ""
   },
   "s1e01-p08": {
@@ -505,7 +509,7 @@
    "attach": [
     "beadmaker"
    ],
-   "scene": "a long red carnelian bead clamped in a block, a bow-drill turning, a drop of water at the drill tip",
+   "scene": "a long red carnelian bead clamped in a block, a bow-drill turning, a drop of water at the drill tip; the mother's patient hands",
    "no": ""
   },
   "s1e01-p17": {
@@ -517,7 +521,7 @@
     "beadmaker",
     "priya"
    ],
-   "scene": "the girl's fingers reaching for a finished string of red beads; the mother's hand lightly slapping them away",
+   "scene": "the mother holding out the bow-drill to the girl; the girl's hands behind her back",
    "no": ""
   },
   "s1e01-p18": {
@@ -525,8 +529,11 @@
    "page": "p18",
    "orient": "wide",
    "eye": "epic",
-   "attach": [],
-   "scene": "a broad river mouth opening to the sea; a wooden boat being loaded with sealed bales and jars; gulls",
+   "attach": [
+    "beadmaker",
+    "priya"
+   ],
+   "scene": "the mother taking the girl's small hand and turning it over; the girl closing it into a fist",
    "no": ""
   },
   "s1e01-p19": {
@@ -547,9 +554,11 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
-    "beadmaker"
+    "carver",
+    "priya",
+    "sakshi-young"
    ],
-   "scene": "a pan balance with small stone cube weights; a sailor leaning in, scowling; the mother unbothered",
+   "scene": "a seal-cutter's workshop at noon, stone dust in a shaft of light; an old carver at work; the girl and the half-grown dog in the doorway",
    "no": ""
   },
   "s1e01-p21": {
@@ -559,10 +568,9 @@
    "eye": "epic",
    "attach": [
     "carver",
-    "priya",
-    "sakshi-young"
+    "priya"
    ],
-   "scene": "a seal-cutter's workshop at noon, stone dust in a shaft of light; an old carver at work; the girl and the half-grown dog in the doorway",
+   "scene": "the girl sitting on an upturned basket; the old carver cutting an animal into a seal, upside down",
    "no": ""
   },
   "s1e01-p22": {
@@ -574,7 +582,7 @@
     "carver",
     "priya"
    ],
-   "scene": "the girl sitting on an upturned basket, talking with her hands; the carver squinting at her over his tool",
+   "scene": "the girl talking with her hands; the carver squinting at her over his tool",
    "no": ""
   },
   "s1e01-p23": {
@@ -616,8 +624,10 @@
    "page": "p26",
    "orient": "tall",
    "eye": "epic",
-   "attach": [],
-   "scene": "the small bronze girl in lamp-light, alone",
+   "attach": [
+    "carver"
+   ],
+   "scene": "a finished seal in the carver's palm, an animal and a short row of signs above it",
    "no": ""
   },
   "s1e01-p27": {
@@ -628,9 +638,9 @@
    "attach": [
     "mason",
     "priya",
-    "sakshi-adult"
+    "sakshi-young"
    ],
-   "scene": "WIDE, dusk: a flat roof; the mason pressing a clay wheel back onto a small toy cart; the girl beside him; the dog asleep; far off a raised mound with a large stepped pool",
+   "scene": "WIDE, dusk: a flat roof over the lane; the mason pressing a clay wheel back onto a small toy cart; the girl beside him; the dog asleep",
    "no": ""
   },
   "s1e01-p28": {
@@ -642,21 +652,19 @@
     "mason",
     "priya"
    ],
-   "scene": "the girl turning the mended toy cart in her hands; the mason looking down at the lane",
+   "scene": "the girl turning the mended toy cart in her hands; the mason looking down at his wall in the lane",
    "no": ""
   },
   "s1e01-p29": {
    "ep": 1,
    "page": "p29",
-   "orient": "wide",
+   "orient": "tall",
    "eye": "epic",
    "attach": [
-    "lane",
     "mason",
-    "priya",
-    "sakshi-adult"
+    "priya"
    ],
-   "scene": "WIDE, the fixed camera down the lane at dusk: the girl, the dog and the mason small at the far end",
+   "scene": "the girl looking up at him; he does not look away from the wall",
    "no": ""
   },
   "s1e01-p30": {
@@ -665,10 +673,9 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
-    "lane",
-    "sakshi-adult"
+    "lane"
    ],
-   "scene": "TIME GRID, four panels, the same doorway: a hand on a brown dog's folded left ear, four times: a child's hand; a young woman's hand with bangles; a woman's hand with a baby on her hip; a wrinkled hand",
+   "scene": "WIDE, the fixed camera down the lane at dusk: the girl, the dog and the mason small on the roof at the far end",
    "no": ""
   },
   "s1e01-p31": {
@@ -677,30 +684,34 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
-    "priya-woman"
+    "priya-woman",
+    "mason"
    ],
-   "scene": "a burial at the edge of the city; a man laid on his back in the earth with clay pots around his head; a young woman kneeling with one more pot",
+   "scene": "WIDE, fifteen years later: a young woman laying bricks fast and true on a new wall; the mason, grey now, sitting on a stack, watching",
    "no": ""
   },
   "s1e01-p32": {
    "ep": 1,
    "page": "p32",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "priya-woman",
+    "mason"
+   ],
+   "scene": "the old mason running his palm along her course of bricks; her glance toward the old wall down the lane",
+   "no": ""
+  },
+  "s1e01-p33": {
+   "ep": 1,
+   "page": "p33",
    "orient": "tall",
    "eye": "epic",
    "attach": [
     "priya-woman",
     "sakshi-adult"
    ],
-   "scene": "a small boy at the threshold putting down the first piece of his bread for the dog; his mother watching from inside, not speaking",
-   "no": ""
-  },
-  "s1e01-p33": {
-   "ep": 1,
-   "page": "p33",
-   "orient": "wide",
-   "eye": "epic",
-   "attach": [],
-   "scene": "a river that has pulled away from the city; boats lying on cracked mud; a thin new channel far off",
+   "scene": "CLOSE, dawn: an old grey-muzzled dog lying still on the threshold; a young woman's hand on her folded ear",
    "no": ""
   },
   "s1e01-p34": {
@@ -709,9 +720,11 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
-    "lane"
+    "priya-woman",
+    "mason",
+    "sakshi-young"
    ],
-   "scene": "WIDE, the fixed camera on the lane, years later: a man prying bricks from an empty house; a big house split into small rooms; sand in the drain",
+   "scene": "in the young woman's cupped hands a new brown pup with a folded left ear; the old mason in the doorway",
    "no": ""
   },
   "s1e01-p35": {
@@ -719,21 +732,20 @@
    "page": "p35",
    "orient": "wide",
    "eye": "epic",
-   "attach": [
-    "priya-woman"
-   ],
-   "scene": "a neighbour with a pry-stick at the wall with the crooked brick; Priya, now a woman in her forties, in the doorway",
+   "attach": [],
+   "scene": "a river that has pulled away from the city; boats lying on cracked mud; a thin new channel far off",
    "no": ""
   },
   "s1e01-p36": {
    "ep": 1,
    "page": "p36",
-   "orient": "tall",
+   "orient": "wide",
    "eye": "epic",
    "attach": [
-    "sakshi-adult"
+    "lane",
+    "mason"
    ],
-   "scene": "the brown dog between them, hackles up, lips back, barking; the man stepping back",
+   "scene": "TWO-TIER, the fixed camera: a family smearing clay over their own door and walking away with bundles; a child looking back; the old mason watching",
    "no": ""
   },
   "s1e01-p37": {
@@ -742,35 +754,35 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
-    "priya-woman",
-    "son"
+    "mason",
+    "priya-woman"
    ],
-   "scene": "TWO-TIER, night: a lamp; Priya and her grown son sitting against the wall, not looking at each other",
+   "scene": "WIDE, night: by lamp-light the old mason patching a crack in the wall of the empty house; his daughter holding the lamp",
    "no": ""
   },
   "s1e01-p38": {
    "ep": 1,
    "page": "p38",
-   "orient": "tall",
+   "orient": "wide",
    "eye": "epic",
    "attach": [
+    "mason",
     "priya-woman",
-    "son"
+    "sakshi-adult"
    ],
-   "scene": "the son's face turned to her; her hand flat on the crooked brick behind her",
+   "scene": "WIDE, night: the old mason on a string cot in the courtyard; his daughter on the ground beside him; one lamp; the dog awake",
    "no": ""
   },
   "s1e01-p39": {
    "ep": 1,
    "page": "p39",
-   "orient": "wide",
+   "orient": "tall",
    "eye": "epic",
    "attach": [
-    "lane",
-    "priya-woman",
-    "son"
+    "mason",
+    "priya-woman"
    ],
-   "scene": "WIDE, dawn, the fixed camera: the son, his wife and two children leaving down the lane with bundles; a pup in a basket; Priya in the doorway, not waving",
+   "scene": "his rough cracked hand inside hers",
    "no": ""
   },
   "s1e01-p40": {
@@ -779,21 +791,20 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
-    "lane"
+    "sakshi-adult"
    ],
-   "scene": "WIDE, the fixed camera: the lane with most doors sealed with clay; one door open",
+   "scene": "the lamp out; in the dark, only the dog's head lifting and turning toward the cot",
    "no": ""
   },
   "s1e01-p41": {
    "ep": 1,
    "page": "p41",
-   "orient": "band",
+   "orient": "wide",
    "eye": "epic",
    "attach": [
-    "lane",
-    "priya-old"
+    "priya-woman"
    ],
-   "scene": "WIDE, night: the empty lane; an old woman asleep in her doorway; at the far mouth of the lane, many pairs of eyes catching starlight",
+   "scene": "a burial at the edge of the city; the old man laid on his back in the earth among clay pots; his daughter kneeling, placing his trowel by his hand",
    "no": ""
   },
   "s1e01-p42": {
@@ -802,20 +813,20 @@
    "orient": "tall",
    "eye": "epic",
    "attach": [
-    "sakshi-lean"
+    "priya-woman"
    ],
-   "scene": "the lean old dog planted across the lane's mouth, belly low, shoulders set, barking; jackals hesitating in the dark",
+   "scene": "CLOSE, dusk, storm clouds: the woman alone pressing mortar into a crack in a wall with her bare thumb",
    "no": ""
   },
   "s1e01-p43": {
    "ep": 1,
    "page": "p43",
-   "orient": "tall",
+   "orient": "wide",
    "eye": "epic",
    "attach": [
-    "priya-old"
+    "lane"
    ],
-   "scene": "the old woman in her doorway, one hand on the jamb, calling softly",
+   "scene": "WIDE, the fixed camera, years later: a man prying bricks from an empty house; a big house split into small rooms; sand in the drain",
    "no": ""
   },
   "s1e01-p44": {
@@ -824,22 +835,20 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
-    "lane",
-    "sakshi-lean"
+    "priya-woman"
    ],
-   "scene": "the dog walking back up the empty lane toward the one lit doorway",
+   "scene": "a neighbour with a pry-stick at the wall with the crooked brick; the woman, in her forties now, in the doorway",
    "no": ""
   },
   "s1e01-p45": {
    "ep": 1,
    "page": "p45",
-   "orient": "wide",
+   "orient": "tall",
    "eye": "epic",
    "attach": [
-    "lane",
-    "son"
+    "sakshi-adult"
    ],
-   "scene": "WIDE, dawn, the fixed camera: at the end of the lane a man with a bullock cart, alone",
+   "scene": "the brown dog between them, hackles up, lips back, barking; the man stepping back",
    "no": ""
   },
   "s1e01-p46": {
@@ -848,32 +857,32 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
-    "son",
-    "priya-old"
+    "lane"
    ],
-   "scene": "the son at the door; the old woman not moving, then turning back inside",
+   "scene": "WIDE, the fixed camera: the lane with most doors sealed with clay; one door open",
    "no": ""
   },
   "s1e01-p47": {
    "ep": 1,
    "page": "p47",
-   "orient": "tall",
+   "orient": "wide",
    "eye": "epic",
    "attach": [
-    "priya-old"
+    "priya-woman",
+    "son"
    ],
-   "scene": "old hands lifting a small clay toy cart from a wall niche; one wheel joined with a smear of old clay",
+   "scene": "TWO-TIER, night: a lamp; the woman and her grown son sitting against the wall, not looking at each other",
    "no": ""
   },
   "s1e01-p48": {
    "ep": 1,
    "page": "p48",
-   "orient": "wide",
+   "orient": "tall",
    "eye": "epic",
    "attach": [
-    "priya-old"
+    "son"
    ],
-   "scene": "an old hand smearing wet clay across a doorway; the same hand resting flat on the one crooked brick",
+   "scene": "the son's face; behind him, in the doorway, a small girl asleep with her knees pulled to her stomach",
    "no": ""
   },
   "s1e01-p49": {
@@ -882,11 +891,10 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
-    "son",
-    "priya-old",
-    "sakshi-lean"
+    "priya-woman",
+    "son"
    ],
-   "scene": "the bullock cart leaving the city; the old woman seated with the toy cart in her lap; the lean dog walking beside the wheel; the brick city behind, empty",
+   "scene": "her hand flat on the crooked brick behind her; his face, not angry, tired",
    "no": ""
   },
   "s1e01-p50": {
@@ -894,8 +902,12 @@
    "page": "p50",
    "orient": "wide",
    "eye": "epic",
-   "attach": [],
-   "scene": "the ruined brick city half buried in sand under a white sky, centuries later; walls and drains open to the air",
+   "attach": [
+    "lane",
+    "priya-woman",
+    "son"
+   ],
+   "scene": "WIDE, dawn, the fixed camera: the son, his wife and two children leaving down the lane with bundles; the small girl waving from the cart with a pup in a basket; the woman in the doorway, not waving",
    "no": ""
   },
   "s1e01-p51": {
@@ -903,20 +915,22 @@
    "page": "p51",
    "orient": "wide",
    "eye": "epic",
-   "attach": [],
-   "scene": "a small village of mud-brick houses by a river to the east; the lanes bend; smoke from a few hearths",
+   "attach": [
+    "lane"
+   ],
+   "scene": "SILENCE, WIDE, the fixed camera: the empty lane; one thread of smoke from one roof",
    "no": ""
   },
   "s1e01-p52": {
    "ep": 1,
    "page": "p52",
-   "orient": "wide",
+   "orient": "band",
    "eye": "epic",
    "attach": [
-    "priya-old",
-    "sakshi-lean"
+    "lane",
+    "priya-old"
    ],
-   "scene": "an old woman at a new threshold laying down the first piece of bread; a small grandchild squatting beside her, chin on knees",
+   "scene": "WIDE, night: the empty lane; an old woman asleep in her doorway; at the far mouth of the lane, many pairs of eyes catching starlight",
    "no": ""
   },
   "s1e01-p53": {
@@ -927,16 +941,18 @@
    "attach": [
     "sakshi-lean"
    ],
-   "scene": "CLOSE, night: the dog lifting her head from sleep, nose toward the dark",
+   "scene": "the lean old dog planted across the lane's mouth, belly low, shoulders set, barking; jackals hesitating in the dark",
    "no": ""
   },
   "s1e01-p54": {
    "ep": 1,
    "page": "p54",
-   "orient": "wide",
+   "orient": "tall",
    "eye": "epic",
-   "attach": [],
-   "scene": "WIDE, night: rows of camp fires across a vast plain; herds of cattle as black shapes; tall figures against the flames",
+   "attach": [
+    "priya-old"
+   ],
+   "scene": "the old woman in her doorway, one hand on the jamb, calling softly",
    "no": ""
   },
   "s1e01-p55": {
@@ -945,14 +961,137 @@
    "orient": "tall",
    "eye": "epic",
    "attach": [
+    "priya-old",
     "sakshi-lean"
    ],
-   "scene": "the dog's hackles rising, then lying down again; she does not bark",
+   "scene": "CLOSE, night: the old woman sitting with her back to the wall, her palm on the crooked brick, the dog's head in her lap",
    "no": ""
   },
   "s1e01-p56": {
    "ep": 1,
    "page": "p56",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "lane",
+    "son"
+   ],
+   "scene": "WIDE, spring dawn, the fixed camera: at the end of the lane a man with a bullock cart, alone",
+   "no": ""
+  },
+  "s1e01-p57": {
+   "ep": 1,
+   "page": "p57",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "son",
+    "priya-old"
+   ],
+   "scene": "the son at the door; the old woman not moving, then turning back inside",
+   "no": ""
+  },
+  "s1e01-p58": {
+   "ep": 1,
+   "page": "p58",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "priya-old"
+   ],
+   "scene": "old hands lifting a small clay toy cart from a wall niche; one wheel joined with a smear of old clay",
+   "no": ""
+  },
+  "s1e01-p59": {
+   "ep": 1,
+   "page": "p59",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "priya-old"
+   ],
+   "scene": "an old hand smearing wet clay across a doorway; the same hand resting flat on the one crooked brick",
+   "no": ""
+  },
+  "s1e01-p60": {
+   "ep": 1,
+   "page": "p60",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "son",
+    "priya-old",
+    "sakshi-lean"
+   ],
+   "scene": "the bullock cart leaving the lane; the old woman seated facing forward, the toy cart in her lap; the lean dog walking behind, head turned back toward the empty lane",
+   "no": ""
+  },
+  "s1e01-p61": {
+   "ep": 1,
+   "page": "p61",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [],
+   "scene": "the ruined brick city under a white sky, centuries later; walls and drains open to the air",
+   "no": ""
+  },
+  "s1e01-p62": {
+   "ep": 1,
+   "page": "p62",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "priya-old"
+   ],
+   "scene": "a small village of mud-brick houses by a river to the east; the lanes bend; smoke from a few hearths",
+   "no": ""
+  },
+  "s1e01-p63": {
+   "ep": 1,
+   "page": "p63",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "priya-old",
+    "sakshi-lean"
+   ],
+   "scene": "the old woman at a new threshold laying down the first piece of bread; her small granddaughter squatting beside her, chin on knees",
+   "no": ""
+  },
+  "s1e01-p64": {
+   "ep": 1,
+   "page": "p64",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "sakshi-lean"
+   ],
+   "scene": "CLOSE, night: the dog lifting her head from sleep, nose toward the dark",
+   "no": ""
+  },
+  "s1e01-p65": {
+   "ep": 1,
+   "page": "p65",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [],
+   "scene": "WIDE, night: across the plain, hundreds of camp fires to the horizon; herds as black shapes; tall figures against the flames",
+   "no": ""
+  },
+  "s1e01-p66": {
+   "ep": 1,
+   "page": "p66",
+   "orient": "band",
+   "eye": "epic",
+   "attach": [
+    "sakshi-lean"
+   ],
+   "scene": "the dog's hackles up along her spine, rigid, eyes on the fires",
+   "no": ""
+  },
+  "s1e01-p67": {
+   "ep": 1,
+   "page": "p67",
    "orient": "tall",
    "eye": "epic",
    "attach": [
@@ -962,15 +1101,24 @@
    "scene": "CLOSE, night: an old hand on the dog's folded left ear; the far fires behind",
    "no": ""
   },
-  "s1e01-p57": {
+  "s1e01-p68": {
    "ep": 1,
-   "page": "p57",
+   "page": "p68",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [],
+   "scene": "WIDE, night, far: one tall backlit figure at a fire, pouring something into the flames; the fire leaping",
+   "no": ""
+  },
+  "s1e01-p69": {
+   "ep": 1,
+   "page": "p69",
    "orient": "band",
    "eye": "epic",
    "attach": [
     "sakshi-lean"
    ],
-   "scene": "EXTREME CLOSE, eyes strip: the dog's eye, steady, the line of distant fires reflected in it (mirrors the first panel)",
+   "scene": "EXTREME CLOSE, eyes strip: the dog's eye, wide awake, the line of distant fires reflected in it (mirrors the first panel)",
    "no": ""
   },
   "s1e02-p01": {
@@ -1343,9 +1491,10 @@
    "orient": "wide",
    "eye": "epic",
    "attach": [
+    "vasu-father",
     "fireground"
    ],
-   "scene": "WIDE, night: the village asleep, the yajna fire burned down to a red eye",
+   "scene": "WIDE, morning: the feast after the rite; meat on leaves; the priest walking out toward the edge with a leaf of food in his hands",
    "no": ""
   },
   "s1e02-p34": {
@@ -1355,26 +1504,14 @@
    "eye": "epic",
    "attach": [
     "vasu-father",
-    "fireground"
-   ],
-   "scene": "WIDE, morning: the feast after the rite; meat on leaves; the priest walking out toward the edge with a leaf of food in his hands",
-   "no": ""
-  },
-  "s1e02-p35": {
-   "ep": 2,
-   "page": "p35",
-   "orient": "wide",
-   "eye": "epic",
-   "attach": [
-    "vasu-father",
     "konda"
    ],
    "scene": "the priest holding out the leaf of food to the edge boy; the boy taking it without a word",
    "no": ""
   },
-  "s1e02-p36": {
+  "s1e02-p35": {
    "ep": 2,
-   "page": "p36",
+   "page": "p35",
    "orient": "tall",
    "eye": "epic",
    "attach": [
@@ -1383,9 +1520,9 @@
    "scene": "the priest murmuring half to himself as he turns away",
    "no": ""
   },
-  "s1e02-p37": {
+  "s1e02-p36": {
    "ep": 2,
-   "page": "p37",
+   "page": "p36",
    "orient": "tall",
    "eye": "epic",
    "attach": [
@@ -1395,9 +1532,9 @@
    "scene": "the boy's hand setting the first piece of food on the ground; the dog's nose reaching",
    "no": ""
   },
-  "s1e02-p38": {
+  "s1e02-p37": {
    "ep": 2,
-   "page": "p38",
+   "page": "p37",
    "orient": "wide",
    "eye": "epic",
    "attach": [
@@ -1409,9 +1546,9 @@
    "scene": "the priest walking back into the ring around the cold fire; the boy and the dog small at the edge",
    "no": ""
   },
-  "s1e02-p39": {
+  "s1e02-p38": {
    "ep": 2,
-   "page": "p39",
+   "page": "p38",
    "orient": "wide",
    "eye": "epic",
    "attach": [
@@ -1422,9 +1559,9 @@
    "scene": "WIDE, night: a small figure crossing the dark meadow toward the edge house; the dog lifting her head at the doorway",
    "no": ""
   },
-  "s1e02-p40": {
+  "s1e02-p39": {
    "ep": 2,
-   "page": "p40",
+   "page": "p39",
    "orient": "wide",
    "eye": "epic",
    "attach": [
@@ -1432,6 +1569,18 @@
     "konda"
    ],
    "scene": "the two boys crouched at the threshold whispering, the old toy cart between them",
+   "no": ""
+  },
+  "s1e02-p40": {
+   "ep": 2,
+   "page": "p40",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "vasu",
+    "konda"
+   ],
+   "scene": "the priest's son thinking hard about it",
    "no": ""
   },
   "s1e02-p41": {
@@ -1443,24 +1592,12 @@
     "vasu",
     "konda"
    ],
-   "scene": "the priest's son thinking hard about it",
+   "scene": "both boys shaking with laughter, hands clamped over their mouths",
    "no": ""
   },
   "s1e02-p42": {
    "ep": 2,
    "page": "p42",
-   "orient": "tall",
-   "eye": "epic",
-   "attach": [
-    "vasu",
-    "konda"
-   ],
-   "scene": "both boys shaking with laughter, hands clamped over their mouths",
-   "no": ""
-  },
-  "s1e02-p43": {
-   "ep": 2,
-   "page": "p43",
    "orient": "band",
    "eye": "epic",
    "attach": [
@@ -1470,9 +1607,9 @@
    "scene": "the edge boy humming with his eyes closed; the priest's son leaning in, correcting him like a small teacher",
    "no": ""
   },
-  "s1e02-p44": {
+  "s1e02-p43": {
    "ep": 2,
-   "page": "p44",
+   "page": "p43",
    "orient": "wide",
    "eye": "epic",
    "attach": [
@@ -1481,9 +1618,9 @@
    "scene": "the edge boy repeating carefully; far behind, a lamp bobbing out from the priest's house",
    "no": ""
   },
-  "s1e02-p45": {
+  "s1e02-p44": {
    "ep": 2,
-   "page": "p45",
+   "page": "p44",
    "orient": "wide",
    "eye": "epic",
    "attach": [
@@ -1494,9 +1631,9 @@
    "scene": "SILENCE, WIDE, the fixed camera on the edge house: the edge boy alone in the doorway with the toy cart; the dog beside him; the lamp going away across the dark",
    "no": ""
   },
-  "s1e02-p46": {
+  "s1e02-p45": {
    "ep": 2,
-   "page": "p46",
+   "page": "p45",
    "orient": "wide",
    "eye": "epic",
    "attach": [
@@ -1508,9 +1645,9 @@
    "scene": "WIDE, the fixed camera on the edge house at dawn: the grandmother laying the first bread; the boy asleep against the wall, the cart in his lap",
    "no": ""
   },
-  "s1e02-p47": {
+  "s1e02-p46": {
    "ep": 2,
-   "page": "p47",
+   "page": "p46",
    "orient": "band",
    "eye": "epic",
    "attach": [
