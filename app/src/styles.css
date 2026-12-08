@@ -166,3 +166,6 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .v-sakshi { font-style: italic; color: #9fb7d6; letter-spacing: .02em; }
 .v-people { }
 .v-refrain { font-family: var(--f-disp); color: var(--accent); text-align: center; font-size: 1.2em; letter-spacing: .04em; }
+
+.who { display: block; font-family: var(--f-disp); font-size: .68em; letter-spacing: .08em; color: var(--muted); margin-bottom: 1px; }
+.v-record { font-family: var(--f-disp); border-left: 2px solid var(--accent); padding-left: 14px; }

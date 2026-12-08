@@ -87,14 +87,6 @@ function SeasonPage({ n }: { n: number }) {
           );
         })}
       </ul>
-      {epsOf(n).some((e) => e.episode >= 90) && (<>
-        <h2 className="h-sm">परीक्षण: एक दृश्य, तीन आवाज़ें</h2>
-        <ul className="eps">
-          {epsOf(n).filter((e) => e.episode >= 90).map((e: Ep) => (
-            <li key={e.id}><button onClick={() => go(`/s${n}/${e.episode}`)}><span className="ep-no">{String.fromCharCode(65 + e.episode - 91)}</span><span className="ep-t"><b>{e.title}</b><small>{e.pages.length} पैनल</small></span></button></li>
-          ))}
-        </ul>
-      </>)}
       <p className="muted small">{T.draft}</p>
     </main>
   );

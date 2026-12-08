@@ -74,3 +74,6 @@ Read each aloud once.
 4. Anything raw or untrue to how people spoke? Mark it.
 
 After your pick I will design **one full app page** in that voice, then rewrite Ep 1.
+
+---
+**Chosen: C (2026-12-08).** User note: do not explain the name ("the one who sees" is cheesy), write for adults, no AI-slop prose. C was revised under the new rules (`style/craft-bible.md`, section 5b) and now lives in Ep 1, panels 5 to 17.

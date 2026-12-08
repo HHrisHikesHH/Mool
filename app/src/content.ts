@@ -1,6 +1,6 @@
 export interface Page {
   id: string; scene: string; kind: 'scene' | 'silence' | 'find' | 'source' | 'reveal';
-  text: string[]; voices?: string[]; brief?: string; image: string; tags: string[]; sources: string[]; note?: string;
+  text: string[]; voices?: string[]; who?: string[]; brief?: string; image: string; tags: string[]; sources: string[]; note?: string;
 }
 export interface Episode {
   id: string; season: number; episode: number; title: string; titleEn: string; dates: string; status: string;
