@@ -27,6 +27,6 @@ One theme per season in `src/styles.css` (`[data-season="N"]`): colours, fonts (
 See `HOSTING.md`.
 
 ## Panels (graphic-novel reader)
-Each page is one panel. Put the painting at `app/public/art/<epId>/<panelId>.webp` (or .jpg/.png), e.g. `app/public/art/s1e01/p04.webp`.
-`panelId` is the page's `image` field if it is set (and not `none`), otherwise the page `id`. Until the file exists, a drawn stand-in shows.
-Layout comes from the first words of the page's `brief`: `SILENCE` = black page, `EXTREME CLOSE`/eyes = wide strip (3:1), `SPLASH`/`CLOSE`/`MEDIUM`/`DOG EYE` = portrait (2:3), anything else = wide (3:2).
+**One path for panels:** drop the painting in `art-inbox/<epId>/<epId>-pNN.png` (e.g. `art-inbox/s1e01/s1e01-p04.png`). `tools/ingest-art.py` turns it into `app/public/art/<epId>/pNN.webp` and sets that page's `image` to `pNN` (it also drops the page's `brief`). The reader loads `app/public/art/<epId>/<image or page id>.(webp|jpg|png)`.
+Until a file exists a drawn stand-in shows, shaped by the first words of the `brief`: `SILENCE` = black page, `EXTREME CLOSE`/eyes = 3:1 strip, `SPLASH`/`CLOSE`/`MEDIUM`/`DOG EYE` = portrait 2:3, otherwise wide 3:2.
+Once a real image loads, its own proportions set the frame (clamped between 1:2 and 3.2:1), so a painting is never cropped to a guess. Silent pages (kind `silence`) never show an image.

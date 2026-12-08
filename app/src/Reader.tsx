@@ -16,6 +16,7 @@ export function Reader({ ep }: { ep: Ep }) {
   const [i, setI] = useState(() => Math.min(Math.max(st.pos[ep.id] ?? 0, 0), n));
   const [dir, setDir] = useState(1);
   const [sheet, setSheet] = useState<null | 'src' | 'size'>(null);
+  const [ratios, setRatios] = useState<Record<string, number>>({});
   const touch = useRef<number | null>(null);
   const done = i >= n;
   const page: Page | undefined = ep.pages[i];
@@ -50,8 +51,8 @@ export function Reader({ ep }: { ep: Ep }) {
         {page && (() => { const layout = layoutOf(page); return (
           <section key={page.id} className={`pg ${dir > 0 ? 'fwd' : 'back'} k-${page.kind} l-${layout}`}>
             {layout !== 'silent' && (
-              <figure className="panel-wrap">
-                <Panel dir={ep.artDir} page={page} meta={meta} layout={layout} />
+              <figure className="panel-wrap" style={ratios[page.id] ? { aspectRatio: String(Math.min(Math.max(ratios[page.id], 0.5), 3.2)) } : undefined}>
+                <Panel dir={ep.artDir} page={page} meta={meta} layout={layout} onRatio={(x) => setRatios((m) => ({ ...m, [page.id]: x }))} />
                 <i className="shade" />
                 <button className="tap l" onClick={() => to(i - 1)} aria-label={T.prev} tabIndex={-1} />
                 <button className="tap r" onClick={() => to(i + 1)} aria-label={T.next} tabIndex={-1} />
