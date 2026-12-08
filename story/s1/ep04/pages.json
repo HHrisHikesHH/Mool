@@ -1,0 +1,737 @@
+{
+ "pages": [
+  {
+   "id": "p01",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "भोर। फाटक के बाहर एक आदमी खड़ा है। घसीटा।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dawn outside the high gate of a landlord's walled house: one man standing very still, hands folded in front, a tiny black silhouette against a bleached sky and a huge dark gate. Very far, a frieze."
+  },
+  {
+   "id": "p02",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "मिट्टी ठंडी है। फाटक के भीतर से बासी रोटी की गंध। बाहर बस पसीना और ओस।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dog's-eye view at the foot of the gate: cold dust, a line of dew, bare cracked feet standing still, a faint warm haze leaking under the gate door."
+  },
+  {
+   "id": "p03",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "वह कुछ माँगने नहीं आया। मालिक के उठने तक खड़ा रहना उसका काम है।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on the man's feet and folded hands, shoulders slightly lowered, a stripe of sunrise on one cheek."
+  },
+  {
+   "id": "p04",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "बापू, कब तक?",
+    "जब तक मालिक न उठें।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "ढेला",
+    "घसीटा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The man and his small son side by side at the gate, the father facing the gate, the boy looking up at him; black silhouettes, the sky blazing behind."
+  },
+  {
+   "id": "p05",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "ढेला बाप के पीछे खड़ा हो गया। हाथ आगे बाँधे। कंधे उतने ही झुके।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "From behind and slightly below: the father and the boy standing in the same posture, one large silhouette and one small, hands folded, shoulders bowed, identical shadows stretching toward the gate."
+  },
+  {
+   "id": "p06",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "वह दोनों को सूँघती है। एक पसीना, एक डर। फ़र्क़ बस उम्र का।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Low, dog-eye: the two sets of feet, large and small, side by side in the dust; two faint overlapping yellow-grey hazes of smell."
+  },
+  {
+   "id": "p07",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "ए घसीटा! मालिक आज देर से उठेंगे। शाम को आना।",
+    "जी।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "सुखलाल",
+    "घसीटा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The landlord's steward leaning out of a small door in the gate, hand on the frame, not stepping out; the father already bowing. Backlit."
+  },
+  {
+   "id": "p08",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "मालिक का नाम देवदत्त है। सेवक का नाम सुखलाल। घसीटा का नाम घसीटा है।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Three figures in a row at the gate: a landlord in white shown only as a high window silhouette, the steward in the doorway, the father below on the dust; a descending line of three heights."
+  },
+  {
+   "id": "p09",
+   "scene": "4.1",
+   "kind": "source",
+   "text": [
+    "ब्राह्मण का नाम शुभ अर्थ का हो, क्षत्रिय का बल से जुड़ा, वैश्य का धन से, और शूद्र का घृणित अर्थ का।"
+   ],
+   "voices": [
+    "record"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-prescribed"
+   ],
+   "sources": [
+    "manu-buhler1886"
+   ],
+   "note": "मनुस्मृति 2.31 (बुहलर का अनुवाद: \"a Śūdra's (express something) contemptible\"); हिंदी भावानुवाद हमारा। यह नामकरण का नियम है, शिक्षा की रोक नहीं। नाम (घसीटा, ढेला) हमारी रचना हैं।"
+  },
+  {
+   "id": "p10",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "बापू, घसीटा का क्या मतलब?",
+    "पता नहीं। नाम है।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "ढेला",
+    "घसीटा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Father and son walking away from the gate along the lane at midday heat, the boy glancing up, the father looking ahead; far, small, long heat haze."
+  },
+  {
+   "id": "p11",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "गाँव के पेड़ के नीचे एक सभा बैठी है। आज एक मामला है।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A big old tree at the village edge, a few seated elders and a clerk with palm leaves at its foot, villagers standing around in a loose ring, a bound man in the middle; very far, black silhouettes against a bleached sky."
+  },
+  {
+   "id": "p12",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "इसने मुझ पर हाथ उठाया। मैं गवाह हूँ।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "सुखलाल"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The steward pointing at a bound cart-driver, the driver kneeling with his head down; the ring of villagers as dark shapes behind. Hard backlight."
+  },
+  {
+   "id": "p13",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "उसने मेरी माँ को गाली दी।",
+    "हाथ उठाया था, या मारा?",
+    "उठाया था। मारा नहीं।"
+   ],
+   "voices": [
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "कलुआ",
+    "लिपिक",
+    "कलुआ"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on the kneeling cart-driver's face looking up, dust on his brow, mouth firm, not pleading."
+  },
+  {
+   "id": "p14",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "लिपिक ने ताड़-पत्र उठाया। उसे नियम खोजना नहीं पड़ा।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The clerk, a thin seated man in plain white cloth with a stylus and palm-leaf bundle across his knees, lifting one leaf; lit from behind, face almost black."
+  },
+  {
+   "id": "p15",
+   "scene": "4.2",
+   "kind": "source",
+   "text": [
+    "जो हाथ या डंडा उठाए, उसका हाथ काट दिया जाए।",
+    "नीची जाति का मनुष्य जिस अंग से ऊँची जाति को चोट पहुँचाए, वही अंग काट दिया जाए।"
+   ],
+   "voices": [
+    "record",
+    "record"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-prescribed"
+   ],
+   "sources": [
+    "manu-buhler1886"
+   ],
+   "note": "मनुस्मृति 8.280 और 8.279 (बुहलर के अनुवाद के अनुसार: \"He who raises his hand or a stick, shall have his hand cut off\"; \"With whatever limb a man of a low caste does hurt to (a man of the three) highest (castes), even that limb shall be cut off\")। ये विधान हैं। कलुआ और यह मामला हमारी रचना है; हम नहीं कहते कि किसी अदालत ने किसी वर्ष ऐसा किया।"
+  },
+  {
+   "id": "p16",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "लिपिक की उँगलियों में हल्दी की पीली गंध है। आज दोपहर दाल बची होगी या नहीं, वह यही सोच रहा है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dog's-eye view at the clerk's feet and the hem of his cloth, a turmeric stain, a small clay lunch-pot beside him; faint yellow haze of food."
+  },
+  {
+   "id": "p17",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "दाहिना हाथ। आज ही।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "लिपिक"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The clerk speaking without raising his eyes from the leaf, the cart-driver's bound hands just visible in the foreground, wrists crossed."
+  },
+  {
+   "id": "p18",
+   "scene": "4.2",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Silence: the cart-driver's open right hand lying palm-up in the dust, fingers slightly curled; nothing else in the frame. No wound, no blood."
+  },
+  {
+   "id": "p19",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "घसीटा ने ढेला की आँखों पर हाथ रखा। ढेला ने उँगलियों के बीच से देखा।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close: a man's large hand over a boy's eyes, the boy's eye visible between two fingers, wide open; bleached sky behind."
+  },
+  {
+   "id": "p20",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "गाँव का आख़िरी घर पीछे छूटता है। उसके आगे कोई रास्ता नहीं बनता। फिर भी लोग रहते हैं।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A few broken-walled huts far outside a village, across empty scrub, a thin trail of smoke rising; the village a low line on the horizon. Very far, huge empty land and sky."
+  },
+  {
+   "id": "p21",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "गंध बदलती है। राख। जली लकड़ी। फटा कपड़ा, जिसमें किसी और की मौत की गंध बची है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dog's-eye view: a heap of grey rags and ash at a threshold, a charred stick, a pale smoky haze; the nearest rag thrown into sharp focus."
+  },
+  {
+   "id": "p22",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "भूरा के पास एक गधा है। कुत्ता पिछली बरसात में मर गया।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A lean man sitting at the door of a broken hut beside a thin donkey tied to a post, a dark shape on the ground at the hut's corner where a dog used to sleep; far, backlit."
+  },
+  {
+   "id": "p23",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "आ।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "भूरा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on a lean man's hand held low and open, palm down, inviting; his face in shadow above."
+  },
+  {
+   "id": "p24",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "वह धीरे से जाती है। टूटी थाली में रोटी का एक कोना।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Low and close: a cracked clay dish on bare earth, a corner of flat bread in it, the dog's nose entering the frame from the left."
+  },
+  {
+   "id": "p25",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "खा।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "भूरा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The man crouching, the thin dog eating at his feet; he does not touch her. Backlit silhouettes, a thin bright rim."
+  },
+  {
+   "id": "p26",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "ढेला पीछे-पीछे चला आया था। भूख उसकी भी थी।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A small boy standing at the edge of the colony in the scrub, one hand half-raised, torn between the dog and the way he came; his father far behind as a tiny silhouette running."
+  },
+  {
+   "id": "p27",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "ढेला! वहाँ मत जा! पीछे आ!"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "घसीटा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Far shot: the father running along the trail, one arm out, calling; the colony's smoke behind the boy."
+  },
+  {
+   "id": "p28",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "लड़का रोटी का कोना झपट लेता है। वह उसके हाथ पर दाँत रखती है। काटती नहीं। रोटी उसके मुँह में लौट आती है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close: a boy's thin hand and the dog's jaws on either side of a scrap of bread, her teeth resting on his wrist without breaking the skin; bleached sky, black silhouettes."
+  },
+  {
+   "id": "p29",
+   "scene": "4.5",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Silence: the boy backing away, hand held in his father's, looking at the dog and the lean man; the father's face turned away from the colony."
+  },
+  {
+   "id": "p30",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "वह रोटी मुँह में लिए बैठी रहती है। भूरा हाथ बढ़ाता है। तब वह छोड़ती है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The dog sitting upright with the bread in her mouth, the lean man crouched before her, his open hand held out under her jaw; very close, quiet, dusk."
+  },
+  {
+   "id": "p31",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "अब तू खा।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "भूरा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The man breaking the bread in two, one half in each hand, one hand held out to the dog; a close, low shot of hands and a muzzle."
+  },
+  {
+   "id": "p32",
+   "scene": "4.5",
+   "kind": "source",
+   "text": [
+    "चांडालों और श्वपचों के घर गाँव के बाहर हों। उनकी संपत्ति कुत्ते और गधे हों।",
+    "उनके वस्त्र मृतकों के कपड़े हों, उनका भोजन टूटे बर्तन में।"
+   ],
+   "voices": [
+    "record",
+    "record"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-prescribed"
+   ],
+   "sources": [
+    "manu-buhler1886"
+   ],
+   "note": "मनुस्मृति 10.51–52 (बुहलर के अनुवाद के अनुसार: \"dwellings … shall be outside the village\", \"their wealth (shall be) dogs and donkeys\", \"Their dress (shall be) the garments of the dead, (they shall eat) their food from broken dishes\")। ये विधान हैं। भूरा और यह दृश्य हमारी रचना हैं।"
+  },
+  {
+   "id": "p33",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "ढेला रात भर चुप रहा। सुबह वह फाटक पर पिता के पीछे खड़ा था। हाथ आगे बाँधे।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dawn again at the landlord's gate: the father and the boy standing in exactly the posture of the first page, the same far frieze, but the boy now a little taller; a thin brown dog sitting far off at the edge of the frame."
+  },
+  {
+   "id": "p34",
+   "scene": "4.6",
+   "kind": "find",
+   "text": [
+    "क़रीब चार सौ ईस्वी में चीनी यात्री फ़ाहियान ने चांडालों को बाक़ी लोगों से अलग रहते देखा।",
+    "वे बस्ती में आते समय लकड़ी का एक टुकड़ा बजाते थे।",
+    "यह मनु के बाद की गवाही है। हम यह नहीं कहते कि मनु का हर नियम हर जगह माना गया।"
+   ],
+   "voices": [
+    "record",
+    "record",
+    "record"
+   ],
+   "who": [
+    "",
+    "",
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-observed"
+   ],
+   "sources": [
+    "fahien-legge"
+   ],
+   "note": "फ़ाहियान, A Record of Buddhistic Kingdoms (अनु. लेग, 1886), अध्याय 16: \"the Chandalas … live apart from others\"; \"they strike a piece of wood\" (प्रवेश करते समय)। पूरा वाक्य हमने नहीं पढ़ा; बजाने का कारण हम नहीं बताते। ज़ाहिर है, यह एक यात्री की बात है, पूरे देश की नहीं।"
+  }
+ ]
+}

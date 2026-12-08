@@ -1538,6 +1538,344 @@
    ],
    "scene": "The seated man seen from behind and low, and at his feet a small pup, its LEFT ear folded and RIGHT ear upright, looking up at him; dusk sky bleached behind them.",
    "no": ""
+  },
+  "s1e04-p01": {
+   "ep": 4,
+   "page": "p01",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "village",
+    "shudra-family"
+   ],
+   "scene": "Dawn outside the high gate of a landlord's walled house: one man standing very still, hands folded in front, a tiny black silhouette against a bleached sky and a huge dark gate. Very far, a frieze.",
+   "no": ""
+  },
+  "s1e04-p02": {
+   "ep": 4,
+   "page": "p02",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Dog's-eye view at the foot of the gate: cold dust, a line of dew, bare cracked feet standing still, a faint warm haze leaking under the gate door.",
+   "no": ""
+  },
+  "s1e04-p03": {
+   "ep": 4,
+   "page": "p03",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Close on the man's feet and folded hands, shoulders slightly lowered, a stripe of sunrise on one cheek.",
+   "no": ""
+  },
+  "s1e04-p04": {
+   "ep": 4,
+   "page": "p04",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "The man and his small son side by side at the gate, the father facing the gate, the boy looking up at him; black silhouettes, the sky blazing behind.",
+   "no": ""
+  },
+  "s1e04-p05": {
+   "ep": 4,
+   "page": "p05",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "From behind and slightly below: the father and the boy standing in the same posture, one large silhouette and one small, hands folded, shoulders bowed, identical shadows stretching toward the gate.",
+   "no": ""
+  },
+  "s1e04-p06": {
+   "ep": 4,
+   "page": "p06",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Low, dog-eye: the two sets of feet, large and small, side by side in the dust; two faint overlapping yellow-grey hazes of smell.",
+   "no": ""
+  },
+  "s1e04-p07": {
+   "ep": 4,
+   "page": "p07",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "The landlord's steward leaning out of a small door in the gate, hand on the frame, not stepping out; the father already bowing. Backlit.",
+   "no": ""
+  },
+  "s1e04-p08": {
+   "ep": 4,
+   "page": "p08",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Three figures in a row at the gate: a landlord in white shown only as a high window silhouette, the steward in the doorway, the father below on the dust; a descending line of three heights.",
+   "no": ""
+  },
+  "s1e04-p10": {
+   "ep": 4,
+   "page": "p10",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family",
+    "village"
+   ],
+   "scene": "Father and son walking away from the gate along the lane at midday heat, the boy glancing up, the father looking ahead; far, small, long heat haze.",
+   "no": ""
+  },
+  "s1e04-p11": {
+   "ep": 4,
+   "page": "p11",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "court",
+    "village"
+   ],
+   "scene": "A big old tree at the village edge, a few seated elders and a clerk with palm leaves at its foot, villagers standing around in a loose ring, a bound man in the middle; very far, black silhouettes against a bleached sky.",
+   "no": ""
+  },
+  "s1e04-p12": {
+   "ep": 4,
+   "page": "p12",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "court"
+   ],
+   "scene": "The steward pointing at a bound cart-driver, the driver kneeling with his head down; the ring of villagers as dark shapes behind. Hard backlight.",
+   "no": ""
+  },
+  "s1e04-p13": {
+   "ep": 4,
+   "page": "p13",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "court"
+   ],
+   "scene": "Close on the kneeling cart-driver's face looking up, dust on his brow, mouth firm, not pleading.",
+   "no": ""
+  },
+  "s1e04-p14": {
+   "ep": 4,
+   "page": "p14",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "clerk",
+    "court"
+   ],
+   "scene": "The clerk, a thin seated man in plain white cloth with a stylus and palm-leaf bundle across his knees, lifting one leaf; lit from behind, face almost black.",
+   "no": ""
+  },
+  "s1e04-p16": {
+   "ep": 4,
+   "page": "p16",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Dog's-eye view at the clerk's feet and the hem of his cloth, a turmeric stain, a small clay lunch-pot beside him; faint yellow haze of food.",
+   "no": ""
+  },
+  "s1e04-p17": {
+   "ep": 4,
+   "page": "p17",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "clerk",
+    "court"
+   ],
+   "scene": "The clerk speaking without raising his eyes from the leaf, the cart-driver's bound hands just visible in the foreground, wrists crossed.",
+   "no": "any cut, wound or blood"
+  },
+  "s1e04-p18": {
+   "ep": 4,
+   "page": "p18",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "court"
+   ],
+   "scene": "Silence: the cart-driver's open right hand lying palm-up in the dust, fingers slightly curled; nothing else in the frame. No wound, no blood.",
+   "no": "any cut, wound or blood"
+  },
+  "s1e04-p19": {
+   "ep": 4,
+   "page": "p19",
+   "orient": "band",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Close: a man's large hand over a boy's eyes, the boy's eye visible between two fingers, wide open; bleached sky behind.",
+   "no": ""
+  },
+  "s1e04-p20": {
+   "ep": 4,
+   "page": "p20",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "colony"
+   ],
+   "scene": "A few broken-walled huts far outside a village, across empty scrub, a thin trail of smoke rising; the village a low line on the horizon. Very far, huge empty land and sky.",
+   "no": ""
+  },
+  "s1e04-p21": {
+   "ep": 4,
+   "page": "p21",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Dog's-eye view: a heap of grey rags and ash at a threshold, a charred stick, a pale smoky haze; the nearest rag thrown into sharp focus.",
+   "no": ""
+  },
+  "s1e04-p22": {
+   "ep": 4,
+   "page": "p22",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "outcaste-man",
+    "colony"
+   ],
+   "scene": "A lean man sitting at the door of a broken hut beside a thin donkey tied to a post, a dark shape on the ground at the hut's corner where a dog used to sleep; far, backlit.",
+   "no": ""
+  },
+  "s1e04-p23": {
+   "ep": 4,
+   "page": "p23",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "outcaste-man"
+   ],
+   "scene": "Close on a lean man's hand held low and open, palm down, inviting; his face in shadow above.",
+   "no": ""
+  },
+  "s1e04-p24": {
+   "ep": 4,
+   "page": "p24",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sakshi-lean"
+   ],
+   "scene": "Low and close: a cracked clay dish on bare earth, a corner of flat bread in it, the dog's nose entering the frame from the left.",
+   "no": ""
+  },
+  "s1e04-p25": {
+   "ep": 4,
+   "page": "p25",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "outcaste-man",
+    "sakshi-lean",
+    "colony"
+   ],
+   "scene": "The man crouching, the thin dog eating at his feet; he does not touch her. Backlit silhouettes, a thin bright rim.",
+   "no": ""
+  },
+  "s1e04-p26": {
+   "ep": 4,
+   "page": "p26",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family",
+    "colony"
+   ],
+   "scene": "A small boy standing at the edge of the colony in the scrub, one hand half-raised, torn between the dog and the way he came; his father far behind as a tiny silhouette running.",
+   "no": ""
+  },
+  "s1e04-p27": {
+   "ep": 4,
+   "page": "p27",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family",
+    "colony"
+   ],
+   "scene": "Far shot: the father running along the trail, one arm out, calling; the colony's smoke behind the boy.",
+   "no": ""
+  },
+  "s1e04-p28": {
+   "ep": 4,
+   "page": "p28",
+   "orient": "band",
+   "eye": "epic",
+   "attach": [
+    "sakshi-lean",
+    "shudra-family"
+   ],
+   "scene": "Close: a boy's thin hand and the dog's jaws on either side of a scrap of bread, her teeth resting on his wrist without breaking the skin; bleached sky, black silhouettes.",
+   "no": "blood"
+  },
+  "s1e04-p29": {
+   "ep": 4,
+   "page": "p29",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family",
+    "outcaste-man"
+   ],
+   "scene": "Silence: the boy backing away, hand held in his father's, looking at the dog and the lean man; the father's face turned away from the colony.",
+   "no": ""
+  },
+  "s1e04-p30": {
+   "ep": 4,
+   "page": "p30",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sakshi-lean",
+    "outcaste-man"
+   ],
+   "scene": "The dog sitting upright with the bread in her mouth, the lean man crouched before her, his open hand held out under her jaw; very close, quiet, dusk.",
+   "no": ""
+  },
+  "s1e04-p31": {
+   "ep": 4,
+   "page": "p31",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "outcaste-man",
+    "sakshi-lean"
+   ],
+   "scene": "The man breaking the bread in two, one half in each hand, one hand held out to the dog; a close, low shot of hands and a muzzle.",
+   "no": ""
+  },
+  "s1e04-p33": {
+   "ep": 4,
+   "page": "p33",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family",
+    "village",
+    "sakshi-lean"
+   ],
+   "scene": "Dawn again at the landlord's gate: the father and the boy standing in exactly the posture of the first page, the same far frieze, but the boy now a little taller; a thin brown dog sitting far off at the edge of the frame.",
+   "no": ""
   }
  }
 }
