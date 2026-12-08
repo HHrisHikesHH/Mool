@@ -1,6 +1,10 @@
 import { createRoot } from 'react-dom/client';
-import '@fontsource/rozha-one/devanagari-400.css';
-import '@fontsource/rozha-one/latin-400.css';
+import '@fontsource/kadwa/devanagari-400.css';
+import '@fontsource/kadwa/devanagari-700.css';
+import '@fontsource/kadwa/latin-400.css';
+import '@fontsource/kadwa/latin-700.css';
+import '@fontsource/kalam/devanagari-400.css';
+import '@fontsource/kalam/latin-400.css';
 import '@fontsource/tiro-devanagari-hindi/devanagari-400.css';
 import '@fontsource/tiro-devanagari-hindi/latin-400.css';
 import '@fontsource/yatra-one/devanagari-400.css';
