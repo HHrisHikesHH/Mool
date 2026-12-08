@@ -110,6 +110,7 @@ The most powerful pages put two voices against each other: the Record says one t
 | **Wide** | 1 landscape 3:2 panel with captions above and below | Scale, landscapes, crowds | 4–8 |
 | **Two-tier** | 2 stacked panels | Action and reaction; counterpoint | 8–14 |
 | **Three-tier** | 3 stacked strips | Dialogue scenes, quick beats | 6–12 |
+| **Eyes strip** | A long thin panel of only the eyes (as in the 300 comic) | Before a choice, a blow or a lie | 0–2 |
 | **Time grid** | 4 to 9 equal small panels of the *same camera* | Time passing (the lane over generations) | 0–1 |
 | **Silence** | 1 or 2 panels, no words | After the hardest beat | 1–3 |
 | **Record** | The sourced line alone, on the season's carved or printed ground | The Record voice | 1–2 |
