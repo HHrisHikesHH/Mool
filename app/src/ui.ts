@@ -1,0 +1,43 @@
+// All reader-facing UI text in one place (Hindi first; English can be added later).
+export const T = {
+  appName: 'मूल',
+  tagline: 'जड़ें। उद्गम।',
+  enter: 'प्रवेश करें',
+  continue: 'वहीं से पढ़ें',
+  back: 'वापस',
+  next: 'आगे',
+  prev: 'पीछे',
+  sources: 'स्रोत',
+  sourcesTitle: 'यह पन्ना कैसे जाना गया',
+  textSize: 'अक्षर का आकार',
+  episodes: 'कथाएँ',
+  soon: 'आगे आएगा',
+  draft: 'समीक्षा के लिए मसौदा',
+  imageSoon: 'चित्र बन रहा है',
+  photoSoon: 'असली फ़ोटो यहाँ आएगी',
+  findPhoto: 'असली फ़ोटो यहाँ खोजें',
+  credit: 'चित्र',
+  finishedEp: 'कथा पूरी हुई',
+  nextEp: 'अगली कथा',
+  toSeason: 'कथाओं की सूची',
+  noteTitle: 'टिप्पणी',
+  statement: 'यह हमारा प्रचार है, मानवता के लिए। हर दावे के नीचे उसका स्रोत है, और जो हमारी रचना है उसे हम रचना कहते हैं।',
+  seriesNotes: 'स्रोत और टिप्पणियाँ',
+  tagWord: 'प्रकार',
+};
+export const TAG_LABEL: Record<string, string> = {
+  'documented-prescribed': 'दस्तावेज़ी · विधान',
+  'documented-observed': 'दस्तावेज़ी · प्रेक्षित',
+  'documented-text': 'दस्तावेज़ी · पाठ',
+  inferred: 'अनुमान',
+  tradition: 'परंपरा',
+  invented: 'हमारी रचना',
+};
+export const TAG_HELP: Record<string, string> = {
+  'documented-prescribed': 'किसी पाठ या क़ानून में यही विधान लिखा है।',
+  'documented-observed': 'खुदाई या अभिलेखों में यह पाया गया है।',
+  'documented-text': 'यह किसी पाठ का सीधा उद्धरण या भावानुवाद है।',
+  inferred: 'प्रमाणों से निकला अनुमान। विद्वान इस पर एकमत नहीं भी हो सकते।',
+  tradition: 'परंपरा में कही जाती है। इतिहास के प्रमाण के रूप में नहीं रखी गई।',
+  invented: 'दृश्य, पात्र और संवाद हमारी रचना हैं।',
+};
