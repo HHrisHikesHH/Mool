@@ -74,5 +74,15 @@
     "citation": "J. Legge (tr.), A Record of Buddhistic Kingdoms: Fa-Hien (Oxford 1886), ch. 16",
     "kind": "primary-translation",
     "status": "pages-unchecked"
+  },
+  "bu-muller1884": {
+    "citation": "F. Max Müller (tr.), The Upanishads, Part II (Sacred Books of the East 15, Oxford 1884), Brihadaranyaka Upanishad 2.4, 3.6, 3.8; read on online mirrors",
+    "kind": "primary-translation",
+    "status": "edition-checked"
+  },
+  "chakravarti1993": {
+    "citation": "Uma Chakravarti, Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State, Economic and Political Weekly 28(14), 1993",
+    "kind": "secondary",
+    "status": "pages-unchecked"
   }
 }
