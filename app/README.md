@@ -25,3 +25,8 @@ One theme per season in `src/styles.css` (`[data-season="N"]`): colours, fonts (
 
 ## Hosting (Cloudflare Workers static assets, free)
 See `HOSTING.md`.
+
+## Panels (graphic-novel reader)
+Each page is one panel. Put the painting at `app/public/art/<epId>/<panelId>.webp` (or .jpg/.png), e.g. `app/public/art/s1e01/p04.webp`.
+`panelId` is the page's `image` field if it is set (and not `none`), otherwise the page `id`. Until the file exists, a drawn stand-in shows.
+Layout comes from the first words of the page's `brief`: `SILENCE` = black page, `EXTREME CLOSE`/eyes = wide strip (3:1), `SPLASH`/`CLOSE`/`MEDIUM`/`DOG EYE` = portrait (2:3), anything else = wide (3:2).
