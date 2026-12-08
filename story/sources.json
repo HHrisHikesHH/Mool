@@ -64,5 +64,15 @@
     "citation": "E. B. Cowell and A. E. Gough (tr.), The Sarva-Darsana-Samgraha of Madhava Acarya (Trübner, London 1882), the Charvaka chapter",
     "kind": "primary-translation",
     "status": "pages-unchecked"
+  },
+  "manu-buhler1886": {
+    "citation": "G. Bühler (tr.), The Laws of Manu (Sacred Books of the East 25, Oxford 1886); read on online mirrors (swaveda.com, redzambala.com) for verses 2.31, 8.270-271, 8.279-281, 10.51-55, 10.129",
+    "kind": "primary-translation",
+    "status": "edition-checked"
+  },
+  "fahien-legge": {
+    "citation": "J. Legge (tr.), A Record of Buddhistic Kingdoms: Fa-Hien (Oxford 1886), ch. 16",
+    "kind": "primary-translation",
+    "status": "pages-unchecked"
   }
 }

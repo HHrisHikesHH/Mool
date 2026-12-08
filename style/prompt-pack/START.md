@@ -147,6 +147,36 @@
 | `ready/s1e03-p36.md` | style | `s1e03-p36.png` | tall |
 | `ready/s1e03-p38.md` | style, tutor | `s1e03-p38.png` | wide |
 | `ready/s1e03-p39.md` | style, sakshi-young | `s1e03-p39.png` | wide |
+| `ready/s1e04-p01.md` | style, village, shudra-family | `s1e04-p01.png` | wide |
+| `ready/s1e04-p02.md` | style-dog | `s1e04-p02.png` | wide |
+| `ready/s1e04-p03.md` | style, shudra-family | `s1e04-p03.png` | tall |
+| `ready/s1e04-p04.md` | style, shudra-family | `s1e04-p04.png` | wide |
+| `ready/s1e04-p05.md` | style, shudra-family | `s1e04-p05.png` | tall |
+| `ready/s1e04-p06.md` | style-dog | `s1e04-p06.png` | wide |
+| `ready/s1e04-p07.md` | style, shudra-family | `s1e04-p07.png` | wide |
+| `ready/s1e04-p08.md` | style, shudra-family | `s1e04-p08.png` | wide |
+| `ready/s1e04-p10.md` | style, shudra-family, village | `s1e04-p10.png` | wide |
+| `ready/s1e04-p11.md` | style, court, village | `s1e04-p11.png` | wide |
+| `ready/s1e04-p12.md` | style, court | `s1e04-p12.png` | wide |
+| `ready/s1e04-p13.md` | style, court | `s1e04-p13.png` | tall |
+| `ready/s1e04-p14.md` | style, clerk, court | `s1e04-p14.png` | wide |
+| `ready/s1e04-p16.md` | style-dog | `s1e04-p16.png` | wide |
+| `ready/s1e04-p17.md` | style, clerk, court | `s1e04-p17.png` | wide |
+| `ready/s1e04-p18.md` | style, court | `s1e04-p18.png` | tall |
+| `ready/s1e04-p19.md` | style, shudra-family | `s1e04-p19.png` | band |
+| `ready/s1e04-p20.md` | style, colony | `s1e04-p20.png` | wide |
+| `ready/s1e04-p21.md` | style-dog | `s1e04-p21.png` | wide |
+| `ready/s1e04-p22.md` | style, outcaste-man, colony | `s1e04-p22.png` | wide |
+| `ready/s1e04-p23.md` | style, outcaste-man | `s1e04-p23.png` | tall |
+| `ready/s1e04-p24.md` | style, sakshi-lean | `s1e04-p24.png` | wide |
+| `ready/s1e04-p25.md` | style, outcaste-man, sakshi-lean, colony | `s1e04-p25.png` | wide |
+| `ready/s1e04-p26.md` | style, shudra-family, colony | `s1e04-p26.png` | wide |
+| `ready/s1e04-p27.md` | style, shudra-family, colony | `s1e04-p27.png` | wide |
+| `ready/s1e04-p28.md` | style, sakshi-lean, shudra-family | `s1e04-p28.png` | band |
+| `ready/s1e04-p29.md` | style, shudra-family, outcaste-man | `s1e04-p29.png` | wide |
+| `ready/s1e04-p30.md` | style, sakshi-lean, outcaste-man | `s1e04-p30.png` | wide |
+| `ready/s1e04-p31.md` | style, outcaste-man, sakshi-lean | `s1e04-p31.png` | wide |
+| `ready/s1e04-p33.md` | style, shudra-family, village, sakshi-lean | `s1e04-p33.png` | wide |
 
 ## Sheets later (Ep 3-5)
 | File | Attach | Save as | Note |
