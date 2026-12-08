@@ -36,16 +36,16 @@
 | `ready/ref-vasu-father.md` | style | `vasu-father.png` | Ep 2 |
 | `ready/ref-dadi.md` | style | `dadi.png` | Ep 2 |
 
-## Panels (Ep 1: 57, Ep 2: 47)
+## Panels (Ep 1: 69, Ep 2: 46)
 | File | Attach | Save as | Note |
 |---|---|---|---|
 | `ready/s1e01-p01.md` | style, sakshi-young | `s1e01-p01.png` | band |
 | `ready/s1e01-p02.md` | style | `s1e01-p02.png` | wide |
-| `ready/s1e01-p03.md` | style | `s1e01-p03.png` | tall |
+| `ready/s1e01-p03.md` | style, mason | `s1e01-p03.png` | tall |
 | `ready/s1e01-p04.md` | style-dog, priya | `s1e01-p04.png` | tall |
 | `ready/s1e01-p05.md` | style, lane, mason, priya, sakshi-young | `s1e01-p05.png` | wide |
 | `ready/s1e01-p06.md` | style, mason, priya | `s1e01-p06.png` | wide |
-| `ready/s1e01-p07.md` | style | `s1e01-p07.png` | wide |
+| `ready/s1e01-p07.md` | style, lane | `s1e01-p07.png` | wide |
 | `ready/s1e01-p08.md` | style, mason, priya | `s1e01-p08.png` | wide |
 | `ready/s1e01-p09.md` | style, mason, priya | `s1e01-p09.png` | tall |
 | `ready/s1e01-p10.md` | style, lane | `s1e01-p10.png` | wide |
@@ -56,46 +56,58 @@
 | `ready/s1e01-p15.md` | style, priya, sakshi-young | `s1e01-p15.png` | tall |
 | `ready/s1e01-p16.md` | style, beadmaker | `s1e01-p16.png` | tall |
 | `ready/s1e01-p17.md` | style, beadmaker, priya | `s1e01-p17.png` | wide |
-| `ready/s1e01-p18.md` | style | `s1e01-p18.png` | wide |
+| `ready/s1e01-p18.md` | style, beadmaker, priya | `s1e01-p18.png` | wide |
 | `ready/s1e01-p19.md` | style, beadmaker, priya | `s1e01-p19.png` | tall |
-| `ready/s1e01-p20.md` | style, beadmaker | `s1e01-p20.png` | wide |
-| `ready/s1e01-p21.md` | style, carver, priya, sakshi-young | `s1e01-p21.png` | wide |
+| `ready/s1e01-p20.md` | style, carver, priya, sakshi-young | `s1e01-p20.png` | wide |
+| `ready/s1e01-p21.md` | style, carver, priya | `s1e01-p21.png` | wide |
 | `ready/s1e01-p22.md` | style, carver, priya | `s1e01-p22.png` | wide |
 | `ready/s1e01-p23.md` | style, carver | `s1e01-p23.png` | tall |
 | `ready/s1e01-p24.md` | style, carver, priya | `s1e01-p24.png` | wide |
 | `ready/s1e01-p25.md` | style, carver | `s1e01-p25.png` | tall |
-| `ready/s1e01-p26.md` | style | `s1e01-p26.png` | tall |
-| `ready/s1e01-p27.md` | style, mason, priya, sakshi-adult | `s1e01-p27.png` | wide |
+| `ready/s1e01-p26.md` | style, carver | `s1e01-p26.png` | tall |
+| `ready/s1e01-p27.md` | style, mason, priya, sakshi-young | `s1e01-p27.png` | wide |
 | `ready/s1e01-p28.md` | style, mason, priya | `s1e01-p28.png` | wide |
-| `ready/s1e01-p29.md` | style, lane, mason, priya, sakshi-adult | `s1e01-p29.png` | wide |
-| `ready/s1e01-p30.md` | style, lane, sakshi-adult | `s1e01-p30.png` | wide |
-| `ready/s1e01-p31.md` | style, priya-woman | `s1e01-p31.png` | wide |
-| `ready/s1e01-p32.md` | style, priya-woman, sakshi-adult | `s1e01-p32.png` | tall |
-| `ready/s1e01-p33.md` | style | `s1e01-p33.png` | wide |
-| `ready/s1e01-p34.md` | style, lane | `s1e01-p34.png` | wide |
-| `ready/s1e01-p35.md` | style, priya-woman | `s1e01-p35.png` | wide |
-| `ready/s1e01-p36.md` | style, sakshi-adult | `s1e01-p36.png` | tall |
-| `ready/s1e01-p37.md` | style, priya-woman, son | `s1e01-p37.png` | wide |
-| `ready/s1e01-p38.md` | style, priya-woman, son | `s1e01-p38.png` | tall |
-| `ready/s1e01-p39.md` | style, lane, priya-woman, son | `s1e01-p39.png` | wide |
-| `ready/s1e01-p40.md` | style, lane | `s1e01-p40.png` | wide |
-| `ready/s1e01-p41.md` | style, lane, priya-old | `s1e01-p41.png` | band |
-| `ready/s1e01-p42.md` | style, sakshi-lean | `s1e01-p42.png` | tall |
-| `ready/s1e01-p43.md` | style, priya-old | `s1e01-p43.png` | tall |
-| `ready/s1e01-p44.md` | style, lane, sakshi-lean | `s1e01-p44.png` | wide |
-| `ready/s1e01-p45.md` | style, lane, son | `s1e01-p45.png` | wide |
-| `ready/s1e01-p46.md` | style, son, priya-old | `s1e01-p46.png` | wide |
-| `ready/s1e01-p47.md` | style, priya-old | `s1e01-p47.png` | tall |
-| `ready/s1e01-p48.md` | style, priya-old | `s1e01-p48.png` | wide |
-| `ready/s1e01-p49.md` | style, son, priya-old, sakshi-lean | `s1e01-p49.png` | wide |
-| `ready/s1e01-p50.md` | style | `s1e01-p50.png` | wide |
-| `ready/s1e01-p51.md` | style | `s1e01-p51.png` | wide |
-| `ready/s1e01-p52.md` | style, priya-old, sakshi-lean | `s1e01-p52.png` | wide |
+| `ready/s1e01-p29.md` | style, mason, priya | `s1e01-p29.png` | tall |
+| `ready/s1e01-p30.md` | style, lane | `s1e01-p30.png` | wide |
+| `ready/s1e01-p31.md` | style, priya-woman, mason | `s1e01-p31.png` | wide |
+| `ready/s1e01-p32.md` | style, priya-woman, mason | `s1e01-p32.png` | wide |
+| `ready/s1e01-p33.md` | style, priya-woman, sakshi-adult | `s1e01-p33.png` | tall |
+| `ready/s1e01-p34.md` | style, priya-woman, mason, sakshi-young | `s1e01-p34.png` | wide |
+| `ready/s1e01-p35.md` | style | `s1e01-p35.png` | wide |
+| `ready/s1e01-p36.md` | style, lane, mason | `s1e01-p36.png` | wide |
+| `ready/s1e01-p37.md` | style, mason, priya-woman | `s1e01-p37.png` | wide |
+| `ready/s1e01-p38.md` | style, mason, priya-woman, sakshi-adult | `s1e01-p38.png` | wide |
+| `ready/s1e01-p39.md` | style, mason, priya-woman | `s1e01-p39.png` | tall |
+| `ready/s1e01-p40.md` | style, sakshi-adult | `s1e01-p40.png` | wide |
+| `ready/s1e01-p41.md` | style, priya-woman | `s1e01-p41.png` | wide |
+| `ready/s1e01-p42.md` | style, priya-woman | `s1e01-p42.png` | tall |
+| `ready/s1e01-p43.md` | style, lane | `s1e01-p43.png` | wide |
+| `ready/s1e01-p44.md` | style, priya-woman | `s1e01-p44.png` | wide |
+| `ready/s1e01-p45.md` | style, sakshi-adult | `s1e01-p45.png` | tall |
+| `ready/s1e01-p46.md` | style, lane | `s1e01-p46.png` | wide |
+| `ready/s1e01-p47.md` | style, priya-woman, son | `s1e01-p47.png` | wide |
+| `ready/s1e01-p48.md` | style, son | `s1e01-p48.png` | tall |
+| `ready/s1e01-p49.md` | style, priya-woman, son | `s1e01-p49.png` | wide |
+| `ready/s1e01-p50.md` | style, lane, priya-woman, son | `s1e01-p50.png` | wide |
+| `ready/s1e01-p51.md` | style, lane | `s1e01-p51.png` | wide |
+| `ready/s1e01-p52.md` | style, lane, priya-old | `s1e01-p52.png` | band |
 | `ready/s1e01-p53.md` | style, sakshi-lean | `s1e01-p53.png` | tall |
-| `ready/s1e01-p54.md` | style | `s1e01-p54.png` | wide |
-| `ready/s1e01-p55.md` | style, sakshi-lean | `s1e01-p55.png` | tall |
-| `ready/s1e01-p56.md` | style, priya-old, sakshi-lean | `s1e01-p56.png` | tall |
-| `ready/s1e01-p57.md` | style, sakshi-lean | `s1e01-p57.png` | band |
+| `ready/s1e01-p54.md` | style, priya-old | `s1e01-p54.png` | tall |
+| `ready/s1e01-p55.md` | style, priya-old, sakshi-lean | `s1e01-p55.png` | tall |
+| `ready/s1e01-p56.md` | style, lane, son | `s1e01-p56.png` | wide |
+| `ready/s1e01-p57.md` | style, son, priya-old | `s1e01-p57.png` | wide |
+| `ready/s1e01-p58.md` | style, priya-old | `s1e01-p58.png` | tall |
+| `ready/s1e01-p59.md` | style, priya-old | `s1e01-p59.png` | wide |
+| `ready/s1e01-p60.md` | style, son, priya-old, sakshi-lean | `s1e01-p60.png` | tall |
+| `ready/s1e01-p61.md` | style | `s1e01-p61.png` | wide |
+| `ready/s1e01-p62.md` | style, priya-old | `s1e01-p62.png` | wide |
+| `ready/s1e01-p63.md` | style, priya-old, sakshi-lean | `s1e01-p63.png` | wide |
+| `ready/s1e01-p64.md` | style, sakshi-lean | `s1e01-p64.png` | tall |
+| `ready/s1e01-p65.md` | style | `s1e01-p65.png` | wide |
+| `ready/s1e01-p66.md` | style, sakshi-lean | `s1e01-p66.png` | band |
+| `ready/s1e01-p67.md` | style, priya-old, sakshi-lean | `s1e01-p67.png` | tall |
+| `ready/s1e01-p68.md` | style | `s1e01-p68.png` | wide |
+| `ready/s1e01-p69.md` | style, sakshi-lean | `s1e01-p69.png` | band |
 | `ready/s1e02-p01.md` | style, sakshi-adult | `s1e02-p01.png` | band |
 | `ready/s1e02-p02.md` | style, fireground | `s1e02-p02.png` | wide |
 | `ready/s1e02-p03.md` | style, edge-house | `s1e02-p03.png` | tall |
@@ -128,21 +140,20 @@
 | `ready/s1e02-p30.md` | style, vasu-father, vasu | `s1e02-p30.png` | wide |
 | `ready/s1e02-p31.md` | style, vasu-father, vasu | `s1e02-p31.png` | tall |
 | `ready/s1e02-p32.md` | style, vasu-father | `s1e02-p32.png` | tall |
-| `ready/s1e02-p33.md` | style, fireground | `s1e02-p33.png` | wide |
-| `ready/s1e02-p34.md` | style, vasu-father, fireground | `s1e02-p34.png` | wide |
-| `ready/s1e02-p35.md` | style, vasu-father, konda | `s1e02-p35.png` | wide |
-| `ready/s1e02-p36.md` | style, vasu-father | `s1e02-p36.png` | tall |
-| `ready/s1e02-p37.md` | style, konda, sakshi-adult | `s1e02-p37.png` | tall |
-| `ready/s1e02-p38.md` | style, fireground, vasu-father, konda, sakshi-adult | `s1e02-p38.png` | wide |
-| `ready/s1e02-p39.md` | style, edge-house, vasu, sakshi-adult | `s1e02-p39.png` | wide |
-| `ready/s1e02-p40.md` | style, vasu, konda | `s1e02-p40.png` | wide |
+| `ready/s1e02-p33.md` | style, vasu-father, fireground | `s1e02-p33.png` | wide |
+| `ready/s1e02-p34.md` | style, vasu-father, konda | `s1e02-p34.png` | wide |
+| `ready/s1e02-p35.md` | style, vasu-father | `s1e02-p35.png` | tall |
+| `ready/s1e02-p36.md` | style, konda, sakshi-adult | `s1e02-p36.png` | tall |
+| `ready/s1e02-p37.md` | style, fireground, vasu-father, konda, sakshi-adult | `s1e02-p37.png` | wide |
+| `ready/s1e02-p38.md` | style, edge-house, vasu, sakshi-adult | `s1e02-p38.png` | wide |
+| `ready/s1e02-p39.md` | style, vasu, konda | `s1e02-p39.png` | wide |
+| `ready/s1e02-p40.md` | style, vasu, konda | `s1e02-p40.png` | tall |
 | `ready/s1e02-p41.md` | style, vasu, konda | `s1e02-p41.png` | tall |
-| `ready/s1e02-p42.md` | style, vasu, konda | `s1e02-p42.png` | tall |
-| `ready/s1e02-p43.md` | style, vasu, konda | `s1e02-p43.png` | band |
-| `ready/s1e02-p44.md` | style, konda | `s1e02-p44.png` | wide |
-| `ready/s1e02-p45.md` | style, edge-house, konda, sakshi-adult | `s1e02-p45.png` | wide |
-| `ready/s1e02-p46.md` | style, edge-house, dadi, konda, sakshi-adult | `s1e02-p46.png` | wide |
-| `ready/s1e02-p47.md` | style, sakshi-adult | `s1e02-p47.png` | band |
+| `ready/s1e02-p42.md` | style, vasu, konda | `s1e02-p42.png` | band |
+| `ready/s1e02-p43.md` | style, konda | `s1e02-p43.png` | wide |
+| `ready/s1e02-p44.md` | style, edge-house, konda, sakshi-adult | `s1e02-p44.png` | wide |
+| `ready/s1e02-p45.md` | style, edge-house, dadi, konda, sakshi-adult | `s1e02-p45.png` | wide |
+| `ready/s1e02-p46.md` | style, sakshi-adult | `s1e02-p46.png` | band |
 | `ready/s1e03-p01.md` | style, village, priest | `s1e03-p01.png` | wide |
 | `ready/s1e03-p02.md` | style, priest | `s1e03-p02.png` | wide |
 | `ready/s1e03-p03.md` | style-dog | `s1e03-p03.png` | wide |
