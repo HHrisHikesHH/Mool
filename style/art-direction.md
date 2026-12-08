@@ -100,8 +100,8 @@ This gives a true, chilling device: in Sakshi's eye, blood is not red. Her nose 
 - **Wide panels: landscape 3:2 (1536 × 1024)** for scale.
 - Grid panels: crops of one larger painting.
 
-### Style plate v3 (replaces the v2 style block; paste as is)
-> Epic painted graphic-novel panel, a hand-painted oil painting on rough gesso, never a photograph. Bronze-sepia palette with crushed deep blacks and ONE strong accent colour. One dominant light: hard backlight or shafts of light through dust and haze, long shadows, figures as bold silhouettes against a vast sky. Monumental composition like an old master's religious painting, very low or very high camera, tiny figures against huge land, walls or fire, or an intimate close-up of hands and faces. Time is frozen: ash, dust, rain or embers hang motionless in the air. Bodies slightly stylised and heroic, faces painted in simple planes with quiet, real expressions. Thick visible brush strokes, impasto in the highlights, edges dissolving into darkness, fine grain. Painted, not photographic, not 3D, not cartoon, not anime. No text.
+### Style plate v3.1 (replaces the v2 style block; paste as is)
+> Epic painted graphic-novel panel, a hand-painted oil painting on rough gesso, never a photograph. Bronze-sepia palette with crushed deep blacks and ONE strong accent colour. One dominant light: hard backlight or shafts of light through dust and haze, long shadows, figures as bold silhouettes against a vast sky. Monumental composition like an old master's religious painting, very low or very high camera, tiny figures against huge land, walls or fire, or an intimate close-up of hands and faces. Time is frozen: ash, dust, rain or embers hang motionless in the air. Half the frame sinks into near-black shadow. A heavy storm or overcast sky with a single break of light; everything desaturated except the one accent; particles hang visibly in the light shafts. Bodies slightly stylised and heroic, faces painted in simple planes with quiet, real expressions. Thick visible brush strokes, impasto in the highlights, edges dissolving into darkness, fine grain. Painted, not photographic, not 3D, not cartoon, not anime. No text.
 
 **Dog-eye add-on** (Sakshi pages only):
 > Seen from a dog's eye at knee height. Colours limited to muted blues, yellows and greys; anything red appears dull olive-brown. Smells drift as faint coloured haze. Shallow focus on the nearest thing.
@@ -112,11 +112,17 @@ This gives a true, chilling device: in Sakshi's eye, blood is not red. Her nose 
 - S3: "ink-heavy shadows with fine woodcut-style hatching, newsprint grain"
 - S4: "acrylic on a rough wall, poster-paper grain"
 
-**Kept from v2:** Sakshi's description and folded left ear, the clothing block, negatives (add "photorealistic skin, lens flare, glossy CGI"), the no-young-woman-beside-the-dog rule, one new chat per image, character sheets.
+**Kept from v2, with one change:** Sakshi's description now says "LEFT ear folded over, RIGHT ear upright and pricked; lean, long-legged village dog with a narrow muzzle"; the clothing block, negatives (add "photorealistic skin, lens flare, glossy CGI"), the no-young-woman-beside-the-dog rule, one new chat per image, character sheets.
 
-### Before Ep 1 art starts (a cheap test)
-Make three images with the v3 plate: one epic-eye wide (the city at dawn), one dog-eye close (Sakshi's nose at a doorway), one S1 folk plate (Bhimbetka-style figures). Three images tell us if the look works before 60 are made.
+### Test results (2026-12-08) and fixes, v3.1
+The three tests are in `style/test-v3/`.
+| Test | What worked | What was wrong | Fix in v3.1 |
+|---|---|---|---|
+| T1 city at dawn | Clearly a painting, scale, no palace or temple, the dog in the lane | Too pretty: a warm sunset postcard, amber everywhere, few deep shadows, no frozen dust. Reads like a 19th-century landscape, not 300 | Add: "Half the frame sinks into near-black shadow. A heavy storm or overcast sky with a single break of light. Everything desaturated except the one accent. Particles hang visibly in the light shafts." |
+| T2 Sakshi at the doorway | Painterly, the smell haze works, the light is good | **Both ears hang** (rule: left ear folded, right ear upright). Looks like a heavy pet breed. The house behind has a modern window and tiled roof | Sakshi block: "LEFT ear folded over, RIGHT ear upright and pricked; lean, long-legged village dog with a narrow muzzle". Add "mud-brick walls only, no windows with frames, no tiles" |
+| T3 rock-art plate | Beautiful; real rock texture; the people's walk, dance and animals | The figures are **Warli-style** (white triangle bodies), a different, living tradition. The dog's ears are both up. It looks like a photo of a real rock painting, so readers could take it for a real find | Ask for Bhimbetka's manner: "thin red-ochre lines, boxy or stick bodies filled with hatching, no triangle bodies". Dog with one bent ear. In the app, every folk plate carries a "painted for MOOL" credit so it is never mistaken for an artefact |
 
+**Rule from T2 for the dog eye:** "dog eye" means seeing the world *from* Sakshi (knee height, blue-yellow), not a picture *of* her. Pictures of her use the epic eye.
 ---
 
 ## Sources checked for this document (2026-12-08)
