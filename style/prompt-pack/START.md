@@ -111,6 +111,42 @@
 | `ready/s1e02-p35.md` | style, yajna-folk | `s1e02-p35.png` | tall |
 | `ready/s1e02-p36.md` | style, sakshi-adult | `s1e02-p36.png` | tall |
 | `ready/s1e02-p37.md` | style, edge-house, sakshi-adult | `s1e02-p37.png` | wide |
+| `ready/s1e03-p01.md` | style, village, priest | `s1e03-p01.png` | wide |
+| `ready/s1e03-p02.md` | style, priest | `s1e03-p02.png` | wide |
+| `ready/s1e03-p03.md` | style-dog | `s1e03-p03.png` | wide |
+| `ready/s1e03-p04.md` | style, shudra-family, village | `s1e03-p04.png` | wide |
+| `ready/s1e03-p05.md` | style, shudra-family | `s1e03-p05.png` | wide |
+| `ready/s1e03-p06.md` | style, shudra-family, sakshi-lean | `s1e03-p06.png` | wide |
+| `ready/s1e03-p07.md` | style, shudra-family | `s1e03-p07.png` | band |
+| `ready/s1e03-p08.md` | style, tutor, village | `s1e03-p08.png` | wide |
+| `ready/s1e03-p09.md` | style, tutor, shudra-family | `s1e03-p09.png` | wide |
+| `ready/s1e03-p10.md` | style, shudra-family | `s1e03-p10.png` | tall |
+| `ready/s1e03-p12.md` | style, shudra-family | `s1e03-p12.png` | wide |
+| `ready/s1e03-p13.md` | style, tutor, shudra-family | `s1e03-p13.png` | wide |
+| `ready/s1e03-p14.md` | style-dog | `s1e03-p14.png` | wide |
+| `ready/s1e03-p15.md` | style, shudra-family | `s1e03-p15.png` | wide |
+| `ready/s1e03-p16.md` | style, shudra-family | `s1e03-p16.png` | tall |
+| `ready/s1e03-p17.md` | style, shudra-family | `s1e03-p17.png` | band |
+| `ready/s1e03-p18.md` | style, sakshi-lean, village | `s1e03-p18.png` | wide |
+| `ready/s1e03-p19.md` | style, sakshi-lean | `s1e03-p19.png` | tall |
+| `ready/s1e03-p20.md` | style, village | `s1e03-p20.png` | wide |
+| `ready/s1e03-p21.md` | style-dog | `s1e03-p21.png` | wide |
+| `ready/s1e03-p22.md` | style, village | `s1e03-p22.png` | wide |
+| `ready/s1e03-p23.md` | style-dog | `s1e03-p23.png` | band |
+| `ready/s1e03-p24.md` | style, sakshi-lean, village | `s1e03-p24.png` | wide |
+| `ready/s1e03-p25.md` | style, village | `s1e03-p25.png` | wide |
+| `ready/s1e03-p26.md` | style, shudra-family | `s1e03-p26.png` | wide |
+| `ready/s1e03-p27.md` | style, sakshi-lean, shudra-family | `s1e03-p27.png` | tall |
+| `ready/s1e03-p28.md` | style, shudra-family | `s1e03-p28.png` | wide |
+| `ready/s1e03-p30.md` | style, village | `s1e03-p30.png` | wide |
+| `ready/s1e03-p31.md` | style, grieving-woman, priest | `s1e03-p31.png` | wide |
+| `ready/s1e03-p32.md` | style, grieving-woman, priest | `s1e03-p32.png` | tall |
+| `ready/s1e03-p33.md` | style, grieving-woman | `s1e03-p33.png` | wide |
+| `ready/s1e03-p34.md` | style-dog | `s1e03-p34.png` | wide |
+| `ready/s1e03-p35.md` | style | `s1e03-p35.png` | wide |
+| `ready/s1e03-p36.md` | style | `s1e03-p36.png` | tall |
+| `ready/s1e03-p38.md` | style, tutor | `s1e03-p38.png` | wide |
+| `ready/s1e03-p39.md` | style, sakshi-young | `s1e03-p39.png` | wide |
 
 ## Sheets later (Ep 3-5)
 | File | Attach | Save as | Note |

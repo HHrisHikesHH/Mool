@@ -54,5 +54,15 @@
     "citation": "R. S. Sharma, Shudras in Ancient India (Motilal Banarsidass, 1990); cited by Wikipedia (Shudra); original not read",
     "kind": "secondary",
     "status": "via-wikipedia-unchecked"
+  },
+  "gautama-buhler1879": {
+    "citation": "G. Bühler (tr.), The Sacred Laws of the Āryas, Part I: Gautama (Sacred Books of the East 2, Oxford 1879), Gautama Dharmasutra 12.4–6",
+    "kind": "primary-translation",
+    "status": "edition-checked"
+  },
+  "cowell1882": {
+    "citation": "E. B. Cowell and A. E. Gough (tr.), The Sarva-Darsana-Samgraha of Madhava Acarya (Trübner, London 1882), the Charvaka chapter",
+    "kind": "primary-translation",
+    "status": "pages-unchecked"
   }
 }

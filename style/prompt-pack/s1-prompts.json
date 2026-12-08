@@ -1145,6 +1145,399 @@
    ],
    "scene": "The same doorstep at dusk from exactly the same camera as the earlier doorstep image: the dog on it again, small and patient; the house dark; one thin line of light under the door.",
    "no": ""
+  },
+  "s1e03-p01": {
+   "ep": 3,
+   "page": "p01",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "village",
+    "priest"
+   ],
+   "scene": "A walled courtyard at dusk. A rich patron stands before a line of seated priests; cattle, bolts of cloth and a horse are laid out between them in the dust, counted in rows. Seen from very far, a frieze of tiny figures against a bleached sky.",
+   "no": ""
+  },
+  "s1e03-p02": {
+   "ep": 3,
+   "page": "p02",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "priest"
+   ],
+   "scene": "Close, side view: the patron and the head priest face to face, the patron anxious, the priest still. Hard light from behind, both nearly black silhouettes with a thin bright rim.",
+   "no": ""
+  },
+  "s1e03-p03": {
+   "ep": 3,
+   "page": "p03",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "At knee height outside a high mud-brick wall, in its shadow: dust, a dry bone, a drain trickle. A thin dog's flank edges into the frame. Smell drifts over the wall as faint haze.",
+   "no": ""
+  },
+  "s1e03-p04": {
+   "ep": 3,
+   "page": "p04",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family",
+    "village"
+   ],
+   "scene": "A low mud house against the foot of the great wall, a potter-labourer family at work in the yard: father kneading clay, mother sweeping, a boy of about nine sitting apart. Very far shot, small figures, one deep brick-red cloth.",
+   "no": ""
+  },
+  "s1e03-p05": {
+   "ep": 3,
+   "page": "p05",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Medium shot, father and boy kneeling over a clay pit, the father not looking up, the boy turned toward the wall. Backlit, black silhouettes.",
+   "no": ""
+  },
+  "s1e03-p06": {
+   "ep": 3,
+   "page": "p06",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family",
+    "sakshi-lean"
+   ],
+   "scene": "Dusk: the boy sits with his back against the wall, the thin brown dog lying against his feet, his head tilted to the chanting inside. A frieze, the two small silhouettes under a bleached sky.",
+   "no": ""
+  },
+  "s1e03-p07": {
+   "ep": 3,
+   "page": "p07",
+   "orient": "band",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Extreme close-up of a boy's mouth and chin, lips just parted, mouthing a word without sound; very shallow focus, the wall's brick texture behind.",
+   "no": ""
+  },
+  "s1e03-p08": {
+   "ep": 3,
+   "page": "p08",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "tutor",
+    "village"
+   ],
+   "scene": "The tutor, an old thin teacher in white cloth with a sacred thread, walks alone across the dusty lane toward the potter's house; behind him a doorway of lamplight in the great wall. Very far, black silhouette.",
+   "no": ""
+  },
+  "s1e03-p09": {
+   "ep": 3,
+   "page": "p09",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "tutor",
+    "shudra-family"
+   ],
+   "scene": "Two men at the potter's doorway: the tutor standing, upright and calm; the potter on his knees, clay on his hands, head down. Backlit silhouettes, hard rim light.",
+   "no": ""
+  },
+  "s1e03-p10": {
+   "ep": 3,
+   "page": "p10",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Close on the potter's face looking up, afraid and trying not to show it, lamplight on one cheek, the tutor's shadow lying across him.",
+   "no": ""
+  },
+  "s1e03-p12": {
+   "ep": 3,
+   "page": "p12",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Silence: the potter's hands in the wet clay, not moving, the clay slowly dripping between his fingers.",
+   "no": ""
+  },
+  "s1e03-p13": {
+   "ep": 3,
+   "page": "p13",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "tutor",
+    "shudra-family"
+   ],
+   "scene": "The two men at the doorway seen from low and behind, the tutor turned to leave, the potter still kneeling; the boy as a tiny figure in the dark doorway behind them.",
+   "no": ""
+  },
+  "s1e03-p14": {
+   "ep": 3,
+   "page": "p14",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Dog's-eye view at the doorstep: the potter's bare feet, a dark patch of sweat-drops on the dust, the smell as a faint sour yellow haze.",
+   "no": ""
+  },
+  "s1e03-p15": {
+   "ep": 3,
+   "page": "p15",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Inside the house at night by one oil lamp: father seated, boy standing before him; the mother in the background with her back turned. Hard lamplight, deep black.",
+   "no": ""
+  },
+  "s1e03-p16": {
+   "ep": 3,
+   "page": "p16",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Close on the mother's face in the dark, half lit by the lamp, looking at her husband.",
+   "no": ""
+  },
+  "s1e03-p17": {
+   "ep": 3,
+   "page": "p17",
+   "orient": "band",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "The boy lying awake on a mat, eyes open in the dark, one thin line of light from the doorway across his mouth. Close, near-black.",
+   "no": ""
+  },
+  "s1e03-p18": {
+   "ep": 3,
+   "page": "p18",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sakshi-lean",
+    "village"
+   ],
+   "scene": "Dusk: the great wall in the distance, the thin brown dog alone sitting at its foot; far off, in a tiny doorway, a man with a hand on a boy's shoulder. A very wide frieze.",
+   "no": ""
+  },
+  "s1e03-p19": {
+   "ep": 3,
+   "page": "p19",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "sakshi-lean"
+   ],
+   "scene": "Extreme close-up of the dog's throat and raised muzzle, mid-howl against a bleached sky, long neck stretched; black silhouette with a thin rim.",
+   "no": ""
+  },
+  "s1e03-p20": {
+   "ep": 3,
+   "page": "p20",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "village"
+   ],
+   "scene": "Three boys of the priest's household in white cloth at the gate of the great wall, one pointing and laughing, one stooping to pick up a stone, the dog small and far in the dust.",
+   "no": ""
+  },
+  "s1e03-p21": {
+   "ep": 3,
+   "page": "p21",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Dog's-eye view: small pebbles landing in the dust around her paws, boys' bare feet and white hems in blurred shallow focus above, the haze of their sweat in dull yellow.",
+   "no": ""
+  },
+  "s1e03-p22": {
+   "ep": 3,
+   "page": "p22",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "village"
+   ],
+   "scene": "A gatekeeper with a spear-staff stepping out of the gate, one arm raised with a stone, backlit black against the lit courtyard; the boys behind him.",
+   "no": ""
+  },
+  "s1e03-p23": {
+   "ep": 3,
+   "page": "p23",
+   "orient": "band",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Extreme close-up of the dog's eye as the light goes out of it, one dull olive-brown glint, dust specks hanging frozen in the air.",
+   "no": ""
+  },
+  "s1e03-p24": {
+   "ep": 3,
+   "page": "p24",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sakshi-lean",
+    "village"
+   ],
+   "scene": "The thin brown dog lying on her side in the shadow at the foot of the great wall, her LEFT ear folded, still; seen from far and low, a small dark shape under a huge bleached wall and sky. No gore, no visible wound. The only red is a faint line of brick dust.",
+   "no": "visible blood or wounds"
+  },
+  "s1e03-p25": {
+   "ep": 3,
+   "page": "p25",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "village"
+   ],
+   "scene": "The great wall from outside at night, lamplight glowing through one high window slit, a single line of figures seated within as tiny silhouettes; the small dark shape at the wall's foot barely visible.",
+   "no": ""
+  },
+  "s1e03-p26": {
+   "ep": 3,
+   "page": "p26",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "Silence: the boy in the doorway of the low house, mouth closed, looking toward the wall; nothing else in the frame.",
+   "no": ""
+  },
+  "s1e03-p27": {
+   "ep": 3,
+   "page": "p27",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "sakshi-lean",
+    "shudra-family"
+   ],
+   "scene": "Close on a boy's small hand resting at the folded left ear of the motionless dog, in the dark, one small oil-lamp glow from far behind; no face shown.",
+   "no": ""
+  },
+  "s1e03-p28": {
+   "ep": 3,
+   "page": "p28",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "shudra-family"
+   ],
+   "scene": "The boy grown a little, sitting on the wall's dust with his back to it, hands on his knees, mouth shut, alone under a huge bleached sky. Very far.",
+   "no": ""
+  },
+  "s1e03-p30": {
+   "ep": 3,
+   "page": "p30",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "village"
+   ],
+   "scene": "A village riverbank at dawn: a small wrapped body on a plank at the edge of the water, a handful of mourners as far silhouettes, mist.",
+   "no": ""
+  },
+  "s1e03-p31": {
+   "ep": 3,
+   "page": "p31",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "grieving-woman",
+    "priest"
+   ],
+   "scene": "A mother kneeling on the riverbank, face turned up to a priest who stands over her with his hand lowered; the priest is gentle, not stern. Backlit silhouettes.",
+   "no": ""
+  },
+  "s1e03-p32": {
+   "ep": 3,
+   "page": "p32",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "grieving-woman",
+    "priest"
+   ],
+   "scene": "Close on the priest's hand resting lightly on the mother's covered head; her face a dark mass below it.",
+   "no": ""
+  },
+  "s1e03-p33": {
+   "ep": 3,
+   "page": "p33",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "grieving-woman"
+   ],
+   "scene": "Silence: the mother's face, still, eyes open, the question still in her mouth; the priest's hand just leaving the frame.",
+   "no": ""
+  },
+  "s1e03-p34": {
+   "ep": 3,
+   "page": "p34",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Dog's-eye view at the mother's bare feet in river mud, the priest's hem beside them; the mourning smell as a pale grey haze.",
+   "no": "a dog visible in the frame"
+  },
+  "s1e03-p35": {
+   "ep": 3,
+   "page": "p35",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [],
+   "scene": "A lone man seated under a tree at the edge of a field at dusk, a very small black silhouette under a huge bleached sky; no one near.",
+   "no": ""
+  },
+  "s1e03-p36": {
+   "ep": 3,
+   "page": "p36",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [],
+   "scene": "Close on the man's face speaking, weathered, calm, not angry, one eye catching the last light.",
+   "no": ""
+  },
+  "s1e03-p38": {
+   "ep": 3,
+   "page": "p38",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "tutor"
+   ],
+   "scene": "A stack of bound palm-leaf manuscripts in a dim scriptorium lamp-pool, one leaf lifted and held by a hand; the rest of the frame black.",
+   "no": ""
+  },
+  "s1e03-p39": {
+   "ep": 3,
+   "page": "p39",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sakshi-young"
+   ],
+   "scene": "The seated man seen from behind and low, and at his feet a small pup, its LEFT ear folded and RIGHT ear upright, looking up at him; dusk sky bleached behind them.",
+   "no": ""
   }
  }
 }
