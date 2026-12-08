@@ -12,13 +12,13 @@ Attach these images to the chat, in this order:
 Image 1: style.png, style reference only. Copy its painting technique, palette, light and grain; ignore its content and layout.
 Image 2: sakshi-adult.png, character sheet for Sakshi, fed adult. Keep the face, build, skin tone and clothes exactly as on the sheet; ignore its layout.
 
-Cinematic painted epic style: heavily desaturated palette, strong rim light, thick visible brush strokes, fine film grain, quiet real faces. Painted, not photographic, not 3D, not cartoon.
+Epic graphic-novel painting style: bold black brush-ink shapes with sepia and bronze washes on rough paper, desaturated, one small brick-red accent, quiet real faces. Painted and inked, not photographic, not 3D, not anime.
 
 Character reference sheet on a plain dark charcoal-grey background, evenly lit, no text. Three full-length views of the same figure side by side at the same scale: front, left profile, three-quarter. Above them a head-and-shoulders close-up. 
 
-The subject: Sakshi, older and lean, ribs faintly visible, dull coat, standing square and braced, left ear folded over; in one view a front tooth is missing.
+The subject: Sakshi, older and lean, ribs faintly visible, dull coat, standing square and braced, left ear folded over, right ear upright; in one view a front tooth is missing.
 
-Sakshi: an ordinary medium-sized brown dog with a short coat, dark brown steady eyes and her LEFT EAR FOLDED OVER. Her body condition is stated in the scene. Not cute, not humanised, not a breed. She looks like any village dog.
+Sakshi: an ordinary lean, long-legged village dog with a short brown coat, a narrow muzzle, dark brown steady eyes, her LEFT EAR FOLDED OVER and her RIGHT EAR UPRIGHT and pricked. Her body condition is stated in the scene. Not cute, not humanised, not a breed: she looks like any village dog.
 
-Do not include: text, lettering, numbers, signatures, watermarks, borders or frames, modern objects or clothing, fantasy armour, magical glowing effects, gold-gilded fantasy, cartoon or anime style, photorealism or 3D rendering, gore, extra limbs or fingers, a cute dog. Plus for this sheet: no scenery, no props except those described.
+Do not include: text, lettering, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, modern objects or clothing, fantasy armour, gold, photorealistic skin, lens flare, glossy CGI, soft pet-portrait lighting, cartoon or anime style, 3D rendering, gore, extra limbs or fingers, a cute dog, a young woman beside the dog. Plus for this sheet: no scenery, no props except those described.
 ```

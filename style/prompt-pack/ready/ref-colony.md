@@ -11,11 +11,11 @@ New ChatGPT chat, outside any Project, GitHub app off. Attach the images listed 
 Attach these images to the chat, in this order:
 Image 1: style.png, style reference only. Copy its painting technique, palette, light and grain; ignore its content and layout.
 
-Cinematic painted epic style: heavily desaturated palette, strong rim light, thick visible brush strokes, fine film grain, quiet real faces. Painted, not photographic, not 3D, not cartoon.
+Epic graphic-novel painting style: bold black brush-ink shapes with sepia and bronze washes on rough paper, desaturated, one small brick-red accent, quiet real faces. Painted and inked, not photographic, not 3D, not anime.
 
 Place plate: a wide empty view, no main character. 
 
 The subject: A small cluster of huts beyond a village boundary, broken pots, a path leading back to the village, late light. No people.
 
-Do not include: text, lettering, numbers, signatures, watermarks, borders or frames, modern objects or clothing, fantasy armour, magical glowing effects, gold-gilded fantasy, cartoon or anime style, photorealism or 3D rendering, gore, extra limbs or fingers, a cute dog. Plus: no people, no animals.
+Do not include: text, lettering, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, modern objects or clothing, fantasy armour, gold, photorealistic skin, lens flare, glossy CGI, soft pet-portrait lighting, cartoon or anime style, 3D rendering, gore, extra limbs or fingers, a cute dog, a young woman beside the dog. Plus: no people, no animals.
 ```

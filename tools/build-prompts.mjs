@@ -1,51 +1,78 @@
 #!/usr/bin/env node
 // Builds paste-ready ChatGPT prompts from style/prompt-pack/s1-prompts.json.
-// Output: style/prompt-pack/ready/<id>.md (one file per image, copy button on GitHub) and START.md (order table).
+// Output: style/prompt-pack/ready/<id>.md (one per image) and START.md (order table).
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 
 const root = 'style/prompt-pack';
-const { blocks: B, refs: R, scenes: S } = JSON.parse(readFileSync(`${root}/s1-prompts.json`, 'utf8'));
+const { blocks: B, refs: R, panels: P } = JSON.parse(readFileSync(`${root}/s1-prompts.json`, 'utf8'));
 rmSync(`${root}/ready`, { recursive: true, force: true });
 mkdirSync(`${root}/ready`, { recursive: true });
 
 const attachLine = (n, id) => {
-  const r = R[id];
   if (id === 'style') return `Image ${n}: style.png, style reference only. Copy its painting technique, palette, light and grain; ignore its content and layout.`;
+  if (id === 'style-dog') return `Image ${n}: style-dog.png, style reference for the dog's-eye view only. Copy its look and colour logic; ignore its content.`;
+  const r = R[id] || {};
   if (r.kind === 'char') return `Image ${n}: ${id}.png, character sheet for ${r.title}. Keep the face, build, skin tone and clothes exactly as on the sheet; ignore its layout.`;
   if (r.kind === 'place') return `Image ${n}: ${id}.png, place reference: ${r.title}. Keep its architecture, materials and layout.`;
   return `Image ${n}: ${id}.png, reference.`;
 };
-const header = (title, file, attachIds) => `# ${title}\n\nSave the kept picture as \`${file}.png\`.\n\nNew ChatGPT chat, outside any Project, GitHub app off. Attach the images listed under "Attach", then copy the whole block below (copy button, top right) and paste it. Do not ask ChatGPT to read this file from the repository.\n\n**Attach:** ${attachIds.length ? attachIds.map((a) => a + '.png').join(', ') : 'nothing'}\n\n## Prompt\n`;
-const wrap = (body) => '```text\n' + body + '\n```\n';
+const header = (title, file, att) => `# ${title}\n\nSave the kept picture as \`${file}.png\`.\n\nNew ChatGPT chat, outside any Project, GitHub app off. Attach the images listed under "Attach", then copy the whole block below (copy button, top right) and paste it. Do not ask ChatGPT to read this file from the repository.\n\n**Attach:** ${att.length ? att.map((a) => a + '.png').join(', ') : 'nothing'}\n\n## Prompt\n`;
+const wrap = (b) => '```text\n' + b + '\n```\n';
+const clean = (arr) => arr.filter((x, i, a) => !(x === '' && a[i - 1] === ''));
 
-const order = [];
+const rows = { now: [], later: [], panels: [] };
 for (const [id, r] of Object.entries(R)) {
   const att = r.attach;
   const lines = att.length ? ['Attach these images to the chat, in this order:', ...att.map((a, i) => attachLine(i + 1, a)), ''] : [];
-  const body = [...lines, r.kind === 'style' ? B.style + `\n\nScene: ${r.prompt}` : B.sheetstyle + `\n\n${r.kind === 'place' ? 'Place plate: a wide empty view, no main character. ' : B.sheet + ' '}\n\nThe subject: ${r.prompt}`, '', r.kind === 'char' && !id.startsWith('sakshi') ? B.clothing : '', r.attach.some((a) => a.startsWith('sakshi')) || id.startsWith('sakshi') ? B.sakshi : '', '', B.negatives + (r.kind === 'place' ? ' Plus: no people, no animals.' : ' Plus for this sheet: no scenery, no props except those described.')]
-    .filter((x, i, a) => !(x === '' && a[i - 1] === '')).join('\n');
+  const isDog = id.startsWith('sakshi');
+  const body = clean([
+    ...lines,
+    r.kind === 'style' ? B.style + `\n\nScene: ${r.prompt}` : B.sheetstyle + `\n\n${r.kind === 'place' ? 'Place plate: a wide empty view, no main character. ' : B.sheet + ' '}\n\nThe subject: ${r.prompt}`,
+    '',
+    r.kind === 'char' && !isDog ? B.clothing : '',
+    isDog ? B.sakshi : '',
+    '',
+    B.negatives + (r.kind === 'place' ? ' Plus: no people, no animals.' : r.kind === 'style' ? '' : ' Plus for this sheet: no scenery, no props except those described.'),
+  ]).join('\n');
   writeFileSync(`${root}/ready/ref-${id}.md`, header(`Reference sheet: ${r.title}`, id, att) + wrap(body));
-  order.push({ file: `ref-${id}.md`, attach: att, ep: r.ep, kind: 'sheet' });
+  (r.ep <= 2 ? rows.now : rows.later).push(`| \`ready/ref-${id}.md\` | ${att.join(', ') || 'nothing'} | \`${id}.png\` | Ep ${r.ep} |`);
 }
-for (const [id, s] of Object.entries(S)) {
-  const att = ['style', ...s.attach];
+for (const [id, s] of Object.entries(P)) {
+  const plate = s.eye === 'dog' ? 'style-dog' : 'style';
+  const att = [plate, ...s.attach];
   const hasDog = s.attach.some((a) => a.startsWith('sakshi'));
-  const body = ['Attach these images to the chat, in this order:', ...att.map((a, i) => attachLine(i + 1, a)), '', B.style, '', B.canvas, '', `Scene and camera: ${s.scene}`, '', B.clothing, hasDog ? B.sakshi : '', '', B.negatives + (s.no ? ` Also not: ${s.no}.` : '')].filter((x, i, a) => !(x === '' && a[i - 1] === '')).join('\n');
-  writeFileSync(`${root}/ready/${id}.md`, header(`Scene: ${s.title} (${id})`, id, att) + wrap(body));
-  order.push({ file: `${id}.md`, attach: att, ep: s.ep, kind: 'scene' });
+  const canvas = B['canvas_' + s.orient];
+  const body = clean([
+    'Attach these images to the chat, in this order:', ...att.map((a, i) => attachLine(i + 1, a)), '',
+    B.style, '', s.eye === 'dog' ? B.dogeye : '', B.surface, '', canvas, '',
+    `Scene and camera: ${s.scene}`, '', B.clothing, hasDog ? B.sakshi : '', '',
+    B.negatives + (s.no ? ` Also not: ${s.no}.` : ''),
+  ]).join('\n');
+  writeFileSync(`${root}/ready/${id}.md`, header(`Panel ${id} (${s.orient}, ${s.eye} eye)`, id, att) + wrap(body));
+  rows.panels.push(`| \`ready/${id}.md\` | ${att.join(', ')} | \`${id}.png\` | ${s.orient} |`);
 }
-const rows = order.map((o, i) => `| ${i + 1} | \`ready/${o.file}\` | ${o.attach.join(', ') || 'nothing'} |`).join('\n');
+const tbl = (r) => `| File | Attach | Save as | Note |\n|---|---|---|---|\n${r.join('\n')}`;
 writeFileSync(`${root}/START.md`, `# Painting S1 with ChatGPT (generated by \`node tools/build-prompts.mjs\`; edit \`s1-prompts.json\`, not these files)
 
-1. Open the file on GitHub and press the copy button on the prompt block.
-2. Start a **new** ChatGPT chat outside any Project, GitHub app off.
-3. Attach the images listed in the table (kept pictures from earlier rows, saved as \`<id>.png\`), paste, send.
-4. Check the picture with the checklist in \`style/visual-guide.md\`, keep it, and save it under the name in the file.
+1. Open the file on GitHub, press the copy button on the prompt block.
+2. New ChatGPT chat outside any Project, GitHub app off.
+3. Attach the listed images (kept pictures saved as \`<name>.png\`), paste, send.
+4. Check it with \`style/visual-guide.md\`, keep it, save under the "Save as" name.
 
-Sheets first (rows 1 to ${Object.keys(R).length}), then scenes. Do the style plate first and keep one you love: every other prompt attaches it. Sakshi sheets: make the young one, then adult from it, then lean from adult, so she stays one dog.
+**Upload:** panels go in \`art-inbox/s1e01/\` and \`art-inbox/s1e02/\` (file name = panel id, e.g. \`s1e01-p01.png\`). Sheets and plates go in \`style/prompt-pack/plates/\` and \`style/prompt-pack/sheets/\`.
 
-| # | File | Attach |
-|---|---|---|
-${rows}
+## Order
+1. Plates: \`style.png\` and \`style-dog.png\` are already in \`plates/\` (from test round 2). Use them as attachments.
+2. Sheets (below, in order). Sakshi: young first, then adult from it, then lean from adult.
+3. Panels. Wide = 3:2, tall = 2:3, band = thin horizontal strip.
+
+## Sheets now (Ep 1-2)
+${tbl(rows.now)}
+
+## Panels (Ep 1: ${Object.keys(P).filter((k) => k.startsWith('s1e01')).length}, Ep 2: ${Object.keys(P).filter((k) => k.startsWith('s1e02')).length})
+${tbl(rows.panels)}
+
+## Sheets later (Ep 3-5)
+${tbl(rows.later)}
 `);
-console.log(`built ${Object.keys(R).length} sheets + ${Object.keys(S).length} scenes`);
+console.log(`built ${Object.keys(R).length} sheets + ${Object.keys(P).length} panels`);
