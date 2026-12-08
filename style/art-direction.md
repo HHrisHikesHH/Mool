@@ -50,10 +50,10 @@ The two meet on purpose: a people's-art frame around an epic painting.
 
 **Feel:** each episode in S4 takes one living tradition. Ep 25 (today) keeps it minimal: one line, one colour.
 
-### The rule for living traditions (please decide)
+### The rule for living traditions (DECIDED 2026-12-08: our own patterns, credited)
 Godna, Warli, Gond, Sohrai-Khovar and Madhubani belong to living communities, and some carry GI tags. Copying them with AI would take from the very people MOOL honours.
 - **No AI imitation of a named artist, ever.** No living artist's name in any prompt.
-- **Recommended:** our own simple ornaments drawn *after* the tradition (patterns, not copies of works), credited by tradition and community on the "How we know" page, with links to the artists. **Better, when possible:** ask community artists for permission to use a real border or work, with full credit. That costs nothing but asking, and the decision is yours.
+- **We draw our own simple ornaments after each tradition** (patterns, not copies of any work), credited by tradition and community on the "How we know" page, with links to the artists and where to buy their work.
 - Ancient and old work (Bhimbetka, Harappan, Sanchi, Kalighat, Battala) is public domain; we can use real photos of it as textures, with credits.
 
 ### How the decoration appears in the app

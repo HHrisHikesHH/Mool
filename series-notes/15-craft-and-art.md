@@ -32,7 +32,7 @@ You read Ep 1 and 2 and said it felt like a documentary. You were right: it repo
 
 ## What I need from you
 1. **Approve, or say what to change.**
-2. **One choice:** for living traditions (Godna, Warli, Gond), I recommend we draw our own simple patterns after them, credit the communities, and later ask artists for permission to use real work. We never copy a named artist with AI.
+2. **Decided (you, 2026-12-08):** for living traditions (Godna, Warli, Gond) we draw our own simple patterns after them and credit the communities. We never copy a named artist with AI.
 3. **Optional test:** make 3 images with the new style plate (a city at dawn, Sakshi's nose at a doorway, a rock-art page) so we can judge the look before 60 are made.
 
 **After this:** one scene written in 2 or 3 voices, then one fully designed app page, then Ep 1.
