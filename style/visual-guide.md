@@ -1,6 +1,6 @@
 # Visual guide v2: cinematic gravitas (DRAFT for approval; replaces v1)
 
-> **2026-12-08:** the look and style plate are replaced by `art-direction.md` (draft, style plate v3). Workflow and checklist below still apply.
+> **2026-12-08:** the look and style plate are replaced by `art-direction.md` (approved, style plate v3.2). Workflow and checklist below still apply.
 
 **Medium:** reading app, one painting per page where a page needs one, made in ChatGPT (the user's Go plan). Real archival photos on "find" pages. Everything else is free.
 **North star:** the same gravitas as the writing. Scale against one human face; light like a held breath; time slowed to a stop. We never name a living director or artist in prompts. We describe the look.

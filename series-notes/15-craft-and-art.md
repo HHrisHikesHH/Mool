@@ -1,4 +1,4 @@
-# The new direction: how MOOL will be told, and how it will look (DRAFT for your OK)
+# The new direction: how MOOL will be told, and how it will look (APPROVED 2026-12-08)
 
 You read Ep 1 and 2 and said it felt like a documentary. You were right: it reported facts instead of letting you live them. This step writes the rules for the new way. No story text yet.
 

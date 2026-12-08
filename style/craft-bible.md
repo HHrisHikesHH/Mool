@@ -1,4 +1,4 @@
-# MOOL craft bible (DRAFT for approval, 2026-12-08)
+# MOOL craft bible (APPROVED 2026-12-08)
 
 **What this is:** the rules for *how* MOOL is told, now that it is a graphic novel. It replaces the "quiet documentary" parts of `tone-guide.md` (see "What changes from the old rules" at the end). It holds no story text. The short lines below are only examples of a technique.
 

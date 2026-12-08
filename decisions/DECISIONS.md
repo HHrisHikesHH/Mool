@@ -17,3 +17,5 @@
 | 2026-12-08 | Sakshi's deaths v3 approved: knowledge (ep 3), compassion as law (8), touch even by shadow (13), a voice of one's own (20), and one S4 death. Body shown in 3, 8 and the S4 one. Every death must pass the 7-point justification test (no death for its own sake) | user |
 | 2026-12-08 | S4 death = Kilvenmani (ep 23, justice), **PROVISIONAL**: the recommended option, since the user did not pick between it and Sankar (ep 24, love). Adds a Kilvenmani scene to ep 23 | Claude (recommended), pending the user |
 | 2026-12-07 | Third documented tag `documented-text` approved ("this is what a text says": hymns, epics, laws quoted as text); user: yes | user |
+| 2026-12-08 | Craft bible approved: graphic novel, four voices (Storyteller, Sakshi's senses, people, the Record), 15 techniques, Hindi voice rules, panel grammar, S1 beat map (`style/craft-bible.md`) | user |
+| 2026-12-08 | Art direction approved: app decoration only from people's art per season, with provenance; living traditions = our own patterns drawn after them, credited; painted-epic look, style plate v3.2 after two test rounds; S1 accent = red ochre (was amber) (`style/art-direction.md`) | user |

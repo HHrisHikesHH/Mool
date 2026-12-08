@@ -17,4 +17,4 @@
 - 2026-12-07: Image workflow v2 (cinematic look, prompts generated from `style/prompt-pack/s1-prompts.json`, 74 ready files), Ep 1 gravitas check (`series-notes/13-…`).
 - 2026-12-07: Ep 2 Hindi script draft, 17 pages (`series-notes/14-episode-2-script.md`).
 - 2026-12-07: App design proposal and clickable mock (`design/APP-DESIGN.md`); `documented-text` tag added to the fact gate and Ep 2.
-- 2026-12-08: DRAFT: new craft bible (graphic novel, four voices, techniques, S1 feeling map) and art direction (people's art per season, painted-epic look, style plate v3) (`series-notes/15-craft-and-art.md`).
+- 2026-12-08: APPROVED: new craft bible (graphic novel, four voices, techniques, S1 feeling map) and art direction (people's art per season, painted-epic look, style plate v3) (`series-notes/15-craft-and-art.md`).

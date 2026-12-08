@@ -1,4 +1,4 @@
-# MOOL art direction (DRAFT for approval, 2026-12-08)
+# MOOL art direction (APPROVED 2026-12-08)
 
 Two jobs:
 1. **The app's decoration** (frames, borders, page grounds, progress, caption boxes) comes from the art of the **common people** of each era: Bahujan, Adivasi, artisan and folk makers. Not court, temple-priest or royal art.
@@ -90,7 +90,7 @@ Godna, Warli, Gond, Sohrai-Khovar and Madhubani belong to living communities, an
 ### Two eyes
 | Eye | When | Look |
 |---|---|---|
-| **The epic eye** (human, Storyteller) | Scale, the Storyteller's pages, crowds, the Record | Near-monochrome bronze-sepia, flat black masses, bleached sky, one season accent (S1 red ochre, proposed in place of amber; S2 saffron; S3 red-brown; S4 one warm window) |
+| **The epic eye** (human, Storyteller) | Scale, the Storyteller's pages, crowds, the Record | Near-monochrome bronze-sepia, flat black masses, bleached sky, one season accent (S1 red ochre, approved in place of amber; S2 saffron; S3 red-brown; S4 one warm window) |
 | **Sakshi's eye** (the dog) | Her close sensory pages | Blues and yellows only; reds turn dull olive-brown (dogs are blue-yellow dichromats: Neitz, Geist and Jacobs 1989). Smell shown as faint drifting haze. Camera at knee height |
 
 This gives a true, chilling device: in Sakshi's eye, blood is not red. Her nose knows first.
@@ -132,7 +132,7 @@ The three tests are in `style/test-v3/`.
 | Comic page | Half the page is flat black ink; watercolour washes; long thin strips of just the eyes; wide panoramic panels | No ink at all, a gallery oil painting | Brush-ink black shapes under the washes |
 | Texture | Heavy grain, smoke, rain and arrows as frozen streaks | Clean, little grain | Grain, dry brush, frozen streaks |
 
-**Biggest single change:** add **ink**. The comic's power is flat black brush shapes; that is what makes it a graphic novel and not a gallery painting, and it also keeps it clearly unreal. **Proposed (your call):** S1's accent becomes **red ochre**, 300's one red and also the pigment of Bhimbetka, the people's own paint.
+**Biggest single change:** add **ink**. The comic's power is flat black brush shapes; that is what makes it a graphic novel and not a gallery painting, and it also keeps it clearly unreal. **Approved 2026-12-08:** S1's accent becomes **red ochre**, 300's one red and also the pigment of Bhimbetka, the people's own paint.
 
 ### Round 2 results (v3.2, 2026-12-08)
 | Test | Verdict | Still to fix |
