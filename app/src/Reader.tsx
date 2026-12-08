@@ -52,7 +52,8 @@ export function Reader({ ep }: { ep: Ep }) {
           <section key={page.id} className={`pg ${dir > 0 ? 'fwd' : 'back'} k-${page.kind} l-${layout}`}>
             {layout !== 'silent' && (
               <figure className="panel-wrap" style={ratios[page.id] ? { aspectRatio: String(Math.min(Math.max(ratios[page.id], 0.5), 3.2)) } : undefined}>
-                <Panel dir={ep.artDir} page={page} meta={meta} layout={layout} onRatio={(x) => setRatios((m) => ({ ...m, [page.id]: x }))} />
+                <div className="panel-clip"><Panel dir={ep.artDir} page={page} meta={meta} layout={layout} onRatio={(x) => setRatios((m) => ({ ...m, [page.id]: x }))} /></div>
+                <i className="ink" />
                 <i className="shade" />
                 <button className="tap l" onClick={() => to(i - 1)} aria-label={T.prev} tabIndex={-1} />
                 <button className="tap r" onClick={() => to(i + 1)} aria-label={T.next} tabIndex={-1} />
