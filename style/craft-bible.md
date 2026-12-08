@@ -4,6 +4,15 @@
 
 **The promise:** the reader should not learn about 5,000 years. They should *live through* them at a dog's height, and come out the other side changed. Facts are the bones. Feeling is the blood.
 
+
+> **Update 2026-12-08 (user): ONE narrator + dialogue, replaces section 2's four voices from Ep 1-2 onward.** The mixed voices were confusing. Now:
+> - **The narrator:** third person, unseen, never "हम". The greatest storyteller: wise, knowing, gives the sensory and historical detail that puts you inside the moment. Past tense; may tell the future flatly (at most twice per episode). Shown in the app as plain book text.
+> - **Characters speak to each other** (like *300*): shown as bubbles with the speaker's name. A recited verse is dialogue too (style `chant`).
+> - **Sakshi never speaks.** The narrator tells what she smells and does. She barks when threatened.
+> - **No Record voice and no "find" pages in the flow.** Facts live in the narrator's lines or in the sources panel (स्रोत) on each page.
+> - **Each episode follows people** (Ep 1: Priya and her family; Ep 2: Konda and Vasu) and **ties to the next** through a real or invented thread (see `seasons/s1/threads.md`).
+> Sections 3 to 8 still apply where they do not conflict with this.
+
 ---
 
 ## 1. Why Ep 1 and Ep 2 failed (from the live pages)

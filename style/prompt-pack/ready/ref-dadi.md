@@ -1,6 +1,6 @@
-# Reference sheet: The old woman
+# Reference sheet: Konda's grandmother
 
-Save the kept picture as `old-woman.png`.
+Save the kept picture as `dadi.png`.
 
 New ChatGPT chat, outside any Project, GitHub app off. Attach the images listed under "Attach", then copy the whole block below (copy button, top right) and paste it. Do not ask ChatGPT to read this file from the repository.
 
@@ -15,7 +15,7 @@ Epic graphic-novel painting style: bold black brush-ink shapes with sepia and br
 
 Character reference sheet on a plain dark charcoal-grey background, evenly lit, no text. Three full-length views of the same figure side by side at the same scale: front, left profile, three-quarter. Above them a head-and-shoulders close-up. 
 
-The subject: A very old woman, thin, strong hands, plain cotton wrap, a small repaired clay toy cart tied in a bundle at her hip. A descendant of Priya's line. Fictional.
+The subject: An old woman of the edge families: very thin, wiry, coarse undyed wrap, hair covered, quick hands at a grindstone, a dry half-smile. Fictional.
 
 Everyone is fully clothed in opaque period cloth: plain undyed cotton wraps, earth colours, bare feet. No gold, no jewellery beyond clay and shell beads and bangles. Adults look clearly adult and children look like children.
 

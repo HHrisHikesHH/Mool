@@ -1,4 +1,4 @@
-# Reference sheet: The mason
+# Reference sheet: Kannu, Priya's father, the mason
 
 Save the kept picture as `mason.png`.
 

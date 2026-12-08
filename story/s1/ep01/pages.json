@@ -5,187 +5,207 @@
    "scene": "1.1",
    "kind": "scene",
    "text": [
-    "भोर। गीली राख। नदी की गंध।"
+    "उसकी आँखें चौदहवें दिन खुलीं।",
+    "पहली चीज़ जो उनमें उतरी, वह पकी हुई ईंट का रंग था।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
-   "brief": "EXTREME CLOSE, eyes strip: a dog's eye opening; the river and a brick city mirrored in it",
+   "brief": "EXTREME CLOSE, eyes strip: a newborn puppy's eye opening for the first time; the warm colour of baked brick reflected in it",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
+   "note": "पिल्लों की आँखें जन्म के लगभग दो हफ़्ते बाद खुलती हैं। दृश्य हमारी रचना है।"
   },
   {
    "id": "p02",
    "scene": "1.1",
    "kind": "scene",
    "text": [
-    "इस शहर की हर ईंट एक नाप की थी।",
-    "किसने तय की वह नाप, कोई नहीं जानता।"
+    "साढ़े चार हज़ार बरस पहले की एक सुबह। सिंधु के किनारे सैकड़ों चूल्हों का धुआँ एक साथ उठ रहा था।",
+    "लगभग चालीस हज़ार लोग। सात सौ के आसपास कुएँ।"
    ],
    "voices": [
-    "storyteller",
-    "storyteller"
+    "narrator",
+    "narrator"
    ],
    "who": [
     "",
     ""
    ],
-   "brief": "WIDE: the city at first light from the river; steam from many roofs; a frieze of pot-carriers along the wall",
+   "brief": "WIDE: a brick city at first light seen from the river; smoke from hundreds of hearths; a raised mound at one end; boats on the water",
    "image": "none",
    "tags": [
-    "invented",
-    "documented-observed"
+    "documented-observed",
+    "inferred"
    ],
    "sources": [
     "kenoyer1998",
     "ratnagar2001"
    ],
-   "note": "ईंटें एक मानक नाप में बनी थीं (पुरातात्त्विक)। यह किसने तय किया, इसका कोई लिखित सुराग़ नहीं मिला। दृश्य हमारी रचना है।"
+   "note": "मोहनजोदड़ो, लगभग 2500–1700 ई.पू.। आबादी और कुओं की गिनती उत्खनन पर आधारित अनुमान हैं; विद्वानों के आँकड़े अलग-अलग हैं।"
   },
   {
    "id": "p03",
    "scene": "1.1",
    "kind": "scene",
    "text": [
-    "गरम ईंट। गीली नाली। रोटी की भाप।"
+    "हर ईंट की लंबाई उसकी चौड़ाई की दुगनी, चौड़ाई मोटाई की दुगनी। सैकड़ों कोस दूर की बस्तियों में भी यही हिसाब।",
+    "किसके कहने पर, यह कोई नहीं जानता।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "CLOSE: a stack of fresh kiln-fired bricks, each the same size; a man's hand squaring one against another",
    "image": "none",
    "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "DOG EYE, ground level: warm baked brick, a trickle in the drain, a small bare foot"
-  },
-  {
-   "id": "p04",
-   "scene": "1.2",
-   "kind": "scene",
-   "text": [
-    "हाथ पीछे, छोटी। ईंट अभी गरम है।",
-    "मुझे भी एक लगानी है।"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "राजमिस्त्री",
-    "प्रिया"
-   ],
-   "brief": "WIDE, the fixed camera: the lane, a mason kneeling at a half-built wall over a drain, a small girl at its edge, a puppy",
-   "image": "none",
-   "tags": [
-    "invented",
     "documented-observed"
    ],
    "sources": [
     "kenoyer1998"
    ],
-   "note": "प्रिया, राजमिस्त्री और पिल्ला हमारे पात्र हैं। पक्की ईंटें और नालियाँ असली खोजें हैं।"
+   "note": "सिंधु बस्तियों की ईंटें 1:2:4 के अनुपात में मिलती हैं। यह मानक किसने तय किया, इसका कोई सुराग़ नहीं।"
+  },
+  {
+   "id": "p04",
+   "scene": "1.1",
+   "kind": "scene",
+   "text": [
+    "जिस पहले इंसान को उसने सूँघा, उसकी उँगलियों पर नमक था और तिल का तेल।",
+    "लड़की का नाम प्रिया था। नौ बरस की।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "DOG EYE, ground level: two small bare feet on brick, a girl's hand lowering a torn piece of flatbread toward the viewer",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p05",
    "scene": "1.2",
    "kind": "scene",
    "text": [
-    "छोटा हाथ। नमक। रोटी।"
+    "दूर से देख। यह खेल नहीं है।",
+    "एक। बस एक ईंट।"
    ],
    "voices": [
-    "sakshi"
+    "people",
+    "people"
    ],
    "who": [
-    ""
+    "कन्नू",
+    "प्रिया"
    ],
-   "brief": "CLOSE: her small hand beside the brick; the puppy sniffs her fingers",
+   "brief": "WIDE, the fixed camera down the lane: a mason kneeling at a half-built brick wall over a covered drain; a small girl at its edge; a brown puppy at her heels",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
+   "note": "कन्नू प्रिया का बाप है, राजमिस्त्री। यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p06",
    "scene": "1.2",
    "kind": "scene",
    "text": [
-    "पहले मिट्टी बिछा। इतनी नहीं।",
-    "इतनी?"
+    "एक ईंट टेढ़ी, तो दीवार टेढ़ी। दीवार टेढ़ी, तो नाली टेढ़ी।",
+    "नाली टेढ़ी तो?",
+    "तो पूरी गली की बदबू हमारे दरवाज़े पर।"
    ],
    "voices": [
+    "people",
     "people",
     "people"
    ],
    "who": [
-    "राजमिस्त्री",
-    "प्रिया"
+    "कन्नू",
+    "प्रिया",
+    "कन्नू"
    ],
-   "brief": "THREE-TIER: the mason spreading clay with a flat stick, Priya watching",
+   "brief": "THREE-TIER: the mason not looking up, laying a brick; the girl crouching closer; the mason pointing his trowel down the lane",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "संवाद हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p07",
    "scene": "1.2",
    "kind": "scene",
    "text": [
-    "कि ईंट बैठ जाए, तैरे नहीं।",
-    "ईंट कहाँ तैरती है?"
+    "शहर के नीचे नालियों का एक और शहर बहता था।",
+    "हर घर की नाली गली की नाली में मिलती थी, हर गली की बड़ी नाली में।"
    ],
    "voices": [
-    "people",
-    "people"
+    "narrator",
+    "narrator"
    ],
    "who": [
-    "राजमिस्त्री",
-    "प्रिया"
+    "",
+    ""
    ],
-   "brief": "THREE-TIER: the mason holds up his thumb and finger to show the thickness",
+   "brief": "WIDE, cutaway: beneath the lane, covered brick drains running from every house into a bigger drain; water moving in the dark",
    "image": "none",
    "tags": [
-    "invented"
+    "documented-observed"
    ],
-   "sources": [],
-   "note": "संवाद हमारी रचना है।"
+   "sources": [
+    "kenoyer1998",
+    "ratnagar2001"
+   ],
+   "note": "ढकी हुई ईंट की नालियाँ और घरों से जुड़ी नालियाँ मोहनजोदड़ो में मिली हैं।"
   },
   {
    "id": "p08",
    "scene": "1.2",
    "kind": "scene",
    "text": [
-    "तेरे हाथ में तैरेगी।"
+    "गारा उँगली भर। ज़्यादा डाला तो ईंट तैरेगी।",
+    "ईंट कहाँ तैरती है?",
+    "तेरे हाथ में सब तैरता है।"
    ],
    "voices": [
+    "people",
+    "people",
     "people"
    ],
    "who": [
-    "राजमिस्त्री"
+    "कन्नू",
+    "प्रिया",
+    "कन्नू"
    ],
-   "brief": "CLOSE: the mason grinning, teeth showing; Priya serious",
+   "brief": "TWO-TIER: the mason holding thumb and finger a little apart to show the thickness of mortar; the girl serious, a brick in both hands",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "संवाद हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p09",
@@ -193,7 +213,7 @@
    "kind": "scene",
    "text": [
     "टेढ़ी है।",
-    "…चलेगी।"
+    "रहने दे।"
    ],
    "voices": [
     "people",
@@ -201,630 +221,591 @@
    ],
    "who": [
     "प्रिया",
-    "राजमिस्त्री"
+    "कन्नू"
    ],
-   "brief": "TWO-TIER: her brick pressed into the clay a hair off true; the mason looks at it for a long time",
+   "brief": "CLOSE: her brick pressed into the wall, a hair off true; the mason's hand hovering over it, about to pull it out, stopping",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "संवाद हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p10",
    "scene": "1.2",
-   "kind": "find",
+   "kind": "scene",
    "text": [
-    "मोहनजोदड़ो की गलियों में ढकी हुई ईंट की नालियाँ मिली हैं। हर घर की नाली गली की नाली से जुड़ती थी।"
+    "उसने उसे निकाला नहीं। उस दीवार में वह अकेली ईंट थी जो हिसाब से बाहर थी।"
    ],
    "voices": [
-    "record"
+    "narrator"
    ],
    "who": [
     ""
    ],
-   "image": "photo-drain",
+   "brief": "WIDE: the finished wall in evening light, one brick very slightly out of line among hundreds",
+   "image": "none",
    "tags": [
-    "documented-observed"
+    "invented"
    ],
-   "sources": [
-    "kenoyer1998",
-    "ratnagar2001"
-   ],
-   "note": "फ़ोटो असली स्थल की है, कथा का दृश्य नहीं। श्रेय चित्र के नीचे दिया जाएगा।"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p11",
-   "scene": "1.2",
+   "scene": "1.3",
    "kind": "scene",
    "text": [
-    "इसका नाम?",
-    "किसका?"
+    "यह किसके पीछे-पीछे आ गई?",
+    "मेरे।"
    ],
    "voices": [
     "people",
     "people"
    ],
    "who": [
-    "प्रिया",
-    "राजमिस्त्री"
+    "चेम्मी",
+    "प्रिया"
    ],
-   "brief": "TWO-TIER: the puppy at her feet; the mason looks down at it, then up at Priya",
+   "brief": "WIDE: a courtyard house with a well; a woman at a low bench with a bow-drill and red stones; the girl walks in, the puppy right behind her",
    "image": "none",
    "tags": [
-    "invented"
+    "invented",
+    "documented-observed"
    ],
-   "sources": [],
-   "note": "संवाद हमारी रचना है।"
+   "sources": [
+    "kenoyer1998"
+   ],
+   "note": "चेम्मी प्रिया की माँ है, मनके बनाती है। आँगन और कुएँ वाले घर मोहनजोदड़ो में मिले हैं। संवाद हमारी रचना है।"
   },
   {
    "id": "p12",
-   "scene": "1.2",
+   "scene": "1.3",
    "kind": "scene",
    "text": [
-    "इसका।",
-    "वह तो रोज़ आती है। खाती है, चली जाती है।"
+    "एक पेट और। दाना तेरा बाप उगाता है क्या?",
+    "मेरी रोटी में से खाएगी।"
    ],
    "voices": [
     "people",
     "people"
    ],
    "who": [
-    "प्रिया",
-    "राजमिस्त्री"
+    "चेम्मी",
+    "प्रिया"
    ],
-   "brief": "TWO-TIER: Priya points down; the mason shrugs",
+   "brief": "TWO-TIER: the mother not stopping her drill, eyebrows up; the girl holding her own flatbread behind her back",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "संवाद हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p13",
-   "scene": "1.2",
-   "kind": "scene",
-   "text": [
-    "रहती है।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "प्रिया"
-   ],
-   "brief": "CLOSE: Priya, not looking at him, her hand already reaching for the dog",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "संवाद हमारी रचना है।"
-  },
-  {
-   "id": "p14",
-   "scene": "1.2",
-   "kind": "scene",
-   "text": [
-    "कान पर हाथ। भारी। गरम।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "CLOSE: her hand on the puppy's folded left ear",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p15",
-   "scene": "1.2",
-   "kind": "scene",
-   "text": [
-    "साक्षी।",
-    "बड़ा नाम है कुत्ते के लिए।"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "प्रिया",
-    "राजमिस्त्री"
-   ],
-   "brief": "SPLASH (portrait): Priya's face and the dog's face side by side, light behind them",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "‘प्रिया’ और ‘साक्षी’ आज की भाषा में दिए गए नाम हैं। हम नहीं जानते कि ये लोग एक-दूसरे को या कुत्ते को क्या कहते थे।"
-  },
-  {
-   "id": "p16",
-   "scene": "1.2",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
-   "brief": "SILENCE: the lane from the fixed camera: a small girl, a dog, a mason, one new crooked brick",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p17",
-   "scene": "1.2",
-   "kind": "scene",
-   "text": [
-    "बाद में सब चले गए। वह सबसे आख़िर में गई।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "WIDE, the same camera: the same lane, empty and grey; one dog alone at the lane mouth",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "आगे की घटना की ओर इशारा; हमारी रचना।"
-  },
-  {
-   "id": "p18",
    "scene": "1.3",
    "kind": "scene",
    "text": [
-    "मछली। जला गोबर। तेल। सैकड़ों पाँव।"
+    "उस सुबह प्रिया ने अपनी रोटी का पहला टुकड़ा चौखट पर रखा।",
+    "फिर यह रोज़ होने लगा।"
    ],
    "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "WIDE: the market under awnings; baskets, fish, grain, many legs",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p19",
-   "scene": "1.3",
-   "kind": "scene",
-   "text": [
-    "इतने पत्थर? तेरा गला भर जाएगा, और मेरी जेब ख़ाली।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "मनके वाली"
-   ],
-   "brief": "TWO-TIER: a bead-maker threading red stones, bangles up her left arm; Priya with her chin on the counter",
-   "image": "none",
-   "tags": [
-    "invented",
-    "documented-observed"
-   ],
-   "sources": [
-    "kenoyer1998",
-    "ratnagar2001"
-   ],
-   "note": "लाल पत्थर (कार्नेलियन) के मनके असली खोजें हैं। संवाद हमारी रचना है।"
-  },
-  {
-   "id": "p20",
-   "scene": "1.3",
-   "kind": "scene",
-   "text": [
-    "यही बाट हर बाज़ार में चलता है। इसलिए झगड़ा कम होता है।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "मनके वाली"
-   ],
-   "brief": "CLOSE: a balance, pan and identical stone weights",
-   "image": "none",
-   "tags": [
-    "invented",
-    "documented-observed"
-   ],
-   "sources": [
-    "kenoyer1998",
-    "ratnagar2001"
-   ],
-   "note": "एक ही नाप के पत्थर के बाट असली खोजें हैं। यह कथन कि इनसे झगड़े कम होते थे, पात्र की बात है, हमारी रचना।"
-  },
-  {
-   "id": "p21",
-   "scene": "1.3",
-   "kind": "find",
-   "text": [
-    "मेसोपोटामिया के शहर ऊर में सिंधु की मुहरें मिली हैं। ऐसे ही लाल मनके भी।"
-   ],
-   "voices": [
-    "record"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "documented-observed"
-   ],
-   "sources": [
-    "kenoyer1998"
-   ],
-   "note": "ऊर में सिंधु की मुहरों और कार्नेलियन के मनकों का मिलना व्यापार का पुरातात्त्विक प्रमाण है।"
-  },
-  {
-   "id": "p22",
-   "scene": "1.3",
-   "kind": "scene",
-   "text": [
-    "ठंडा पानी। पत्थर का किनारा। ऊपर पाँवों की आहट।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "WIDE: the raised citadel mound; a large brick pool with steps at both ends; people at the water; the dog at the lower edge",
-   "image": "none",
-   "tags": [
-    "invented",
-    "documented-observed"
-   ],
-   "sources": [
-    "marshall1931",
-    "kenoyer1998"
-   ],
-   "note": "ऊँचे टीले पर ईंट का बड़ा कुंड असली है। दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p23",
-   "scene": "1.3",
-   "kind": "scene",
-   "text": [
-    "यह कुंड किसलिए था और कौन उसमें उतर सकता था, हम नहीं जानते।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "CLOSE: the pool's brick edge and a still, bright surface",
-   "image": "none",
-   "tags": [
-    "documented-observed",
-    "inferred"
-   ],
-   "sources": [
-    "marshall1931",
-    "kenoyer1998"
-   ],
-   "note": "कुंड असली है; उसका उपयोग अनुमान है। हम न कहते हैं कि सबको भीतर जाने दिया जाता था, न यह कि नहीं।"
-  },
-  {
-   "id": "p24",
-   "scene": "1.3",
-   "kind": "find",
-   "text": [
-    "महान स्नानागार, मोहनजोदड़ो। आज की स्थिति।"
-   ],
-   "voices": [
-    "record"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "photo-greatbath",
-   "tags": [
-    "documented-observed"
-   ],
-   "sources": [
-    "marshall1931"
-   ],
-   "note": "‘महान स्नानागार’ बीसवीं सदी में दिया गया पारंपरिक, अनुमान भरा नाम है।"
-  },
-  {
-   "id": "p25",
-   "scene": "1.4",
-   "kind": "scene",
-   "text": [
-    "पत्थर की धूल। पसीना। तेज़ धार।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "WIDE: a seal-cutter's workshop at noon; stone dust in the light; Sakshi lying across the doorway",
-   "image": "none",
-   "tags": [
-    "invented",
-    "documented-observed"
-   ],
-   "sources": [
-    "kenoyer1998",
-    "marshall1931"
-   ],
-   "note": "मुहरें और उनकी मिट्टी पर छापें असली खोजें हैं। यह कारीगर हमारी रचना है।"
-  },
-  {
-   "id": "p26",
-   "scene": "1.4",
-   "kind": "scene",
-   "text": [
-    "उलटा काटता हूँ, तभी सीधा छपता है।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "कारीगर"
-   ],
-   "brief": "TWO-TIER: the carver presses a seal into wet clay; the picture rises the right way round",
-   "image": "none",
-   "tags": [
-    "invented",
-    "documented-observed"
-   ],
-   "sources": [
-    "kenoyer1998"
-   ],
-   "note": "मुहरें उलटी खुदी होती थीं ताकि छाप सीधी बने। संवाद हमारी रचना है।"
-  },
-  {
-   "id": "p27",
-   "scene": "1.4",
-   "kind": "scene",
-   "text": [
-    "सुना है दूर के बाज़ारों में एक आदमी होता है जो सबकी तरफ़ से देवताओं से बात करता है।",
-    "यहाँ भी कोई है क्या?"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "प्रिया",
-    "प्रिया"
-   ],
-   "brief": "TWO-TIER: Priya looks at the small bronze figure on the window sill",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "संवाद हमारी रचना है। सिंधु लिपि अपठित है, इसलिए हम नहीं जानते कि इस भाषा में ऐसा कोई शब्द था या नहीं।"
-  },
-  {
-   "id": "p28",
-   "scene": "1.4",
-   "kind": "scene",
-   "text": [
-    "हमारे पास इसके लिए कोई शब्द नहीं।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "कारीगर"
-   ],
-   "brief": "CLOSE: the carver stops his tool, thinks",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "संवाद हमारी रचना है। सिंधु लिपि अपठित है, इसलिए हम नहीं जानते कि इस भाषा में ऐसा कोई शब्द था या नहीं।"
-  },
-  {
-   "id": "p29",
-   "scene": "1.4",
-   "kind": "scene",
-   "text": [
-    "तो शायद वही है। वह रोज़ सबसे पहले खड़ी मिलती है।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "प्रिया"
-   ],
-   "brief": "TWO-TIER: Priya glances from the bronze dancer to the carver",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "संवाद हमारी रचना है।"
-  },
-  {
-   "id": "p30",
-   "scene": "1.4",
-   "kind": "scene",
-   "text": [
-    "ले। अब मुहर भी गई।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "कारीगर"
-   ],
-   "brief": "CLOSE: the carver doubled over laughing; the seal slips from his hand and cracks on the floor",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "संवाद हमारी रचना है।"
-  },
-  {
-   "id": "p31",
-   "scene": "1.4",
-   "kind": "find",
-   "text": [
-    "1926 में मोहनजोदड़ो में मिली, लगभग दस सेंटीमीटर की काँसे की मूर्ति। हम उसे नर्तकी कहते हैं।",
-    "वह नाच रही थी, या कुछ अर्पित कर रही थी, हम नहीं जानते।"
-   ],
-   "voices": [
-    "record",
-    "record"
+    "narrator",
+    "narrator"
    ],
    "who": [
     "",
     ""
    ],
-   "image": "photo-dancinggirl",
+   "brief": "CLOSE: at the doorway the girl tears off the first piece of her bread and lays it on the threshold; the puppy's nose reaching for it",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p14",
+   "scene": "1.3",
+   "kind": "scene",
+   "text": [
+    "नाम?",
+    "साक्षी।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "कन्नू",
+    "प्रिया"
+   ],
+   "brief": "TWO-TIER: the mason in the doorway wiping his hands; the girl kneeling by the puppy, looking up at him",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "नाम पाठक की भाषा में हैं। सिंधु लिपि पढ़ी नहीं गई, हम नहीं जानते ये लोग एक-दूसरे को क्या कहते थे।"
+  },
+  {
+   "id": "p15",
+   "scene": "1.3",
+   "kind": "scene",
+   "text": [
+    "बड़ा नाम है कुत्ते के लिए।",
+    "बड़ी होगी।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "कन्नू",
+    "प्रिया"
+   ],
+   "brief": "SPLASH: the girl's hand resting on the puppy's folded left ear; both in profile; low sun directly behind them; dust hanging in the light",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p16",
+   "scene": "1.4",
+   "kind": "scene",
+   "text": [
+    "चेम्मी लाल पत्थर के लंबे मनके बनाती थी। एक मनका छेदने में कई दिन लगते, और कई बरमे टूटते।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CLOSE: a long red carnelian bead clamped in a block, a bow-drill turning, a drop of water at the drill tip",
+   "image": "none",
+   "tags": [
+    "documented-observed"
+   ],
+   "sources": [
+    "kenoyer1998"
+   ],
+   "note": "लंबे कार्नेलियन मनकों में छेद करना बहुत धीमा और कठिन काम था; विशेष पत्थर के बरमे मिले हैं।"
+  },
+  {
+   "id": "p17",
+   "scene": "1.4",
+   "kind": "scene",
+   "text": [
+    "एक मेरे लिए?",
+    "ये समुद्र पार जाएँगे। तू कहीं नहीं जा रही।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "प्रिया",
+    "चेम्मी"
+   ],
+   "brief": "TWO-TIER: the girl's fingers reaching for a finished string of red beads; the mother's hand lightly slapping them away",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p18",
+   "scene": "1.4",
+   "kind": "scene",
+   "text": [
+    "समुद्र पार के लोग इस धरती को मेलुहा कहते थे।",
+    "उनके शहर ऊर की क़ब्रों में ठीक ऐसे लाल मनके मिले हैं।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WIDE: a broad river mouth opening to the sea; a wooden boat being loaded with sealed bales and jars; gulls",
+   "image": "none",
    "tags": [
     "documented-observed",
     "inferred"
+   ],
+   "sources": [
+    "kenoyer1998"
+   ],
+   "note": "मेसोपोटामिया के लेखों का ‘मेलुहा’ अधिकतर विद्वान सिंधु क्षेत्र को मानते हैं (अनुमान)। ऊर की शाही क़ब्रों में सिंधु शैली के कार्नेलियन मनके मिले हैं।"
+  },
+  {
+   "id": "p19",
+   "scene": "1.4",
+   "kind": "scene",
+   "text": [
+    "ले। मिट्टी का है। समुद्र इसे नहीं माँगेगा।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "चेम्मी"
+   ],
+   "brief": "CLOSE: the mother tying a single plain clay bead on a cord around the girl's neck; the girl's chin lifted",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p20",
+   "scene": "1.4",
+   "kind": "scene",
+   "text": [
+    "तेरे बाट भारी हैं, बहन।",
+    "बाट मेरे नहीं, शहर के हैं। किसी और से तुलवा ले। वही निकलेगा।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "मल्लाह",
+    "चेम्मी"
+   ],
+   "brief": "TWO-TIER: a pan balance with small stone cube weights; a sailor leaning in, scowling; the mother unbothered",
+   "image": "none",
+   "tags": [
+    "invented",
+    "documented-observed"
+   ],
+   "sources": [
+    "kenoyer1998"
+   ],
+   "note": "घनाकार पत्थर के मानक बाट मिले हैं, जो दोगुने होते क्रम में बढ़ते हैं (1, 2, 4, 8, 16…) और दूर-दूर की बस्तियों में एक जैसे हैं। संवाद हमारी रचना है।"
+  },
+  {
+   "id": "p21",
+   "scene": "1.5",
+   "kind": "scene",
+   "text": [
+    "बूढ़ा ओलू मुहरें काटता था। जानवर उल्टे काटता, ताकि मिट्टी पर सीधे छपें।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WIDE: a seal-cutter's workshop at noon, stone dust in a shaft of light; an old carver at work; the girl and the half-grown dog in the doorway",
+   "image": "none",
+   "tags": [
+    "documented-observed",
+    "invented"
+   ],
+   "sources": [
+    "kenoyer1998",
+    "marshall1931"
+   ],
+   "note": "ओलू हमारा पात्र है। पशु-चिह्नों वाली हज़ारों मुहरें मिली हैं।"
+  },
+  {
+   "id": "p22",
+   "scene": "1.5",
+   "kind": "scene",
+   "text": [
+    "मल्लाह कहते हैं, ऊर में एक आदमी है जो सबकी तरफ़ से देवताओं से बात करता है। और बदले में अनाज लेता है।",
+    "सबकी तरफ़ से?"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "प्रिया",
+    "ओलू"
+   ],
+   "brief": "TWO-TIER: the girl sitting on an upturned basket, talking with her hands; the carver squinting at her over his tool",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p23",
+   "scene": "1.5",
+   "kind": "scene",
+   "text": [
+    "यहाँ ऐसा कोई नहीं। उसके लिए अपने पास कोई शब्द भी नहीं।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "ओलू"
+   ],
+   "brief": "CLOSE: the carver's tool stopped mid-stroke; he is thinking",
+   "image": "none",
+   "tags": [
+    "invented",
+    "inferred"
+   ],
+   "sources": [
+    "kenoyer1998",
+    "ratnagar2001"
+   ],
+   "note": "यह संवाद रचना है। उसके पीछे का तथ्य: शहर में ऐसा कोई भवन नहीं मिला जिसे सब विद्वान मंदिर या पुरोहितों का घर मानें।"
+  },
+  {
+   "id": "p24",
+   "scene": "1.5",
+   "kind": "scene",
+   "text": [
+    "तो ये होगी। रोज़ सबसे पहले खड़ी मिलती है।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "प्रिया"
+   ],
+   "brief": "TWO-TIER: on a shelf a small bronze figure of a girl standing with one hand on her hip; the girl glancing from it to the carver",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p25",
+   "scene": "1.5",
+   "kind": "scene",
+   "text": [
+    "चुप। मुहर टेढ़ी करवाएगी क्या।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "ओलू"
+   ],
+   "brief": "CLOSE: the carver doubled over laughing; the seal slipping from his fingers",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p26",
+   "scene": "1.5",
+   "kind": "scene",
+   "text": [
+    "ओलू ने अपनी मुहरों पर जो चिह्न काटे, उन्हें आज तक कोई नहीं पढ़ पाया।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CLOSE: the small bronze girl in lamp-light, alone",
+   "image": "none",
+   "tags": [
+    "documented-observed"
    ],
    "sources": [
     "marshall1931",
     "mackay1938",
     "kenoyer1998"
    ],
-   "note": "खोजकर्ता का नाम हम तब तक नहीं देते जब तक उत्खनन-रिपोर्ट से पुष्टि न हो। ‘नर्तकी’ नाम बाद में दिया गया है।"
+   "note": "यह काँसे की मूर्ति 1926 में मोहनजोदड़ो में मिली। ‘नर्तकी’ नाम बाद का दिया हुआ है; वह नाच रही थी या कुछ अर्पित कर रही थी, पता नहीं। सिंधु लिपि अब तक पढ़ी नहीं गई।"
+  },
+  {
+   "id": "p27",
+   "scene": "1.6",
+   "kind": "scene",
+   "text": [
+    "टीले पर पक्की ईंटों का एक बड़ा कुंड था, जिसमें दोनों ओर से सीढ़ियाँ उतरती थीं।",
+    "उसमें कौन उतरता था, और क्यों, यह बात शहर अपने साथ ले गया।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WIDE, dusk: a flat roof; the mason pressing a clay wheel back onto a small toy cart; the girl beside him; the dog asleep; far off a raised mound with a large stepped pool",
+   "image": "none",
+   "tags": [
+    "documented-observed",
+    "inferred"
+   ],
+   "sources": [
+    "marshall1931",
+    "kenoyer1998"
+   ],
+   "note": "‘महान स्नानागार’ 1920 के दशक का दिया नाम है। उसका उपयोग और उसमें कौन जा सकता था, अज्ञात है। मिट्टी की खिलौना-गाड़ियाँ सिंधु स्थलों पर मिली हैं।"
+  },
+  {
+   "id": "p28",
+   "scene": "1.6",
+   "kind": "scene",
+   "text": [
+    "बापू, ये दीवार कब तक रहेगी?",
+    "तेरे बच्चों के बच्चों तक।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "प्रिया",
+    "कन्नू"
+   ],
+   "brief": "TWO-TIER: the girl turning the mended toy cart in her hands; the mason looking down at the lane",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p29",
+   "scene": "1.6",
+   "kind": "scene",
+   "text": [
+    "प्रिया इसी गली में बड़ी हुई। इसे ख़ाली होते देखने वाली आख़िरी भी वही होगी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WIDE, the fixed camera down the lane at dusk: the girl, the dog and the mason small at the far end",
+   "image": "none",
+   "tags": [
+    "invented",
+    "documented-observed"
+   ],
+   "sources": [
+    "kenoyer1998"
+   ],
+   "note": "मोहनजोदड़ो की ईंट की दीवारें आज भी खड़ी हैं। प्रिया की कहानी हमारी रचना है।"
+  },
+  {
+   "id": "p30",
+   "scene": "1.7",
+   "kind": "scene",
+   "text": [
+    "चार कुतियाँ। हर एक का बायाँ कान मुड़ा हुआ।",
+    "हर एक का एक ही नाम।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "TIME GRID, four panels, the same doorway: a hand on a brown dog's folded left ear, four times: a child's hand; a young woman's hand with bangles; a woman's hand with a baby on her hip; a wrinkled hand",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p31",
+   "scene": "1.7",
+   "kind": "scene",
+   "text": [
+    "कन्नू को उसके घड़ों के साथ मिट्टी दी गई।",
+    "उसकी दीवार खड़ी रही।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WIDE: a burial at the edge of the city; a man laid on his back in the earth with clay pots around his head; a young woman kneeling with one more pot",
+   "image": "none",
+   "tags": [
+    "invented",
+    "documented-observed"
+   ],
+   "sources": [
+    "kenoyer1998"
+   ],
+   "note": "सिंधु क़ब्रिस्तानों (जैसे हड़प्पा) में शव पीठ के बल, मिट्टी के बर्तनों के साथ दफ़न मिले हैं। दृश्य हमारी रचना है।"
   },
   {
    "id": "p32",
-   "scene": "1.4",
-   "kind": "find",
+   "scene": "1.7",
+   "kind": "scene",
    "text": [
-    "ऐसी मुहरें हज़ारों मिली हैं। उन पर जानवर हैं, और कुछ चिह्न।",
-    "उन चिह्नों को आज तक पढ़ा नहीं जा सका।"
+    "प्रिया के बेटे नीलू ने पहला टुकड़ा चौखट पर रखा।",
+    "किसी ने उसे यह सिखाया नहीं था।"
    ],
    "voices": [
-    "record",
-    "record"
+    "narrator",
+    "narrator"
    ],
    "who": [
     "",
     ""
    ],
-   "image": "photo-seal",
+   "brief": "CLOSE: a small boy at the threshold putting down the first piece of his bread for the dog; his mother watching from inside, not speaking",
+   "image": "none",
    "tags": [
-    "documented-observed"
+    "invented"
    ],
-   "sources": [
-    "kenoyer1998"
-   ],
-   "note": "सिंधु लिपि अपठित है। यह अकादमिक आम सहमति है।"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p33",
-   "scene": "1.5",
+   "scene": "1.8",
    "kind": "scene",
    "text": [
-    "गली वही रही।"
+    "उन बरसों में बारिश देर से आने लगी। नदी धीरे-धीरे दूर खिसकी।",
+    "किसी एक साल में कुछ नहीं हुआ। बस हर साल थोड़ा।"
    ],
    "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "TIME GRID, four panels, the fixed camera on the lane: morning, dusk, a wet season, a dry season; people come and go",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "पीढ़ियों का गुज़रना हमारी रचना है।"
-  },
-  {
-   "id": "p34",
-   "scene": "1.5",
-   "kind": "scene",
-   "text": [
-    "कान पर हाथ। दूसरा हाथ। वही गरमी।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "DOG EYE: a pup nursing at a bitch with a folded left ear; an older hand lies on the pup's head",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p35",
-   "scene": "1.5",
-   "kind": "scene",
-   "text": [
-    "वह घर बंद क्यों है?",
-    "बारिश देर से आई थी न।"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "बच्चा",
-    "माँ"
-   ],
-   "brief": "WIDE: the lane; one door in three sealed with clay; a child on a step",
-   "image": "none",
-   "tags": [
-    "inferred",
-    "invented"
-   ],
-   "sources": [
-    "kenoyer1998",
-    "ratnagar2001"
-   ],
-   "note": "कमज़ोर वर्षा और नदियों के बदलते रास्ते शहरों के छूटने के मुख्य अनुमान हैं। कोई एक कारण सिद्ध नहीं है। संवाद हमारी रचना है।"
-  },
-  {
-   "id": "p36",
-   "scene": "1.5",
-   "kind": "scene",
-   "text": [
-    "पहले साल बारिश देर से आई। अगले साल और देर से।",
-    "फिर नदी ने किनारा बदल लिया।"
-   ],
-   "voices": [
-    "storyteller",
-    "storyteller"
+    "narrator",
+    "narrator"
    ],
    "who": [
     "",
     ""
    ],
-   "brief": "WIDE: a dry river bed; a boat on sand; a new channel far off",
+   "brief": "WIDE: a river that has pulled away from the city; boats lying on cracked mud; a thin new channel far off",
    "image": "none",
    "tags": [
     "inferred"
@@ -833,25 +814,145 @@
     "kenoyer1998",
     "ratnagar2001"
    ],
-   "note": "कमज़ोर वर्षा और नदियों के बदलते रास्ते मुख्य अनुमान हैं। कोई एक कारण सिद्ध नहीं है।"
+   "note": "शहरों के छूटने के कारणों में कमज़ोर वर्षा और नदियों का रास्ता बदलना मुख्य अनुमान हैं। कोई एक कारण सिद्ध नहीं।"
   },
   {
-   "id": "p37",
-   "scene": "1.5",
+   "id": "p34",
+   "scene": "1.8",
    "kind": "scene",
    "text": [
-    "वे लौटेंगे?",
-    "शायद।"
+    "जो घर ख़ाली हुए, उनकी ईंटें उखड़ने लगीं। बड़े घरों में छोटी-छोटी कोठरियाँ बनीं।",
+    "नालियों में रेत भरने लगी, और कोई उसे निकालने नहीं आया।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WIDE, the fixed camera on the lane, years later: a man prying bricks from an empty house; a big house split into small rooms; sand in the drain",
+   "image": "none",
+   "tags": [
+    "documented-observed"
+   ],
+   "sources": [
+    "kenoyer1998",
+    "marshall1931"
+   ],
+   "note": "शहर के बाद के स्तरों में घरों का बँटना, पुरानी ईंटों का दोबारा इस्तेमाल और नालियों की उपेक्षा दर्ज है।"
+  },
+  {
+   "id": "p35",
+   "scene": "1.8",
+   "kind": "scene",
+   "text": [
+    "तेरी माँ भी चली गई। ये घर अब किसका?",
+    "मेरे बाप का। हाथ हटा।"
    ],
    "voices": [
     "people",
     "people"
    ],
    "who": [
-    "बच्चा",
-    "बड़ा"
+    "सुक्का",
+    "प्रिया"
    ],
-   "brief": "TWO-TIER: the first family leaves; clay smeared on their door",
+   "brief": "TWO-TIER: a neighbour with a pry-stick at the wall with the crooked brick; Priya, now a woman in her forties, in the doorway",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p36",
+   "scene": "1.8",
+   "kind": "scene",
+   "text": [
+    "साक्षी भौंकती हुई उसे गली के मोड़ तक छोड़ आई।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CLOSE: the brown dog between them, hackles up, lips back, barking; the man stepping back",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p37",
+   "scene": "1.8",
+   "kind": "scene",
+   "text": [
+    "मौसा पूरब चला गया। वहाँ ज़मीन गीली है, अनाज होता है।",
+    "तो तू भी जा।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "नीलू",
+    "प्रिया"
+   ],
+   "brief": "TWO-TIER, night: a lamp; Priya and her grown son sitting against the wall, not looking at each other",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p38",
+   "scene": "1.8",
+   "kind": "scene",
+   "text": [
+    "तेरे बिना?",
+    "और मेरे बाप की दीवार अकेली रहे?"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "नीलू",
+    "प्रिया"
+   ],
+   "brief": "CLOSE: the son's face turned to her; her hand flat on the crooked brick behind her",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p39",
+   "scene": "1.8",
+   "kind": "scene",
+   "text": [
+    "नीलू गया। साथ में उसकी घरवाली, दो बच्चे, और साक्षी का एक पिल्ला।",
+    "प्रिया दरवाज़े पर खड़ी रही, जब तक धूल बैठ नहीं गई।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WIDE, dawn, the fixed camera: the son, his wife and two children leaving down the lane with bundles; a pup in a basket; Priya in the doorway, not waving",
    "image": "none",
    "tags": [
     "invented",
@@ -860,309 +961,398 @@
    "sources": [
     "kenoyer1998"
    ],
-   "note": "शहर का धीरे-धीरे ख़ाली होना पुरातात्त्विक रूप से दिखता है। दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p38",
-   "scene": "1.5",
-   "kind": "scene",
-   "text": [
-    "नाली में रेत। पानी की गंध अब दूर है।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "CLOSE: the drain choked with sand; a trickle stops",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p39",
-   "scene": "1.5",
-   "kind": "scene",
-   "text": [
-    "बचा हुआ अनाज। सियार। दस, बारह।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "WIDE: the last family packing; an old woman smears clay over her own door; at the lane mouth jackals and strays gather",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
+   "note": "बाद के दौर में लोग पूरब और दक्षिण की छोटी बस्तियों की ओर गए (अनुमान)। परिवार हमारी रचना है।"
   },
   {
    "id": "p40",
-   "scene": "1.5",
+   "scene": "1.8",
    "kind": "scene",
    "text": [
-    "पेट नीचे। कंधे तने। एक क़दम भी नहीं।"
+    "गली में दस घर थे। फिर सात। फिर तीन।"
    ],
    "voices": [
-    "sakshi"
+    "narrator"
    ],
    "who": [
     ""
    ],
-   "brief": "MEDIUM LOW: Sakshi across the lane mouth, thin, brown, belly low, shoulders set; the folded left ear",
+   "brief": "WIDE, the fixed camera: the lane with most doors sealed with clay; one door open",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "साक्षी का यह रुख़ हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p41",
-   "scene": "1.5",
+   "scene": "1.9",
    "kind": "scene",
    "text": [
-    "वे लौट जाते हैं।"
+    "उस आख़िरी जाड़े में सियार गली तक आने लगे। उन्हें ख़ाली घरों में बचे अनाज की गंध आती थी।"
    ],
    "voices": [
-    "sakshi"
+    "narrator"
    ],
    "who": [
     ""
    ],
-   "brief": "WIDE: the jackals hesitate, turn and go; the dust settles",
+   "brief": "WIDE, night: the empty lane; an old woman asleep in her doorway; at the far mouth of the lane, many pairs of eyes catching starlight",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p42",
-   "scene": "1.5",
+   "scene": "1.9",
    "kind": "scene",
    "text": [
-    "साक्षी।"
+    "साक्षी ने उन्हें प्रिया से पहले सूँघ लिया।",
+    "वह गली के मुँह पर जम गई और भौंकती रही, जब तक सारे लौट नहीं गए।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "MEDIUM LOW: the lean old dog planted across the lane's mouth, belly low, shoulders set, barking; jackals hesitating in the dark",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p43",
+   "scene": "1.9",
+   "kind": "scene",
+   "text": [
+    "बस। आ जा। साक्षी, आ।"
    ],
    "voices": [
     "people"
    ],
    "who": [
-    "बूढ़ी औरत"
+    "प्रिया"
    ],
-   "brief": "CLOSE: the old woman in her doorway, one hand on the jamb",
+   "brief": "CLOSE: the old woman in her doorway, one hand on the jamb, calling softly",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "नाम पीढ़ी-दर-पीढ़ी चलता है; यह हमारी रचना है।"
-  },
-  {
-   "id": "p43",
-   "scene": "1.6",
-   "kind": "scene",
-   "text": [
-    "ईंटें यहीं रह गईं। गाड़ी साथ गई।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "CLOSE: from a shelf the old woman takes a clay toy cart, one wheel mended with clay",
-   "image": "none",
-   "tags": [
-    "invented",
-    "documented-observed"
-   ],
-   "sources": [
-    "kenoyer1998"
-   ],
-   "note": "मिट्टी की खिलौना-गाड़ियाँ सिंधु स्थलों पर मिली हैं। यह बूढ़ी औरत हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p44",
-   "scene": "1.6",
+   "scene": "1.9",
    "kind": "silence",
    "text": [],
    "voices": [],
    "who": [],
-   "brief": "SILENCE: close on one brick in the empty wall, a hairline crack running through it",
+   "brief": "SILENCE: the dog walking back up the empty lane toward the one lit doorway",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p45",
-   "scene": "1.7",
+   "scene": "1.10",
    "kind": "scene",
    "text": [
-    "वे पूर्व की ओर चले, नदियों के किनारे, पीढ़ी दर पीढ़ी।"
+    "तीन बरस बाद नीलू लौटा। अकेला। माँ को लेने।"
    ],
    "voices": [
-    "storyteller"
+    "narrator"
    ],
    "who": [
     ""
    ],
-   "brief": "WIDE: a line of people with bundles and a few cattle along a river, a brown dog following",
+   "brief": "WIDE, dawn, the fixed camera: at the end of the lane a man with a bullock cart, alone",
    "image": "none",
    "tags": [
-    "inferred"
+    "invented",
+    "documented-observed"
    ],
    "sources": [
-    "kenoyer1998",
-    "ratnagar2001"
+    "kenoyer1998"
    ],
-   "note": "उत्तर-पश्चिम से पूर्व की ओर आबादी का खिसकना अनुमान है। यह कोई एक यात्रा नहीं थी।"
+   "note": "बैलगाड़ियाँ और उनके मिट्टी के खिलौने सिंधु स्थलों पर मिले हैं। दृश्य हमारी रचना है।"
   },
   {
    "id": "p46",
-   "scene": "1.7",
+   "scene": "1.10",
    "kind": "scene",
    "text": [
-    "नई बस्ती में गलियाँ अपनी मर्ज़ी से मुड़ती थीं।"
+    "चल, अम्मा।",
+    "रुक। एक चीज़।"
    ],
    "voices": [
-    "storyteller"
+    "people",
+    "people"
    ],
    "who": [
-    ""
+    "नीलू",
+    "प्रिया"
    ],
-   "brief": "WIDE: a new settlement of mud houses; the lanes bend where they like",
-   "image": "none",
-   "tags": [
-    "inferred"
-   ],
-   "sources": [
-    "kenoyer1998",
-    "ratnagar2001"
-   ],
-   "note": "बाद की बस्तियाँ छोटी थीं और ईंट की सीधी गलियों वाली योजना नहीं मिलती। दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p47",
-   "scene": "1.7",
-   "kind": "scene",
-   "text": [
-    "रात। उत्तर-पश्चिम से धुआँ। मवेशी। बहुत सारे।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "CLOSE, night: Sakshi lifts her head",
+   "brief": "TWO-TIER: the son at the door; the old woman not moving, then turning back inside",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p48",
-   "scene": "1.7",
+   "id": "p47",
+   "scene": "1.10",
    "kind": "scene",
    "text": [
-    "वे अपने पशुओं के साथ चरागाह खोजते आए थे। उनकी भाषा अलग थी।"
+    "पहिया उसके बाप ने जोड़ा था। जोड़ अब तक नहीं खुला था।"
    ],
    "voices": [
-    "storyteller"
+    "narrator"
    ],
    "who": [
     ""
    ],
-   "brief": "WIDE, night: rows of fires across the plain; cattle as black shapes",
+   "brief": "CLOSE: old hands lifting a small clay toy cart from a wall niche; one wheel joined with a smear of old clay",
    "image": "none",
    "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p48",
+   "scene": "1.10",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "SILENCE, TWO-TIER: an old hand smearing wet clay across a doorway; the same hand resting flat on the one crooked brick",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p49",
+   "scene": "1.10",
+   "kind": "scene",
+   "text": [
+    "ईंटें वहीं रहीं।",
+    "मिट्टी की गाड़ी प्रिया की गोद में गई।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WIDE: the bullock cart leaving the city; the old woman seated with the toy cart in her lap; the lean dog walking beside the wheel; the brick city behind, empty",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p50",
+   "scene": "1.10",
+   "kind": "scene",
+   "text": [
+    "साढ़े तीन हज़ार बरस से ज़्यादा बाद लोग इस शहर को खोदेंगे। उन्हें नालियाँ मिलेंगी, बच्चों के खिलौने मिलेंगे।",
+    "कोई ऐसा महल नहीं मिलेगा जिसे सब महल मानें। कोई ऐसा मंदिर नहीं जिसे सब मंदिर मानें।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WIDE: the ruined brick city half buried in sand under a white sky, centuries later; walls and drains open to the air",
+   "image": "none",
+   "tags": [
+    "documented-observed"
+   ],
+   "sources": [
+    "kenoyer1998",
+    "ratnagar2001"
+   ],
+   "note": "खुदाई 1920 के दशक से चल रही है। कुछ इमारतों को पहले ‘महल’ या ‘पुरोहितों का भवन’ कहा गया था, पर उस पर सहमति नहीं है।"
+  },
+  {
+   "id": "p51",
+   "scene": "1.11",
+   "kind": "scene",
+   "text": [
+    "पूरब की बस्तियाँ छोटी थीं। ईंटें कच्ची थीं। गलियाँ अपनी मर्ज़ी से मुड़ती थीं।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WIDE: a small village of mud-brick houses by a river to the east; the lanes bend; smoke from a few hearths",
+   "image": "none",
+   "tags": [
+    "inferred"
+   ],
+   "sources": [
+    "kenoyer1998",
+    "ratnagar2001"
+   ],
+   "note": "बाद के हड़प्पा दौर की बस्तियाँ छोटी और पूरब की ओर अधिक मिलती हैं।"
+  },
+  {
+   "id": "p52",
+   "scene": "1.11",
+   "kind": "scene",
+   "text": [
+    "दादी, पहली रोटी हमेशा उसकी क्यों?",
+    "मेरी अम्मा भी यही पूछती थी।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "पोती",
+    "प्रिया"
+   ],
+   "brief": "TWO-TIER: an old woman at a new threshold laying down the first piece of bread; a small grandchild squatting beside her, chin on knees",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p53",
+   "scene": "1.11",
+   "kind": "scene",
+   "text": [
+    "एक रात हवा उत्तर-पश्चिम से आई। उसमें धुआँ था, और बहुत सारे ढोरों की गंध।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CLOSE, night: the dog lifting her head from sleep, nose toward the dark",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p54",
+   "scene": "1.11",
+   "kind": "scene",
+   "text": [
+    "वे अपने ढोरों के साथ चरागाह खोजते आए थे। उनकी बोली अलग थी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WIDE, night: rows of camp fires across a vast plain; herds of cattle as black shapes; tall figures against the flames",
+   "image": "none",
+   "tags": [
+    "documented-observed",
     "inferred"
    ],
    "sources": [
     "narasimhan2019",
     "shinde2019"
    ],
-   "note": "दूसरी सहस्राब्दी ई.पू. में स्टेपी-संबंधी वंशानुगत मिश्रण दर्ज है। ‘वे संस्कृत लाए’ एक भाषा-आधारित अनुमान है। हम किसी हमले का दावा नहीं करते।"
+   "note": "दूसरी सहस्राब्दी ई.पू. में उत्तर-पश्चिम से आए पशुपालकों का वंशानुगत मिश्रण आनुवंशिक अध्ययनों में दर्ज है। वे संस्कृत से जुड़ी भाषा लाए, यह भाषाविज्ञान का अनुमान है। यहाँ किसी हमले का दावा नहीं है।"
   },
   {
-   "id": "p49",
-   "scene": "1.7",
+   "id": "p55",
+   "scene": "1.11",
    "kind": "scene",
    "text": [
-    "आग। एक नई गंध। वह भौंकती नहीं।"
+    "उसकी गर्दन के बाल खड़े हुए। फिर बैठ गए।",
+    "वह भौंकी नहीं।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
-   "brief": "CLOSE: Sakshi steps back; she does not bark; the fires in her eye",
+   "brief": "CLOSE: the dog's hackles rising, then lying down again; she does not bark",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p50",
-   "scene": "1.7",
+   "id": "p56",
+   "scene": "1.11",
+   "kind": "scene",
+   "text": [
+    "सो जा। सुबह देखेंगे।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "प्रिया"
+   ],
+   "brief": "CLOSE, night: an old hand on the dog's folded left ear; the far fires behind",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p57",
+   "scene": "1.11",
    "kind": "silence",
    "text": [],
    "voices": [],
    "who": [],
-   "brief": "SILENCE: the dog's eye, steady, the line of fires reflected in it (a ring with the first panel)",
+   "brief": "EXTREME CLOSE, eyes strip: the dog's eye, steady, the line of distant fires reflected in it (mirrors the first panel)",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p51",
-   "scene": "1.7",
-   "kind": "reveal",
-   "text": [
-    "मोहनजोदड़ो की खुदाई सौ साल से ज़्यादा से हो रही है।",
-    "कोई ऐसा महल नहीं मिला जिसे सब विद्वान महल मानें।",
-    "कोई ऐसा मंदिर नहीं मिला जिसे सब विद्वान मंदिर मानें।"
-   ],
-   "voices": [
-    "record",
-    "record",
-    "record"
-   ],
-   "who": [
-    "",
-    "",
-    ""
-   ],
-   "image": "photo-mound",
-   "tags": [
-    "documented-observed"
-   ],
-   "sources": [
-    "kenoyer1998",
-    "ratnagar2001"
-   ],
-   "note": "सभी विद्वान इस पर एकमत नहीं कि कोई इमारत महल या मंदिर थी। ‘सब मानें’ इसी वजह से लिखा गया है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   }
  ]
 }

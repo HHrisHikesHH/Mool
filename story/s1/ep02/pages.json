@@ -5,223 +5,249 @@
    "scene": "2.1",
    "kind": "scene",
    "text": [
-    "धुआँ। राख। ऊँची आँच।"
+    "सदियाँ बीतीं।",
+    "अब ईंटों के शहर नहीं थे। अब सबसे ऊँची चीज़ आग थी।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "EXTREME CLOSE: smoke drifting across a dog's eye"
-  },
-  {
-   "id": "p02",
-   "scene": "2.1",
-   "kind": "scene",
-   "text": [
-    "सदियाँ बीत गईं। दूर जलती आग अब बस्ती की आग थी।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
+   "brief": "EXTREME CLOSE, eyes strip: smoke drifting across a brown dog's eye; firelight in it",
    "image": "none",
    "tags": [
     "invented",
     "inferred"
    ],
    "sources": [
+    "kenoyer1998",
     "thapar2002"
    ],
-   "note": "ऋग्वेद की रचना लगभग 1500–1000 ई.पू. मानी जाती है, उत्तर-पश्चिम में। यह दृश्य हमारी रचना है।",
-   "brief": "WIDE: a plain of herds and low houses; one great fire at the centre; at the far edge the dark"
+   "note": "ऋग्वेद का काल लगभग 1500–1000 ई.पू. माना जाता है; तब तक सिंधु के बड़े शहर छूट चुके थे।"
+  },
+  {
+   "id": "p02",
+   "scene": "2.1",
+   "kind": "scene",
+   "text": [
+    "ऋचाएँ इस धरती को सात नदियों का देश कहती थीं। यहाँ धन का मतलब था गाय।",
+    "और हर बड़े काम के बीच में आग जलती थी।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WIDE: a river plain at dusk; scattered villages of thatched mud houses; great herds of cattle; at the centre one tall fire",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "inferred"
+   ],
+   "sources": [
+    "rigveda-griffith",
+    "thapar2002"
+   ],
+   "note": "‘सप्त सिंधवः’ (सात नदियाँ) ऋग्वेद में बार-बार आता है। मवेशी धन का मुख्य रूप थे (थापर)।"
   },
   {
    "id": "p03",
    "scene": "2.1",
    "kind": "scene",
    "text": [
-    "पाँव। सब एक ही तरफ़ चल रहे हैं।"
+    "गाँव के किनारे की एक झोंपड़ी में मिट्टी की एक पुरानी गाड़ी रखी थी, जिसका एक पहिया कभी जोड़ा गया था।",
+    "वह कितने हाथों से होकर यहाँ पहुँची, कोई नहीं जानता।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "CLOSE: on a mud shelf in a dark hut, a very old clay toy cart; one wheel joined long ago with a smear of clay",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "DOG EYE: a forest of legs, all moving the same way"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p04",
    "scene": "2.1",
    "kind": "scene",
    "text": [
-    "आज यज्ञ था।"
+    "दादी रोज़ पहली रोटी चौखट पर रखती थी। क्यों, यह उसे भी नहीं पता था।",
+    "उसकी दादी भी रखती थी।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "WIDE, the fixed camera on the edge house at dawn: an old woman laying the first piece of bread on the threshold; a brown dog with a folded left ear waiting",
    "image": "none",
    "tags": [
-    "invented",
-    "documented-text"
+    "invented"
    ],
-   "sources": [
-    "rigveda-jb2014",
-    "thapar2002"
-   ],
-   "note": "ऋग्वेद के सूक्त यज्ञ में पढ़े जाने वाले मंत्र हैं। यह दृश्य और पात्र हमारी रचना हैं।",
-   "brief": "WIDE: the crowd around the fire; priests with ladles; children at the front"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p05",
    "scene": "2.1",
    "kind": "scene",
    "text": [
-    "खा। आग से पहले खा ले।",
-    "किसे दे रहा है?"
+    "आज यज्ञ है। वसु कहता है, आगे से देखना।",
+    "वसु आग वालों का है। तू किनारे से देख।"
    ],
    "voices": [
     "people",
     "people"
    ],
    "who": [
-    "बच्चा",
-    "माँ"
+    "कोंडा",
+    "दादी"
    ],
+   "brief": "TWO-TIER: a thin nine-year-old boy pulling on a wrap in the doorway; the grandmother not looking up from the grindstone",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "पात्र और संवाद हमारी रचना हैं।",
-   "brief": "TWO-TIER: a child kneels at the crowd's edge and slips a roti end to Sakshi; his mother's back is turned"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p06",
    "scene": "2.1",
    "kind": "scene",
    "text": [
-    "आगे मत जा। आँच है।",
-    "दिख नहीं रहा।"
+    "कोंडा और वसु एक ही बरसात में पैदा हुए थे।",
+    "एक की माँ आग वालों के ढोर चराती थी। दूसरे का बाप आग के सामने ऋचाएँ गाता था।"
    ],
    "voices": [
-    "people",
-    "people"
+    "narrator",
+    "narrator"
    ],
    "who": [
-    "माँ",
-    "बच्चा"
+    "",
+    ""
    ],
+   "brief": "WIDE: the boy running across the meadow with the dog loping beside him, toward the houses near the fire; another boy waiting there, waving",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "संवाद हमारी रचना है।",
-   "brief": "TWO-TIER: the child pushes through the legs toward the front, his mother's hand on his shoulder"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p07",
    "scene": "2.1",
    "kind": "scene",
    "text": [
-    "तू क्यों नहीं आता आगे?",
-    "कौन बुलाता है?"
+    "इसके पहिए सच में घूमते हैं।",
+    "दादी की है। टूटी तो दादी मुझे तोड़ेगी।"
    ],
    "voices": [
     "people",
     "people"
    ],
    "who": [
-    "बच्चा",
-    "किनारे का लड़का"
+    "वसु",
+    "कोंडा"
    ],
+   "brief": "TWO-TIER: the two boys squatting in the dust pushing the old clay toy cart between them; the dog lying with her chin on her paws",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "ये पात्र और संवाद हमारी रचना हैं। यह दावा नहीं कि वह लड़का दास था।",
-   "brief": "TWO-TIER: at the rim of the light a boy his age stands, watching, one step short of the glow"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p08",
    "scene": "2.1",
    "kind": "scene",
    "text": [
-    "घी। जली चर्बी। बँधे बैल की साँस, तेज़।"
+    "प्रिया के शहर का ख़ून इन दोनों लड़कों में बहता था।",
+    "आज इस धरती के लगभग हर आदमी में बहता है।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "CLOSE: two small hands, one on each side of the toy cart, the same brown",
+   "image": "none",
+   "tags": [
+    "documented-observed"
+   ],
+   "sources": [
+    "narasimhan2019",
+    "shinde2019"
+   ],
+   "note": "आनुवंशिक अध्ययन बताते हैं कि सिंधु सभ्यता से जुड़ी वंशावली दक्षिण एशिया के लगभग सभी आज के समूहों में है, और अधिकतर में सबसे बड़ा हिस्सा वही है। यह किसी एक परिवार की नहीं, पूरी आबादी की बात है।"
+  },
+  {
+   "id": "p09",
+   "scene": "2.2",
+   "kind": "scene",
+   "text": [
+    "उस शाम मुखिया ने यज्ञ रखा था।",
+    "सुना है, सौ गायें दान होंगी।"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "भीड़ में से"
+   ],
+   "brief": "WIDE, evening: a crowd in a ring around a great fire; priests in white with long ladles; children at the front; the edge families standing back where the light thins",
    "image": "none",
    "tags": [
     "invented",
     "documented-text"
    ],
    "sources": [
-    "rigveda-jb2014",
+    "rigveda-griffith",
     "thapar2002"
    ],
-   "note": "ऋग्वेद के यज्ञ में पशु-बलि और घी की आहुति पाठ में मिलती है। दृश्य हमारी रचना है।",
-   "brief": "WIDE: priests pour ghee; the flames leap; at the edge a bound bullock"
-  },
-  {
-   "id": "p09",
-   "scene": "2.1",
-   "kind": "scene",
-   "text": [
-    "आँखों में धुआँ। वह मुँह फेर लेती है।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "CLOSE: Sakshi's face turned from the smoke, eyes narrowed"
+   "note": "ऋग्वेद में दान-स्तुतियाँ हैं जो यज्ञ कराने वाले मुखियाओं के गाय-दान की प्रशंसा करती हैं। यह यज्ञ और संवाद हमारी रचना है।"
   },
   {
    "id": "p10",
    "scene": "2.2",
    "kind": "scene",
    "text": [
-    "आवाज़ें। आठ। एक ही लय। ज़मीन में उतरती हुई।"
+    "साक्षी को आग से पहले चर्बी की गंध आई।",
+    "फिर बँधे बैल की साँस, तेज़ और गरम।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "DOG EYE: a forest of legs all moving one way toward a wall of light; a tethered bullock's flank at the edge",
    "image": "none",
    "tags": [
     "invented",
@@ -230,68 +256,111 @@
    "sources": [
     "rigveda-griffith"
    ],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "WIDE: eight men's mouths open together, one rhythm; the crowd still"
+   "note": "ऋग्वेद के यज्ञों में पशु-बलि का उल्लेख है। दृश्य हमारी रचना है।"
   },
   {
    "id": "p11",
    "scene": "2.2",
-   "kind": "source",
-   "text": [
-    "‘पुरुष के हज़ार सिर हैं, हज़ार आँखें, हज़ार पाँव।’"
-   ],
-   "voices": [
-    "record"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "documented-text"
-   ],
-   "sources": [
-    "rigveda-griffith"
-   ],
-   "note": "ऋग्वेद 10.90.1 का हिंदी भावानुवाद (अंग्रेज़ी आधार: ‘A thousand heads hath Purusa, a thousand eyes, a thousand feet’)।"
-  },
-  {
-   "id": "p12",
-   "scene": "2.2",
    "kind": "scene",
    "text": [
-    "ये कौन है, हज़ार पाँव वाला?",
-    "श्श।"
+    "आ ना। यहाँ से दिखता है।",
+    "यहाँ से भी दिखता है।"
    ],
    "voices": [
     "people",
     "people"
    ],
    "who": [
-    "बच्चा",
-    "माँ"
+    "वसु",
+    "कोंडा"
    ],
+   "brief": "TWO-TIER: inside the ring of light the priest's son beckoning; at the rim, half in shadow, the edge boy hanging back",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "संवाद हमारी रचना है।",
-   "brief": "CLOSE: the child at the front, bored, nose wrinkled"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p12",
+   "scene": "2.2",
+   "kind": "scene",
+   "text": [
+    "डर मत। मेरे बापू गा रहे हैं।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "वसु"
+   ],
+   "brief": "TWO-TIER: the priest's son running out and dragging his friend by the wrist into the light; two or three adult heads turning",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p13",
    "scene": "2.2",
-   "kind": "source",
+   "kind": "scene",
    "text": [
-    "‘जब उन्होंने पुरुष को बाँटा, कितने हिस्से किए? उसका मुख क्या कहलाया? भुजाएँ क्या? जाँघें और पाँव क्या?’"
+    "पुरोहित ने दोनों को देखा। उसका स्वर नहीं टूटा।"
    ],
    "voices": [
-    "record"
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "CLOSE: the priest mid-recitation, eyes flicking to the two boys; his mouth does not stop",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p14",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "ऋचाएँ लिखी नहीं जाती थीं। गुरु के मुँह से शिष्य के कान तक, पीढ़ी दर पीढ़ी, अक्षर-अक्षर वैसी की वैसी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WIDE: a row of priests chanting together, mouths open on one note; the fire between them and the crowd",
+   "image": "none",
+   "tags": [
+    "documented-observed"
+   ],
+   "sources": [
+    "thapar2002"
+   ],
+   "note": "वेद सदियों तक मौखिक परंपरा से ही आगे बढ़े; लिखे बहुत बाद में गए।"
+  },
+  {
+   "id": "p15",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "हज़ार सिर वाला पुरुष। हज़ार आँखें, हज़ार पाँव।"
+   ],
+   "voices": [
+    "chant"
+   ],
+   "who": [
+    "पुरोहितों का स्वर"
+   ],
+   "brief": "WIDE, low: the chanting priests seen through the heat shimmer above the fire",
    "image": "none",
    "tags": [
     "documented-text"
@@ -299,24 +368,49 @@
    "sources": [
     "rigveda-griffith"
    ],
-   "note": "ऋग्वेद 10.90.11 का भावानुवाद। यह पद ख़ुद प्रश्न के रूप में है; अगली ऋचा उसका उत्तर देती है।"
+   "note": "ऋग्वेद 10.90.1 (पुरुष सूक्त), ग्रिफ़िथ के अंग्रेज़ी अनुवाद से हिंदी भावानुवाद।"
   },
   {
-   "id": "p14",
-   "scene": "2.2",
-   "kind": "source",
+   "id": "p16",
+   "scene": "2.3",
+   "kind": "scene",
    "text": [
-    "‘ब्राह्मण उसका मुख था। भुजाओं से राजन्य बना।’",
-    "‘जाँघों से वैश्य। और पाँवों से शूद्र उत्पन्न हुआ।’"
+    "कोंडा को शब्द समझ नहीं आए। लय आ गई।",
+    "वह होंठों में उसे दोहराने लगा।"
    ],
    "voices": [
-    "record",
-    "record"
+    "narrator",
+    "narrator"
    ],
    "who": [
     "",
     ""
    ],
+   "brief": "CLOSE: the edge boy with his eyes shut, lips moving silently with the rhythm, firelight on his face",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p17",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "जब उन्होंने पुरुष को बाँटा, कितने हिस्से किए?",
+    "उसका मुख क्या था? भुजाएँ क्या? जाँघें और पाँव क्या कहलाए?"
+   ],
+   "voices": [
+    "chant",
+    "chant"
+   ],
+   "who": [
+    "पुरोहितों का स्वर",
+    "पुरोहितों का स्वर"
+   ],
+   "brief": "WIDE: the crowd still, faces lit from below; sparks rising",
    "image": "none",
    "tags": [
     "documented-text"
@@ -324,32 +418,61 @@
    "sources": [
     "rigveda-griffith"
    ],
-   "note": "ऋग्वेद 10.90.12 का भावानुवाद। हिंदी हमारी है; अंग्रेज़ी पाठ मिलाया गया। जैमिसन-ब्रेरटन का अनुवाद अभी पढ़ा नहीं गया।"
+   "note": "ऋग्वेद 10.90.11, ग्रिफ़िथ के अनुवाद से भावानुवाद।"
   },
   {
-   "id": "p15",
-   "scene": "2.2",
+   "id": "p18",
+   "scene": "2.3",
    "kind": "scene",
    "text": [
-    "लय रुकी। सब थोड़ा सिकुड़ गए। पसीने में डर की गंध।"
+    "ब्राह्मण उसका मुख था। भुजाओं से राजन्य बना।",
+    "जाँघें वैश्य हुईं। पाँवों से शूद्र जन्मा।"
    ],
    "voices": [
-    "sakshi"
+    "chant",
+    "chant"
    ],
    "who": [
+    "पुरोहितों का स्वर",
+    "पुरोहितों का स्वर"
+   ],
+   "brief": "SPLASH: the priests' raised hands and open mouths against the tallest flame; ash hanging still in the air",
+   "image": "none",
+   "tags": [
+    "documented-text"
+   ],
+   "sources": [
+    "rigveda-griffith"
+   ],
+   "note": "ऋग्वेद 10.90.12, ग्रिफ़िथ के अनुवाद से भावानुवाद। जैमिसन-ब्रेरटन का अनुवाद पढ़ने के बाद शब्द बदल सकते हैं।"
+  },
+  {
+   "id": "p19",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "आख़िरी शब्द पर कुछ सिर कोंडा की तरफ़ मुड़े।",
+    "साक्षी को पसीने में डर की गंध आई। कोंडा के पसीने में।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
     ""
    ],
+   "brief": "DOG EYE: the crowd's faces turning, one after another, toward the small boy at the front",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "WIDE: faces in the crowd as the last line lands; some nod, some look at their feet"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p16",
-   "scene": "2.2",
+   "id": "p20",
+   "scene": "2.3",
    "kind": "scene",
    "text": [
     "पाँव से? पाँव से कोई कैसे निकलता है?"
@@ -358,43 +481,43 @@
     "people"
    ],
    "who": [
-    "बच्चा"
+    "वसु"
    ],
+   "brief": "CLOSE: the priest's son, puzzled, saying it out loud; an adult nearby snorting a laugh",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "बच्चे का सवाल हमारी रचना है।",
-   "brief": "CLOSE: the child tugs his mother's dhoti"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p17",
-   "scene": "2.2",
+   "id": "p21",
+   "scene": "2.3",
    "kind": "scene",
    "text": [
-    "और जो पाँव से निकला, वह किसकी कोख से आया?"
+    "और कोंडा? वह किससे निकला?"
    ],
    "voices": [
     "people"
    ],
    "who": [
-    "बच्चा"
+    "वसु"
    ],
+   "brief": "TWO-TIER: the priest's son pointing, innocent, at his friend; the friend's face",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "बच्चे का सवाल हमारी रचना है।",
-   "brief": "TWO-TIER: a few laugh under their breath; the chant does not stop"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p18",
-   "scene": "2.2",
+   "id": "p22",
+   "scene": "2.3",
    "kind": "scene",
    "text": [
-    "सूक्त में यही है।"
+    "सूक्त में जो है, वही है।"
    ],
    "voices": [
     "people"
@@ -402,134 +525,321 @@
    "who": [
     "बुज़ुर्ग"
    ],
+   "brief": "CLOSE: an old man bending down to the priest's son, a hand on his shoulder, not unkind",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह संवाद हमारी रचना है। सूक्त ही उत्तर है; यही इस दृश्य का बिंदु है।",
-   "brief": "CLOSE: the mother's hand clamps his arm; an old man bends down to him"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p19",
-   "scene": "2.2",
+   "id": "p23",
+   "scene": "2.3",
    "kind": "silence",
    "text": [],
    "voices": [],
    "who": [],
+   "brief": "SILENCE, CLOSE: the edge boy's face, fire on one cheek, dark on the other",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "SILENCE: the child's face turned up to the elders, the fire on one cheek"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p20",
-   "scene": "2.2",
+   "id": "p24",
+   "scene": "2.3",
    "kind": "scene",
    "text": [
-    "आज तूने बहुत पूछा।",
-    "पूछना मना है?"
+    "चल, पीछे। दास का छोरा आग तक आ गया।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "एक आदमी"
+   ],
+   "brief": "TWO-TIER: a big man's hand shoving the edge boy backwards out of the light",
+   "image": "none",
+   "tags": [
+    "invented",
+    "inferred"
+   ],
+   "sources": [
+    "sharma1990",
+    "rigveda-griffith"
+   ],
+   "note": "ऋग्वेद में ‘दास’ शत्रुओं का नाम है, और कुछ बाद की ऋचाओं में दास दान में दिए जाते हैं। धीरे-धीरे यह शब्द सेवक या ग़ुलाम के अर्थ में आया (शर्मा)। दास कौन थे, यह विवादित है।"
+  },
+  {
+   "id": "p25",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "साक्षी दोनों के बीच आ खड़ी हुई और भौंकी।",
+    "जलती लकड़ी उठी।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "CLOSE: the brown dog between the man and the boy, hackles up, barking; a burning stick rising in the man's fist",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p26",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "वह दस क़दम पीछे हटी, फिर बैठ गई। रोशनी के किनारे, जहाँ कोंडा खड़ा था।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "DOG EYE: the burning stick sweeping past; the ground as she backs away",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p27",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "दो बार उसे भगाया गया। दो बार वह लौटी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "TWO-TIER: a man with a stick driving the dog off from the meat by the fire; the same dog back at the rim of light a moment later",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p28",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "लय एक पल को भी नहीं रुकी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WIDE: the ring of the yajna, the chant going on, nobody turning; small at the edge, a boy and a dog",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p29",
+   "scene": "2.4",
+   "kind": "scene",
+   "text": [
+    "बापू, कोंडा को धक्का क्यों दिया?",
+    "मैंने नहीं दिया।"
    ],
    "voices": [
     "people",
     "people"
    ],
    "who": [
-    "माँ",
-    "बच्चा"
+    "वसु",
+    "पुरोहित"
    ],
+   "brief": "TWO-TIER, night: inside the priest's house; the priest washing ash from his hands at a pot; his son in a blanket",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "संवाद हमारी रचना है।",
-   "brief": "NIGHT, TWO-TIER: a mud house; the mother wraps her son in a blanket"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p21",
-   "scene": "2.2",
+   "id": "p30",
+   "scene": "2.4",
    "kind": "scene",
    "text": [
-    "मना नहीं है। बस… आग के पास नहीं।"
+    "तो रोका क्यों नहीं?",
+    "मैं गा रहा था।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "वसु",
+    "पुरोहित"
+   ],
+   "brief": "TWO-TIER: the son sitting up; the father drying his hands slowly, back half turned",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p31",
+   "scene": "2.4",
+   "kind": "scene",
+   "text": [
+    "कल से उसे आग के पास मत लाना। उसके लिए भी यही ठीक है।",
+    "और खेलने?"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "पुरोहित",
+    "वसु"
+   ],
+   "brief": "CLOSE: the father kneeling to tuck the blanket around the boy",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p32",
+   "scene": "2.4",
+   "kind": "scene",
+   "text": [
+    "खेल लेना। किनारे पर।"
    ],
    "voices": [
     "people"
    ],
    "who": [
-    "माँ"
+    "पुरोहित"
    ],
+   "brief": "CLOSE: the father's tired, kind face in the lamp-light",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "संवाद हमारी रचना है।",
-   "brief": "CLOSE: the mother's face in the dark, half lit by the hearth"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p22",
-   "scene": "2.2",
-   "kind": "find",
+   "id": "p33",
+   "scene": "2.4",
+   "kind": "scene",
    "text": [
-    "यह सूक्त ऋग्वेद के दसवें मंडल में है, जिसे सबसे बाद की परत माना जाता है।",
-    "अनेक विद्वान इसे समाज का आदर्श-चित्र मानते हैं, ज़रूरी नहीं कि उस समय के समाज की सच्ची तस्वीर।"
+    "यह सूक्त ऋग्वेद के सबसे नए सूक्तों में से था।",
+    "पर गाँव उसे ऐसे गाता था, जैसे वह सबसे पुराना हो।"
    ],
    "voices": [
-    "record",
-    "record"
+    "narrator",
+    "narrator"
    ],
    "who": [
     "",
     ""
    ],
-   "image": "photo-rigveda",
+   "brief": "WIDE, night: the village asleep, the yajna fire burned down to a red eye",
+   "image": "none",
    "tags": [
-    "inferred"
+    "inferred",
+    "invented"
    ],
    "sources": [
     "rigveda-jb2014",
     "thapar2002"
    ],
-   "note": "दसवें मंडल का अपेक्षाकृत बाद का होना और ‘सामाजिक आदर्श, सामाजिक यथार्थ नहीं’ वाली व्याख्या जैमिसन-ब्रेरटन से ली गई है। उनका पाठ अभी पढ़ा नहीं गया, इसलिए शब्द-दर-शब्द उद्धरण नहीं दिया।"
+   "note": "10वाँ मंडल ऋग्वेद का सबसे बाद का हिस्सा माना जाता है। पुरुष सूक्त को अनेक विद्वान सामाजिक आदर्श मानते हैं, ज़रूरी नहीं कि उस समय की वास्तविकता।"
   },
   {
-   "id": "p23",
-   "scene": "2.3",
+   "id": "p34",
+   "scene": "2.5",
    "kind": "scene",
    "text": [
-    "एक पुरोहित गाते-गाते रुक गया। उसे एक और सूक्त याद आया।"
+    "पुरोहित दानी आदमी था। उस गाँव में उससे ज़्यादा कोई नहीं बाँटता था।"
    ],
    "voices": [
-    "storyteller"
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "WIDE, morning: the feast after the rite; meat on leaves; the priest walking out toward the edge with a leaf of food in his hands",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह पुरोहित हमारी रचना है। हम यह दावा नहीं करते कि कोई वैदिक रचनाकार 10.90 से असहमत था।",
-   "brief": "CLOSE: one voice in the chorus has dropped out; a priest looking at the child"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p24",
-   "scene": "2.3",
-   "kind": "source",
+   "id": "p35",
+   "scene": "2.5",
+   "kind": "scene",
    "text": [
-    "‘जो बाँटे बिना खाता है, वह केवल पाप खाता है।’"
+    "ले। खा ले।"
    ],
    "voices": [
-    "record"
+    "people"
    ],
    "who": [
+    "पुरोहित"
+   ],
+   "brief": "TWO-TIER: the priest holding out the leaf of food to the edge boy; the boy taking it without a word",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p36",
+   "scene": "2.5",
+   "kind": "scene",
+   "text": [
+    "‘जो अकेला खाता है, वह अकेला पाप खाता है।’",
+    "यह भी ऋग्वेद का सूक्त था। उसी मंडल का।"
+   ],
+   "voices": [
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "पुरोहित",
     ""
    ],
+   "brief": "CLOSE: the priest murmuring half to himself as he turns away",
    "image": "none",
    "tags": [
     "documented-text"
@@ -537,304 +847,254 @@
    "sources": [
     "rigveda-griffith"
    ],
-   "note": "ऋग्वेद 10.117.6 (अंग्रेज़ी: ‘All guilt is he who eats with no partaker’)। यह दान की प्रशंसा का सूक्त है; यह 10.90 का खंडन नहीं है।"
-  },
-  {
-   "id": "p25",
-   "scene": "2.3",
-   "kind": "scene",
-   "text": [
-    "उसने मुँह खोला। फिर बंद कर लिया। लय लौट आई।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "CLOSE: the priest's lips part, close; behind him the chorus rolls on"
-  },
-  {
-   "id": "p26",
-   "scene": "2.3",
-   "kind": "scene",
-   "text": [
-    "भुना माँस। हड्डी। एक हाथ, एक बार, सिर पर।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "WIDE: the feast after the fire; roasted meat, children running; Sakshi at the edge with a bone"
-  },
-  {
-   "id": "p27",
-   "scene": "2.4",
-   "kind": "scene",
-   "text": [
-    "सूक्तों में कुछ और नाम भी आते हैं: दास, दस्यु। ऋचाएँ उन्हें शत्रु कहती हैं।",
-    "वे कौन थे? कुछ विद्वान उन्हें इसी भूमि के पुराने निवासी मानते हैं, कुछ नहीं। हम नहीं जानते।"
-   ],
-   "voices": [
-    "storyteller",
-    "storyteller"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "documented-text",
-    "inferred"
-   ],
-   "sources": [
-    "rigveda-jb2014",
-    "thapar2002"
-   ],
-   "note": "ऋग्वेद में ‘दास’ और ‘दस्यु’ शत्रु के रूप में आते हैं। वे सिंधु-बस्तियों के वंशज थे या नहीं, विवादित है।",
-   "brief": "WIDE, night: the plain; firelight thinning to dark"
-  },
-  {
-   "id": "p28",
-   "scene": "2.4",
-   "kind": "scene",
-   "text": [
-    "कोई उन पर हमला नहीं करता था। बस आग उन तक नहीं पहुँचती थी।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented",
-    "inferred"
-   ],
-   "sources": [
-    "thapar2002"
-   ],
-   "note": "किनारे के ये परिवार हमारी रचना हैं। यह दावा नहीं कि वे दास थे।",
-   "brief": "WIDE: a few low houses beyond the reach of the light; few cattle; a different tongue"
-  },
-  {
-   "id": "p29",
-   "scene": "2.5",
-   "kind": "scene",
-   "text": [
-    "अँधेरा। मिट्टी। राख। चौखट पर रोटी का कोना।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "DOG EYE: she crosses a dark meadow toward a low house; the smell of clay"
-  },
-  {
-   "id": "p30",
-   "scene": "2.5",
-   "kind": "scene",
-   "text": [
-    "ले।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "औरत"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह परिवार हमारी रचना है।",
-   "brief": "TWO-TIER: a woman in a doorway sets a roti end on the threshold without looking at the dog"
-  },
-  {
-   "id": "p31",
-   "scene": "2.5",
-   "kind": "scene",
-   "text": [
-    "भगाओ इसे। कल मेरी रोटी उठा ले गई थी।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "आदमी"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "संवाद हमारी रचना है।",
-   "brief": "TWO-TIER, morning: a man with a staff in the doorway; the woman behind him"
-  },
-  {
-   "id": "p32",
-   "scene": "2.5",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "SILENCE: the woman's face; she says nothing; the staff comes up"
-  },
-  {
-   "id": "p33",
-   "scene": "2.5",
-   "kind": "scene",
-   "text": [
-    "लाठी की हवा। दस क़दम। बैठ।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "DOG EYE: the staff cuts the air; she backs away ten paces and sits"
-  },
-  {
-   "id": "p34",
-   "scene": "2.5",
-   "kind": "scene",
-   "text": [
-    "शाम। चौखट। आज रोटी नहीं। फिर भी।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "WIDE, dusk: the same doorstep; Sakshi back on it, no roti"
-  },
-  {
-   "id": "p35",
-   "scene": "2.5",
-   "kind": "scene",
-   "text": [
-    "फिर आ गई।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "आदमी"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "संवाद हमारी रचना है।",
-   "brief": "TWO-TIER, next morning: the man, a stone in his hand"
-  },
-  {
-   "id": "p36",
-   "scene": "2.5",
-   "kind": "scene",
-   "text": [
-    "पत्थर। पहले हवा, फिर दर्द।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "CLOSE: the stone hits her flank; she flinches, does not yelp"
+   "note": "ऋग्वेद 10.117.6, जो दान की प्रशंसा का सूक्त है (ग्रिफ़िथ: ‘All guilt is he who eats with no partaker’)। पुरोहित का इसे बोलना हमारी रचना है।"
   },
   {
    "id": "p37",
    "scene": "2.5",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
+   "kind": "scene",
+   "text": [
+    "कोंडा ने पहला टुकड़ा ज़मीन पर रखा।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CLOSE: the boy's hand setting the first piece of food on the ground; the dog's nose reaching",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "SILENCE: the doorstep at dusk from the fixed camera; she is on it again"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p38",
    "scene": "2.5",
-   "kind": "reveal",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "SILENCE, WIDE: the priest walking back into the ring around the cold fire; the boy and the dog small at the edge",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p39",
+   "scene": "2.6",
+   "kind": "scene",
    "text": [
-    "ऋग्वेद में ‘शूद्र’ शब्द एक ही बार आता है।",
-    "इसी ऋचा में।"
+    "साक्षी ने उसे अँधेरे में सूँघ लिया। घी और धुआँ, और उनके नीचे वसु की अपनी गंध।",
+    "वह भौंकी नहीं।"
    ],
    "voices": [
-    "record",
-    "record"
+    "narrator",
+    "narrator"
    ],
    "who": [
     "",
     ""
    ],
+   "brief": "WIDE, night: a small figure crossing the dark meadow toward the edge house; the dog lifting her head at the doorway",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p40",
+   "scene": "2.6",
+   "kind": "scene",
+   "text": [
+    "तू सच में पाँव से निकला?",
+    "माँ से निकला। तू?"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "वसु",
+    "कोंडा"
+   ],
+   "brief": "TWO-TIER: the two boys crouched at the threshold whispering, the old toy cart between them",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p41",
+   "scene": "2.6",
+   "kind": "scene",
+   "text": [
+    "माँ से।",
+    "तो?"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "वसु",
+    "कोंडा"
+   ],
+   "brief": "CLOSE: the priest's son thinking hard about it",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p42",
+   "scene": "2.6",
+   "kind": "scene",
+   "text": [
+    "बापू को मत बताना।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "वसु"
+   ],
+   "brief": "CLOSE: both boys shaking with laughter, hands clamped over their mouths",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p43",
+   "scene": "2.6",
+   "kind": "scene",
+   "text": [
+    "हज़ार सिर... हज़ार आँखें...",
+    "ऐसे नहीं। सहस्रशीर्षा पुरुषः। बोल।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "कोंडा",
+    "वसु"
+   ],
+   "brief": "TWO-TIER: the edge boy humming with his eyes closed; the priest's son leaning in, correcting him like a small teacher",
+   "image": "none",
+   "tags": [
+    "invented",
+    "documented-text"
+   ],
+   "sources": [
+    "rigveda-griffith"
+   ],
+   "note": "‘सहस्रशीर्षा पुरुषः’ ऋग्वेद 10.90.1 के मूल शब्द हैं। यह दृश्य हमारी रचना है।"
+  },
+  {
+   "id": "p44",
+   "scene": "2.6",
+   "kind": "scene",
+   "text": [
+    "सहस्र... शीर्षा...",
+    "वसु। घर आ।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "कोंडा",
+    "पुरोहित"
+   ],
+   "brief": "TWO-TIER: the edge boy repeating carefully; far behind, a lamp bobbing out from the priest's house",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p45",
+   "scene": "2.6",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "SILENCE, WIDE, the fixed camera on the edge house: the edge boy alone in the doorway with the toy cart; the dog beside him; the lamp going away across the dark",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p46",
+   "scene": "2.6",
+   "kind": "scene",
+   "text": [
+    "उस दिन से कोंडा सूक्त की लय गुनगुनाने लगा।",
+    "धीमे, ताकि आग तक न पहुँचे।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WIDE, the fixed camera on the edge house at dawn: the grandmother laying the first bread; the boy asleep against the wall, the cart in his lap",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p47",
+   "scene": "2.6",
+   "kind": "scene",
+   "text": [
+    "ऋग्वेद के एक हज़ार अट्ठाईस सूक्तों में ‘शूद्र’ शब्द एक ही बार आता है।",
+    "इसी सूक्त में।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "EXTREME CLOSE, eyes strip: the dog's eye, the dying yajna fire a single ember in it (mirrors the first panel)",
    "image": "none",
    "tags": [
     "documented-text"
    ],
    "sources": [
+    "rigveda-jb2014",
     "basham1989",
     "sharma1990"
    ],
-   "note": "यह कथन बासम (1989) और शर्मा (1990) के हवाले से दिया जाता है। हमने दोनों मूल पुस्तकें अभी नहीं पढ़ीं; पढ़ने तक यह ‘पुष्ट नहीं’ है। चौखट वाला दृश्य हमारी रचना है।"
+   "note": "ऋग्वेद में 1,028 सूक्त हैं। ‘शूद्र एक ही बार’: बासम और शर्मा के हवाले से (विकिपीडिया के उद्धरण के ज़रिए); मूल पुस्तकें पढ़ने तक अपुष्ट।"
   }
  ]
 }
