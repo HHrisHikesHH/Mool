@@ -1,0 +1,113 @@
+{
+ "pages": [
+  {
+   "id": "p01",
+   "scene": "1.2",
+   "kind": "scene",
+   "text": [
+    "गरम मिट्टी। जला उपला। नदी की गीली गंध।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "brief": "Dog eye, ground level: warm brick, blue-grey lane haze",
+   "image": "none",
+   "tags": [
+    "invented",
+    "documented-observed"
+   ],
+   "sources": [],
+   "note": "परीक्षण मसौदा।"
+  },
+  {
+   "id": "p02",
+   "scene": "1.2",
+   "kind": "scene",
+   "text": [
+    "पाँव। छोटे। नमक और धूल।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "brief": "Dog eye: a small bare foot, a clay pot",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "परीक्षण मसौदा।"
+  },
+  {
+   "id": "p03",
+   "scene": "1.2",
+   "kind": "scene",
+   "text": [
+    "हाथ। रोटी की गंध। रोज़ वही हाथ।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "brief": "Close: a hand comes down with a scrap of roti",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "परीक्षण मसौदा।"
+  },
+  {
+   "id": "p04",
+   "scene": "1.2",
+   "kind": "scene",
+   "text": [
+    "दूसरा आदमी। गीली मिट्टी। पसीना। उसे कोई डर नहीं।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "brief": "Dog eye: the mason's knees, wet clay",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "परीक्षण मसौदा।"
+  },
+  {
+   "id": "p05",
+   "scene": "1.2",
+   "kind": "scene",
+   "text": [
+    "कान पर हाथ। भारी। गरम।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "brief": "Close: a hand on the folded ear",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "परीक्षण मसौदा।"
+  },
+  {
+   "id": "p06",
+   "scene": "1.2",
+   "kind": "scene",
+   "text": [
+    "एक आवाज़। बार-बार। ‘साक्षी।’ मतलब नहीं पता। पर यह आवाज़ अब उसकी है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "brief": "Black panel with the dog's eye in it",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "परीक्षण मसौदा।"
+  }
+ ]
+}
