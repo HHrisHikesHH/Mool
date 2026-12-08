@@ -1,0 +1,850 @@
+{
+ "pages": [
+  {
+   "id": "p01",
+   "scene": "3.1",
+   "kind": "scene",
+   "text": [
+    "हम गिनती से शुरू करते हैं। गाय। सोना। कपड़ा। एक घोड़ा।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A walled courtyard at dusk. A rich patron stands before a line of seated priests; cattle, bolts of cloth and a horse are laid out between them in the dust, counted in rows. Seen from very far, a frieze of tiny figures against a bleached sky."
+  },
+  {
+   "id": "p02",
+   "scene": "3.1",
+   "kind": "scene",
+   "text": [
+    "इतना काफ़ी होगा?",
+    "यज्ञ तब पूरा होता है, जब दक्षिणा पूरी हो।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "यजमान",
+    "पुरोहित"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "रस्म और उसकी दक्षिणा का रिवाज़ अनुष्ठान-ग्रंथों में मिलता है; यह संवाद और इसकी गिनती हमारी रचना है।",
+   "brief": "Close, side view: the patron and the head priest face to face, the patron anxious, the priest still. Hard light from behind, both nearly black silhouettes with a thin bright rim."
+  },
+  {
+   "id": "p03",
+   "scene": "3.1",
+   "kind": "scene",
+   "text": [
+    "दीवार की छाँव। घी की गंध भीतर से आती है। बाहर बस राख और सूखी हड्डी।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "At knee height outside a high mud-brick wall, in its shadow: dust, a dry bone, a drain trickle. A thin dog's flank edges into the frame. Smell drifts over the wall as faint haze."
+  },
+  {
+   "id": "p04",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "दीवार के इस तरफ़ एक घर है। भीमा का। उसके बेटे का नाम हरी है।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A low mud house against the foot of the great wall, a potter-labourer family at work in the yard: father kneading clay, mother sweeping, a boy of about nine sitting apart. Very far shot, small figures, one deep brick-red cloth."
+  },
+  {
+   "id": "p05",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "बापू, वो क्या गा रहे हैं?",
+    "पता नहीं। चल, मिट्टी उठा।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "हरी",
+    "भीमा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Medium shot, father and boy kneeling over a clay pit, the father not looking up, the boy turned toward the wall. Backlit, black silhouettes."
+  },
+  {
+   "id": "p06",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "शाम। लड़का दीवार से पीठ लगाकर बैठता है। वह उसके पाँव के पास।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dusk: the boy sits with his back against the wall, the thin brown dog lying against his feet, his head tilted to the chanting inside. A frieze, the two small silhouettes under a bleached sky."
+  },
+  {
+   "id": "p07",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "तीन शब्द। वह उन्हें मुँह में घुमाता है, फिर वही तीन।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Extreme close-up of a boy's mouth and chin, lips just parted, mouthing a word without sound; very shallow focus, the wall's brick texture behind."
+  },
+  {
+   "id": "p08",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "भीतर से किसी ने देखा। आचार्य ने हरी से कुछ नहीं कहा। वे उसके पिता के पास गए।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The tutor, an old thin teacher in white cloth with a sacred thread, walks alone across the dusty lane toward the potter's house; behind him a doorway of lamplight in the great wall. Very far, black silhouette."
+  },
+  {
+   "id": "p09",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "भीमा। तेरा लड़का दीवार पर बैठता है।",
+    "बच्चा है, आचार्य। मिट्टी से खेलता है बस।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "आचार्य",
+    "भीमा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Two men at the potter's doorway: the tutor standing, upright and calm; the potter on his knees, clay on his hands, head down. Backlit silhouettes, hard rim light."
+  },
+  {
+   "id": "p10",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "मैं नियम बताने आया हूँ, ग़ुस्सा नहीं।",
+    "नियम क्या कहता है?"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "आचार्य",
+    "भीमा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on the potter's face looking up, afraid and trying not to show it, lamplight on one cheek, the tutor's shadow lying across him."
+  },
+  {
+   "id": "p11",
+   "scene": "3.2",
+   "kind": "source",
+   "text": [
+    "अब यदि वह जानबूझकर वेद का पाठ सुने, तो उसके कानों में पिघला हुआ राँगा या लाख भर दी जाए।",
+    "यदि वह पाठ करे, तो उसकी जीभ काट दी जाए।",
+    "यदि वह उसे याद रखे, तो उसका शरीर दो टुकड़ों में चीर दिया जाए।"
+   ],
+   "voices": [
+    "record",
+    "record",
+    "record"
+   ],
+   "who": [
+    "",
+    "",
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-prescribed"
+   ],
+   "sources": [
+    "gautama-buhler1879"
+   ],
+   "note": "गौतम धर्मसूत्र 12.4–6, शूद्र के बारे में (बुहलर का अंग्रेज़ी अनुवाद, 1879; हिंदी भावानुवाद हमारा)। यह एक विधान है, जिसे ग्रंथ लिखता है। हम ऐसा कोई अभिलेख नहीं जानते जिसमें यह किसी पर कभी लागू हुआ। ओलिवेल का पाठ अभी पढ़ा नहीं गया; शब्द बदल सकते हैं।"
+  },
+  {
+   "id": "p12",
+   "scene": "3.2",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Silence: the potter's hands in the wet clay, not moving, the clay slowly dripping between his fingers."
+  },
+  {
+   "id": "p13",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "कितना सुना है उसने?",
+    "मुझे नहीं पता। इसीलिए आया हूँ।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "भीमा",
+    "आचार्य"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The two men at the doorway seen from low and behind, the tutor turned to leave, the potter still kneeling; the boy as a tiny figure in the dark doorway behind them."
+  },
+  {
+   "id": "p14",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "भीमा के पसीने में खटास उतर आई। यह गंध वह पहले सूँघ चुकी है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dog's-eye view at the doorstep: the potter's bare feet, a dark patch of sweat-drops on the dust, the smell as a faint sour yellow haze."
+  },
+  {
+   "id": "p15",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "कल से दीवार की तरफ़ नहीं जाएगा।",
+    "क्यों?",
+    "क्योंकि मैं कह रहा हूँ।"
+   ],
+   "voices": [
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "भीमा",
+    "हरी",
+    "भीमा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Inside the house at night by one oil lamp: father seated, boy standing before him; the mother in the background with her back turned. Hard lamplight, deep black."
+  },
+  {
+   "id": "p16",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "उसने कुछ किया नहीं।",
+    "इसीलिए कह रहा हूँ।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "लाली",
+    "भीमा"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on the mother's face in the dark, half lit by the lamp, looking at her husband."
+  },
+  {
+   "id": "p17",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "हरी ने कुछ नहीं कहा। तीन शब्द उसके मुँह में रह गए।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The boy lying awake on a mat, eyes open in the dark, one thin line of light from the doorway across his mouth. Close, near-black."
+  },
+  {
+   "id": "p18",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "अगली शाम। लड़का घर के भीतर है। उसके पिता का हाथ उसके कंधे पर। दीवार के पास वह अकेली।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dusk: the great wall in the distance, the thin brown dog alone sitting at its foot; far off, in a tiny doorway, a man with a hand on a boy's shoulder. A very wide frieze."
+  },
+  {
+   "id": "p19",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "दीवार के उस पार से सुर उठता है। उसका गला उसके साथ उठता है। उसे नहीं पता यह क्यों अच्छा लगता है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Extreme close-up of the dog's throat and raised muzzle, mid-howl against a bleached sky, long neck stretched; black silhouette with a thin rim."
+  },
+  {
+   "id": "p20",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "देखो! कुत्ता पाठ कर रहा है।",
+    "भगाओ इसे।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "शिष्य",
+    "शिष्य"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Three boys of the priest's household in white cloth at the gate of the great wall, one pointing and laughing, one stooping to pick up a stone, the dog small and far in the dust."
+  },
+  {
+   "id": "p21",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "पहला कंकड़ पीठ पर। फिर दूसरा। वह सुर नहीं छोड़ती।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dog's-eye view: small pebbles landing in the dust around her paws, boys' bare feet and white hems in blurred shallow focus above, the haze of their sweat in dull yellow."
+  },
+  {
+   "id": "p22",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "दीवार से दूर करो इसे।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "द्वारपाल"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A gatekeeper with a spear-staff stepping out of the gate, one arm raised with a stone, backlit black against the lit courtyard; the boys behind him."
+  },
+  {
+   "id": "p23",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "एक पत्थर। सिर पर। उसका गला रुक गया। सुर बीच में रुका रहा।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Extreme close-up of the dog's eye as the light goes out of it, one dull olive-brown glint, dust specks hanging frozen in the air."
+  },
+  {
+   "id": "p24",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "वह दीवार की छाँव में गिरी। मिट्टी में पूरे दिन की गर्मी बची थी। बायाँ कान मुड़ा पड़ा रहा।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The thin brown dog lying on her side in the shadow at the foot of the great wall, her LEFT ear folded, still; seen from far and low, a small dark shape under a huge bleached wall and sky. No gore, no visible wound. The only red is a faint line of brick dust."
+  },
+  {
+   "id": "p25",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "भीतर पाठ चलता रहा। बीच का एक भी शब्द नहीं छूटा।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The great wall from outside at night, lamplight glowing through one high window slit, a single line of figures seated within as tiny silhouettes; the small dark shape at the wall's foot barely visible."
+  },
+  {
+   "id": "p26",
+   "scene": "3.2",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Silence: the boy in the doorway of the low house, mouth closed, looking toward the wall; nothing else in the frame."
+  },
+  {
+   "id": "p27",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "रात को हरी बाहर गया। उसने कान सीधा करना चाहा। वह सीधा नहीं हुआ।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on a boy's small hand resting at the folded left ear of the motionless dog, in the dark, one small oil-lamp glow from far behind; no face shown."
+  },
+  {
+   "id": "p28",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "तीन शब्द हरी के पास फिर लौटे या नहीं, हम नहीं जानते।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The boy grown a little, sitting on the wall's dust with his back to it, hands on his knees, mouth shut, alone under a huge bleached sky. Very far."
+  },
+  {
+   "id": "p29",
+   "scene": "3.2",
+   "kind": "find",
+   "text": [
+    "यह एक विधान है, जो एक ग्रंथ में लिखा है।",
+    "हम कोई अभिलेख नहीं जानते कि इसे कभी, किसी पर, लागू किया गया।"
+   ],
+   "voices": [
+    "record",
+    "record"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-prescribed"
+   ],
+   "sources": [
+    "gautama-buhler1879"
+   ],
+   "note": "यह पन्ना इस प्रसंग की हद तय करता है: गौतम धर्मसूत्र शूद्र के लिए यह दंड बताता है। भीमा, हरी, आचार्य और कुतिया की मौत हमारी रचना हैं। ग्रंथ में कुत्ते का कोई उल्लेख नहीं है।"
+  },
+  {
+   "id": "p30",
+   "scene": "3.3",
+   "kind": "scene",
+   "text": [
+    "उसी महीने किसी और गाँव में एक बच्चा मरा। बुखार था। चार साल का।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A village riverbank at dawn: a small wrapped body on a plank at the edge of the water, a handful of mourners as far silhouettes, mist."
+  },
+  {
+   "id": "p31",
+   "scene": "3.3",
+   "kind": "scene",
+   "text": [
+    "मेरे बेटे ने क्या किया था?",
+    "उसका नहीं। पिछले जन्म का हिसाब है।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "रूपा",
+    "पुरोहित"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A mother kneeling on the riverbank, face turned up to a priest who stands over her with his hand lowered; the priest is gentle, not stern. Backlit silhouettes."
+  },
+  {
+   "id": "p32",
+   "scene": "3.3",
+   "kind": "scene",
+   "text": [
+    "और मेरा हिसाब?",
+    "तेरा भी। इसलिए रो ले। फिर इस जन्म में अच्छा कर।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "रूपा",
+    "पुरोहित"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on the priest's hand resting lightly on the mother's covered head; her face a dark mass below it."
+  },
+  {
+   "id": "p33",
+   "scene": "3.3",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Silence: the mother's face, still, eyes open, the question still in her mouth; the priest's hand just leaving the frame."
+  },
+  {
+   "id": "p34",
+   "scene": "3.3",
+   "kind": "scene",
+   "text": [
+    "पुरोहित की आवाज़ नरम है। रूपा सिर हिलाती है। सवाल उसके पेट में बैठ जाता है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dog's-eye view at the mother's bare feet in river mud, the priest's hem beside them; the mourning smell as a pale grey haze."
+  },
+  {
+   "id": "p35",
+   "scene": "3.7",
+   "kind": "scene",
+   "text": [
+    "एक आदमी का नाम परंपरा बृहस्पति बताती है। हम इतना ही जानते हैं।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A lone man seated under a tree at the edge of a field at dusk, a very small black silhouette under a huge bleached sky; no one near."
+  },
+  {
+   "id": "p36",
+   "scene": "3.7",
+   "kind": "scene",
+   "text": [
+    "किसने रचीं ये ऋचाएँ? जिसने भी रचीं, वह हमसे ज़्यादा जानता नहीं था।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "वह आदमी"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on the man's face speaking, weathered, calm, not angry, one eye catching the last light."
+  },
+  {
+   "id": "p37",
+   "scene": "3.7",
+   "kind": "source",
+   "text": [
+    "वेदों के तीन रचयिता थे: विदूषक, धूर्त और राक्षस।"
+   ],
+   "voices": [
+    "record"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-text"
+   ],
+   "sources": [
+    "cowell1882"
+   ],
+   "note": "सर्व-दर्शन-संग्रह (14वीं सदी, माधव), जहाँ चार्वाक मत का सार उसके विरोधियों की ओर से दिया गया है; अंग्रेज़ी में कॉवेल और गफ़ का अनुवाद (1882): \"the three authors of the Vedas were buffoons, knaves, and demons\"। पंक्ति इस मत की है, हमारी नहीं। पन्ना-संख्या अभी जाँची नहीं गई।"
+  },
+  {
+   "id": "p38",
+   "scene": "3.7",
+   "kind": "scene",
+   "text": [
+    "उसके अपने किसी ग्रंथ में ये शब्द नहीं मिलते। ये उसके विरोधियों की किताब में मिलते हैं, जो उन्हें काटने के लिए उन्हें दोहराती है।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A stack of bound palm-leaf manuscripts in a dim scriptorium lamp-pool, one leaf lifted and held by a hand; the rest of the frame black."
+  },
+  {
+   "id": "p39",
+   "scene": "3.7",
+   "kind": "scene",
+   "text": [
+    "उसके पैरों के पास एक पिल्ला बैठा है। उसका बायाँ कान मुड़ा है। वह सुन रहा है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The seated man seen from behind and low, and at his feet a small pup, its LEFT ear folded and RIGHT ear upright, looking up at him; dusk sky bleached behind them."
+  }
+ ]
+}
