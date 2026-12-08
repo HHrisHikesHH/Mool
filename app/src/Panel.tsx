@@ -18,12 +18,12 @@ const EXT = ['webp', 'jpg', 'png'];
 const hash = (s: string) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rng = (seed: number) => () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
 
-export function Panel({ dir, page, meta, layout }: { dir: string; page: Page; meta?: ImageMeta; layout: Layout }) {
+export function Panel({ dir, page, meta, layout, onRatio }: { dir: string; page: Page; meta?: ImageMeta; layout: Layout; onRatio?: (r: number) => void }) {
   const [i, setI] = useState(0);
   const id = panelId(page);
   const real = meta?.kind === 'real';
   if (i >= EXT.length) return <Stand page={page} real={real} meta={meta} layout={layout} />;
-  return <img key={i} className="panel-img" src={`/art/${dir}/${id}.${EXT[i]}`} alt="" onError={() => setI(i + 1)} draggable={false} />;
+  return <img key={i} className="panel-img" src={`/art/${dir}/${id}.${EXT[i]}`} alt="" onError={() => setI(i + 1)} onLoad={(e) => onRatio?.(e.currentTarget.naturalWidth / e.currentTarget.naturalHeight)} draggable={false} />;
 }
 
 // Stand-in painting: bleached sky, black ink ridge, a frieze of ochre figures (Bhimbetka manner). Deterministic per page.
