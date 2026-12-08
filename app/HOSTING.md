@@ -1,9 +1,6 @@
-# Hosting on Cloudflare (once, about 3 minutes)
+# Hosting on Cloudflare (Workers Builds, free)
 
-1. Cloudflare dashboard, **Workers & Pages**, **Create**, **Import a repository** (Git), choose `HHrisHikesHH/Mool`. (If the repo is not listed, allow it in the Cloudflare GitHub app.)
-2. Project name: `mool`. Production branch: `main`. Root directory: leave blank.
-3. Build command: `cd app && npm ci && npm run build`
-4. Deploy command: `cd app && npx wrangler deploy`
-5. Save and deploy. The site appears at `https://mool.<your-subdomain>.workers.dev`.
+Deploys are driven from the repo. The root `wrangler.jsonc` runs the build (`cd app && npm ci && npm run build`, which includes the fact gate) and serves `app/dist` with single-page-app fallback. Every merge to `main` redeploys.
 
-Every merge to `main` redeploys. `app/wrangler.jsonc` already sets the single-page-app fallback. Branch builds give preview URLs.
+Dashboard settings that must stay as they are: Build command **empty** (wrangler runs the build itself), Deploy command `npx wrangler deploy`, Root directory blank, Production branch `main`.
+Do not add a `wrangler.jsonc` inside `app/`.
