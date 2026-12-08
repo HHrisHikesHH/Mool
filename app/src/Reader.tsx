@@ -95,7 +95,7 @@ function SourcesSheet({ page, meta, onClose }: { page: Page; meta?: any; onClose
       {page.note && <><h3>{T.noteTitle}</h3><p>{page.note}</p></>}
       {page.sources.length > 0 && <ul className="src-list">{page.sources.map((s) => <li key={s}>{SOURCES[s]?.citation ?? s}</li>)}</ul>}
       {meta?.kind === 'real' && (
-        <p className="small">{meta.credit ? <>{T.credit}: {meta.credit} {meta.sourceUrl && <a href={meta.sourceUrl} target="_blank" rel="noreferrer">↗</a>}</> : meta.findAt && <a href={meta.findAt} target="_blank" rel="noreferrer">{T.findPhoto} ↗</a>}</p>
+        <p className="small">{meta.credit ? <>{T.credit}: {meta.credit} {meta.sourceUrl && <a href={meta.sourceUrl} target="_blank" rel="noopener noreferrer">↗</a>}</> : meta.findAt && <a href={meta.findAt} target="_blank" rel="noopener noreferrer">{T.findPhoto} ↗</a>}</p>
       )}
     </Sheet>
   );

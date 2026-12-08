@@ -16,6 +16,9 @@ export function Art({ dir, id, meta, className = '' }: { dir: string; id: string
           <circle className="ph-sun" cx="72" cy="30" r="9" />
         </svg>
         <span className="ph-label">{real ? T.photoSoon : T.imageSoon}</span>
+        {real && (meta?.sourceUrl || meta?.findAt) && (
+          <a className="ph-link" href={meta.sourceUrl ?? meta.findAt} target="_blank" rel="noopener noreferrer">{meta.sourceUrl ? T.credit : T.findPhoto} ↗</a>
+        )}
         <span className="ph-id">{id}</span>
       </div>
     );
