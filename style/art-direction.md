@@ -101,7 +101,7 @@ This gives a true, chilling device: in Sakshi's eye, blood is not red. Her nose 
 - Grid panels: crops of one larger painting.
 
 ### Style plate v3.2 (replaces v3.1 and the v2 style block; paste as is)
-> Epic graphic-novel painting: bold black brush-ink shapes with sepia and bronze watercolour-and-oil washes over them, on rough paper. Never a photograph. Almost monochrome: bleached ivory or smoky storm-grey sky, bronze and umber bodies and earth, and huge masses of pure flat black. The ONLY saturated colour is one accent of deep red ochre (cloth, a painted mark, fire, blood), used small. Hard light from behind or above: the sky is the brightest thing, glaring and pale, never a coloured sunset; figures in front of it go to near-black silhouettes with a thin bright rim; skin catches hard, bronze highlights. Mid-tones are crushed: forms read as light against black. Composition is a frieze: figures in a line along a ridge, wall or lane against the sky, like a relief carving, or a single figure in the centre; the camera is either very far (figures tiny against land and sky) or very close (a face or a pair of eyes filling the frame), rarely in between. Dense spears of rain, dust, ash or smoke streaks hang frozen in the air. Heavy grain, dry-brush texture, ink spatter. Bodies stylised, broad and heroic; faces carved in a few hard planes. Painted and inked, not photographic, not 3D, not anime. No text.
+> Epic graphic-novel painting: bold black brush-ink shapes with sepia and bronze watercolour-and-oil washes over them, on rough paper. Never a photograph. Almost monochrome: bleached ivory or smoky storm-grey sky, bronze and umber bodies and earth, and huge masses of pure flat black. The ONLY saturated colour is one accent of deep brick-red ochre, never orange or saffron (cloth, a painted mark, fire, blood), used small. Hard light from behind or above: the sky is the brightest thing, glaring and pale, never a coloured sunset; figures in front of it go to near-black silhouettes with a thin bright rim; skin catches hard, bronze highlights. Mid-tones are crushed: forms read as light against black. Composition is a frieze: figures in a line along a ridge, wall or lane against the sky, like a relief carving, or a single figure in the centre; the camera is either very far (figures tiny against land and sky) or very close (a face or a pair of eyes filling the frame), rarely in between. Dense spears of rain, dust, ash or smoke streaks hang frozen in the air. Heavy grain, dry-brush texture, ink spatter. Bodies stylised, broad and heroic; faces carved in a few hard planes. Painted and inked, not photographic, not 3D, not anime. No text.
 
 **Dog-eye add-on** (Sakshi pages only):
 > Seen from a dog's eye at knee height. Colours limited to muted blues, yellows and greys; anything red appears dull olive-brown. Smells drift as faint coloured haze. Shallow focus on the nearest thing.
@@ -133,6 +133,13 @@ The three tests are in `style/test-v3/`.
 | Texture | Heavy grain, smoke, rain and arrows as frozen streaks | Clean, little grain | Grain, dry brush, frozen streaks |
 
 **Biggest single change:** add **ink**. The comic's power is flat black brush shapes; that is what makes it a graphic novel and not a gallery painting, and it also keeps it clearly unreal. **Proposed (your call):** S1's accent becomes **red ochre**, 300's one red and also the pigment of Bhimbetka, the people's own paint.
+
+### Round 2 results (v3.2, 2026-12-08)
+| Test | Verdict | Still to fix |
+|---|---|---|
+| T1 lane frieze | Big step toward 300: bleached sky, white sun glare, frieze on the wall, one coloured cloth, ink-and-wash texture | The figures are lit from the front, so they are brown mid-tones, not black silhouettes with a rim. The accent came out orange-saffron, not brick red. Add: "the sun is directly behind the figures, so they are pure black silhouettes with only a thin bright rim" |
+| T2 eyes strip | Works: flat black above and below, tense steady eyes, right ear up and left ear folded (correct) | None |
+| T3 rock art | Bhimbetka manner now (thin red lines, hatched boxy bodies) | Dog's ears both up again; at this size the ear needs "one ear hanging down like a flap" |
 
 **Rule from T2 for the dog eye:** "dog eye" means seeing the world *from* Sakshi (knee height, blue-yellow), not a picture *of* her. Pictures of her use the epic eye.
 ---

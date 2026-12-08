@@ -11,9 +11,9 @@
 
 ## T1. Epic eye, wide: the lane at dawn
 ```
-Epic graphic-novel painting: bold black brush-ink shapes with sepia and bronze watercolour-and-oil washes over them, on rough paper. Never a photograph. Almost monochrome: a bleached ivory sky streaked with smoke, bronze and umber earth, and huge masses of pure flat black. The ONLY saturated colour is one small accent of deep red ochre: a single red cloth on one walking figure.
+Epic graphic-novel painting: bold black brush-ink shapes with sepia and bronze watercolour-and-oil washes over them, on rough paper. Never a photograph. Almost monochrome: a bleached ivory sky streaked with smoke, bronze and umber earth, and huge masses of pure flat black. The ONLY saturated colour is one small accent of deep brick-red ochre, never orange or saffron: a single red cloth on one walking figure.
 
-Scene: an ancient Bronze Age city of baked brick at first light, about 2500 BCE. We look along the top of a long brick wall that runs across the frame. On it, against the glaring pale sky, a line of small figures walks in single file like a frieze on a carved relief: men and women in plain wraps carrying clay pots on their heads and shoulders, and one small lean dog walking with them, its left ear folded over. They are near-black silhouettes with a thin bright rim of light. Below the wall the city's flat roofs and straight lanes fall away into deep black shadow. Far behind, a wide river is a pale line. The sky is the brightest thing in the frame, glaring and pale, with the sun as a white glare low on the horizon, not a coloured sunset. Dust and smoke hang frozen in long streaks across the light.
+Scene: an ancient Bronze Age city of baked brick at first light, about 2500 BCE. We look along the top of a long brick wall that runs across the frame. On it, against the glaring pale sky, a line of small figures walks in single file like a frieze on a carved relief: men and women in plain wraps carrying clay pots on their heads and shoulders, and one small lean dog walking with them, its left ear folded over. The sun is directly behind them, so they are pure black silhouettes with only a thin bright rim of light; no detail on their fronts. Below the wall the city's flat roofs and straight lanes fall away into deep black shadow. Far behind, a wide river is a pale line. The sky is the brightest thing in the frame, glaring and pale, with the sun as a white glare low on the horizon, not a coloured sunset. Dust and smoke hang frozen in long streaks across the light.
 
 Camera very low, looking up at the wall; the figures are small against a vast sky that takes two thirds of the frame. Heavy grain, dry-brush texture, ink spatter. Painted and inked, not photographic, not 3D, not anime.
 
@@ -39,7 +39,7 @@ Do not include: text, lettering, numbers, signatures, watermarks, borders or fra
 ```
 A painting in the manner of the ancient rock-shelter paintings of central India: small figures drawn in thin red-ochre lines with a twig, with stick or boxy bodies filled with fine hatching, and a few touches of white. Flat, no shading, no perspective. Not triangle-shaped bodies.
 
-Scene, read left to right across the rock: a line of small people walking with pots on their heads, a group dancing in a ring holding hands, humped cattle and running deer, and among the people one small dog figure with its left ear clearly bent down and its right ear up. Above them a sun as a simple circle with short rays.
+Scene, read left to right across the rock: a line of small people walking with pots on their heads, a group dancing in a ring holding hands, humped cattle and running deer, and among the people one small dog figure with one ear hanging down like a flap and the other ear up. Above them a sun as a simple circle with short rays.
 
 Painted on the uneven surface of a sandstone rock wall: cracks, worn patches where the paint has faded, warm sandstone colour, soft side light. Large areas of the rock fall into deep shadow at the top and bottom of the frame, so the band of figures glows in the middle.
 
