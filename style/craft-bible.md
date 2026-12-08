@@ -23,7 +23,7 @@ Each has its own caption look in the app, so the reader always knows who is spea
 
 ### A. The Storyteller (कथावाचक), our Dilios
 A voice of the people who remember. Never named, never seen, never a character in the scenes. Speaks to the reader.
-- **Past tense, "हम" (we), and sometimes "तुम" (you).** "सुनो।" can open an episode.
+- **Past tense, "हम" (we), and sometimes "तुम" (you).** Do not open every episode with a call to listen; "सुनो।" is a stock opener.
 - **Epithets and scale.** Names that stick: "ईंटों का शहर", "जिसने तीन बार लौटना सीखा". Scale must be *true*: every number and span is sourced.
 - **Prolepsis (telling the future).** "वह इस गली से पानी पीने वाली आख़िरी होगी।" The reader now watches a happy scene knowing what is coming. That ache is the point.
 - **Aphorism, once per episode at most.** A line worth carrying out of the book.
@@ -63,7 +63,7 @@ The most powerful pages put two voices against each other: the Record says one t
 | 1 | **Beauty before the fall** | Loss only hurts if we loved first (NS "unearned emotional beats") | Each episode spends its first fifth on something worth losing: a meal, a game, a joke, light on water | Not pretty for its own sake: each beauty is what gets taken |
 | 2 | **Dramatic irony / prolepsis** | The reader knows more than the people; every happy panel aches | The Storyteller tells the end early ("वह आख़िरी होगी"), then we watch | Max two per episode, or it becomes a trick |
 | 3 | **One face, not numbers** | People feel for one identifiable person far more than for statistics (Slovic 2007, "psychic numbing") | Every mass event is entered through one invented or real person and Sakshi | Numbers appear once, from the Record, after we know a face |
-| 4 | **Refrains and motifs** | Repetition with change is how oral epics are remembered (NS 7) | Series refrain: the Storyteller's "और साक्षी ने देखा।" (her name means witness). Season motifs: the clay toy, water, the doorstep, the hand on the folded ear | Each return must change something |
+| 4 | **Refrains and motifs** | Repetition with change is how oral epics are remembered (NS 7) | Series refrain (rare, earned, never in every scene, and never explained): "और साक्षी ने देखा।". Season motifs: the clay toy, water, the doorstep, the hand on the folded ear | Each return must change something |
 | 5 | **Frozen full-page frame (splash)** | A held image becomes memory (300's slowed instants) | 2 to 4 per episode, at the episode's peaks. Time stops: ash hangs in the air | Only for peaks. The act itself is never the splash; the moment before or after is |
 | 6 | **Silence pages** | Gives the reader time to feel (NS 10, pacing) | After the hardest beat, one or two wordless panels | Never two silences in a row without a cut back to life |
 | 7 | **Ring structure** | Endings that echo beginnings feel inevitable and reward re-reading (NS 16) | Each episode ends on an image that mirrors its first, changed. The series rings too: the eye opens in ep 1, the girl's "Hello" in ep 25 | Keep the ring quiet; the reader should find it |
@@ -98,6 +98,29 @@ The most powerful pages put two voices against each other: the Record says one t
 - **The Storyteller may be grand but not false.** "For three thousand years" must be a defensible span. Hyperbole is in images and rhythm, never in numbers.
 - **The fact gate still runs** (`tools/fact-gate.mjs`): every panel with a claim carries its tag and source.
 - **The death and atrocity rules stand** (`tone-guide.md`, "How the dead are shown").
+
+---
+
+## 5b. Writing for adults: no spoon-feeding, no slop (user rule, 2026-12-08)
+The user's words: do not explain "Sakshi" as "the one who sees", because it comes out cheesy; this is for a mature audience; do not let the writing become AI slop. These rules bind every line.
+
+**No spoon-feeding**
+1. **Never gloss a name, symbol or metaphor in the story.** A reader who knows the word gets it for free; the Sources page may translate, the page never does. (Applied: the naming scene ends on the name alone.)
+2. **No line says what the scene means.** No "this was the beginning of", no morals, no tidy last line. Stop one beat early.
+3. **A caption adds what the picture cannot** (smell, sound, time, what comes later). It never restates what the picture shows.
+4. **People talk about the task, not the theme.** The mason talks about mud and bricks. The theme sits underneath.
+5. **One detail, not three.** Pick the specific thing; cut the list.
+6. **Trust silence.** If a beat works in an image, cut the words.
+
+**No slop** (the habits of machine-written prose)
+7. **Banned stock phrases and moves:** "एक शहर था" / "एक समय की बात है" openers; "समय जैसे थम गया"; "इतिहास गवाह है"; "ख़ामोशी चीख़ रही थी"; "दिल में एक टीस"; "कुछ ऐसा जो सब बदल देने वाला था"; "यह सिर्फ़ X नहीं, Y थी" constructions; rhetorical questions to the reader; "और फिर…" cliffhangers; adjective pairs ("सुंदर और शांत"); reflexive triplets ("A, B और C"); cute diminutives in narration ("नन्हीं", "छोटी-सी") unless a character says it; exclamation marks; ellipses used for drama (one real trailing-off in speech is allowed).
+8. **Specificity test:** every line holds at least one thing that could only be in this scene. If it could sit in any story, cut it.
+9. **One figure of speech per page at most.** A plain verb beats a metaphor.
+10. **Vary the rhythm.** Not every line the same length; no parallel sentence pairs by habit.
+11. **Say it in a mouth.** Dialogue is first written as a real person would say it, then trimmed. If no one would say it aloud, cut it.
+12. **Two-pass method:** draft, then cut a third, then replace every abstract noun with an object.
+13. **Prolepsis is flat, not portentous**, at most once per episode: "बाद में सब चले गए। वह नहीं गई।"
+14. **No self-certifying.** Claude cannot judge its own prose slop-free. The user reads in the app and marks lines; marked lines are rewritten, and the pattern is added to the banned list above.
 
 ---
 
@@ -177,6 +200,7 @@ The approved beats in `seasons/s1/` and `style/sakshi-deaths.md` stay. This adds
 ---
 
 ## 8. Review test for any drafted episode
+0. Does any line gloss a name or state the meaning? Does any line sound like stock prose (section 5b)? Cut it.
 1. Did I love something before it was taken? 2. Does every scene have a want? 3. Is there one page where Sakshi's nose knows first? 4. Is there a counterpoint page? 5. Are the peaks splashes and is there a silence after the hardest beat? 6. Does the last image ring the first? 7. Is every number and law sourced and tagged? 8. Does anyone explain the theme? (Cut it.) 9. Read aloud: does it sound like a person talking? 10. Does anything hint at the girl? (Cut it.)
 
 ---

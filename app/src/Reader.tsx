@@ -58,7 +58,7 @@ export function Reader({ ep }: { ep: Ep }) {
             {page.brief && <p className="brief"><b>चित्र (अभी नहीं बना):</b> {page.brief}</p>}
             <div className="pg-text">
               {page.kind === 'source' && <span className="qmark" aria-hidden>“</span>}
-              {page.text.map((t, k) => <p key={k} className={page.voices?.[k] ? `v-${page.voices[k]}` : ''} style={{ ['--d' as any]: `${k * 0.9}s` }}>{t}</p>)}
+              {page.text.map((t, k) => <p key={k} className={page.voices?.[k] ? `v-${page.voices[k]}` : ''} style={{ ['--d' as any]: `${k * 0.9}s` }}>{page.who?.[k] && <span className="who">{page.who[k]}</span>}{t}</p>)}
             </div>
           </section>
         )}
