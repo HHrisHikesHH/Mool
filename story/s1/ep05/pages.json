@@ -1,0 +1,636 @@
+{
+ "pages": [
+  {
+   "id": "p01",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "एक राजा की सभा। विद्वान ब्राह्मण बैठे हैं। दरवाज़े पर एक कुत्ता।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A great pillared assembly hall seen from its doorway at dusk: rows of seated learned men in white as dark silhouettes, one lamp, and in the foreground the black silhouette of a lean brown dog at the threshold. Very far, frieze."
+  },
+  {
+   "id": "p02",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "घी। पसीना। पुरुषों की आवाज़ें, एक के बाद एक।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dog's-eye view from the threshold: a forest of bare legs and hems of seated men across a polished floor, warm haze of ghee and sweat."
+  },
+  {
+   "id": "p03",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "एक औरत खड़ी होती है। गार्गी। उसके पास सवाल हैं।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A single woman rising among the seated men, upright, head covered with a plain cloth, the only standing figure in the hall; backlit black silhouette with a thin rim."
+  },
+  {
+   "id": "p04",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "याज्ञवल्क्य। मैं पूछती हूँ।",
+    "पूछ, गार्गी।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "गार्गी",
+    "याज्ञवल्क्य"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The woman and the old sage facing each other across the hall floor, the sage seated and calm, the woman standing; the seated men as a dark ring around them."
+  },
+  {
+   "id": "p05",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "वह पूछती है। वह जवाब देता है। वह फिर पूछती है। हर जवाब के बाद सभा थोड़ी और सीधी बैठ जाती है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A wide frieze of the hall: the standing woman at the centre, the rows of men gradually leaning back, spines straightening, a long line of dark shoulders; bleached light from the doorway."
+  },
+  {
+   "id": "p06",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "गार्गी, ज़्यादा मत पूछ। नहीं तो तेरा सिर गिर पड़ेगा।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "याज्ञवल्क्य"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on the old sage's face, calm, one eye catching the light, not angry; the woman's shoulder out of focus in the foreground."
+  },
+  {
+   "id": "p07",
+   "scene": "5.1",
+   "kind": "source",
+   "text": [
+    "ज़्यादा मत पूछ, नहीं तो तेरा सिर गिर पड़ेगा।"
+   ],
+   "voices": [
+    "record"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-text"
+   ],
+   "sources": [
+    "bu-muller1884"
+   ],
+   "note": "बृहदारण्यक उपनिषद 3.6 (मैक्स म्यूलर का अनुवाद, SBE 15: \"Do not ask too much, lest thy head should fall off\")। ओलिवेल का अनुवाद (\"shatter apart\") अभी पढ़ा नहीं गया। सभा का दृश्य और बाक़ी बातें हमारी रचना हैं।"
+  },
+  {
+   "id": "p08",
+   "scene": "5.1",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Silence: the woman's face, still, lit on one side, her mouth closed, eyes open."
+  },
+  {
+   "id": "p09",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "वह बैठ जाती है। उसकी साँस की गंध बदलती नहीं। बस ठहर जाती है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dog's-eye view: the woman's bare feet folding under her as she sits, the hem of her cloth settling in the dust of the floor; a pale grey smell-haze."
+  },
+  {
+   "id": "p10",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "सभा आगे बढ़ गई। एक और पूछने वाला। एक और जवाब।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The hall from above and far: small figures standing and sitting in turn, the lamps burning lower; time passing as three different lamp-heights in one frame."
+  },
+  {
+   "id": "p11",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "वह फिर उठी।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The woman rising a second time, now with her cloth drawn back from her head, her hands empty at her sides, facing the sage across the whole length of the hall; very far, tiny against huge pillars."
+  },
+  {
+   "id": "p12",
+   "scene": "5.1",
+   "kind": "source",
+   "text": [
+    "ब्राह्मणो, मैं इससे दो सवाल पूछूँगी।",
+    "जैसे काशी या विदेह का कोई योद्धा-पुत्र ढीली प्रत्यंचा चढ़ाकर दो पैने तीर हाथ में ले ले, वैसे मैं दो सवालों के साथ तुमसे लड़ने उठी हूँ।"
+   ],
+   "voices": [
+    "record",
+    "record"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-text"
+   ],
+   "sources": [
+    "bu-muller1884"
+   ],
+   "note": "बृहदारण्यक उपनिषद 3.8 (म्यूलर: \"Venerable Brahmanas, I shall ask him two questions\"; \"as the son of a warrior from the Kasis or Videhas might string his loosened bow … take two pointed foe-piercing arrows in his hand … I have risen to fight thee with two questions\")। हिंदी भावानुवाद हमारा।"
+  },
+  {
+   "id": "p13",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "सब चुप। ताड़ का पंखा हिलता रहा। उसके हाथ नहीं काँपे।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on the woman's two open hands at her sides, perfectly still, in front of a blur of men's dark robes; a single palm-leaf fan swaying out of focus above."
+  },
+  {
+   "id": "p14",
+   "scene": "5.1",
+   "kind": "source",
+   "text": [
+    "ब्राह्मणो, अगर तुम उसके आगे झुककर निकल जाओ, तो उसे बड़ी बात समझना।",
+    "ब्रह्म के विषय में उसे कोई नहीं हरा पाएगा।"
+   ],
+   "voices": [
+    "record",
+    "record"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-text"
+   ],
+   "sources": [
+    "bu-muller1884"
+   ],
+   "note": "बृहदारण्यक उपनिषद 3.8, गार्गी के अंतिम शब्द (म्यूलर: \"Venerable Brahmans, you may consider it a great thing, if you get off by bowing before him. No one, I believe, will defeat him in any argument concerning Brahman\")। हिंदी भावानुवाद हमारा। अनुवाद-शब्द ओलिवेल के पाठ से बदल सकते हैं।"
+  },
+  {
+   "id": "p15",
+   "scene": "5.1",
+   "kind": "scene",
+   "text": [
+    "फिर वह चुप हो गई। ग्रंथ यह नहीं बताता कि क्यों।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The woman seated again among the men, small among their dark shapes; the sage at the far end, still; the lamp between them burning."
+  },
+  {
+   "id": "p16",
+   "scene": "5.2",
+   "kind": "scene",
+   "text": [
+    "उसी ऋषि के घर में एक और औरत थी। मैत्रेयी। वह घर छोड़ने वाला था। संपत्ति बँटनी थी।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A modest courtyard house at dawn: the old sage standing at the gate with a staff, two women in the courtyard, one of them turned toward him; far, backlit."
+  },
+  {
+   "id": "p17",
+   "scene": "5.2",
+   "kind": "source",
+   "text": [
+    "जिससे मैं अमर न बनूँ, उसका मैं क्या करूँगी?"
+   ],
+   "voices": [
+    "record"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "documented-text"
+   ],
+   "sources": [
+    "bu-muller1884"
+   ],
+   "note": "बृहदारण्यक उपनिषद 2.4.3 (म्यूलर: \"What should I do with that by which I do not become immortal?\")। संदर्भ: याज्ञवल्क्य गृहस्थ-जीवन छोड़ने से पहले संपत्ति बाँटना चाहते हैं (2.4.1)। हिंदी भावानुवाद हमारा।"
+  },
+  {
+   "id": "p18",
+   "scene": "5.2",
+   "kind": "scene",
+   "text": [
+    "दहलीज़ पर मिट्टी। मैत्रेयी के पाँव उस पर रुके। वह वहीं बैठी है, जहाँ वह खड़ा था।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Low, dog's-eye: a woman's feet resting at the house threshold, the dust marked with the print of another pair of feet that lead away toward a pale road."
+  },
+  {
+   "id": "p19",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "कथाएँ एक और कमरे की चलती हैं। एक सभा। जुए के बाद।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A vast dark hall of a royal court at night, rows of crowned men as silhouettes seated on both sides of a long aisle, a single torch; very far, huge pillars."
+  },
+  {
+   "id": "p20",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "एक औरत को पुरुषों की सभा में लाया गया है। द्रौपदी।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A woman standing alone in the middle of the long aisle of the hall, dishevelled, upright, hands at her sides, the whole court turned toward her as dark masses; backlit."
+  },
+  {
+   "id": "p21",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "दरवाज़े पर एक कुत्ता। भीतर पुरुषों की गंध, पसीना, मदिरा। और एक औरत का ग़ुस्सा, जो अब भी सीधा खड़ा है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Dog's-eye view at the doorway of the dark hall: rows of bare feet and gem-set sandals, a long aisle toward a distant standing woman, hazes of sweat and wine in dull yellow-grey."
+  },
+  {
+   "id": "p22",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "पहले उन्होंने अपने को दाँव पर लगाया था, या मुझे? बताइए।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "द्रौपदी"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Close on the standing woman's face, lit from the side, eyes level, no tears, speaking to the whole hall."
+  },
+  {
+   "id": "p23",
+   "scene": "5.3",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Silence: the elders of the court seated in a row, their heads lowered, faces in shadow; one old man looking at the floor."
+  },
+  {
+   "id": "p24",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "इनके सवाल का जवाब दीजिए। नहीं तो यह हमारे कुल की हार है।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "विकर्ण"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A young prince rising from the seated men and stepping forward into the aisle, one arm raised, a lone standing silhouette among the seated; the court around him motionless."
+  },
+  {
+   "id": "p25",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "बैठ जा, विकर्ण। तू अभी बच्चा है।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "कर्ण"
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "A broad armoured warrior turning in his seat toward the young prince, one hand cutting the air downward; hard side light."
+  },
+  {
+   "id": "p26",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "पहरेदार उसे दरवाज़े से खदेड़ता है। वह बाहर जाती है। फिर दरवाज़े पर लौट आती है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The guard swinging a stick at the dog at the great doorway, the dog small and low in the dust, and in the next beat of the same frame the dog returning to the same spot; a double-exposure frieze, lean brown dog, black silhouettes."
+  },
+  {
+   "id": "p27",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "कथा में आगे धृतराष्ट्र वर देते हैं, और द्रौपदी छूट जाती है। सवाल अपनी जगह रहता है।"
+   ],
+   "voices": [
+    "storyteller"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The same long hall at the end of the night, torches burnt low, the aisle empty, the seated men beginning to rise as dark shapes; the woman gone from the frame."
+  },
+  {
+   "id": "p28",
+   "scene": "5.4",
+   "kind": "find",
+   "text": [
+    "इतिहासकार उमा चक्रवर्ती का तर्क: जाति की शुद्धता औरत की देह पर टिकी है।",
+    "उसे कहाँ जाना है, किससे मिलना है, किससे संतान होनी है, यह तय करने से जाति बची रहती है।",
+    "इसे वे ‘ब्राह्मणवादी पितृसत्ता’ कहती हैं। यह एक विद्वान की व्याख्या है, ग्रंथ का वाक्य नहीं।"
+   ],
+   "voices": [
+    "record",
+    "record",
+    "record"
+   ],
+   "who": [
+    "",
+    "",
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "inferred"
+   ],
+   "sources": [
+    "chakravarti1993"
+   ],
+   "note": "उमा चक्रवर्ती, \"Conceptualising Brahmanical Patriarchy in Early India\", Economic and Political Weekly (1993)। हमने उनके तर्क का सार लिखा है; लेख पूरा पढ़ा नहीं गया, पन्ना-संख्या जाँचनी बाक़ी है।"
+  },
+  {
+   "id": "p29",
+   "scene": "5.4",
+   "kind": "scene",
+   "text": [
+    "सभा ख़ाली होती है। दरवाज़े पर वह बैठी है। भीतर एक कोने में एक औरत अब भी खड़ी है।"
+   ],
+   "voices": [
+    "sakshi"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "The emptied hall at dawn: the lean brown dog seated at the threshold in the foreground, black against the bleached sky; far inside, a single standing woman as a tiny silhouette in the aisle, facing the empty seats."
+  },
+  {
+   "id": "p30",
+   "scene": "5.4",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य हमारी रचना है।",
+   "brief": "Silence: the standing woman's profile in the empty hall, a thin rim of dawn light on her cheek; nothing else."
+  }
+ ]
+}

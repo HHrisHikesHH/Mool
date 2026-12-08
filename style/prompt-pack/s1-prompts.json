@@ -1876,6 +1876,286 @@
    ],
    "scene": "Dawn again at the landlord's gate: the father and the boy standing in exactly the posture of the first page, the same far frieze, but the boy now a little taller; a thin brown dog sitting far off at the edge of the frame.",
    "no": ""
+  },
+  "s1e05-p01": {
+   "ep": 5,
+   "page": "p01",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "assembly-hall",
+    "sakshi-adult"
+   ],
+   "scene": "A great pillared assembly hall seen from its doorway at dusk: rows of seated learned men in white as dark silhouettes, one lamp, and in the foreground the black silhouette of a lean brown dog at the threshold. Very far, frieze.",
+   "no": ""
+  },
+  "s1e05-p02": {
+   "ep": 5,
+   "page": "p02",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Dog's-eye view from the threshold: a forest of bare legs and hems of seated men across a polished floor, warm haze of ghee and sweat.",
+   "no": ""
+  },
+  "s1e05-p03": {
+   "ep": 5,
+   "page": "p03",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "gargi",
+    "assembly-hall"
+   ],
+   "scene": "A single woman rising among the seated men, upright, head covered with a plain cloth, the only standing figure in the hall; backlit black silhouette with a thin rim.",
+   "no": ""
+  },
+  "s1e05-p04": {
+   "ep": 5,
+   "page": "p04",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "gargi",
+    "yajnavalkya",
+    "assembly-hall"
+   ],
+   "scene": "The woman and the old sage facing each other across the hall floor, the sage seated and calm, the woman standing; the seated men as a dark ring around them.",
+   "no": ""
+  },
+  "s1e05-p05": {
+   "ep": 5,
+   "page": "p05",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "gargi",
+    "assembly-hall"
+   ],
+   "scene": "A wide frieze of the hall: the standing woman at the centre, the rows of men gradually leaning back, spines straightening, a long line of dark shoulders; bleached light from the doorway.",
+   "no": ""
+  },
+  "s1e05-p06": {
+   "ep": 5,
+   "page": "p06",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "yajnavalkya"
+   ],
+   "scene": "Close on the old sage's face, calm, one eye catching the light, not angry; the woman's shoulder out of focus in the foreground.",
+   "no": ""
+  },
+  "s1e05-p08": {
+   "ep": 5,
+   "page": "p08",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "gargi"
+   ],
+   "scene": "Silence: the woman's face, still, lit on one side, her mouth closed, eyes open.",
+   "no": ""
+  },
+  "s1e05-p09": {
+   "ep": 5,
+   "page": "p09",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Dog's-eye view: the woman's bare feet folding under her as she sits, the hem of her cloth settling in the dust of the floor; a pale grey smell-haze.",
+   "no": ""
+  },
+  "s1e05-p10": {
+   "ep": 5,
+   "page": "p10",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "assembly-hall"
+   ],
+   "scene": "The hall from above and far: small figures standing and sitting in turn, the lamps burning lower; time passing as three different lamp-heights in one frame.",
+   "no": ""
+  },
+  "s1e05-p11": {
+   "ep": 5,
+   "page": "p11",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "gargi",
+    "assembly-hall"
+   ],
+   "scene": "The woman rising a second time, now with her cloth drawn back from her head, her hands empty at her sides, facing the sage across the whole length of the hall; very far, tiny against huge pillars.",
+   "no": ""
+  },
+  "s1e05-p13": {
+   "ep": 5,
+   "page": "p13",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "gargi"
+   ],
+   "scene": "Close on the woman's two open hands at her sides, perfectly still, in front of a blur of men's dark robes; a single palm-leaf fan swaying out of focus above.",
+   "no": ""
+  },
+  "s1e05-p15": {
+   "ep": 5,
+   "page": "p15",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "gargi",
+    "yajnavalkya",
+    "assembly-hall"
+   ],
+   "scene": "The woman seated again among the men, small among their dark shapes; the sage at the far end, still; the lamp between them burning.",
+   "no": ""
+  },
+  "s1e05-p16": {
+   "ep": 5,
+   "page": "p16",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "maitreyi",
+    "yajnavalkya"
+   ],
+   "scene": "A modest courtyard house at dawn: the old sage standing at the gate with a staff, two women in the courtyard, one of them turned toward him; far, backlit.",
+   "no": ""
+  },
+  "s1e05-p18": {
+   "ep": 5,
+   "page": "p18",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Low, dog's-eye: a woman's feet resting at the house threshold, the dust marked with the print of another pair of feet that lead away toward a pale road.",
+   "no": ""
+  },
+  "s1e05-p19": {
+   "ep": 5,
+   "page": "p19",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sabha"
+   ],
+   "scene": "A vast dark hall of a royal court at night, rows of crowned men as silhouettes seated on both sides of a long aisle, a single torch; very far, huge pillars.",
+   "no": ""
+  },
+  "s1e05-p20": {
+   "ep": 5,
+   "page": "p20",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "draupadi",
+    "sabha"
+   ],
+   "scene": "A woman standing alone in the middle of the long aisle of the hall, dishevelled, upright, hands at her sides, the whole court turned toward her as dark masses; backlit.",
+   "no": ""
+  },
+  "s1e05-p21": {
+   "ep": 5,
+   "page": "p21",
+   "orient": "wide",
+   "eye": "dog",
+   "attach": [],
+   "scene": "Dog's-eye view at the doorway of the dark hall: rows of bare feet and gem-set sandals, a long aisle toward a distant standing woman, hazes of sweat and wine in dull yellow-grey.",
+   "no": ""
+  },
+  "s1e05-p22": {
+   "ep": 5,
+   "page": "p22",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "draupadi"
+   ],
+   "scene": "Close on the standing woman's face, lit from the side, eyes level, no tears, speaking to the whole hall.",
+   "no": ""
+  },
+  "s1e05-p23": {
+   "ep": 5,
+   "page": "p23",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sabha"
+   ],
+   "scene": "Silence: the elders of the court seated in a row, their heads lowered, faces in shadow; one old man looking at the floor.",
+   "no": ""
+  },
+  "s1e05-p24": {
+   "ep": 5,
+   "page": "p24",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sabha"
+   ],
+   "scene": "A young prince rising from the seated men and stepping forward into the aisle, one arm raised, a lone standing silhouette among the seated; the court around him motionless.",
+   "no": ""
+  },
+  "s1e05-p25": {
+   "ep": 5,
+   "page": "p25",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sabha"
+   ],
+   "scene": "A broad armoured warrior turning in his seat toward the young prince, one hand cutting the air downward; hard side light.",
+   "no": ""
+  },
+  "s1e05-p26": {
+   "ep": 5,
+   "page": "p26",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sakshi-adult",
+    "sabha"
+   ],
+   "scene": "The guard swinging a stick at the dog at the great doorway, the dog small and low in the dust, and in the next beat of the same frame the dog returning to the same spot; a double-exposure frieze, lean brown dog, black silhouettes.",
+   "no": "blood"
+  },
+  "s1e05-p27": {
+   "ep": 5,
+   "page": "p27",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sabha"
+   ],
+   "scene": "The same long hall at the end of the night, torches burnt low, the aisle empty, the seated men beginning to rise as dark shapes; the woman gone from the frame.",
+   "no": ""
+  },
+  "s1e05-p29": {
+   "ep": 5,
+   "page": "p29",
+   "orient": "wide",
+   "eye": "epic",
+   "attach": [
+    "sakshi-adult",
+    "draupadi",
+    "sabha"
+   ],
+   "scene": "The emptied hall at dawn: the lean brown dog seated at the threshold in the foreground, black against the bleached sky; far inside, a single standing woman as a tiny silhouette in the aisle, facing the empty seats.",
+   "no": ""
+  },
+  "s1e05-p30": {
+   "ep": 5,
+   "page": "p30",
+   "orient": "tall",
+   "eye": "epic",
+   "attach": [
+    "draupadi"
+   ],
+   "scene": "Silence: the standing woman's profile in the empty hall, a thin rim of dawn light on her cheek; nothing else.",
+   "no": ""
   }
  }
 }

@@ -177,6 +177,31 @@
 | `ready/s1e04-p30.md` | style, sakshi-lean, outcaste-man | `s1e04-p30.png` | wide |
 | `ready/s1e04-p31.md` | style, outcaste-man, sakshi-lean | `s1e04-p31.png` | wide |
 | `ready/s1e04-p33.md` | style, shudra-family, village, sakshi-lean | `s1e04-p33.png` | wide |
+| `ready/s1e05-p01.md` | style, assembly-hall, sakshi-adult | `s1e05-p01.png` | wide |
+| `ready/s1e05-p02.md` | style-dog | `s1e05-p02.png` | wide |
+| `ready/s1e05-p03.md` | style, gargi, assembly-hall | `s1e05-p03.png` | wide |
+| `ready/s1e05-p04.md` | style, gargi, yajnavalkya, assembly-hall | `s1e05-p04.png` | wide |
+| `ready/s1e05-p05.md` | style, gargi, assembly-hall | `s1e05-p05.png` | wide |
+| `ready/s1e05-p06.md` | style, yajnavalkya | `s1e05-p06.png` | tall |
+| `ready/s1e05-p08.md` | style, gargi | `s1e05-p08.png` | tall |
+| `ready/s1e05-p09.md` | style-dog | `s1e05-p09.png` | wide |
+| `ready/s1e05-p10.md` | style, assembly-hall | `s1e05-p10.png` | wide |
+| `ready/s1e05-p11.md` | style, gargi, assembly-hall | `s1e05-p11.png` | wide |
+| `ready/s1e05-p13.md` | style, gargi | `s1e05-p13.png` | wide |
+| `ready/s1e05-p15.md` | style, gargi, yajnavalkya, assembly-hall | `s1e05-p15.png` | wide |
+| `ready/s1e05-p16.md` | style, maitreyi, yajnavalkya | `s1e05-p16.png` | wide |
+| `ready/s1e05-p18.md` | style-dog | `s1e05-p18.png` | wide |
+| `ready/s1e05-p19.md` | style, sabha | `s1e05-p19.png` | wide |
+| `ready/s1e05-p20.md` | style, draupadi, sabha | `s1e05-p20.png` | wide |
+| `ready/s1e05-p21.md` | style-dog | `s1e05-p21.png` | wide |
+| `ready/s1e05-p22.md` | style, draupadi | `s1e05-p22.png` | tall |
+| `ready/s1e05-p23.md` | style, sabha | `s1e05-p23.png` | wide |
+| `ready/s1e05-p24.md` | style, sabha | `s1e05-p24.png` | wide |
+| `ready/s1e05-p25.md` | style, sabha | `s1e05-p25.png` | wide |
+| `ready/s1e05-p26.md` | style, sakshi-adult, sabha | `s1e05-p26.png` | wide |
+| `ready/s1e05-p27.md` | style, sabha | `s1e05-p27.png` | wide |
+| `ready/s1e05-p29.md` | style, sakshi-adult, draupadi, sabha | `s1e05-p29.png` | wide |
+| `ready/s1e05-p30.md` | style, draupadi | `s1e05-p30.png` | tall |
 
 ## Sheets later (Ep 3-5)
 | File | Attach | Save as | Note |
