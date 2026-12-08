@@ -1,0 +1,12 @@
+{
+  "name": "mool",
+  "compatibility_date": "2026-12-03",
+  "observability": { "enabled": true },
+  // Deploy runs from the repo root (`npx wrangler deploy`), so this file lives here.
+  // wrangler runs the build first; the fact gate is part of the build.
+  "build": { "command": "cd app && npm ci && npm run build" },
+  "assets": {
+    "directory": "./app/dist",
+    "not_found_handling": "single-page-application"
+  }
+}
