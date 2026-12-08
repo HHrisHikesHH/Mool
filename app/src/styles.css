@@ -124,9 +124,11 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .cap { text-shadow: 0 1px 2px #000, 0 0 14px rgba(0,0,0,.8); }
 .v-storyteller { font-family: var(--f-disp); font-weight: 700; font-size: 1.12em; text-align: center; color: var(--bone); padding: 6px 6px; letter-spacing: .01em; }
 .v-sakshi { font-family: var(--f-hand); color: var(--dog); font-size: 1.04em; padding: 2px 8px; animation-duration: 1.6s; text-shadow: 0 1px 2px #000, 0 0 16px rgba(157,180,212,.3); }
-.v-people { font-family: var(--f-hand); color: var(--bone); font-size: 1.06em; max-width: 86%; padding-left: 14px; border-left: 2px solid rgba(168,69,44,.75); }
-.v-people .who { font-family: var(--f-hand); color: #d9694a; letter-spacing: .04em; font-size: .72em; font-weight: 700; }
-.cap.v-people:nth-child(even) { align-self: flex-end; border-left: 0; border-right: 2px solid rgba(168,69,44,.75); padding-left: 0; padding-right: 14px; text-align: right; }
+/* Two voices only (Ep 1-2 onwards): the narrator is plain book text; anyone speaking is in a bubble with their name. */
+.v-narrator { font-family: var(--f-disp); font-weight: 600; font-size: 1.1em; line-height: 1.8; color: var(--bone); padding: 2px 8px; }
+.v-people, .v-chant { font-family: var(--f-hand); color: var(--bone); font-size: 1.04em; line-height: 1.6; align-self: flex-start; max-width: 88%; padding: 7px 14px 9px; background: rgba(10,7,5,.78); border: 1px solid rgba(232,220,194,.28); border-radius: 14px 14px 14px 3px; text-shadow: none; }
+.v-people .who, .v-chant .who { font-family: var(--f-disp); color: #d9694a; letter-spacing: .03em; font-size: .7em; font-weight: 700; margin-bottom: 2px; }
+.v-chant { font-style: italic; color: #f0d9a8; border-color: rgba(168,69,44,.7); border-radius: 3px; background: rgba(40,14,6,.8); }
 .v-record { font-family: var(--f-disp); color: #efe3c8; font-size: .98em; padding: 8px 14px; border-left: 3px solid var(--ochre); background: linear-gradient(90deg, rgba(168,69,44,.2), transparent 85%); }
 .v-refrain { font-family: var(--f-disp); font-weight: 700; color: #d9694a; text-align: center; font-size: 1.2em; letter-spacing: .05em; }
 .qmark { display: none; }

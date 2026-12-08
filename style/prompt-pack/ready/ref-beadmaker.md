@@ -1,4 +1,4 @@
-# Reference sheet: The bead-maker
+# Reference sheet: Chemmi, Priya's mother, the bead-maker
 
 Save the kept picture as `beadmaker.png`.
 

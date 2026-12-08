@@ -1,4 +1,4 @@
-# Reference sheet: The seal-carver
+# Reference sheet: Olu, the old seal-carver
 
 Save the kept picture as `carver.png`.
 
@@ -15,7 +15,7 @@ Epic graphic-novel painting style: bold black brush-ink shapes with sepia and br
 
 Character reference sheet on a plain dark charcoal-grey background, evenly lit, no text. Three full-length views of the same figure side by side at the same scale: front, left profile, three-quarter. Above them a head-and-shoulders close-up. 
 
-The subject: A thoughtful seal-carver holding a small soapstone seal and a copper chisel, plain cotton wrap, ink-dark steady eyes. Fictional.
+The subject: An old seal-carver, white stubble, thin strong fingers, holding a small soapstone seal and a copper chisel, plain cotton wrap, amused deep-set eyes. Fictional.
 
 Everyone is fully clothed in opaque period cloth: plain undyed cotton wraps, earth colours, bare feet. No gold, no jewellery beyond clay and shell beads and bangles. Adults look clearly adult and children look like children.
 
