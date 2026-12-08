@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { SOURCES, epsOf, type Ep, type Page } from './content';
-import { Art } from './Art';
+import { Panel, layoutOf } from './Panel';
+import { Walkers } from './Walkers';
 import { Sheet } from './Sheet';
 import { SizeControl } from './SizeControl';
 import { go, savePos, useStore } from './store';
@@ -43,28 +44,32 @@ export function Reader({ ep }: { ep: Ep }) {
         <button className="icon" onClick={() => setSheet('size')} aria-label={T.textSize}>अ</button>
         {page && <button className={`ring ${ringOf(page.tags)}`} onClick={() => setSheet('src')} aria-label={T.sources}><span>{T.sources}</span></button>}
       </header>
-      <div className="progress" aria-hidden>{ep.pages.map((p, k) => <i key={p.id} className={k < i ? 'seen' : k === i ? 'now' : ''} />)}</div>
+      <Walkers i={Math.min(i, n - 1)} n={n} />
 
       <div className="reader-scroll">
-        {page && (
-          <section key={page.id} className={`pg ${dir > 0 ? 'fwd' : 'back'} k-${page.kind}`}>
-            {page.image !== 'none' && (
-              <figure className="pg-art">
-                <Art dir={ep.artDir} id={page.image} meta={meta} />
+        {page && (() => { const layout = layoutOf(page); return (
+          <section key={page.id} className={`pg ${dir > 0 ? 'fwd' : 'back'} k-${page.kind} l-${layout}`}>
+            {layout !== 'silent' && (
+              <figure className="panel-wrap">
+                <Panel dir={ep.artDir} page={page} meta={meta} layout={layout} />
+                <i className="shade" />
+                <button className="tap l" onClick={() => to(i - 1)} aria-label={T.prev} tabIndex={-1} />
+                <button className="tap r" onClick={() => to(i + 1)} aria-label={T.next} tabIndex={-1} />
                 {page.kind === 'find' && <figcaption className="stamp">{meta?.kind === 'real' ? 'असली खोज' : 'खोज'}</figcaption>}
                 {meta?.credit && <figcaption className="credit">{T.credit}: {meta.credit}</figcaption>}
               </figure>
             )}
-            {page.brief && <p className="brief"><b>चित्र (अभी नहीं बना):</b> {page.brief}</p>}
-            <div className="pg-text">
+            <div className="caps">
               {page.kind === 'source' && <span className="qmark" aria-hidden>“</span>}
-              {page.text.map((t, k) => <p key={k} className={page.voices?.[k] ? `v-${page.voices[k]}` : ''} style={{ ['--d' as any]: `${k * 0.9}s` }}>{page.who?.[k] && <span className="who">{page.who[k]}</span>}{t}</p>)}
+              {page.text.map((t, k) => { const v = page.voices?.[k] || (page.kind === 'source' ? 'record' : 'storyteller'); return (
+                <p key={k} className={`cap v-${v}`} style={{ ['--d' as any]: `${0.35 + k * 0.8}s` }}>{page.who?.[k] && <span className="who">{page.who[k]}</span>}{t}</p>
+              ); })}
             </div>
           </section>
-        )}
+        ); })()}
         {done && (
           <section className="pg k-end">
-            <div className="pg-text">
+            <div className="caps">
               <p className="end-t">{T.finishedEp}</p>
               {ep.sourcesPage && (<><h3>{ep.sourcesPage.heading}</h3><ul className="notes">{ep.sourcesPage.notes.map((x, k) => <li key={k}>{x}</li>)}</ul></>)}
               <p className="muted small">{T.statement}</p>
@@ -94,6 +99,7 @@ function SourcesSheet({ page, meta, onClose }: { page: Page; meta?: any; onClose
     <Sheet title={T.sourcesTitle} onClose={onClose}>
       <div className="tags">{page.tags.map((t) => <div key={t} className={`tag t-${t}`}><b>{TAG_LABEL[t] ?? t}</b><span>{TAG_HELP[t]}</span></div>)}</div>
       {page.note && <><h3>{T.noteTitle}</h3><p>{page.note}</p></>}
+      {page.brief && <><h3>{T.panelTitle}</h3><p className="small muted">{page.brief}</p></>}
       {page.sources.length > 0 && <ul className="src-list">{page.sources.map((s) => <li key={s}>{SOURCES[s]?.citation ?? s}</li>)}</ul>}
       {meta?.kind === 'real' && (
         <p className="small">{meta.credit ? <>{T.credit}: {meta.credit} {meta.sourceUrl && <a href={meta.sourceUrl} target="_blank" rel="noopener noreferrer">↗</a>}</> : meta.findAt && <a href={meta.findAt} target="_blank" rel="noopener noreferrer">{T.findPhoto} ↗</a>}</p>
