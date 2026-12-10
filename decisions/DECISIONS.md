@@ -19,3 +19,4 @@
 | 2026-12-07 | Third documented tag `documented-text` approved ("this is what a text says": hymns, epics, laws quoted as text); user: yes | user |
 | 2026-12-08 | Craft bible approved: graphic novel, four voices (Storyteller, Sakshi's senses, people, the Record), 15 techniques, Hindi voice rules, panel grammar, S1 beat map (`style/craft-bible.md`) | user |
 | 2026-12-08 | Art direction approved: app decoration only from people's art per season, with provenance; living traditions = our own patterns drawn after them, credited; painted-epic look, style plate v3.2 after two test rounds; S1 accent = red ochre (was amber) (`style/art-direction.md`) | user |
+| 2026-12-10 | Sakshi: left ear stays folded and still in every picture; the right ear carries all expression (`style/sakshi-bible.md` section 2) | user |

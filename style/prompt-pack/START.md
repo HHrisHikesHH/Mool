@@ -9,15 +9,15 @@
 
 ## Order
 1. Plates: `style.png` and `style-dog.png` are already in `plates/` (from test round 2). Use them as attachments.
-2. Sheets (below, in order). Sakshi: young first, then adult from it, then lean from adult.
+2. Sheets (below, in order). Sakshi: first make the identity master `sakshi-s1-turn` (see `SAKSHI-START.md`), then young and adult from it, then lean from adult.
 3. Panels. Wide = 3:2, tall = 2:3, band = thin horizontal strip.
 
 ## Sheets now (Ep 1-2)
 | File | Attach | Save as | Note |
 |---|---|---|---|
 | `ready/ref-style.md` | nothing | `style.png` | Ep 1 |
-| `ready/ref-sakshi-young.md` | style | `sakshi-young.png` | Ep 1 |
-| `ready/ref-sakshi-adult.md` | style, sakshi-young | `sakshi-adult.png` | Ep 1 |
+| `ready/ref-sakshi-young.md` | style, sakshi-s1-turn | `sakshi-young.png` | Ep 1 |
+| `ready/ref-sakshi-adult.md` | style, sakshi-s1-turn | `sakshi-adult.png` | Ep 1 |
 | `ready/ref-sakshi-lean.md` | style, sakshi-adult | `sakshi-lean.png` | Ep 1 |
 | `ready/ref-priya.md` | style | `priya.png` | Ep 1 |
 | `ready/ref-mason.md` | style | `mason.png` | Ep 1 |

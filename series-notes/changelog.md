@@ -20,3 +20,4 @@
 - 2026-12-08: APPROVED: new craft bible (graphic novel, four voices, techniques, S1 feeling map) and art direction (people's art per season, painted-epic look, style plate v3) (`series-notes/15-craft-and-art.md`).
 - 2026-12-08: PR 22 merged (craft bible, art direction, style plate v3.2, S1 accent red ochre). Scene test "The naming" in three voices: `story/s1/scene-test/naming-three-voices.md` (draft).
 - 2026-12-08: Craft bible section 5b (no spoon-feeding, no slop). Ep 1 (51 panels) and Ep 2 (38 panels) rewritten in voice C (`series-notes/16-episodes-1-2-rewritten.md`).
+- 2026-12-10: Sakshi bible v1 (proposal): marks in every season's art, emotion grammar, wound ledger, lineage rules, 17 Sakshi sheets (`series-notes/17-sakshi-bible.md`).
