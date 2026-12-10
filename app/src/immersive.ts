@@ -1,0 +1,9 @@
+// Full screen and landscape lock (pattern copied from Betall-Pacchisi src/pothi/immersive.ts).
+// Both are requests: browsers may refuse, and iPhone supports neither lock, so the gate card invites a manual turn.
+type Lockable = ScreenOrientation & { lock?: (o: 'landscape') => Promise<void> };
+
+/** Must be called from a tap or click. */
+export async function enterFullscreen(): Promise<void> {
+  try { await document.documentElement.requestFullscreen?.({ navigationUI: 'hide' }); } catch { /* refused */ }
+  try { await (window.screen.orientation as Lockable | undefined)?.lock?.('landscape'); } catch { /* refused */ }
+}

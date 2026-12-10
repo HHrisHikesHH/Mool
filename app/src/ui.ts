@@ -25,6 +25,14 @@ export const T = {
   statement: 'यह हमारा प्रचार है, मानवता के लिए। हर दावे के नीचे उसका स्रोत है, और जो हमारी रचना है उसे हम रचना कहते हैं।',
   seriesNotes: 'स्रोत और टिप्पणियाँ',
   tagWord: 'प्रकार',
+  turnTitle: 'यह परदा चौड़ा है।',
+  turnLine: 'फ़ोन को आड़ा कीजिए, और बैठकर देखिए। पाँच हज़ार बरस आपके सामने से गुज़रेंगे।',
+  turnEn: 'Turn your phone sideways. This was made for the wide screen.',
+  preview: 'थीम का नमूना',
+  previewBadge: 'थीम पूर्वावलोकन · अभी कोई चित्र नहीं, सिर्फ़ ढाँचा',
+  openEps: 'कथाएँ खोलें',
+  openPreview: 'इस सीज़न का नमूना देखें',
+  tapWide: 'छूकर खोलिए',
 };
 export const TAG_LABEL: Record<string, string> = {
   'documented-prescribed': 'दस्तावेज़ी · विधान',
