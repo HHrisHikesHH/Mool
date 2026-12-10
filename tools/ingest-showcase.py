@@ -3,7 +3,7 @@
 
 Usage:  python3 tools/ingest-showcase.py [--dry-run] [--start N]
 Order of names = ORDER below (same as style/prompt-pack/showcase/README.md).
-Files are sorted by the timestamp inside ChatGPT's file name (fallback: file name), then matched to ORDER from step --start (default: the first
+Files are sorted by the creation time in ChatGPT's embedded C2PA data (fallback: the timestamp in the file name) (fallback: file name), then matched to ORDER from step --start (default: the first
 name that does not exist yet). Refuses when there are more files than free slots (a retry the user did not delete), so nothing is mislabelled.
 Moves files to app/public/art/showcase/<name>.<ext>. """
 import re, sys, shutil
@@ -17,6 +17,19 @@ ORDER = ['style-s1', 'sakshi-s1-turn', 's1-hero', 'style-s2', 'sakshi-s2-turn', 
          'style-s3', 'sakshi-s3-turn', 's3-hero', 'style-s4', 'sakshi-s4-turn', 's4-hero']
 EXTS = {'.png', '.webp', '.jpg', '.jpeg'}
 MON = {m: i for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'], 1)}
+
+
+def c2pa_time(path):
+    """Creation time from the C2PA manifest ChatGPT embeds in PNGs (UTC, to the nanosecond). None if absent."""
+    try:
+        d = path.read_bytes()
+    except OSError:
+        return None
+    m = re.search(rb'(20\d\d-\d\d-\d\dT\d\d:\d\d:\d\d\.\d+)Z', d)
+    if m:
+        t = m.group(1).decode()
+        return datetime.fromisoformat(t[:26])
+    return None
 
 
 def stamp(name: str):
@@ -40,7 +53,7 @@ def main():
     files = [f for f in INBOX.glob('*') if f.suffix.lower() in EXTS] if INBOX.exists() else []
     if not files:
         print('Nothing in', INBOX); return 0
-    ts = {f: stamp(f.name) for f in files}
+    ts = {f: (c2pa_time(f) if f.suffix.lower() == '.png' else None) or stamp(f.name) for f in files}
     missing = [f.name for f in files if ts[f] is None]
     if missing:
         print('Could not read a timestamp from:', *missing, '(falling back to file-name order for these)', sep='\n  ')
