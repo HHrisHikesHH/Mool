@@ -7,3 +7,10 @@ export async function enterFullscreen(): Promise<void> {
   try { await document.documentElement.requestFullscreen?.({ navigationUI: 'hide' }); } catch { /* refused */ }
   try { await (window.screen.orientation as Lockable | undefined)?.lock?.('landscape'); } catch { /* refused */ }
 }
+
+export const canFullscreen = () => Boolean(document.fullscreenEnabled && document.documentElement.requestFullscreen);
+export const isFullscreen = () => Boolean(document.fullscreenElement);
+export async function toggleFullscreen(): Promise<void> {
+  if (isFullscreen()) { try { (screen.orientation as any)?.unlock?.(); await document.exitFullscreen(); } catch { /* already left */ } return; }
+  await enterFullscreen();
+}

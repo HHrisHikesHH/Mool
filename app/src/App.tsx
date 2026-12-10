@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { EPISODES } from './content';
 import { Opening } from './Opening';
 import { Gate } from './Gate';
-import { Home, PreviewIndex, SeasonPage } from './Home';
+import { Home, SeasonPage } from './Home';
 import { Reader } from './Reader';
 import { SIZES, useStore } from './store';
 
@@ -22,14 +22,13 @@ export default function App() {
   const sNo = !isPreview && parts[0] ? +parts[0].slice(1) : 0;
   const eNo = parts[1] && !isPreview ? +parts[1] : 0;
   const ep = EPISODES.find((e) => e.season === sNo && e.episode === eNo);
-  const season = isPreview ? pvN || 1 : sNo || 0;
+  const season = isPreview ? pvN : sNo;
   useEffect(() => { document.documentElement.style.setProperty('--k', String(SIZES[st.size] / 19)); }, [st.size]);
   useEffect(() => { document.documentElement.dataset.season = String(season); }, [season]);
 
   let view;
   if (!opened) view = <Opening onEnter={() => { sessionStorage.setItem('mool.opened', '1'); setOpened(true); }} />;
   else if (pvN) view = <Reader key={'pv' + pvN} ep={EPISODES.find((e) => e.season === 1 && e.episode === 1)!} theme={pvN} preview />;
-  else if (isPreview) view = <PreviewIndex />;
   else if (ep) view = <Reader key={ep.id} ep={ep} theme={ep.season} />;
   else if (sNo) view = <SeasonPage n={sNo} />;
   else view = <Home />;

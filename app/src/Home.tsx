@@ -3,6 +3,7 @@ import { EPISODES, SEASONS, epsOf, type Ep } from './content';
 import { Dog } from './Panel';
 import { Sheet } from './Sheet';
 import { SizeControl } from './SizeControl';
+import { FullscreenButton } from './FullscreenButton';
 import { go, useStore } from './store';
 import { T } from './ui';
 
@@ -43,6 +44,7 @@ export function Home() {
       <header className="home-top">
         <b className="brand">{T.appName}</b><span className="tag-line">{T.tagline}</span>
         <span className="sp" />
+        <FullscreenButton className="pill" />
         {last && <button className="pill" onClick={() => go(`/s${last.season}/${last.episode}`)}>{T.continue} · {last.title}</button>}
         <button className="pill" onClick={() => setAbout(true)}>{T.seriesNotes}</button>
       </header>
@@ -76,21 +78,6 @@ export function SeasonPage({ n }: { n: number }) {
           })}
         </ul>
         <p className="muted small">{T.draft}</p>
-      </div>
-    </main>
-  );
-}
-
-export function PreviewIndex() {
-  return (
-    <main className="spage pv" data-season="1">
-      <div className="sp-hero"><button className="link" onClick={() => go('/')}>← {T.back}</button><h1>{T.preview}</h1><p className="muted">{T.previewBadge}</p></div>
-      <div className="sp-list pv-grid">
-        {SEASONS.map((s) => (
-          <button key={s.n} className="pv-card" data-season={s.n} onClick={() => go(`/preview/${s.n}`)}>
-            <i className="grain" /><span className="band-n">{s.n}</span><b>{s.name}</b><small>{s.en}</small>
-          </button>
-        ))}
       </div>
     </main>
   );

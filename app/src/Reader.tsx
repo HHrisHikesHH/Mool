@@ -3,6 +3,7 @@ import { SOURCES, epsOf, type Ep, type Page } from './content';
 import { Panel, isSilent } from './Panel';
 import { Sheet } from './Sheet';
 import { SizeControl } from './SizeControl';
+import { FullscreenButton } from './FullscreenButton';
 import { go, savePos, useStore } from './store';
 import { T, TAG_HELP, TAG_LABEL } from './ui';
 
@@ -81,6 +82,7 @@ export function Reader({ ep, theme, preview }: { ep: Ep; theme: number; preview?
         <header className="r-top">
           <button className="icon" onClick={() => go(exit)} aria-label={T.back}>←</button>
           <span className="r-title">{ep.title}</span>
+          <FullscreenButton />
           <button className="icon" onClick={() => setSheet('size')} aria-label={T.textSize}>अ</button>
           {page && <button className={`ring ${ringOf(page.tags)}`} onClick={() => setSheet('src')} aria-label={T.sources}><span>{T.sources}</span></button>}
         </header>

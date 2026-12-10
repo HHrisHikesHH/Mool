@@ -32,6 +32,8 @@ export const T = {
   previewBadge: 'थीम पूर्वावलोकन · अभी कोई चित्र नहीं, सिर्फ़ ढाँचा',
   openEps: 'कथाएँ खोलें',
   openPreview: 'इस सीज़न का नमूना देखें',
+  fsEnter: 'पूरी स्क्रीन',
+  fsExit: 'पूरी स्क्रीन से बाहर',
   tapWide: 'छूकर खोलिए',
 };
 export const TAG_LABEL: Record<string, string> = {
