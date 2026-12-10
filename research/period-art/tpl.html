@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOOL · real period art per season</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Kadwa:wght@400;700&family=Martel:wght@400;700&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1a120c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.5 Hind,system-ui,sans-serif;color:var(--ink);background:#14100c}
+a{color:inherit}
+.top{padding:28px max(5vw,16px) 20px;background:#14100c;color:#efe3c8}
+.top h1{font:700 clamp(28px,4vw,44px)/1.1 Kadwa,serif;margin:0 0 8px}
+.top p{max-width:72ch;margin:6px 0;color:#d9cbb0}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.nav a{padding:8px 14px;border:1px solid #6b5640;border-radius:20px;text-decoration:none;font-size:14px}
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:13px}
+.season{padding:28px max(4vw,14px) 36px}
+.s1{background:#2b1f17;color:#efe3c8}.s2{background:#d9d2bd;color:#1e2236}.s3{background:#e3dcc4;color:#14120f}.s4{background:#6e4a2c;color:#f6ecd0}
+.band-h h2{font:700 clamp(26px,3.4vw,40px)/1.1 Kadwa,serif;margin:0}
+.s3 .band-h h2{font-family:Martel,serif}
+.sub{margin:4px 0 0;font-weight:600}.sub2{margin:2px 0 0;opacity:.8;font-size:14px}
+.trad{margin-top:30px}
+.th{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.th h3{font:700 22px/1.2 Kadwa,serif;margin:0}
+.tag{font-size:12px;padding:2px 9px;border-radius:10px;font-weight:600;white-space:nowrap}
+.ok{background:#2e6b3a;color:#fff}.mx{background:#a3741c;color:#fff}.cn{background:#8a2e1c;color:#fff}
+.meta{margin:6px 0 0;font-size:14px;max-width:90ch}.note{margin:6px 0 0;font-size:14px;font-style:italic;max-width:90ch;opacity:.9}
+.row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 2px 10px}
+.card{flex:0 0 min(300px,78vw);scroll-snap-align:start;margin:0;background:rgba(255,255,255,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.s2 .card,.s3 .card{background:rgba(0,0,0,.05)}
+.card img{display:block;width:100%;height:230px;object-fit:cover;background:#0003}
+.card figcaption{padding:10px 12px 12px;font-size:14px;display:flex;flex-direction:column;gap:4px}
+.cap-top{display:flex;justify-content:space-between;align-items:center}
+.pid{font-size:12px;font-weight:600;opacity:.75}
+.pick{font-size:22px;line-height:1;background:none;border:0;color:inherit;cursor:pointer;min-width:44px;min-height:36px}
+.pick[aria-pressed=true]{color:#e8b04a}
+.card.on{outline:3px solid #e8b04a}
+.d{opacity:.8;font-size:13px}.g{font-size:14px}.l{font-size:12px;opacity:.75;margin-top:auto}
+.gap{margin-top:26px;padding:12px 14px;border-left:4px solid currentColor;font-size:14px;max-width:95ch;background:rgba(0,0,0,.12)}
+.bar{position:sticky;bottom:0;background:#14100c;color:#efe3c8;padding:10px max(4vw,14px);display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;z-index:5}
+.bar button{font:inherit;padding:8px 14px;border-radius:6px;border:1px solid #6b5640;background:#2b1f17;color:#efe3c8;cursor:pointer;min-height:40px}
+#picks{flex:1;min-width:200px}
+</style></head><body>
+<div class="top">
+<h1>Real art from each season's time and place</h1>
+<p>%%N%% real artworks, grouped by tradition, for you to choose a painting style by eye. Paintings come first; where an era left no paintings, the closest surviving art (pottery, clay, stone) is shown and marked as a gap.</p>
+<p>Tap an image to open it large. Tap ☆ to mark favourites; your marks are listed in the bar at the bottom so you can copy and send them. Every image is public domain or openly licensed on Wikimedia Commons; "source" opens its page with full credits.</p>
+<div class="legend"><span class="tag ok">People's art</span><span class="tag mx">Mixed patronage</span><span class="tag cn">Caution: court or colonial</span></div>
+<nav class="nav"><a href="#s1">Season 1</a><a href="#s2">Season 2</a><a href="#s3">Season 3</a><a href="#s4">Season 4</a></nav>
+</div>
+%%BODY%%
+<div class="bar"><span id="picks">No favourites yet.</span><button id="copy">Copy my picks</button><button id="clear">Clear</button></div>
+<script>
+{const K='mool-art-picks';let P=[];try{P=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+const cards=[...document.querySelectorAll('.card')];
+const sync=()=>{cards.forEach(c=>{const on=P.includes(c.dataset.id);c.classList.toggle('on',on);const b=c.querySelector('.pick');b.setAttribute('aria-pressed',on);b.textContent=on?'★':'☆'});
+document.getElementById('picks').textContent=P.length?'Picks: '+P.join(', '):'No favourites yet.';try{localStorage.setItem(K,JSON.stringify(P))}catch(e){}};
+cards.forEach(c=>c.querySelector('.pick').addEventListener('click',()=>{const id=c.dataset.id;P=P.includes(id)?P.filter(x=>x!==id):[...P,id];sync()}));
+document.getElementById('copy').addEventListener('click',async()=>{const t=P.map(id=>{const c=cards.find(x=>x.dataset.id===id);return id+' '+c.dataset.name}).join('\n');try{await navigator.clipboard.writeText(t||'(none)');document.getElementById('copy').textContent='Copied'}catch(e){document.getElementById('copy').textContent='Copy failed'}});
+document.getElementById('clear').addEventListener('click',()=>{P=[];sync()});sync();}
+</script></body></html>
