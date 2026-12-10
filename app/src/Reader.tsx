@@ -44,7 +44,7 @@ export function Reader({ ep, theme, preview }: { ep: Ep; theme: number; preview?
       onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
       onTouchEnd={(e) => { if (touch.current == null) return; const d = e.changedTouches[0].clientX - touch.current; touch.current = null; if (Math.abs(d) > 60) to(i + (d < 0 ? 1 : -1)); }}>
       <div className="stage" key={page?.id ?? 'end'}>
-        {page && !silent && <div className="panel-clip"><Panel dir={ep.artDir} page={page} meta={meta} season={theme} /></div>}
+        {page && !silent && <div className="panel-clip"><Panel dir={ep.artDir} page={page} meta={meta} season={theme} showcase={preview ? [...(page.id === 'p01' ? [`sakshi-s${theme}-turn`] : []), `s${theme}-hero`] : undefined} /></div>}
         <i className="vig" /><i className="frame" />
         {page && silent && <div className="silent"><p>{page.text.join(' ')}</p></div>}
         {page && !silent && (

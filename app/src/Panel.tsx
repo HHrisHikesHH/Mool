@@ -12,11 +12,13 @@ const BASE = import.meta.env.BASE_URL;
 const hash = (s: string) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rng = (seed: number) => () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
 
-export function Panel({ dir, page, meta, season }: { dir: string; page: Page; meta?: ImageMeta; season: number }) {
+// `showcase`: in the theme preview, try these files in art/showcase/ first (uploaded ChatGPT pictures), then the stand-in.
+export function Panel({ dir, page, meta, season, showcase }: { dir: string; page: Page; meta?: ImageMeta; season: number; showcase?: string[] }) {
   const [i, setI] = useState(0);
   const id = panelId(page);
-  if (i >= EXT.length) return <Stand page={page} season={season} real={meta?.kind === 'real'} />;
-  return <img key={i} className="panel-img" src={`${BASE}art/${dir}/${id}.${EXT[i]}`} alt="" onError={() => setI(i + 1)} draggable={false} />;
+  const srcs = showcase ? showcase.flatMap((n) => EXT.map((e) => `${BASE}art/showcase/${n}.${e}`)) : EXT.map((e) => `${BASE}art/${dir}/${id}.${e}`);
+  if (i >= srcs.length) return <Stand page={page} season={season} real={meta?.kind === 'real'} />;
+  return <img key={i} className="panel-img" src={srcs[i]} alt="" onError={() => setI(i + 1)} draggable={false} />;
 }
 
 /** Sakshi in four hands. Permanent marks: folded LEFT ear, right ear up, lean long legs, narrow muzzle, pale LEFT forepaw, kinked tail tip. */
