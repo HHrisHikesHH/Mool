@@ -4,21 +4,21 @@
   --bg: #0e0a07; --bg2: #19120c; --ink: #eadfc6; --muted: #a8977a; --accent: #c4593b; --accent-ink: #fff3e2; --card: #1f1710; --line: #43301f;
   --f-disp: 'Kadwa', serif; --f-body: 'Kadwa', serif; --f-hand: 'Kalam', cursive;
   --ground: linear-gradient(rgba(10,6,4,.12), rgba(10,6,4,.45)), url('/art/app/wall.webp') center/cover no-repeat #0e0a07;
-  --cap-bg: #2b1f17; --cap-ink: #efe3c8; --cap-bd: 2px solid #b0452c; --cap-clip: polygon(0 3%,3% 0,97% 2%,100% 0,100% 96%,97% 100%,2% 98%,0 100%); --cap-sh: 3px 3px 0 #0009;
-  --bub-bg: #efe3c8; --bub-ink: #1a120c; --bub-bd: 2.5px solid #120d0a; --bub-r: 48% 52% 50% 50% / 60% 60% 40% 40%; --bub-who: #b0452c; --f-speech: 'Kalam', cursive; --f-cap: 'Kadwa', serif;
+  --cap-bg: #2b1f17; --cap-ink: #efe3c8; --cap-bd: 2px solid #c4593b; --cap-clip: polygon(0 3%,3% 0,97% 2%,100% 0,100% 96%,97% 100%,2% 98%,0 100%); --cap-sh: 3px 3px 0 #0009;
+  --bub-bg: #efe3c8; --bub-ink: #1a120c; --bub-bd: 2.5px solid #120d0a; --bub-r: 48% 52% 50% 50% / 60% 60% 40% 40%; --bub-who: #963a23; --f-speech: 'Kalam', cursive; --f-cap: 'Kadwa', serif;
   --frame: inset 0 0 0 2px rgba(176,69,44,.5), inset 0 0 40px rgba(0,0,0,.45);
 }
 [data-season="2"] {
-  --bg: #c8bfa4; --bg2: #d9d2bd; --ink: #1e2236; --muted: #54587a; --accent: #3b4a7a; --accent-ink: #f3efe2; --card: #e6e0cf; --line: #3b4a7a;
+  --bg: #c8bfa4; --bg2: #d9d2bd; --ink: #1e2236; --muted: #474b5e; --accent: #7c4f12; --bar: #e0a04a; --accent-ink: #f3efe2; --card: #e6e0cf; --line: #3b4a7a;
   --f-disp: 'Yatra One', 'Eczar', serif; --f-body: 'Tiro Devanagari Hindi', serif; --f-cap: 'Tiro Devanagari Hindi', serif; --f-speech: 'Eczar', serif;
   --ground: radial-gradient(ellipse at 30% 20%, #d8d0b6, #bdb395 80%);
   --cap-bg: #d9d2bd; --cap-ink: #1e2236; --cap-bd: 3px solid #3b4a7a; --cap-clip: none; --cap-sh: 0 0 0 1px #8c8466, 3px 4px 0 rgba(30,34,54,.35);
-  --bub-bg: #e6e0cf; --bub-ink: #1e2236; --bub-bd: 2.5px solid #3b4a7a; --bub-r: 4px; --bub-who: #b8731a;
+  --bub-bg: #e6e0cf; --bub-ink: #1e2236; --bub-bd: 2.5px solid #3b4a7a; --bub-r: 6px; --bub-who: #3b4a7a;
   --frame: inset 0 0 0 7px #3b4a7a, inset 0 0 0 9px #c8bfa4, inset 0 0 0 10px #3b4a7a;
 }
 [data-season="3"] {
   --bg: #e3dcc4; --bg2: #ece4d2; --ink: #14120f; --muted: #5d564b; --accent: #8a3b22; --accent-ink: #fff; --card: #f1ead6; --line: #14120f;
-  --f-disp: 'Rozha One', 'Khand', serif; --f-body: 'Mukta', sans-serif; --f-cap: 'Mukta', sans-serif; --f-speech: 'Khand', sans-serif;
+  --f-disp: 'Rozha One', serif; --f-body: 'Martel', serif; --f-cap: 'Martel', serif; --f-speech: 'Palanquin Dark', sans-serif;
   --ground: linear-gradient(90deg, transparent 49.7%, rgba(20,18,15,.18) 50%, transparent 50.3%), #e3dcc4;
   --cap-bg: #e8e2cd; --cap-ink: #14120f; --cap-bd: 1px solid #14120f; --cap-clip: none; --cap-sh: inset 0 0 0 4px #e8e2cd, inset 0 0 0 5px #14120f;
   --bub-bg: #f1ead6; --bub-ink: #14120f; --bub-bd: 3px solid #14120f; --bub-r: 50% 50% 50% 8% / 60% 60% 40% 40%; --bub-who: #8a3b22;
@@ -26,10 +26,10 @@
 }
 [data-season="4"] {
   --bg: #8a6a4c; --bg2: #6f533a; --ink: #f3e3b8; --muted: #d5bf8f; --accent: #e8b04a; --accent-ink: #2a1708; --card: #6f533a; --line: #e8b04a;
-  --f-disp: 'Poppins', 'Hind', sans-serif; --f-body: 'Hind', sans-serif; --f-cap: 'Hind', sans-serif; --f-speech: 'Kalam', cursive;
+  --f-disp: 'Poppins', 'Hind', sans-serif; --f-body: 'Hind', sans-serif; --f-cap: 'Hind', sans-serif; --f-speech: 'Yatra One', serif;
   --ground: radial-gradient(circle, rgba(42,23,8,.28) 1px, transparent 1.6px) 0 0/9px 9px, #8a6a4c;
   --cap-bg: #f3e3b8; --cap-ink: #2a1708; --cap-bd: 0; --cap-clip: none; --cap-sh: inset 0 -4px 0 #e8b04a;
-  --bub-bg: #f6ecd0; --bub-ink: #2a1708; --bub-bd: 2px solid #2a1708; --bub-r: 18px; --bub-who: #b8731a;
+  --bub-bg: #f6ecd0; --bub-ink: #2a1708; --bub-bd: 2px solid #2a1708; --bub-r: 40% 45% 42% 48% / 55% 50% 50% 45%; --bub-who: #8a5410;
   --frame: none;
 }
 html { background: #0b0806; }
@@ -165,7 +165,7 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .ring.inv { border-style: dashed; opacity: .85; } .ring.inf { border-style: dotted; }
 .badge { position: absolute; left: 50%; top: 11cqh; transform: translateX(-50%); z-index: 6; font: 600 3cqh/1 system-ui, sans-serif; letter-spacing: .04em; padding: .5em 1.2em; border-radius: 99px; background: rgba(240,230,210,.92); color: #1a120c; box-shadow: 0 2px 10px rgba(0,0,0,.4); pointer-events: none; white-space: nowrap; }
 .prog { position: absolute; left: 0; right: 0; bottom: 0; height: 1.2cqh; background: rgba(0,0,0,.35); z-index: 5; }
-.prog i { display: block; height: 100%; background: var(--accent); transition: width .5s; }
+.prog i { display: block; height: 100%; background: var(--bar, var(--accent)); transition: width .5s; }
 .count { position: absolute; right: 2cqw; bottom: 2.2cqh; z-index: 5; font: 2.8cqh/1 system-ui, sans-serif; color: #fff; opacity: .55; text-shadow: 0 1px 3px #000; }
 .credit { position: absolute; left: 2cqw; bottom: 2.2cqh; font: 2.4cqh/1 system-ui; color: #fff; opacity: .5; z-index: 5; }
 .endcard { position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; justify-content: center; padding: 12cqh 10cqw 8cqh; background: color-mix(in srgb, var(--bg) 94%, #000); overflow-y: auto; font-size: .78em; }

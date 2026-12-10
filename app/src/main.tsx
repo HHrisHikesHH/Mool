@@ -23,6 +23,11 @@ import '@fontsource/hind/devanagari-400.css';
 import '@fontsource/hind/latin-400.css';
 import '@fontsource/rozha-one/devanagari-400.css';
 import '@fontsource/rozha-one/latin-400.css';
+import '@fontsource/martel/devanagari-400.css';
+import '@fontsource/martel/devanagari-700.css';
+import '@fontsource/martel/latin-400.css';
+import '@fontsource/palanquin-dark/devanagari-500.css';
+import '@fontsource/palanquin-dark/latin-500.css';
 import './styles.css';
 import App from './App';
 
