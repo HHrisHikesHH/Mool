@@ -25,8 +25,8 @@ An ordinary Indian village dog, the landrace now called the Indian pariah dog or
 | 2 | **Lean, long-legged, narrow-muzzle silhouette** | as the key above | Reads at thumbnail size and in friezes |
 | 3 | **Pale left forepaw + kinked tail tip** | "her LEFT front foot is pale cream up to the wrist, like a sock; the other three feet are brown. The last part of her tail bends sharply at an angle, a crooked kinked tip, visible whether the tail is up, level or tucked" | Line styles keep it as an unfilled area and a sharp angle; colour is not needed |
 
-**Two rules that make the marks work (proposal):**
-1. **The left ear never moves; the right ear is her expression ear.** In every emotion the left flap stays down (it may lift a little at the base in alarm). All ear language (pricked, swivelled, flattened) is done with the right ear. This keeps the mark constant and gives her a readable face.
+**Two rules that make the marks work:**
+1. **The left ear never moves; the right ear is her expression ear** (decided by the user, 2026-12-10). In every emotion the left flap stays down (it may lift a little at the base in alarm). All ear language (pricked, swivelled, flattened) is done with the right ear. This keeps the mark constant and gives her a readable face.
 2. **Her left side faces the camera at the moments that matter.** In profile she faces frame-left, so the folded ear, the pale paw and the tail are all visible. In any frame that shows her whole body, all three marks must be visible; in a close-up, the ear; in a tiny frieze figure, the silhouette and the ear.
 
 **Recognition check (add to `style/visual-guide.md` use):** shrink the picture to about 120 px wide. Can you still find her? If the ear is wrong (both up or both down) or the paw is on the wrong leg, regenerate. ChatGPT often mirrors; check left and right every time.
@@ -100,7 +100,7 @@ Fixed in this PR: the S1 lean sheet asked for a missing front tooth. v3 replaced
 7. **Lineage shown once per season** (seasons/s1/threads.md, item 8): a mother and the named pup together, in that season's style.
 
 ## 7. Open questions for you
-1. **Right ear as her expression ear, left ear fixed** (section 2). Recommended: yes.
+1. ~~Right ear as her expression ear~~ Decided 2026-12-10: yes, left ear fixed.
 2. **The ledger's proposals** for eps 10, 13 and 25 (rope gall as a rhyme with the spit-pot string; a clean final dog).
 3. **S2 split** into relief (eps 6–9) and scroll (eps 10–12) sheets, following the art direction. One extra sheet.
 
