@@ -2,15 +2,16 @@
 
 Save the kept picture as `s3-hero.png` and upload it to `app/public/art/showcase/`.
 
-New ChatGPT chat, outside any Project, GitHub app off. Attach: sakshi-s1-turn.png, sakshi-s3-turn.png. Paste the whole block below.
+New ChatGPT chat, outside any Project, GitHub app off. Attach: sakshi-s1-turn.png, sakshi-s3-turn.png, style-s3.png. Paste the whole block below.
 
-**Attach:** sakshi-s1-turn.png, sakshi-s3-turn.png
+**Attach:** sakshi-s1-turn.png, sakshi-s3-turn.png, style-s3.png
 
 ## Prompt
 ```text
 Attach these images to the chat, in this order:
 Image 1: sakshi-s1-turn.png, IDENTITY MASTER for the dog Sakshi. Copy her anatomy, proportions, coat and her three marks exactly (left ear folded flap, pale left front foot, kinked tail tip); ignore its painting style and layout.
 Image 2: sakshi-s3-turn.png, how she is painted in this season's style. Copy this painting style and her marks.
+Image 3: style-s3.png, style reference only. Copy its painting technique, palette, light and grain; ignore its content and layout.
 
 Epic graphic-novel weight, like painted key art for 300 or Batman v Superman: hard light from behind or above, big flat masses of shadow, monumental framing, heavy grain and dry-brush texture. Painted by hand, never photographic, not 3D, not anime, not a cartoon.
 

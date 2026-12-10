@@ -4,12 +4,13 @@ Save the kept picture as `sakshi-s2-turn.png`.
 
 New ChatGPT chat, outside any Project, GitHub app off. Attach the images listed under "Attach", then copy the whole block below (copy button, top right) and paste it. Do not ask ChatGPT to read this file from the repository.
 
-**Attach:** sakshi-s1-turn.png
+**Attach:** sakshi-s1-turn.png, style-s2.png
 
 ## Prompt
 ```text
 Attach these images to the chat, in this order:
 Image 1: sakshi-s1-turn.png, IDENTITY MASTER for the dog Sakshi. Copy her anatomy, proportions, coat and her three marks exactly (left ear folded flap, pale left front foot, kinked tail tip); ignore its painting style and layout.
+Image 2: style-s2.png, style reference only. Copy its painting technique, palette, light and grain; ignore its content and layout.
 
 Epic graphic-novel weight, like painted key art for 300 or Batman v Superman: hard light from behind or above, big flat masses of shadow, monumental framing, heavy grain and dry-brush texture. Painted by hand, never photographic, not 3D, not anime, not a cartoon.
 
