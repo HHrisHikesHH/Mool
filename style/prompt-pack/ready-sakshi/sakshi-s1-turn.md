@@ -4,12 +4,12 @@ Save the kept picture as `sakshi-s1-turn.png`.
 
 New ChatGPT chat, outside any Project, GitHub app off. Attach the images listed under "Attach", then copy the whole block below (copy button, top right) and paste it. Do not ask ChatGPT to read this file from the repository.
 
-**Attach:** style-s1.png
+**Attach:** style.png
 
 ## Prompt
 ```text
 Attach these images to the chat, in this order:
-Image 1: style-s1.png, style reference only. Copy its painting technique, palette, light and grain; ignore its content and layout.
+Image 1: style.png, style reference only. Copy its painting technique, palette, light and grain; ignore its content and layout.
 
 Epic graphic-novel weight, like painted key art for 300 or Batman v Superman: hard light from behind or above, big flat masses of shadow, monumental framing, heavy grain and dry-brush texture. Painted by hand, never photographic, not 3D, not anime, not a cartoon.
 
