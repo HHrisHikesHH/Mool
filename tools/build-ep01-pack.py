@@ -220,14 +220,14 @@ PANELS = [
   'EWS, low camera, 24mm. Light: white noon sky, hard. Blocking: a ruined city of brick walls and open drains seen from the ground, walls waist-high, drains like veins; no figures. Quiet zone: sky upper half.',
   'The same brick city thousands of years later, a ruin under a white sky: waist-high walls in perfectly regular courses, open drains like veins, a shaded well-shaft, no people, no grand building, a thin trail of dry grass.',
   'T: to the reader (तुम): go there now; no palace, no temple that all agree on; drains, toys, thousands of walls; "किसी एक में, शायद, एक ईंट टेढ़ी है।"', ', people, towers, temples, kings'),
- (43, ['priya', 'sakshi'], 'adult', 'love',
+ (43, ['priya', 'sakshi'], 'old', 'love',
   'MS two-shot, dog height, 35mm. Light: soft evening from frame left. Blocking: an older, grey-haired Priya kneels at a new threshold of a mud-brick house frame left, laying down the first piece of bread; a small girl, her granddaughter, beside her; a brown dog with a folded left ear at the threshold. The lane behind bends. Quiet zone: sky upper right.',
   'A small village of mud-brick houses by a river to the east; the lanes bend, no straight lines. PRIYA, now about fifty-eight, grey and bent, kneels at the new threshold laying down a torn piece of bread; her little granddaughter stands beside her, frowning at it; a brown dog with a folded left ear waits at the step.',
   'B: granddaughter: दादी, पहली रोटी हमेशा उसकी क्यों? Priya: मेरी अम्मा भी यही पूछती थी। (the answer is not given)', ''),
  (44, ['sakshi'], 'adult', 'dread',
   'CU, dog height, 85mm. Light: faint firelight from far frame right. Blocking: the dog\'s head lifting from sleep, nose raised toward frame right (north-west), her LEFT ear toward camera. Quiet zone: black left half.',
   'Night. The brown dog with the folded left ear lifts her head from sleep, nose raised and sniffing the dark toward the right of the frame, the faint orange of far fires glinting on one eye.',
-  'T: one night the wind came from the north-west with smoke and the smell of more cattle than she had ever smelled.', ''),
+  'T: generations pass; one night the wind comes from the north-west with smoke and more cattle than a Sakshi has ever smelled (several centuries sit between the end of the lane and the fires; the dog is a later one of the line).', ''),
  (45, [], None, 'dread',
   'EWS, high camera, 24mm. Light: hundreds of small orange fires; a dark sky. Blocking: across a dark plain a line of hundreds of camp fires runs to the horizon; herds of cattle as black shapes between them; one tall figure at the nearest fire pouring something into the flames. Quiet zone: the black sky.',
   'Night across a wide plain: hundreds of camp fires in a line to the horizon, herds of cattle as dark shapes, tents or carts, smoke rising; at the nearest fire one tall backlit figure pouring a liquid into the flames. No weapons, no soldiers.',
@@ -431,13 +431,15 @@ def plan_md():
 
 PLAN_HEAD = """# Ep 1 plan v2: the epic teller (for approval)
 
+Status 2026-12-11: plan, image pack and the full Hindi text (`pages.json`, 46 panels, checked by `tools/fact-gate.mjs`) are all written. Title changed to **ईंटों की गली / The Lane of Bricks**, because the old title claimed the Indus language had no word for priest, which nobody can know.
+
 Voice decided 2026-12-11: an unnamed **teller who speaks to you** (तुम) at the opening and the close, never says मैं, leads with narration; spoken bubbles only where the words are the event. Study: https://claude.ai/artifact/AN3wxeVp9Sg697fdbgSxTj. Fixed: facts never exaggerated; Sakshi never speaks; no body of a Sakshi shown in this episode.
 
 ## What changed from the first Ep 1 (69 pages)
 | First Ep 1 | New Ep 1 |
 |---|---|
 | 69 pages, Priya from 9 to old, six time jumps | 46 panels in four acts; **one crisis window** (the last winter, panels 19-41); the years before it told by the teller in three panels (15-18) |
-| About 25 exchanges, zinger pairs | **About 10 exchanges**, each one an event (a name given, a crooked brick left, a promise, a refusal) |
+| About 25 two-line exchanges, matched zingers | **About 16 short exchanges (35 spoken lines, most one line)**, each an event or a stake (a name given, a crooked brick left, a hunger, a promise) |
 | Olu the seal-cutter, who talked about priests in Ur | **Cut.** The teller states the absence of a palace or temple once, to the reader (panel 2 and 42) |
 | Bead-drill lesson, clay bead | Cut. Chemmi's want is told by the teller (panel 6) and shown once (panel 7) |
 | Sakshi dies in one line; a pup replaces her a page later | Her death is **not shown** (panel 16: the bread untouched); the line passes in three panels (16-18) |

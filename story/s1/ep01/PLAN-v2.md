@@ -1,12 +1,14 @@
 # Ep 1 plan v2: the epic teller (for approval)
 
+Status 2026-12-11: plan, image pack and the full Hindi text (`pages.json`, 46 panels, checked by `tools/fact-gate.mjs`) are all written. Title changed to **ईंटों की गली / The Lane of Bricks**, because the old title claimed the Indus language had no word for priest, which nobody can know.
+
 Voice decided 2026-12-11: an unnamed **teller who speaks to you** (तुम) at the opening and the close, never says मैं, leads with narration; spoken bubbles only where the words are the event. Study: https://claude.ai/artifact/AN3wxeVp9Sg697fdbgSxTj. Fixed: facts never exaggerated; Sakshi never speaks; no body of a Sakshi shown in this episode.
 
 ## What changed from the first Ep 1 (69 pages)
 | First Ep 1 | New Ep 1 |
 |---|---|
 | 69 pages, Priya from 9 to old, six time jumps | 46 panels in four acts; **one crisis window** (the last winter, panels 19-41); the years before it told by the teller in three panels (15-18) |
-| About 25 exchanges, zinger pairs | **About 10 exchanges**, each one an event (a name given, a crooked brick left, a promise, a refusal) |
+| About 25 two-line exchanges, matched zingers | **About 16 short exchanges (35 spoken lines, most one line)**, each an event or a stake (a name given, a crooked brick left, a hunger, a promise) |
 | Olu the seal-cutter, who talked about priests in Ur | **Cut.** The teller states the absence of a palace or temple once, to the reader (panel 2 and 42) |
 | Bead-drill lesson, clay bead | Cut. Chemmi's want is told by the teller (panel 6) and shown once (panel 7) |
 | Sakshi dies in one line; a pup replaces her a page later | Her death is **not shown** (panel 16: the bread untouched); the line passes in three panels (16-18) |
@@ -83,7 +85,7 @@ Linked prompts below. Image numbers match the pack: panel N is `s1e01-pNN`.
 | 41 | The last winter | grief | SPLASH, wide, low camera, 35mm | [s1e01-p41](../../../style/prompt-pack/ep01/s1e01-p41.md): A bullock cart carries PRIYA and NEELU away along the lane, seen from behind, the cart small; Priya sits facing forward, holding a tiny clay toy cart... | T: "प्रिया ने पीछे मुड़कर नहीं देखा। साक्षी ने देखा।" (the peak; and the refrain "और साक्षी ने देखा") |
 | 42 | The fires | dread | EWS, low camera, 24mm | [s1e01-p42](../../../style/prompt-pack/ep01/s1e01-p42.md): The same brick city thousands of years later, a ruin under a white sky: waist-high walls in perfectly regular courses, open drains like veins, a... | T: to the reader (तुम): go there now; no palace, no temple that all agree on; drains, toys, thousands of walls; "किसी एक में, शायद, एक ईंट टेढ़ी है।" |
 | 43 | The fires | love | MS two-shot, dog height, 35mm | [s1e01-p43](../../../style/prompt-pack/ep01/s1e01-p43.md): A small village of mud-brick houses by a river to the east; the lanes bend, no straight lines. PRIYA, now about fifty-eight, grey and bent, kneels at... | B: granddaughter: दादी, पहली रोटी हमेशा उसकी क्यों? Priya: मेरी अम्मा भी यही पूछती थी। (the answer is not given) |
-| 44 | The fires | dread | CU, dog height, 85mm | [s1e01-p44](../../../style/prompt-pack/ep01/s1e01-p44.md): Night. The brown dog with the folded left ear lifts her head from sleep, nose raised and sniffing the dark toward the right of the frame, the faint... | T: one night the wind came from the north-west with smoke and the smell of more cattle than she had ever smelled. |
+| 44 | The fires | dread | CU, dog height, 85mm | [s1e01-p44](../../../style/prompt-pack/ep01/s1e01-p44.md): Night. The brown dog with the folded left ear lifts her head from sleep, nose raised and sniffing the dark toward the right of the frame, the faint... | T: generations pass; one night the wind comes from the north-west with smoke and more cattle than a Sakshi has ever smelled (several centuries sit between the end of the lane and the fires; the dog is a later one of the line). |
 | 45 | The fires | dread | EWS, high camera, 24mm | [s1e01-p45](../../../style/prompt-pack/ep01/s1e01-p45.md): Night across a wide plain: hundreds of camp fires in a line to the horizon, herds of cattle as dark shapes, tents or carts, smoke rising; at the... | T: they came seeking grazing for their herds; the speech at their fires held a word the lane never had (the word that opens Ep 2). Not an invasion claim: genetics shows steppe-related ancestry reaching north-west South Asia in the 2nd millennium BCE (documented); language link inferred. |
 | 46 | The fires | dread | ECU eyes strip, dog height, macro 100mm | [s1e01-p46](../../../style/prompt-pack/ep01/s1e01-p46.md): Extreme close-up of one wide-awake brown dog's eye in the dark, a long thin row of small orange fires reflected across it, the pupil... | T: nothing, or one flat line: the ring closes on the opening eye (compare panel 1). Open loop into Ep 2. |
 
