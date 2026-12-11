@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { ImageMeta, Page } from './content';
 import { T } from './ui';
 
@@ -11,6 +11,38 @@ const EXT = ['webp', 'jpg', 'png'];
 const BASE = import.meta.env.BASE_URL;
 const hash = (s: string) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rng = (seed: number) => () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
+
+// Keep decoded images for pages within ±R of the reader; drop the rest (HTTP cache still serves revisits).
+const R = 5;
+const win = new Map<string, HTMLImageElement>(); // loaded or loading
+let queue: string[] = [];
+let active = 0;
+const MAXC = 3; // few parallel preloads so the current page's image is never starved
+function pump() {
+  while (active < MAXC && queue.length) {
+    const u = queue.shift()!;
+    if (win.has(u)) continue;
+    const im = new Image(); im.decoding = 'async'; win.set(u, im); active++;
+    const done = () => { active--; pump(); };
+    im.onload = done; im.onerror = () => { win.delete(u); done(); };
+    im.src = u;
+  }
+}
+export function usePanelWindow(dir: string, pages: Page[], idx: number, off?: boolean) {
+  useEffect(() => {
+    if (off) return;
+    const want: [string, number][] = [];
+    for (let k = Math.max(0, idx - R); k <= Math.min(pages.length - 1, idx + R); k++) {
+      const p = pages[k]; if (!p || isSilent(p)) continue;
+      want.push([`${BASE}art/${dir}/${panelId(p)}.webp`, Math.abs(k - idx)]);
+    }
+    const keep = new Set(want.map(([u]) => u));
+    for (const [u, im] of win) if (!keep.has(u) && im.complete) win.delete(u); // drop loaded ones outside the window (never abort in-flight)
+    want.sort((a, b) => a[1] - b[1]);
+    queue = want.map(([u]) => u).filter((u) => !win.has(u));
+    pump();
+  }, [dir, pages, idx, off]);
+}
 
 // `showcase`: in the theme preview, try these files in art/showcase/ first (uploaded ChatGPT pictures), then the stand-in.
 export function Panel({ dir, page, meta, season, showcase }: { dir: string; page: Page; meta?: ImageMeta; season: number; showcase?: string[] }) {
