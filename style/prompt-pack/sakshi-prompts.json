@@ -1,0 +1,289 @@
+{
+ "readme": "Sakshi sheets across all four seasons. Source of truth: style/sakshi-bible.md. Built by tools/build-prompts.mjs into style/prompt-pack/ready-sakshi/ and SAKSHI-START.md. The 'sakshi' block is also used by the S1 pack. Season style words are provisional until style/season-themes.md is locked.",
+ "blocks": {
+  "sakshi": "Sakshi: an ordinary Indian village dog (pariah type), female, NOT a breed and NOT cute. Square frame: height at the shoulder about equal to body length; long legs, the elbow at or below half her height; deep narrow chest, tucked belly. Wedge-shaped head, a narrow muzzle as long as the skull, almond dark-brown steady eyes. Short plain brown coat. Her age and body condition are stated in the scene. Three marks that must ALWAYS be correct: (1) her LEFT ear folds over and hangs down like a flap, her RIGHT ear stands upright and pricked; the left flap never lifts; (2) her LEFT FRONT FOOT is pale cream up to the wrist like a sock, the other three feet are brown; (3) the last part of her tail bends sharply at an angle, a crooked kinked tip, visible whether the tail is up, level or tucked. Check left and right carefully: do not mirror the marks. She is a dog, never humanised: no human smile, no tears, no eyebrows, never on hind legs.",
+  "epic": "Epic graphic-novel weight, like painted key art for 300 or Batman v Superman: hard light from behind or above, big flat masses of shadow, monumental framing, heavy grain and dry-brush texture. Painted by hand, never photographic, not 3D, not anime, not a cartoon.",
+  "canvas": "Canvas: a 3:2 landscape image (1536 x 1024 pixels), composed for a 19.5:9 cinema crop: keep every figure and anything important inside the full width and the middle 70 percent of the height. The top 15 percent and bottom 15 percent are plain continuation of the background, empty, because they will be cropped away.",
+  "negatives": "Do not include: text, lettering, labels, numbers, signatures, watermarks, frames, orange or pink sunset colours, glowing digital effects, modern objects, photorealistic fur, lens flare, glossy CGI, soft pet-portrait lighting, cartoon or anime style, 3D rendering, blood, open wounds, gore, extra legs, a cute dog, a breed dog, a dog with both ears up, a dog with both ears down, people (except a single leg or hand where described), scenery."
+ },
+ "seasons": {
+  "s1": "Season style (c. 3300 BCE to 200 CE): painted on a rock-shelter wall with earth pigments. Thin red-ochre line and flat soot-black masses on a grainy sandstone ground, bone-white highlights, warm umber washes; drawn with the economy of a Bhimbetka rock-art animal but with full painted volume. Near-monochrome; the only strong colour is deep red ochre. Inside her outline, the pale left forepaw is bare rock left unpainted.",
+  "s2": "Season style (c. 560 BCE onward): carved and painted in the manner of an early Indian stone relief from the Sanchi and Bharhut railings. Firm profile, solid rounded body raised from a warm sandstone ground, a thin lime-white wash, shadows in deep indigo instead of black, flat bright noon light, one small saffron accent. Her pale left forepaw is a smooth lighter band of polished stone at the wrist, like a carved anklet.",
+  "s2scroll": "Season style (c. 300 to 1650 CE): a Bengal patua scroll painting on cloth. One fluid brush outline, flat earth and indigo colour, a plain cloth ground with a faint weave, a small saffron accent, a narrow painted border band at top and bottom only. Her pale left forepaw is plain cloth left uncoloured.",
+  "s3": "Season style (1818 to 1956): a Kalighat bazaar painting. One bold sweeping black outline that swells and thins like a brush stroke, flat colour, plain pale paper ground; shadows built from Battala woodcut cross-hatching; faint newsprint grain; one red-brown accent. Her pale left forepaw is the one area left plain paper, never hatched.",
+  "s4": "Season style (1956 to today): drawn on a rough mud-and-lime village wall. One continuous line made with a brush or a finger in dark earth colour, chalk-white touches, and one warm window-yellow as the only accent. The epic weight comes from scale and close framing; she can look straight at us. Her pale left forepaw is a chalk-white fill."
+ },
+ "layouts": {
+  "turn": "Character turnaround on a plain background (the season's own ground, evenly lit, no scenery), no text, no labels. Five figures of the SAME dog in one row at the same scale, all adult and healthy: (1) left profile facing left, standing, so the folded left ear and pale left forepaw face us; (2) front view, standing; (3) three-quarter view from behind, tail held level so the kinked tip is clear; (4) right profile facing right; (5) a large head-and-shoulders close-up, three-quarter left.",
+  "emo": "Emotion sheet on a plain background (the season's own ground, evenly lit, no scenery), no text, no labels. The SAME dog shown {n} times in one row at the same scale, each showing one feeling only through real dog body language, in this order from left to right:",
+  "lineage": "Lineage sheet on a plain background, no text. Left: the adult mother lying on her side, calm, nursing. Right of her, a litter of four pups about six weeks old. ONE pup, sitting a little apart and looking up, carries all three marks of the line exactly like her mother: left ear folded flap, pale left front foot, kinked tail tip. The other three pups are different: one is pale fawn, one has both ears up, one has a straight tail; none of them has all three marks.",
+  "marks": "Aftermath sheet on a plain background, no text, no blood, no open wounds, no gore. The SAME dog shown {n} times in one row, each a separate moment AFTER harm, read calmly from mid-distance; the harm is never shown happening:"
+ },
+ "emotions": {
+  "love": "LOVE: leaning her whole weight sideways into a bare human leg that enters from the frame edge (only the leg from the knee down, no body), head pressed in, right ear soft and relaxed, tail low in a slow sweep, eyes half-closed.",
+  "calm": "CALM: lying on a threshold stone, chin on her front paws, right ear relaxed, tail resting on the ground, eyes open and slow.",
+  "joy": "JOY: a play bow, front legs down and hindquarters up, mouth open, tongue out, right ear up and loose, tail high and wide.",
+  "hope": "HOPE: standing, head lifting toward light from the left edge, weight shifting forward into one first step, right ear pricked forward, tail rising to level.",
+  "fear": "FEAR: body crouched low and trembling, fur lifted along the back, right ear flattened back hard, tail tucked tight under the belly, whites of the eyes showing, licking her nose.",
+  "anger": "ANGER and HATRED: legs stiff, weight forward, hackles raised from neck to tail, right ear hard forward, tail stiff and high, a hard stare, lips lifted off the teeth in a held growl. Still, not attacking.",
+  "grief": "GRIEF: lying pressed flat against a folded piece of cloth on the ground (belonging to someone gone), chin down, right ear flat, tail limp, eyes open and unfocused.",
+  "shame": "SHAME: making herself small, crouched with her head below her shoulders, turned away from us, licking her lips, right ear back and down, tail tucked, eyes looking away.",
+  "disgust": "DISGUST: whole head turned sharply away from something on the ground, nose wrinkled, one step backward, lips tight, right ear turned away, tail low and still."
+ },
+ "refs": {
+  "sakshi-s1-turn": {
+   "title": "Sakshi turnaround, S1 (IDENTITY MASTER)",
+   "season": "s1",
+   "layout": "turn",
+   "prompt": "",
+   "attach": [
+    "style"
+   ],
+   "ep": 1,
+   "note": "Make first. Every other Sakshi sheet attaches it."
+  },
+  "sakshi-lineage": {
+   "title": "Sakshi lineage: mother and litter, S1",
+   "season": "s1",
+   "layout": "lineage",
+   "prompt": "",
+   "attach": [
+    "style",
+    "sakshi-s1-turn"
+   ],
+   "ep": 1,
+   "note": "Pups rule, bible section 6"
+  },
+  "sakshi-s1-warm": {
+   "title": "Sakshi emotions, warm, S1",
+   "season": "s1",
+   "layout": "emo",
+   "prompt": [
+    "love",
+    "calm",
+    "joy",
+    "hope"
+   ],
+   "attach": [
+    "style",
+    "sakshi-s1-turn"
+   ],
+   "ep": 1,
+   "note": ""
+  },
+  "sakshi-s1-dark": {
+   "title": "Sakshi emotions, dark, S1",
+   "season": "s1",
+   "layout": "emo",
+   "prompt": [
+    "fear",
+    "anger",
+    "grief",
+    "shame",
+    "disgust"
+   ],
+   "attach": [
+    "style",
+    "sakshi-s1-turn"
+   ],
+   "ep": 1,
+   "note": ""
+  },
+  "sakshi-s1-marks": {
+   "title": "Sakshi aftermath marks, S1",
+   "season": "s1",
+   "layout": "marks",
+   "prompt": [
+    "Ep 2 aftermath: walking away from firelight, a small singed darker patch of fur on her RIGHT shoulder, looking back once, tail low.",
+    "Ep 4 aftermath: thin, ribs showing along her side, standing outside a low mud wall, holding a piece of flatbread in her mouth.",
+    "Ep 4 aftermath: walking with a limp on her RIGHT hind leg, thin, head steady."
+   ],
+   "attach": [
+    "style",
+    "sakshi-s1-turn"
+   ],
+   "ep": 2,
+   "note": ""
+  },
+  "sakshi-s2-turn": {
+   "title": "Sakshi turnaround, S2 relief (eps 6-9)",
+   "season": "s2",
+   "layout": "turn",
+   "prompt": "",
+   "attach": [
+    "sakshi-s1-turn"
+   ],
+   "ep": 6,
+   "note": ""
+  },
+  "sakshi-s2-warm": {
+   "title": "Sakshi emotions, warm, S2 relief (eps 6-9)",
+   "season": "s2",
+   "layout": "emo",
+   "prompt": [
+    "love",
+    "calm",
+    "joy",
+    "hope"
+   ],
+   "attach": [
+    "sakshi-s1-turn",
+    "sakshi-s2-turn"
+   ],
+   "ep": 6,
+   "note": ""
+  },
+  "sakshi-s2-dark": {
+   "title": "Sakshi emotions, dark, S2 relief (eps 6-9)",
+   "season": "s2",
+   "layout": "emo",
+   "prompt": [
+    "fear",
+    "anger",
+    "grief",
+    "shame",
+    "disgust"
+   ],
+   "attach": [
+    "sakshi-s1-turn",
+    "sakshi-s2-turn"
+   ],
+   "ep": 6,
+   "note": ""
+  },
+  "sakshi-s2scroll-turn": {
+   "title": "Sakshi turnaround, S2 scroll (eps 10-12)",
+   "season": "s2scroll",
+   "layout": "turn",
+   "prompt": "",
+   "attach": [
+    "sakshi-s1-turn"
+   ],
+   "ep": 10,
+   "note": ""
+  },
+  "sakshi-s2-marks": {
+   "title": "Sakshi aftermath marks, S2 scroll (ep 10)",
+   "season": "s2scroll",
+   "layout": "marks",
+   "prompt": [
+    "Ep 10 aftermath: sitting again at a stone gateway after being driven off, a small notch cut out of her upright RIGHT ear, dust on her coat, steady gaze.",
+    "Ep 10: the same notch, healed, two days later, lying across the gateway, refusing to leave."
+   ],
+   "attach": [
+    "sakshi-s1-turn",
+    "sakshi-s2scroll-turn"
+   ],
+   "ep": 10,
+   "note": ""
+  },
+  "sakshi-s3-turn": {
+   "title": "Sakshi turnaround, S3",
+   "season": "s3",
+   "layout": "turn",
+   "prompt": "",
+   "attach": [
+    "sakshi-s1-turn"
+   ],
+   "ep": 13,
+   "note": ""
+  },
+  "sakshi-s3-warm": {
+   "title": "Sakshi emotions, warm, S3",
+   "season": "s3",
+   "layout": "emo",
+   "prompt": [
+    "love",
+    "calm",
+    "joy",
+    "hope"
+   ],
+   "attach": [
+    "sakshi-s1-turn",
+    "sakshi-s3-turn"
+   ],
+   "ep": 13,
+   "note": ""
+  },
+  "sakshi-s3-dark": {
+   "title": "Sakshi emotions, dark, S3",
+   "season": "s3",
+   "layout": "emo",
+   "prompt": [
+    "fear",
+    "anger",
+    "grief",
+    "shame",
+    "disgust"
+   ],
+   "attach": [
+    "sakshi-s1-turn",
+    "sakshi-s3-turn"
+   ],
+   "ep": 13,
+   "note": ""
+  },
+  "sakshi-s3-marks": {
+   "title": "Sakshi aftermath marks, S3",
+   "season": "s3",
+   "layout": "marks",
+   "prompt": [
+    "Ep 13: tied by a rope to a post at the side of a road, a worn rope gall around her neck, sitting very still, looking at the road.",
+    "Ep 14 aftermath: a small healing cut on her brow above the RIGHT eye, a limp on her RIGHT foreleg, drinking from water poured into a clay dish by an unseen hand.",
+    "Ep 19 aftermath: standing at the edge of stone steps, healing welts along her RIGHT flank, an empty space beside her where a pup should be, looking at that space."
+   ],
+   "attach": [
+    "sakshi-s1-turn",
+    "sakshi-s3-turn"
+   ],
+   "ep": 13,
+   "note": ""
+  },
+  "sakshi-s4-turn": {
+   "title": "Sakshi turnaround, S4",
+   "season": "s4",
+   "layout": "turn",
+   "prompt": "",
+   "attach": [
+    "sakshi-s1-turn"
+   ],
+   "ep": 23,
+   "note": ""
+  },
+  "sakshi-s4-warm": {
+   "title": "Sakshi emotions, warm, S4",
+   "season": "s4",
+   "layout": "emo",
+   "prompt": [
+    "love",
+    "calm",
+    "joy",
+    "hope"
+   ],
+   "attach": [
+    "sakshi-s1-turn",
+    "sakshi-s4-turn"
+   ],
+   "ep": 23,
+   "note": ""
+  },
+  "sakshi-s4-dark": {
+   "title": "Sakshi emotions, dark, S4",
+   "season": "s4",
+   "layout": "emo",
+   "prompt": [
+    "fear",
+    "anger",
+    "grief",
+    "shame",
+    "disgust"
+   ],
+   "attach": [
+    "sakshi-s1-turn",
+    "sakshi-s4-turn"
+   ],
+   "ep": 23,
+   "note": ""
+  }
+ }
+}

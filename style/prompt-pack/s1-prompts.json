@@ -23,26 +23,27 @@
   "sakshi-young": {
    "title": "Sakshi, young",
    "kind": "char",
-   "prompt": "A brown pup, about four months old, round belly, left ear folded over and right ear upright, sitting upright and watching, calm. Show the same pup in all three views.",
+   "prompt": "The same dog as on the identity master sheet, as a brown pup about four months old: round belly, the same three marks already present (left ear folded over, pale left front foot, kinked tail tip), sitting upright and watching, calm. Show the same pup in all three views.",
    "ep": 1,
    "attach": [
-    "style"
+    "style",
+    "sakshi-s1-turn"
    ]
   },
   "sakshi-adult": {
    "title": "Sakshi, fed adult",
    "kind": "char",
-   "prompt": "The adult Sakshi, well fed but lean-legged, glossy short brown coat, relaxed and steady, left ear folded over, right ear upright and pricked.",
+   "prompt": "The adult Sakshi exactly as on the identity master sheet: well fed but lean-legged, glossy short brown coat, relaxed and steady, left ear folded over, right ear upright and pricked, pale left front foot, kinked tail tip.",
    "ep": 1,
    "attach": [
     "style",
-    "sakshi-young"
+    "sakshi-s1-turn"
    ]
   },
   "sakshi-lean": {
    "title": "Sakshi, lean",
    "kind": "char",
-   "prompt": "Sakshi, older and lean, ribs faintly visible, dull coat, standing square and braced, left ear folded over, right ear upright; in one view a front tooth is missing.",
+   "prompt": "Sakshi, older and lean, ribs faintly visible, dull coat, standing square and braced, left ear folded over, right ear upright.",
    "ep": 1,
    "attach": [
     "style",
