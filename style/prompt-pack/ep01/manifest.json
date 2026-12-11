@@ -1,0 +1,606 @@
+{
+ "dest": "art-inbox/s1e01",
+ "existing": [
+  "style-s1",
+  "sakshi-s1-turn"
+ ],
+ "order": [
+  {
+   "id": "ref-priya",
+   "title": "Reference sheet: Priya at 9, 25 and 55",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 25,
+   "role": "ref"
+  },
+  {
+   "id": "ref-sakshi",
+   "title": "Reference sheet: Sakshi at three ages (pup, adult, old)",
+   "refs": [
+    "sakshi-s1-turn",
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 19,
+   "role": "ref"
+  },
+  {
+   "id": "ref-lane",
+   "title": "Reference sheet: the lane, house and wall",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 15,
+   "role": "ref"
+  },
+  {
+   "id": "ref-kannu",
+   "title": "Reference sheet: Kannu at 35, 55 and 75",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 11,
+   "role": "ref"
+  },
+  {
+   "id": "ref-neelu",
+   "title": "Reference sheet: Neelu and his family",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 7,
+   "role": "ref"
+  },
+  {
+   "id": "ref-chemmi",
+   "title": "Reference sheet: Chemmi, the bead-maker",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 3,
+   "role": "ref"
+  },
+  {
+   "id": "s1e01-p01",
+   "title": "Ep 1, panel 01 (The lane, wonder)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p02",
+   "title": "Ep 1, panel 02 (The lane, wonder)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p03",
+   "title": "Ep 1, panel 03 (The lane, calm)",
+   "refs": [
+    "style-s1",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p04",
+   "title": "Ep 1, panel 04 (The lane, calm)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p05",
+   "title": "Ep 1, panel 05 (The lane, pride)",
+   "refs": [
+    "style-s1",
+    "ref-kannu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p06",
+   "title": "Ep 1, panel 06 (The lane, calm)",
+   "refs": [
+    "style-s1",
+    "ref-chemmi",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p07",
+   "title": "Ep 1, panel 07 (The lane, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-priya",
+    "ref-chemmi"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p08",
+   "title": "Ep 1, panel 08 (The lane, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p09",
+   "title": "Ep 1, panel 09 (The lane, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-kannu",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p10",
+   "title": "Ep 1, panel 10 (The lane, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p11",
+   "title": "Ep 1, panel 11 (The lane, love)",
+   "refs": [
+    "style-s1",
+    "ref-kannu",
+    "ref-priya",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p12",
+   "title": "Ep 1, panel 12 (The lane, love)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p13",
+   "title": "Ep 1, panel 13 (The lane, love)",
+   "refs": [
+    "style-s1",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p14",
+   "title": "Ep 1, panel 14 (The lane, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-kannu",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p15",
+   "title": "Ep 1, panel 15 (The years, pride)",
+   "refs": [
+    "ref-priya",
+    "ref-kannu",
+    "ref-chemmi",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p16",
+   "title": "Ep 1, panel 16 (The years, grief)",
+   "refs": [
+    "style-s1",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p17",
+   "title": "Ep 1, panel 17 (The years, hope)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-priya",
+    "ref-kannu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p18",
+   "title": "Ep 1, panel 18 (The years, calm)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p19",
+   "title": "Ep 1, panel 19 (The last winter, dread)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p20",
+   "title": "Ep 1, panel 20 (The last winter, dread)",
+   "refs": [
+    "style-s1",
+    "ref-kannu",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p21",
+   "title": "Ep 1, panel 21 (The last winter, love)",
+   "refs": [
+    "ref-sakshi",
+    "ref-kannu",
+    "ref-priya",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p22",
+   "title": "Ep 1, panel 22 (The last winter, love)",
+   "refs": [
+    "style-s1",
+    "ref-kannu",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p23",
+   "title": "Ep 1, panel 23 (The last winter, love)",
+   "refs": [
+    "style-s1",
+    "ref-kannu",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p24",
+   "title": "Ep 1, panel 24 (The last winter, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p25",
+   "title": "Ep 1, panel 25 (The last winter, grief)",
+   "refs": [
+    "ref-sakshi",
+    "ref-priya",
+    "ref-kannu",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p26",
+   "title": "Ep 1, panel 26 (The last winter, defiance)",
+   "refs": [
+    "style-s1",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p27",
+   "title": "Ep 1, panel 27 (The last winter, dread)",
+   "refs": [
+    "style-s1",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p28",
+   "title": "Ep 1, panel 28 (The last winter, anger)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-priya",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p29",
+   "title": "Ep 1, panel 29 (The last winter, anger)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p30",
+   "title": "Ep 1, panel 30 (The last winter, grief)",
+   "refs": [
+    "style-s1",
+    "ref-priya",
+    "ref-neelu",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p31",
+   "title": "Ep 1, panel 31 (The last winter, grief)",
+   "refs": [
+    "style-s1",
+    "ref-neelu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p32",
+   "title": "Ep 1, panel 32 (The last winter, grief)",
+   "refs": [
+    "style-s1",
+    "ref-priya",
+    "ref-neelu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p33",
+   "title": "Ep 1, panel 33 (The last winter, grief)",
+   "refs": [
+    "ref-sakshi",
+    "ref-neelu",
+    "ref-priya",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p34",
+   "title": "Ep 1, panel 34 (The last winter, grief)",
+   "refs": [
+    "style-s1",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p35",
+   "title": "Ep 1, panel 35 (The last winter, anger)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-priya",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p36",
+   "title": "Ep 1, panel 36 (The last winter, grief)",
+   "refs": [
+    "style-s1",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p37",
+   "title": "Ep 1, panel 37 (The last winter, hope)",
+   "refs": [
+    "style-s1",
+    "ref-neelu",
+    "ref-priya",
+    "ref-lane"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p38",
+   "title": "Ep 1, panel 38 (The last winter, grief)",
+   "refs": [
+    "style-s1",
+    "ref-neelu",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p39",
+   "title": "Ep 1, panel 39 (The last winter, love)",
+   "refs": [
+    "style-s1",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p40",
+   "title": "Ep 1, panel 40 (The last winter, grief)",
+   "refs": [
+    "style-s1",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p41",
+   "title": "Ep 1, panel 41 (The last winter, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-priya",
+    "ref-neelu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p42",
+   "title": "Ep 1, panel 42 (The fires, dread)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p43",
+   "title": "Ep 1, panel 43 (The fires, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-priya"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p44",
+   "title": "Ep 1, panel 44 (The fires, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p45",
+   "title": "Ep 1, panel 45 (The fires, dread)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e01-p46",
+   "title": "Ep 1, panel 46 (The fires, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  }
+ ]
+}
