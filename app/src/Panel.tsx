@@ -14,21 +14,33 @@ const rng = (seed: number) => () => { seed = (Math.imul(seed, 1664525) + 1013904
 
 // Keep decoded images for pages within ±R of the reader; drop the rest (HTTP cache still serves revisits).
 const R = 5;
-const win = new Map<string, HTMLImageElement>();
+const win = new Map<string, HTMLImageElement>(); // loaded or loading
+let queue: string[] = [];
+let active = 0;
+const MAXC = 3; // few parallel preloads so the current page's image is never starved
+function pump() {
+  while (active < MAXC && queue.length) {
+    const u = queue.shift()!;
+    if (win.has(u)) continue;
+    const im = new Image(); im.decoding = 'async'; win.set(u, im); active++;
+    const done = () => { active--; pump(); };
+    im.onload = done; im.onerror = () => { win.delete(u); done(); };
+    im.src = u;
+  }
+}
 export function usePanelWindow(dir: string, pages: Page[], idx: number, off?: boolean) {
   useEffect(() => {
     if (off) return;
-    const want = new Map<string, number>();
+    const want: [string, number][] = [];
     for (let k = Math.max(0, idx - R); k <= Math.min(pages.length - 1, idx + R); k++) {
       const p = pages[k]; if (!p || isSilent(p)) continue;
-      want.set(`${BASE}art/${dir}/${panelId(p)}.webp`, Math.abs(k - idx));
+      want.push([`${BASE}art/${dir}/${panelId(p)}.webp`, Math.abs(k - idx)]);
     }
-    for (const [u, im] of win) if (!want.has(u)) { im.src = ''; win.delete(u); }
-    [...want.entries()].sort((a, b) => a[1] - b[1]).forEach(([u, d]) => {
-      if (win.has(u)) return;
-      const im = new Image(); (im as any).fetchPriority = d === 0 ? 'high' : d <= 2 ? 'auto' : 'low';
-      im.decoding = 'async'; im.src = u; im.decode?.().catch(() => {}); win.set(u, im);
-    });
+    const keep = new Set(want.map(([u]) => u));
+    for (const [u, im] of win) if (!keep.has(u) && im.complete) win.delete(u); // drop loaded ones outside the window (never abort in-flight)
+    want.sort((a, b) => a[1] - b[1]);
+    queue = want.map(([u]) => u).filter((u) => !win.has(u));
+    pump();
   }, [dir, pages, idx, off]);
 }
 
