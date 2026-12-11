@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { ImageMeta, Page } from './content';
 import { T } from './ui';
 
@@ -11,6 +11,26 @@ const EXT = ['webp', 'jpg', 'png'];
 const BASE = import.meta.env.BASE_URL;
 const hash = (s: string) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rng = (seed: number) => () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
+
+// Keep decoded images for pages within ±R of the reader; drop the rest (HTTP cache still serves revisits).
+const R = 5;
+const win = new Map<string, HTMLImageElement>();
+export function usePanelWindow(dir: string, pages: Page[], idx: number, off?: boolean) {
+  useEffect(() => {
+    if (off) return;
+    const want = new Map<string, number>();
+    for (let k = Math.max(0, idx - R); k <= Math.min(pages.length - 1, idx + R); k++) {
+      const p = pages[k]; if (!p || isSilent(p)) continue;
+      want.set(`${BASE}art/${dir}/${panelId(p)}.webp`, Math.abs(k - idx));
+    }
+    for (const [u, im] of win) if (!want.has(u)) { im.src = ''; win.delete(u); }
+    [...want.entries()].sort((a, b) => a[1] - b[1]).forEach(([u, d]) => {
+      if (win.has(u)) return;
+      const im = new Image(); (im as any).fetchPriority = d === 0 ? 'high' : d <= 2 ? 'auto' : 'low';
+      im.decoding = 'async'; im.src = u; im.decode?.().catch(() => {}); win.set(u, im);
+    });
+  }, [dir, pages, idx, off]);
+}
 
 // `showcase`: in the theme preview, try these files in art/showcase/ first (uploaded ChatGPT pictures), then the stand-in.
 export function Panel({ dir, page, meta, season, showcase }: { dir: string; page: Page; meta?: ImageMeta; season: number; showcase?: string[] }) {
