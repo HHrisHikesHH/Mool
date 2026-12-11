@@ -1,6 +1,8 @@
+/** Optional per-line placement set in the admin page: x,y = top-left as % of the frame; tail = bubble tail side. */
+export interface Layout { x?: number; y?: number; tail?: 'left' | 'right' }
 export interface Page {
   id: string; scene: string; kind: 'scene' | 'silence' | 'find' | 'source' | 'reveal';
-  text: string[]; voices?: string[]; who?: string[]; brief?: string; image: string; tags: string[]; sources: string[]; note?: string;
+  text: string[]; voices?: string[]; who?: string[]; layout?: (Layout | null)[]; brief?: string; image: string; tags: string[]; sources: string[]; note?: string;
 }
 export interface Episode {
   id: string; season: number; episode: number; title: string; titleEn: string; dates: string; status: string;

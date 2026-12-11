@@ -4,6 +4,7 @@ import { Opening } from './Opening';
 import { Gate } from './Gate';
 import { Home, SeasonPage } from './Home';
 import { Reader } from './Reader';
+import Admin from './Admin';
 import { SIZES, useStore } from './store';
 
 function useHash() {
@@ -26,6 +27,7 @@ export default function App() {
   useEffect(() => { document.documentElement.style.setProperty('--k', String(SIZES[st.size] / 19)); }, [st.size]);
   useEffect(() => { document.documentElement.dataset.season = String(season); }, [season]);
 
+  if (parts[0] === 'admin') return <Admin />; // hidden tool: not linked from anywhere; useless without the owner's GitHub token
   let view;
   if (!opened) view = <Opening onEnter={() => { sessionStorage.setItem('mool.opened', '1'); setOpened(true); }} />;
   else if (pvN) view = <Reader key={'pv' + pvN} ep={EPISODES.find((e) => e.season === 1 && e.episode === 1)!} theme={pvN} preview />;
