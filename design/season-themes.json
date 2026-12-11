@@ -1,0 +1,276 @@
+{
+  "$comment": "MOOL season theme tokens v1 (2026-12-10). Spec and reasons: style/season-themes.md. Status: PROPOSED until the user approves the four themes live. Colours checked with WCAG 2.x contrast; every *Text/*Label pair is >= 4.5:1. Fonts are Google Fonts, all SIL OFL. No sound anywhere.",
+  "version": 1,
+  "status": "proposed",
+  "global": {
+    "aspect": "19.5:9",
+    "orientation": "landscape-only",
+    "captionFontSizePx": 16,
+    "bubbleFontSizePx": 17,
+    "speakerLabelFontSizePx": 11,
+    "lineHeight": { "caption": 1.55, "bubble": 1.35 },
+    "googleFontsCss": "https://fonts.googleapis.com/css2?family=Kadwa:wght@400;700&family=Kalam:wght@400;700&family=Tiro+Devanagari+Hindi&family=Eczar:wght@400;600&family=Rozha+One&family=Martel:wght@400;700&family=Palanquin+Dark:wght@500;600&family=Hind:wght@400;600&family=Yatra+One&display=swap",
+    "reducedMotion": "Respect prefers-reduced-motion: replace every motion below with a 200 ms opacity fade and stop ambient particles.",
+    "sakshiEye": { "blue": "#9db4d4", "yellow": "#d8c47a", "grey": "#8c8c84", "redBecomes": "#6b6a3e" }
+  },
+  "seasons": {
+    "s1": {
+      "name": "निर्माण",
+      "nameStatus": "placeholder",
+      "nameEn": "The Construction",
+      "episodes": [1, 2, 3, 4, 5],
+      "material": "painted rock wall lit by one fire or sun",
+      "palette": {
+        "ground": "#4a3a2c",
+        "groundDeep": "#120d0a",
+        "ink": "#efe3c8",
+        "inkMuted": "#b99a6c",
+        "accent": "#b0452c",
+        "accentOnDark": "#c4593b",
+        "accentInk": "#963a23"
+      },
+      "caption": {
+        "material": "clay slab",
+        "bg": "#2b1f17",
+        "text": "#efe3c8",
+        "border": "#c4593b",
+        "borderWidthPx": 2,
+        "shape": "rough slab: clip-path polygon with 2-3% irregular corners; inner soot outline inset 5px",
+        "shadow": "3px 3px 0 rgba(0,0,0,.55)"
+      },
+      "bubble": {
+        "material": "bone-white pigment daub",
+        "bg": "#efe3c8",
+        "text": "#1a120c",
+        "border": "#120d0a",
+        "borderWidthPx": 2.5,
+        "radius": "48% 52% 50% 50% / 60% 60% 40% 40%",
+        "speakerLabel": "#963a23"
+      },
+      "fonts": {
+        "narration": { "family": "Kadwa", "weight": 400 },
+        "speech": { "family": "Kalam", "weight": 400 },
+        "display": { "family": "Kadwa", "weight": 700 },
+        "speakerLabel": { "family": "Kadwa", "weight": 700 }
+      },
+      "frame": "thin uneven pigment edge, 2px, colour accent at 70% opacity",
+      "progress": "line of walking stick figures in accent",
+      "chapterCard": "hand-print stencil + row of intersecting-circle pottery motif",
+      "motion": {
+        "pageTurn": { "kind": "torch-sweep", "ms": 700, "easing": "cubic-bezier(.4,0,.2,1)" },
+        "imageReveal": { "kind": "pigment-spread", "ms": 900 },
+        "ambient": { "kind": "dust-drift", "particles": 18, "opacity": 0.25 },
+        "holdOnSpeech": true
+      },
+      "evolution": {
+        "kind": "weathering",
+        "describe": "Pigment flakes at the edges of frame, caption and ground; ochre fades towards inkMuted. 0 = fresh, 1 = ruined.",
+        "byEpisode": { "1": 0.0, "2": 0.15, "3": 0.35, "4": 0.6, "5": 0.85 },
+        "motif": { "crookedBrick": { "episode": 1, "times": 1 } }
+      },
+      "sakshiStyle": "red-ochre line figure in the rock-painting manner, folded left ear"
+    },
+    "s2": {
+      "name": "इनकार",
+      "nameStatus": "placeholder",
+      "nameEn": "The Refusals",
+      "episodes": [6, 7, 8, 9, 10, 11, 12],
+      "material": "carved stone and lime plaster (eps 6-9), then cloth and scroll (10-12)",
+      "palette": {
+        "ground": "#c8bfa4",
+        "groundDeep": "#2c2a3a",
+        "ink": "#1e2236",
+        "inkMuted": "#474b5e",
+        "accent": "#e0a04a",
+        "accentOnDark": "#e0a04a",
+        "accentInk": "#7c4f12",
+        "indigo": "#3b4a7a",
+        "limeWhite": "#e6e0cf"
+      },
+      "caption": {
+        "material": "lime-plaster slab (eps 6-9); scroll strip with rolled ends (eps 10-12)",
+        "bg": "#d9d2bd",
+        "text": "#1e2236",
+        "border": "#3b4a7a",
+        "borderWidthPx": 3,
+        "shape": "square slab, faint plaster crazing texture; from ep 10 a horizontal scroll strip with darker rolled ends",
+        "shadow": "3px 3px 0 rgba(44,42,58,.45)",
+        "scrollFromEpisode": 10
+      },
+      "bubble": {
+        "material": "stone-white tablet",
+        "bg": "#e6e0cf",
+        "text": "#1a120c",
+        "border": "#3b4a7a",
+        "borderWidthPx": 2.5,
+        "radius": "6px",
+        "speakerLabel": "#3b4a7a"
+      },
+      "fonts": {
+        "narration": { "family": "Tiro Devanagari Hindi", "weight": 400 },
+        "speech": { "family": "Eczar", "weight": 400 },
+        "display": { "family": "Tiro Devanagari Hindi", "weight": 400 },
+        "speakerLabel": { "family": "Tiro Devanagari Hindi", "weight": 400 }
+      },
+      "frame": "thin carved border, indigo, with small donor-mark notches",
+      "progress": "footprints",
+      "chapterCard": "railing-panel border of vines, animals and villagers; the empty seat as season sign",
+      "motion": {
+        "pageTurn": { "kind": "scroll-unroll", "ms": 800, "easing": "cubic-bezier(.3,0,.2,1)" },
+        "imageReveal": { "kind": "plaster-wash-wipe", "ms": 900 },
+        "ambient": { "kind": "none" },
+        "holdOnSpeech": true
+      },
+      "evolution": {
+        "kind": "plaster-to-cloth",
+        "describe": "Plaster crazing grows eps 6-9; ep 10 caption becomes scroll; ground crossfades from plaster to handloom cotton weave, complete at ep 11; weave tightens in ep 12.",
+        "byEpisode": {
+          "6": { "crazing": 0.1, "cloth": 0 },
+          "7": { "crazing": 0.25, "cloth": 0 },
+          "8": { "crazing": 0.45, "cloth": 0 },
+          "9": { "crazing": 0.65, "cloth": 0 },
+          "10": { "crazing": 0.8, "cloth": 0.5 },
+          "11": { "crazing": 0, "cloth": 1, "weave": 0.5 },
+          "12": { "crazing": 0, "cloth": 1, "weave": 1 }
+        }
+      },
+      "sakshiStyle": "carved-relief dog, solid, profile; dust-pale"
+    },
+    "s3": {
+      "name": "संग्राम",
+      "nameStatus": "placeholder",
+      "nameEn": "The Modern Battle",
+      "episodes": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22],
+      "material": "cheap printed paper: bazaar painting, woodcut, newspaper, handbill",
+      "palette": {
+        "ground": "#e3dcc4",
+        "groundDeep": "#14120f",
+        "ink": "#14120f",
+        "inkMuted": "#5d564b",
+        "accent": "#8a3b22",
+        "accentOnDark": "#c4593b",
+        "accentInk": "#8a3b22",
+        "movementBlue": "#2f56a8",
+        "movementBlueFromEpisode": 21
+      },
+      "caption": {
+        "material": "newspaper column",
+        "bg": "#e8e2cd",
+        "text": "#14120f",
+        "border": "#14120f",
+        "borderWidthPx": 1,
+        "shape": "double printed rule (1px border + 1px outline inset 5px), optional slug line above in display font",
+        "shadow": "none"
+      },
+      "bubble": {
+        "material": "paper balloon, thick ink outline",
+        "bg": "#e8e2cd",
+        "text": "#14120f",
+        "border": "#14120f",
+        "borderWidthPx": 2.5,
+        "radius": "50% 50% 50% 10% / 60% 60% 40% 40%",
+        "speakerLabel": "#8a3b22"
+      },
+      "fonts": {
+        "narration": { "family": "Martel", "weight": 400 },
+        "speech": { "family": "Palanquin Dark", "weight": 500 },
+        "display": { "family": "Rozha One", "weight": 400 },
+        "speakerLabel": { "family": "Martel", "weight": 700 }
+      },
+      "frame": "printed black rule with corner registration marks",
+      "progress": "printed rule",
+      "chapterCard": "masthead title in display font + date line; rubber stamp marks documented facts",
+      "motion": {
+        "pageTurn": { "kind": "newspaper-fold", "ms": 650, "easing": "cubic-bezier(.5,0,.3,1)" },
+        "imageReveal": { "kind": "hatching-draws-on", "ms": 900 },
+        "stamp": { "kind": "stamp-land", "ms": 180, "flash": true },
+        "ambient": { "kind": "none" },
+        "holdOnSpeech": true
+      },
+      "evolution": {
+        "kind": "paper-age",
+        "describe": "Paper yellows through eps 13-16; at ep 17 (Mooknayak, the movement's own press) a fresh print run; the movement blue appears only from ep 21 (after the 1942 blue flag) and is strongest in ep 22.",
+        "byEpisode": {
+          "13": { "yellow": 0.3, "blue": 0 },
+          "14": { "yellow": 0.45, "blue": 0 },
+          "15": { "yellow": 0.6, "blue": 0 },
+          "16": { "yellow": 0.75, "blue": 0 },
+          "17": { "yellow": 0.1, "blue": 0 },
+          "18": { "yellow": 0.2, "blue": 0 },
+          "19": { "yellow": 0.3, "blue": 0 },
+          "20": { "yellow": 0.4, "blue": 0 },
+          "21": { "yellow": 0.1, "blue": 0.5 },
+          "22": { "yellow": 0.0, "blue": 1 }
+        }
+      },
+      "sakshiStyle": "bazaar-painting outline with woodcut hatching in shadow; scarred, wary, quick"
+    },
+    "s4": {
+      "name": "आज",
+      "nameStatus": "placeholder",
+      "nameEn": "The Unfinished War",
+      "episodes": [23, 24, 25],
+      "material": "a mud wall in a village or lane: mud, paint, poster",
+      "palette": {
+        "ground": "#8a6a4c",
+        "groundDeep": "#2a1708",
+        "ink": "#2a1708",
+        "inkMuted": "#5e4630",
+        "chalk": "#f3e3b8",
+        "accent": "#e8b04a",
+        "accentOnDark": "#e8b04a",
+        "accentInk": "#8a5410"
+      },
+      "caption": {
+        "material": "painted strip on the wall",
+        "bg": "#f3e3b8",
+        "text": "#2a1708",
+        "border": "none",
+        "underline": { "color": "#e8b04a", "widthPx": 4 },
+        "shape": "flat painted strip, slightly uneven brush ends, yellow underline",
+        "shadow": "none"
+      },
+      "bubble": {
+        "material": "chalk-white painted bubble, thin dark outline",
+        "bg": "#f6ecd0",
+        "text": "#2a1708",
+        "border": "#2a1708",
+        "borderWidthPx": 2,
+        "radius": "40% 45% 42% 48% / 55% 50% 50% 45%",
+        "speakerLabel": "#8a5410"
+      },
+      "fonts": {
+        "narration": { "family": "Hind", "weight": 400 },
+        "speech": { "family": "Yatra One", "weight": 400 },
+        "display": { "family": "Yatra One", "weight": 400 },
+        "speakerLabel": { "family": "Hind", "weight": 600 }
+      },
+      "frame": "none: the painting meets the wall",
+      "progress": "one painted line",
+      "chapterCard": "a single painted line; ornament of the episode's living tradition (our own pattern, credited)",
+      "episodeOrnament": { "23": "godna-parallel-lines", "24": "dance-circle-white-on-mud", "25": "single-line" },
+      "motion": {
+        "pageTurn": { "kind": "line-draws", "ms": 700, "easing": "cubic-bezier(.4,0,.2,1)" },
+        "imageReveal": { "kind": "line-draws-then-fill", "ms": 1000 },
+        "warmWindow": "the one warm window in each episode is lit last",
+        "ambient": { "kind": "none" },
+        "holdOnSpeech": true
+      },
+      "evolution": {
+        "kind": "painted-over",
+        "describe": "Each episode adds one painted layer over the mud; ep 25 strips back to an almost empty wall with only the warm window lit.",
+        "byEpisode": { "23": { "layers": 1 }, "24": { "layers": 2 }, "25": { "layers": 0, "windowOnly": true } }
+      },
+      "sakshiStyle": "one line; an ordinary dog; old scars of the line on a healthy body"
+    }
+  },
+  "home": {
+    "kind": "palimpsest",
+    "bandOrder": ["s1", "s2", "s3", "s4"],
+    "bandEdges": "torn overlapping layers, each band's left edge overlaps the previous by about 6%",
+    "bandTitleFont": { "s1": "Kadwa", "s2": "Tiro Devanagari Hindi", "s3": "Rozha One", "s4": "Yatra One" },
+    "bandTitleColour": { "s1": "#efe3c8", "s2": "#3b4a7a", "s3": "#14120f", "s4": "#f3e3b8" },
+    "tap": "the tapped band widens to fill the screen and becomes that season's background",
+    "seasonNamesStatus": "placeholders until the user names the seasons"
+  }
+}
