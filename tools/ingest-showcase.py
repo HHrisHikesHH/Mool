@@ -2,7 +2,7 @@
 """Rename ChatGPT downloads in app/public/art/showcase/inbox/ to the showcase names, in generation order.
 
 Usage:  python3 tools/ingest-showcase.py [--dry-run] [--start N]
-Order of names = ORDER below (same as style/prompt-pack/showcase/README.md).
+Order of names = ORDER below (same as style/prompt-pack/looks-v4/README.md).
 Files are sorted by the creation time in ChatGPT's embedded C2PA data (fallback: the timestamp in the file name) (fallback: file name), then matched to ORDER from step --start (default: the first
 name that does not exist yet). Refuses when there are more files than free slots (a retry the user did not delete), so nothing is mislabelled.
 Moves files to app/public/art/showcase/<name>.<ext>. """
@@ -13,8 +13,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DEST = ROOT / 'app/public/art/showcase'
 INBOX = DEST / 'inbox'
-ORDER = ['style-s1', 'sakshi-s1-turn', 's1-hero', 'style-s2', 'sakshi-s2-turn', 's2-hero',
-         'style-s3', 'sakshi-s3-turn', 's3-hero', 'style-s4', 'sakshi-s4-turn', 's4-hero']
+ORDER = ['sakshi-s1-turn', 's1-hero', 'style-s2', 'sakshi-s2-turn', 's2-hero',
+         'style-s3a', 'style-s3b', 'style-s3c', 'sakshi-s3-turn', 's3-hero', 'hero-mahad', 'hero-ambedkar',
+         'style-s4', 'sakshi-s4-turn', 's4-hero']  # looks v4: style/prompt-pack/looks-v4/README.md (style-s1 = round-2 city, already in place)
 EXTS = {'.png', '.webp', '.jpg', '.jpeg'}
 MON = {m: i for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'], 1)}
 

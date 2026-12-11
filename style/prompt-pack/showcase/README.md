@@ -1,5 +1,7 @@
 # Showcase images for the live theme preview (12 images: 4 style plates, 4 Sakshi turnarounds, 4 heroes)
 
+> **Superseded 2026-12-11** by [looks v4](../looks-v4/README.md). The pictures below are kept in `app/public/art/showcase/old-v3/`.
+
 **Upload folder (all files, same place):** `app/public/art/showcase/inbox/` on the branch `claude/project-thread-cygvfa`. **No renaming needed**: upload the images with the names ChatGPT gave them, then tell Claude "ingested". `tools/ingest-showcase.py` sorts them by the timestamp in the file name and renames them to the names in the table, in table order. Keep only one picture per step (delete rejected retries), and generate in table order. The "Save as" names below are only what each step becomes.
 
 Make them in this order, a new ChatGPT chat for each, attaching what the file says. Check every result: LEFT ear folded, RIGHT ear up, pale LEFT front foot, kinked tail tip (ChatGPT often mirrors).

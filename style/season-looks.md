@@ -1,6 +1,8 @@
-# MOOL season looks v4: one core, four painting manners (PROPOSED 2026-12-11)
+# MOOL season looks v4: one core, four painting manners (APPROVED 2026-12-11)
 
 Replaces the season painting styles in `style/art-direction.md` §people's-art and `style/sakshi-bible.md` §3 once approved. App UI themes (fonts, caption materials, `design/season-themes.json`) are not changed by this file.
+
+**Decided by the user 2026-12-11:** all six questions as recommended: rock-art plate kept (legend pages + app wall); Ajanta for all of S2 (darkens at ep 10, village streets for 11-12); S3 three acts; heroes as recognisable likenesses; real victims in S4 shown only through absence, objects and family (no faces without family consent); accents as listed. Prompts: `style/prompt-pack/looks-v4/`.
 
 **Why:** the user rejected the rock-line S1 showcase, the ChatGPT S2-S4 tests and both period-art pickers. The user chose the S1 test round 2 (`style/test-v3/r2-t1-city.png`, `r2-t2-sakshi.png`) as the core look for the whole series (2026-12-11).
 

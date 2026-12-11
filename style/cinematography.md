@@ -1,4 +1,4 @@
-# MOOL cinematography guide: the camera tells the story (PROPOSED 2026-12-11)
+# MOOL cinematography guide: the camera tells the story (APPROVED 2026-12-11)
 
 MOOL is a film told in still paintings. Every panel is a shot: someone chose where the camera stands, how far, how high, which lens, where the light comes from, and where each person stands. This guide makes those choices on purpose, so the picture carries the emotion before the reader reads a word.
 

@@ -1,0 +1,30 @@
+# S1 hero: the lane at dawn, Ep 1
+
+Save as `s1-hero.png` (upload to `app/public/art/showcase/inbox/`; the ingest script names it).
+
+New ChatGPT chat, outside any Project. Attach the images below, then copy the whole block (copy button) and paste it.
+
+**Attach:** sakshi-s1-turn.png, style-s1.png
+
+**Why this image:** Wonder, then calm: the city before the hierarchy.
+
+## Prompt
+```text
+Attach these images to the chat, in this order:
+Image 1: sakshi-s1-turn.png, IDENTITY MASTER for the dog Sakshi: copy her anatomy, proportions and her three marks exactly; ignore its painting style and layout.
+Image 2: style-s1.png, style reference for the MOOL core: copy its light, black masses, grain and brushwork; ignore its content, colours and layout.
+
+MOOL core look (keep in every image): an epic painted graphic-novel frame in the spirit of the film 300. ONE hard light source, usually behind or above the subject; the light source or the sky is the brightest thing in the frame. At least a third of the frame falls into pure flat black shadow with no detail. Every figure reads first as a clean silhouette with a thin rim of light. Restricted palette with ONE accent colour, used once or twice, only on what matters. Painted by hand: dry-brush strokes, heavy grain, ink spatter, visible brushwork. Monumental framing: very far or very close. The moment is frozen: dust, smoke, sparks or ash hang still in the air. Bodies have weight like sculpture; nobody poses prettily. Raw, bold and confident, never pretty or sentimental. Never photographic, not 3D, not glossy CGI, not anime, not a cartoon.
+
+Season manner (c. 3300 BCE to 200 CE): bronze and sepia oil-wash over bold black brush-ink shapes on rough paper. Almost monochrome: bleached ivory sky, bronze and umber earth, huge masses of pure black. ACCENT: one small touch of deep brick-red ochre, never orange or saffron.
+
+Canvas: a 3:2 landscape image (1536 x 1024 pixels), composed for a 19.5:9 cinema crop: keep every figure and anything important inside the full width and the middle 70 percent of the height. The top 15 percent and bottom 15 percent are plain continuation of the background, because they will be cropped away.
+
+Camera: EWS, low camera at dog height, 24mm. Light: low white sun directly behind the lane. Blocking: Sakshi foreground right of centre, left side to camera; townspeople far away, small, walking left to right. Quiet zone: the bleached sky, upper left.
+
+Scene: A brick city on the Indus, about 2500 BCE, first light. A narrow lane of fired-brick houses with a covered drain down the middle, hearth smoke rising and hanging still. In the foreground SAKSHI, adult, well fed, lies on a house threshold with her chin on her paws, her LEFT side toward us, watching the lane. Far down the lane, a few small black silhouettes of people carrying pots. The one brick-red accent: a red cloth drying on a doorway.
+
+Sakshi: an ordinary Indian village dog (pariah type), female, NOT a breed and NOT cute. Square frame: height at the shoulder about equal to body length; long legs, the elbow at or below half her height; deep narrow chest, tucked belly. Wedge-shaped head, a narrow muzzle as long as the skull, almond dark-brown steady eyes. Short plain brown coat. Three marks that must ALWAYS be correct: (1) her LEFT ear folds over and hangs down like a flap, her RIGHT ear stands upright and pricked; the left flap never lifts; (2) her LEFT FRONT FOOT is pale cream up to the wrist like a sock, the other three feet are brown; (3) the last part of her tail bends sharply at an angle, a crooked kinked tip. Check left and right carefully: do not mirror the marks. She is a dog, never humanised: no human smile, no tears, no eyebrows, never on hind legs.
+
+Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, open wounds, gore, a cute dog, a breed dog, a dog with both ears up, a dog with both ears down, extra legs, soft pet-portrait lighting, temples, palaces, weapons, modern objects.
+```
