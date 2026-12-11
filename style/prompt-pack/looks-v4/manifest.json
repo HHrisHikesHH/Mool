@@ -1,0 +1,170 @@
+{
+ "dest": "app/public/art/showcase",
+ "existing": [
+  "style-s1"
+ ],
+ "order": [
+  {
+   "id": "sakshi-s1-turn",
+   "title": "Sakshi turnaround, S1 (identity master, redo in the round-2 look)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 8,
+   "role": "ref"
+  },
+  {
+   "id": "style-s2",
+   "title": "S2 style plate: Ajanta manner, people of the Jataka walls",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 2,
+   "role": "ref"
+  },
+  {
+   "id": "style-s3a",
+   "title": "S3 Act A style plate: lamp in the dark (eps 13-16)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 2,
+   "role": "ref"
+  },
+  {
+   "id": "style-s4",
+   "title": "S4 style plate: toward the portrait",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 2,
+   "role": "ref"
+  },
+  {
+   "id": "style-s3b",
+   "title": "S3 Act B style plate: the rising crowd (eps 17-19)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 1,
+   "role": "ref"
+  },
+  {
+   "id": "style-s3c",
+   "title": "S3 Act C style plate: the man alone with paper (eps 20-22)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 1,
+   "role": "ref"
+  },
+  {
+   "id": "sakshi-s3-turn",
+   "title": "Sakshi turnaround, S3 Act A (tenebrist)",
+   "refs": [
+    "sakshi-s1-turn",
+    "style-s3a"
+   ],
+   "tier": 2,
+   "dependents": 2,
+   "role": "ref"
+  },
+  {
+   "id": "sakshi-s2-turn",
+   "title": "Sakshi turnaround, S2 Ajanta",
+   "refs": [
+    "sakshi-s1-turn",
+    "style-s2"
+   ],
+   "tier": 2,
+   "dependents": 1,
+   "role": "ref"
+  },
+  {
+   "id": "sakshi-s4-turn",
+   "title": "Sakshi turnaround, S4 portrait realism",
+   "refs": [
+    "sakshi-s1-turn",
+    "style-s4"
+   ],
+   "tier": 2,
+   "dependents": 1,
+   "role": "ref"
+  },
+  {
+   "id": "s1-hero",
+   "title": "S1 hero: the lane at dawn, Ep 1",
+   "refs": [
+    "sakshi-s1-turn",
+    "style-s1"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "hero-ambedkar",
+   "title": "S3 hero study, Act C: Ambedkar writing, 1936, Ep 20",
+   "refs": [
+    "style-s3c"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s2-hero",
+   "title": "S2 hero: Upali the barber joins the Sangha, Ep 7",
+   "refs": [
+    "sakshi-s1-turn",
+    "sakshi-s2-turn",
+    "style-s2"
+   ],
+   "tier": 3,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s3-hero",
+   "title": "S3 hero: the girls' school by lamplight, Pune 1848, Ep 14",
+   "refs": [
+    "sakshi-s1-turn",
+    "sakshi-s3-turn",
+    "style-s3a"
+   ],
+   "tier": 3,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "hero-mahad",
+   "title": "S3 hero study, Act B: Mahad, 20 March 1927, Ep 19",
+   "refs": [
+    "sakshi-s1-turn",
+    "sakshi-s3-turn",
+    "style-s3b"
+   ],
+   "tier": 3,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s4-hero",
+   "title": "S4 hero: the night the posters went up, Bombay 1972, Ep 23",
+   "refs": [
+    "sakshi-s1-turn",
+    "sakshi-s4-turn",
+    "style-s4"
+   ],
+   "tier": 3,
+   "dependents": 0,
+   "role": "leaf"
+  }
+ ]
+}

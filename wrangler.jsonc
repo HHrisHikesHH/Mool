@@ -2,6 +2,8 @@
   "name": "mool",
   "compatibility_date": "2026-12-03",
   "observability": { "enabled": true },
+  // Required by `wrangler preview` (branch previews). Empty: previews reuse the top-level assets and build.
+  "previews": {},
   // Deploy runs from the repo root (`npx wrangler deploy`), so this file lives here.
   // wrangler runs the build first; the fact gate is part of the build.
   "build": { "command": "cd app && npm ci && npm run build" },

@@ -2,84 +2,97 @@ import { useState } from 'react';
 import type { ImageMeta, Page } from './content';
 import { T } from './ui';
 
-// A panel is one painting. Real file: app/public/art/<epId>/<panelId>.(webp|jpg|png), where panelId is
-// page.image when set, otherwise the page id (p01, p02 ...). Until the file exists, a drawn stand-in shows.
-export type Layout = 'portrait' | 'wide' | 'strip' | 'silent';
-export const layoutOf = (p: Page): Layout => {
-  const b = (p.brief ?? '').toUpperCase();
-  if (p.kind === 'silence' || b.startsWith('SILENCE')) return 'silent';
-  if (/EXTREME CLOSE|EYES/.test(b)) return 'strip';
-  if (/^(SPLASH|CLOSE|MEDIUM|DOG EYE)|PORTRAIT/.test(b)) return 'portrait';
-  return 'wide';
-};
+// A panel is one 19.5:9 painting, full-bleed. Real file: app/public/art/<epId>/<panelId>.(webp|jpg|png).
+// Until it exists, a season-styled stand-in is drawn (deterministic per page). Text is never baked into art.
 export const panelId = (p: Page) => (p.image && p.image !== 'none' ? p.image : p.id);
+export const isSilent = (p: Page) => p.kind === 'silence' || (p.brief ?? '').toUpperCase().startsWith('SILENCE');
 
 const EXT = ['webp', 'jpg', 'png'];
+const BASE = import.meta.env.BASE_URL;
 const hash = (s: string) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rng = (seed: number) => () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
 
-export function Panel({ dir, page, meta, layout, onRatio }: { dir: string; page: Page; meta?: ImageMeta; layout: Layout; onRatio?: (r: number) => void }) {
+// `showcase`: in the theme preview, try these files in art/showcase/ first (uploaded ChatGPT pictures), then the stand-in.
+export function Panel({ dir, page, meta, season, showcase }: { dir: string; page: Page; meta?: ImageMeta; season: number; showcase?: string[] }) {
   const [i, setI] = useState(0);
   const id = panelId(page);
-  const real = meta?.kind === 'real';
-  if (i >= EXT.length) return <Stand page={page} real={real} meta={meta} layout={layout} />;
-  return <img key={i} className="panel-img" src={`/art/${dir}/${id}.${EXT[i]}`} alt="" onError={() => setI(i + 1)} onLoad={(e) => onRatio?.(e.currentTarget.naturalWidth / e.currentTarget.naturalHeight)} draggable={false} />;
+  const srcs = showcase ? showcase.flatMap((n) => EXT.map((e) => `${BASE}art/showcase/${n}.${e}`)) : EXT.map((e) => `${BASE}art/${dir}/${id}.${e}`);
+  if (i >= srcs.length) return <Stand page={page} season={season} real={meta?.kind === 'real'} />;
+  return <img key={i} className="panel-img" src={srcs[i]} alt="" onError={() => setI(i + 1)} draggable={false} />;
 }
 
-// Stand-in painting: bleached sky, black ink ridge, a frieze of ochre figures (Bhimbetka manner). Deterministic per page.
-function Stand({ page, real, meta, layout }: { page: Page; real: boolean; meta?: ImageMeta; layout: Layout }) {
-  const r = rng(hash(page.id + page.scene));
-  const b = (page.brief ?? '').toUpperCase();
-  const dog = b.startsWith('DOG EYE');
-  const night = /NIGHT|FIRE|DARK/.test(b);
-  const W = 100, H = layout === 'wide' ? 66 : layout === 'strip' ? 34 : 150;
-  const horizon = H * (0.55 + r() * 0.2);
-  const sunX = 15 + r() * 70, sunY = H * (0.18 + r() * 0.2);
-  const n = layout === 'strip' ? 0 : 3 + Math.floor(r() * 6);
-  let ridge = `M0 ${horizon}`; for (let x = 0; x <= W; x += 10) ridge += ` L${x} ${horizon + (r() - 0.5) * H * 0.07}`;
-  ridge += ` V${H} H0Z`;
-  const figs = Array.from({ length: n }, (_, k) => {
-    const x = 8 + (k * (W - 16)) / Math.max(n - 1, 1) + (r() - 0.5) * 4, s = 0.8 + r() * 0.5, y = horizon + 0.5;
-    return { x, y, s, arms: r() > 0.5, k };
-  });
-  const sky0 = dog ? '#cfd7e0' : night ? '#2a211a' : '#efe3c8', sky1 = dog ? '#8fa0b6' : night ? '#14100c' : '#b99a6c';
-  const gid = 'g' + page.id;
+/** Sakshi in four hands. Permanent marks: folded LEFT ear, right ear up, lean long legs, narrow muzzle, pale LEFT forepaw, kinked tail tip. */
+export function Dog({ x, y, s, season }: { x: number; y: number; s: number; season: number }) {
+  const col = ['#c4593b', '#e6e0cf', '#c9552f', '#f3e3b8'][season - 1];
+  const paw = ['#efe3c8', '#fff', '#fff', '#fff'][season - 1];
+  const sw = [1.4, 1.1, 1.9, 0.8][season - 1];
+  const fill = 'none';
   return (
-    <div className={`panel-stand ${real ? 'is-real' : ''}`} role="img" aria-label={page.brief ?? ''}>
-      <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" aria-hidden>
-        <defs>
-          <linearGradient id={gid} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={sky0} /><stop offset="1" stopColor={sky1} /></linearGradient>
-          <filter id={gid + 'n'}><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed={hash(page.id) % 90} /><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0" /></filter>
-        </defs>
-        <rect width={W} height={H} fill={`url(#${gid})`} />
-        {!night && <circle cx={sunX} cy={sunY} r={H * 0.08} fill={dog ? '#e8e4c8' : '#fff7e2'} opacity=".95" />}
-        {layout === 'strip' ? (
-          <>
-            <rect width={W} height={H} fill="#0c0907" />
-            <g fill={dog ? '#9db4d4' : '#e9dcc0'}>
-              <path d={`M8 17 Q22 ${H * 0.2} 40 17 Q22 ${H * 0.8} 8 17Z`} /><path d={`M60 17 Q78 ${H * 0.2} 92 17 Q78 ${H * 0.8} 60 17Z`} />
-            </g>
-            <g fill="#0c0907"><circle cx="24" cy="17" r="5.2" /><circle cx="76" cy="17" r="5.2" /></g>
-            <g fill={dog ? '#e4d27a' : '#b0452c'}><circle cx="25" cy="16" r="1.3" /><circle cx="77" cy="16" r="1.3" /></g>
-          </>
-        ) : (
-          <>
-            <path d={ridge} fill="#120d0a" />
-            <path d={`M0 ${H} V${horizon + H * 0.14} Q50 ${horizon + H * 0.08} 100 ${horizon + H * 0.16} V${H}Z`} fill="#0a0706" />
-            {figs.map((f) => (
-              <g key={f.k} transform={`translate(${f.x} ${f.y}) scale(${f.s})`} stroke={dog ? '#9db4d4' : '#b0452c'} strokeWidth=".7" strokeLinecap="round" fill="none">
-                <path d="M0 -7 V-1 M0 -5 L-2.2 -2.6 M0 -5 L2.2 -2.6" opacity=".9" />
-                <path d={f.arms ? 'M0 -5 L-2.6 -8.4 M0 -5 L2.6 -8.4' : 'M0 -1 L-1.5 2.4 M0 -1 L1.5 2.4'} />
-                <circle cx="0" cy="-8.2" r="1.1" fill="#120d0a" />
-                <path d="M-1.4 -5.6 L1.4 -2.4 M1.4 -5.6 L-1.4 -2.4" strokeWidth=".35" opacity=".55" />
-              </g>
-            ))}
-          </>
-        )}
-        <rect width={W} height={H} filter={`url(#${gid}n)`} opacity=".35" style={{ mixBlendMode: 'multiply' }} />
-      </svg>
+    <g transform={`translate(${x} ${y}) scale(${s})`} stroke={col} strokeWidth={sw} strokeLinecap="round" strokeLinejoin="round" fill="none">
+      <path d="M12 -15 Q26 -19 40 -15 L46 -22 L52 -22" fill={fill} stroke={season === 4 ? col : col} />
+      <path d="M12 -15 Q22 -12 40 -14" />
+      <path d="M13 -14 L10 0 M19 -13 L21 0 M38 -14 L36 0 M43 -15 L47 0" />
+      <path d="M47 -2 L47 0" stroke={paw} strokeWidth={sw + 1.2} />
+      <path d="M12 -15 Q5 -19 6 -26 L9 -24 L8 -29" />
+      <path d="M51 -22 Q56 -22 61 -19" />
+      <path d="M49 -23 L47 -29 L52 -25" />
+      <path d="M52 -25 Q56 -22 54 -18" stroke={season === 3 ? col : col} />
+      <circle cx="55" cy="-21" r=".9" fill={col} stroke="none" />
+    </g>
+  );
+}
+
+function Stand({ page, season, real }: { page: Page; season: number; real: boolean }) {
+  const r = rng(hash(page.id + page.scene + season));
+  const b = (page.brief ?? '').toUpperCase();
+  const dogEye = b.startsWith('DOG EYE');
+  const night = /NIGHT|FIRE|DARK/.test(b);
+  const W = 195, H = 90, hz = 58 + r() * 8;
+  const n = 3 + Math.floor(r() * 5);
+  const figs = Array.from({ length: n }, (_, k) => ({ x: 14 + (k * (W - 60)) / Math.max(n - 1, 1) + (r() - 0.5) * 6, s: 0.85 + r() * 0.4, k }));
+  const dogX = 20 + r() * 110;
+  const gid = 'g' + page.id + season;
+  let bg: React.ReactNode;
+  if (season === 1) {
+    const sky0 = dogEye ? '#cfd7e0' : night ? '#2a211a' : '#efe3c8', sky1 = dogEye ? '#8fa0b6' : night ? '#14100c' : '#b99a6c';
+    let ridge = `M0 ${hz}`; for (let x = 0; x <= W; x += 15) ridge += ` L${x} ${hz + (r() - 0.5) * 5}`; ridge += ` V${H} H0Z`;
+    bg = (<>
+      <defs><linearGradient id={gid} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={sky0} /><stop offset="1" stopColor={sky1} /></linearGradient></defs>
+      <rect width={W} height={H} fill={`url(#${gid})`} />
+      {!night && <circle cx={30 + r() * 130} cy={20 + r() * 8} r="6" fill="#fff7e2" />}
+      <path d={ridge} fill="#120d0a" />
+      {figs.map((f) => (<g key={f.k} transform={`translate(${f.x} ${hz + 1}) scale(${f.s})`} stroke="#b0452c" strokeWidth="1.3" strokeLinecap="round" fill="none"><path d="M0 -14 V-2 M0 -10 L-4 -5 M0 -10 L4 -5 M0 -2 L-3 5 M0 -2 L3 5" /><circle cx="0" cy="-16.5" r="2.2" fill="#120d0a" /></g>))}
+    </>);
+  } else if (season === 2) {
+    bg = (<>
+      <rect width={W} height={H} fill="#c8bfa4" />
+      <rect width={W} height="8" fill="#3b4a7a" /><rect y={H - 8} width={W} height="8" fill="#3b4a7a" />
+      {Array.from({ length: 24 }, (_, k) => <g key={k}><circle cx={4 + k * 8.2} cy="4" r="1.5" fill="#8c8466" /><circle cx={4 + k * 8.2} cy={H - 4} r="1.5" fill="#8c8466" /></g>)}
+      <path d={`M0 ${hz + 8} H${W} V${H} H0Z`} fill="#2c2a3a" />
+      <path d={`M${W - 64} ${hz + 8} V${hz - 30} Q${W - 44} ${hz - 52} ${W - 24} ${hz - 30} V${hz + 8}Z`} fill="#e6e0cf" stroke="#3b4a7a" strokeWidth="1.8" />
+      <rect x={W - 52} y={hz - 8} width="16" height="8" fill="#e0a04a" />
+      {figs.slice(0, 4).map((f) => (<g key={f.k} transform={`translate(${f.x * 0.8} ${hz + 8}) scale(${f.s})`}><path d="M0 -26 Q4 -24 4 -14 L5 0 H-5 L-4 -14 Q-4 -24 0 -26Z" fill="#e6e0cf" stroke="#3b4a7a" strokeWidth="1.3" /><path d="M2 -26 Q6 -24 6 -14 L7 0" stroke="#8c8466" strokeWidth="1.2" fill="none" /><circle cx="0" cy="-29" r="3.6" fill="#e6e0cf" stroke="#3b4a7a" strokeWidth="1.3" /></g>))}
+    </>);
+  } else if (season === 3) {
+    bg = (<>
+      <rect width={W} height={H} fill="#e3dcc4" />
+      <g stroke="#14120f" strokeWidth=".5" opacity=".35">{Array.from({ length: 18 }, (_, k) => <path key={k} d={`M0 ${hz + 4 + k * 3} l${W} -${22}`} />)}</g>
+      <path d={`M0 ${hz} Q50 ${hz - 14} 100 ${hz - 2} T${W} ${hz - 6} V${H} H0Z`} fill="#14120f" />
+      {figs.slice(0, 5).map((f, k) => (<g key={f.k} transform={`translate(${f.x} ${hz - 2}) scale(${f.s})`} stroke="#14120f" strokeWidth="2" strokeLinejoin="round"><path d="M-6 0 Q-9 -26 0 -30 Q9 -26 6 0Z" fill={k % 3 === 1 ? '#2f56a8' : '#8a3b22'} /><circle cx="0" cy="-35" r="5.4" fill="#e3dcc4" /></g>))}
+    </>);
+  } else {
+    bg = (<>
+      <defs><pattern id={gid} width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".7" fill="#6a4a30" opacity=".55" /></pattern></defs>
+      <rect width={W} height={H} fill="#8a6a4c" /><rect width={W} height={H} fill={`url(#${gid})`} />
+      <rect x={W - 62} y="12" width="26" height="34" fill="#e8b04a" />
+      <path d={`M16 ${hz + 14} H${W - 16}`} stroke="#f3e3b8" strokeWidth="1.5" strokeDasharray=".5 4.5" strokeLinecap="round" />
+      {figs.slice(0, 3).map((f) => (<path key={f.k} d={`M${f.x} ${hz + 12} V${hz - 14} M${f.x} ${hz - 6} l-5 9 M${f.x} ${hz - 6} l5 9`} stroke="#f3e3b8" strokeWidth="1.5" strokeLinecap="round" fill="none" />))}
+    </>);
+  }
+  return (
+    <div className="panel-stand" role="img" aria-label={page.brief ?? ''}>
+      <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" aria-hidden>{bg}<Dog x={dogX} y={H - 6} s={0.55} season={season} /></svg>
       <span className="ph-label">{real ? T.photoSoon : T.imageSoon}</span>
-      {real && (meta?.sourceUrl || meta?.findAt) && <a className="ph-link" href={meta.sourceUrl ?? meta.findAt} target="_blank" rel="noopener noreferrer">{meta.sourceUrl ? T.credit : T.findPhoto} ↗</a>}
     </div>
   );
 }

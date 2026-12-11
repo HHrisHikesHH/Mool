@@ -13,7 +13,7 @@ export function Opening({ onEnter }: { onEnter: () => void }) {
     <div className={`opening ${leaving ? 'leaving' : ''}`} onClick={go} role="button" tabIndex={0} onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && go()}>
       <div className="op-stage">
         {i < EXT.length ? (
-          <img className="op-img" src={`/art/opening/root.${EXT[i]}`} alt="" onError={() => setI(i + 1)} draggable={false} />
+          <img className="op-img" src={`${import.meta.env.BASE_URL}art/opening/root.${EXT[i]}`} alt="" onError={() => setI(i + 1)} draggable={false} />
         ) : (
           <svg className="op-svg" viewBox="0 0 400 600" preserveAspectRatio="xMidYMax slice" aria-hidden>
             {['M200 0 V210', 'M200 210 C150 250 110 320 70 470 C60 510 40 560 20 600', 'M200 210 C250 250 290 320 330 470 C340 510 360 560 380 600',
