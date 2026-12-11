@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Rename ChatGPT downloads in app/public/art/showcase/inbox/ to the showcase names, in generation order.
+"""DEPRECATED 2026-12-11: use tools/ingest-pack.py --pack style/prompt-pack/looks-v4 (dependency-ordered manifest).
+
+Rename ChatGPT downloads in app/public/art/showcase/inbox/ to the showcase names, in generation order.
 
 Usage:  python3 tools/ingest-showcase.py [--dry-run] [--start N]
 Order of names = ORDER below (same as style/prompt-pack/looks-v4/README.md).

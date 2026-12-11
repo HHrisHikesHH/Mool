@@ -4,27 +4,29 @@ Plan: [`style/season-looks.md`](../../season-looks.md) (approved 2026-12-11) and
 
 **S1 style plate needs no generation:** the round-2 city painting is already saved as `app/public/art/showcase/style-s1.png`.
 
-**How:** make them in table order, **a new ChatGPT chat for each**, attaching what the row says (attachments are earlier results from this list). Upload every kept picture, with ChatGPT's own file name, to `app/public/art/showcase/inbox/` on the branch `claude/project-thread-cygvfa`, then tell Claude "ingested". `tools/ingest-showcase.py` renames them by creation time, in table order, so keep one picture per step and delete rejected retries. The old v3 showcase pictures are kept in `app/public/art/showcase/old-v3/`.
+**How (dependency order, from 2026-12-11):** make them in table order, **a new ChatGPT chat for each**, attaching what the row says. Reference images come first (most-used first) and must be **renamed exactly** as the row says, because later prompts attach them. Leaves come last and keep ChatGPT's file names. Put everything in one folder (on your Mac, or upload to `app/public/art/showcase/inbox/` on `claude/project-thread-cygvfa`) and tell Claude the folder. Claude runs `python3 tools/ingest-pack.py --pack style/prompt-pack/looks-v4 --from <folder>`: named files go straight in; unnamed files are matched to the remaining rows by generation time, so generate leaves in table order and delete rejected retries. The full workflow: [`style/prompt-pack/WORKFLOW.md`](../WORKFLOW.md). Old v3 pictures: `app/public/art/showcase/old-v3/`.
 
 **Check every Sakshi:** LEFT ear folded, RIGHT ear up, pale LEFT front foot, kinked tail tip (ChatGPT often mirrors). **Check every frame against its Camera line** (shot size, height, who is higher, quiet zone).
 
 The preview shows `s1-hero` to `s4-hero` and the four Sakshi turnarounds in the reader; plates and hero studies are for judging the look.
 
 <!-- table -->
-| # | Prompt file | What | Attach |
-|---|---|---|---|
-| 1 | [`sakshi-s1-turn.md`](sakshi-s1-turn.md) | Sakshi turnaround, S1 (identity master, redo in the round-2 look) | style-s1 |
-| 2 | [`s1-hero.md`](s1-hero.md) | S1 hero: the lane at dawn, Ep 1 | sakshi-s1-turn, style-s1 |
-| 3 | [`style-s2.md`](style-s2.md) | S2 style plate: Ajanta manner, people of the Jataka walls | style-s1 |
-| 4 | [`sakshi-s2-turn.md`](sakshi-s2-turn.md) | Sakshi turnaround, S2 Ajanta | sakshi-s1-turn, style-s2 |
-| 5 | [`s2-hero.md`](s2-hero.md) | S2 hero: Upali the barber joins the Sangha, Ep 7 | sakshi-s1-turn, sakshi-s2-turn, style-s2 |
-| 6 | [`style-s3a.md`](style-s3a.md) | S3 Act A style plate: lamp in the dark (eps 13-16) | style-s1 |
-| 7 | [`style-s3b.md`](style-s3b.md) | S3 Act B style plate: the rising crowd (eps 17-19) | style-s1 |
-| 8 | [`style-s3c.md`](style-s3c.md) | S3 Act C style plate: the man alone with paper (eps 20-22) | style-s1 |
-| 9 | [`sakshi-s3-turn.md`](sakshi-s3-turn.md) | Sakshi turnaround, S3 Act A (tenebrist) | sakshi-s1-turn, style-s3a |
-| 10 | [`s3-hero.md`](s3-hero.md) | S3 hero: the girls' school by lamplight, Pune 1848, Ep 14 | sakshi-s1-turn, sakshi-s3-turn, style-s3a |
-| 11 | [`hero-mahad.md`](hero-mahad.md) | S3 hero study, Act B: Mahad, 20 March 1927, Ep 19 | sakshi-s1-turn, sakshi-s3-turn, style-s3b |
-| 12 | [`hero-ambedkar.md`](hero-ambedkar.md) | S3 hero study, Act C: Ambedkar writing, 1936, Ep 20 | style-s3c |
-| 13 | [`style-s4.md`](style-s4.md) | S4 style plate: toward the portrait | style-s1 |
-| 14 | [`sakshi-s4-turn.md`](sakshi-s4-turn.md) | Sakshi turnaround, S4 portrait realism | sakshi-s1-turn, style-s4 |
-| 15 | [`s4-hero.md`](s4-hero.md) | S4 hero: the night the posters went up, Bombay 1972, Ep 23 | sakshi-s1-turn, sakshi-s4-turn, style-s4 |
+**Order is by dependency:** rows 1-9 are reference images (other prompts attach them), most-used first; rows 10-15 are leaves. Rename only the reference images, exactly as shown; leave the rest with ChatGPT's names. Already made: `style-s1`.
+
+| # | Prompt file | What | Attach | Name it? |
+|---|---|---|---|---|
+| 1 | [`sakshi-s1-turn.md`](sakshi-s1-turn.md) | Sakshi turnaround, S1 (identity master, redo in the round-2 look) | style-s1 | **rename to `sakshi-s1-turn.png`** (used by 8) |
+| 2 | [`style-s2.md`](style-s2.md) | S2 style plate: Ajanta manner, people of the Jataka walls | style-s1 | **rename to `style-s2.png`** (used by 2) |
+| 3 | [`style-s3a.md`](style-s3a.md) | S3 Act A style plate: lamp in the dark (eps 13-16) | style-s1 | **rename to `style-s3a.png`** (used by 2) |
+| 4 | [`style-s4.md`](style-s4.md) | S4 style plate: toward the portrait | style-s1 | **rename to `style-s4.png`** (used by 2) |
+| 5 | [`style-s3b.md`](style-s3b.md) | S3 Act B style plate: the rising crowd (eps 17-19) | style-s1 | **rename to `style-s3b.png`** (used by 1) |
+| 6 | [`style-s3c.md`](style-s3c.md) | S3 Act C style plate: the man alone with paper (eps 20-22) | style-s1 | **rename to `style-s3c.png`** (used by 1) |
+| 7 | [`sakshi-s3-turn.md`](sakshi-s3-turn.md) | Sakshi turnaround, S3 Act A (tenebrist) | sakshi-s1-turn, style-s3a | **rename to `sakshi-s3-turn.png`** (used by 2) |
+| 8 | [`sakshi-s2-turn.md`](sakshi-s2-turn.md) | Sakshi turnaround, S2 Ajanta | sakshi-s1-turn, style-s2 | **rename to `sakshi-s2-turn.png`** (used by 1) |
+| 9 | [`sakshi-s4-turn.md`](sakshi-s4-turn.md) | Sakshi turnaround, S4 portrait realism | sakshi-s1-turn, style-s4 | **rename to `sakshi-s4-turn.png`** (used by 1) |
+| 10 | [`s1-hero.md`](s1-hero.md) | S1 hero: the lane at dawn, Ep 1 | sakshi-s1-turn, style-s1 | no, keep ChatGPT name |
+| 11 | [`hero-ambedkar.md`](hero-ambedkar.md) | S3 hero study, Act C: Ambedkar writing, 1936, Ep 20 | style-s3c | no, keep ChatGPT name |
+| 12 | [`s2-hero.md`](s2-hero.md) | S2 hero: Upali the barber joins the Sangha, Ep 7 | sakshi-s1-turn, sakshi-s2-turn, style-s2 | no, keep ChatGPT name |
+| 13 | [`s3-hero.md`](s3-hero.md) | S3 hero: the girls' school by lamplight, Pune 1848, Ep 14 | sakshi-s1-turn, sakshi-s3-turn, style-s3a | no, keep ChatGPT name |
+| 14 | [`hero-mahad.md`](hero-mahad.md) | S3 hero study, Act B: Mahad, 20 March 1927, Ep 19 | sakshi-s1-turn, sakshi-s3-turn, style-s3b | no, keep ChatGPT name |
+| 15 | [`s4-hero.md`](s4-hero.md) | S4 hero: the night the posters went up, Bombay 1972, Ep 23 | sakshi-s1-turn, sakshi-s4-turn, style-s4 | no, keep ChatGPT name |
