@@ -125,6 +125,9 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .stage { position: relative; width: 100vw; height: 100svh; overflow: hidden; container-type: size; background: #0c0907; font-family: var(--f-cap); font-size: calc(var(--k) * min(4.5cqh, 2.1cqw)); line-height: 1.55; }
 .panel-clip { position: absolute; inset: 0; overflow: hidden; }
 .panel-img, .panel-stand { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.panel-lq { filter: blur(14px); transform: scale(1.06); animation: none !important; }
+.panel-wait { opacity: 0; }
+.panel-img:not(.panel-wait):not(.panel-lq) { transition: opacity .5s ease; }
 .panel-img { animation: kenburns 30s ease-in-out infinite alternate; transform-origin: 50% 40%; }
 .panel-stand svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .panel-stand .ph-label { position: absolute; left: 50%; transform: translateX(-50%); bottom: 2.2cqh; font: 2.6cqh/1 var(--f-body); letter-spacing: .05em; color: #fff; opacity: .4; }
