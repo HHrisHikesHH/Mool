@@ -1,4 +1,105 @@
 {
  "_readme": "Image plan. Panels are now generated per page from style/prompt-pack/s1-prompts.json (see style/prompt-pack/START.md); a panel file art-inbox/s1e0N/s1e0N-pNN.png is ingested by tools/ingest-art.py, which adds its entry here. Real archival photos, when chosen, are added here with credit and sourceUrl.",
- "images": {}
+ "images": {
+  "p01": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p02": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p03": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p04": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p05": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p06": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p07": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p08": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p09": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p10": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p11": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p12": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p13": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p14": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p15": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p16": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p17": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p18": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p19": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p20": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  }
+ }
 }
