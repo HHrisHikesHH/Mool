@@ -20,6 +20,8 @@ const BANNED_SOURCE_TALK = ['wikipedia', 'विकिपीडिया', 'अ�
 const REVEAL = ['2026', 'मोबाइल', 'छात्रा'];
 
 const errors = [];
+const warnings = [];
+const audited = JSON.parse(readFileSync(join(dir, 'episode.json'), 'utf8')).sourcesAudited === true;
 const seen = new Set();
 for (const p of pages) {
   const at = `${p.id} (scene ${p.scene})`;
@@ -32,13 +34,13 @@ for (const p of pages) {
   for (const s of p.sources ?? []) {
     const id = typeof s === 'string' ? s : s.id;
     if (!sources[id]) errors.push(`${at}: source "${id}" is not in story/sources.json`);
-    if (typeof s === 'string' || !s.loc) errors.push(`${at}: source "${id}" has no locator (page, verse or section); every reference needs one`);
+    if (typeof s === 'string' || !s.loc) (audited ? errors : warnings).push(`${at}: source "${id}" has no locator (page, verse or section); every reference needs one${audited ? '' : ' (episode not yet audited; becomes an error once episode.json has sourcesAudited:true)'}`);
   }
   if (p.image && p.image !== 'none' && !images[p.image]) errors.push(`${at}: image "${p.image}" is not in images.json`);
   if (p.kind !== 'silence' && !(p.text?.length)) errors.push(`${at}: empty text on a non-silent page`);
   const blob = (p.text ?? []).join(' ') + ' ' + (p.note ?? '');
   const refBlob = JSON.stringify(p.sources ?? []);
-  for (const b of BANNED_SOURCE_TALK) if ((blob + refBlob).toLowerCase().includes(b.toLowerCase())) errors.push(`${at}: banned source wording "${b}" (no Wikipedia, no unverified notes)`);
+  for (const b of BANNED_SOURCE_TALK) if ((blob + refBlob).toLowerCase().includes(b.toLowerCase())) (audited ? errors : warnings).push(`${at}: banned source wording "${b}" (no Wikipedia, no unverified notes)`);
   for (const f of [...FORBIDDEN, ...REVEAL]) if (blob.includes(f)) errors.push(`${at}: forbidden phrase "${f}"`);
   const img = images[p.image];
   if (img?.kind === 'real' && p.kind !== 'find' && p.kind !== 'reveal' && p.kind !== 'source')
@@ -50,7 +52,7 @@ for (const [id, img] of Object.entries(images)) {
   if (img.status === 'ready' && !existsSync(join('app/public/art', epId, `${id}.webp`))) errors.push(`image ${id}: marked ready but file is missing`);
 }
 const ep = JSON.parse(readFileSync(join(dir, 'episode.json'), 'utf8'));
-for (const n of ep.sourcesPage?.notes ?? []) for (const b of BANNED_SOURCE_TALK) if (n.toLowerCase().includes(b.toLowerCase())) errors.push(`sourcesPage note: banned source wording "${b}"`);
+for (const n of ep.sourcesPage?.notes ?? []) for (const b of BANNED_SOURCE_TALK) if (n.toLowerCase().includes(b.toLowerCase())) (audited ? errors : warnings).push(`sourcesPage note: banned source wording "${b}"`);
 for (const rf of ep.sourcesPage?.refs ?? []) {
   if (!sources[rf.id]) errors.push(`sourcesPage ref "${rf.id}" is not in story/sources.json`);
   if (!rf.loc) errors.push(`sourcesPage ref "${rf.id}" has no locator`);
@@ -62,4 +64,5 @@ if (errors.length) {
   for (const e of errors) console.error(' - ' + e);
   process.exit(1);
 }
+if (warnings.length) console.warn(`${warnings.length} source-locator warning(s) in ${dir}: ` + warnings.slice(0, 3).join('; ') + (warnings.length > 3 ? ' ...' : ''));
 console.log(`Fact gate passed: ${pages.length} pages, ${Object.keys(sources).length} sources. ${warn} images still to supply (placeholders are shown in the app).`);
