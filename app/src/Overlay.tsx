@@ -10,13 +10,13 @@ export const linesOf = (page: Page): Line[] =>
 export const GRID = 5; // admin snap step, in % of the frame (both axes)
 
 export interface EditApi {
-  sel: number; rev: number; pending: Set<number>; busy?: boolean;
+  sel: number; rev: number; pending: Set<number>;
   onSel: (k: number) => void; onMove: (k: number, x: number, y: number) => void; onText: (k: number, t: string) => void;
-  onTail: (k: number, t: 'left' | 'right') => void; onSave: () => void; onRevert: (k: number) => void;
+  onTail: (k: number, t: 'left' | 'right') => void;
   onVoice: (k: number, v: string) => void; onWho: (k: number, w: string) => void; onResetPos: (k: number) => void;
   onAdd: (after: number) => void; onDel: (k: number) => void;
 }
-export const VOICES: [string, string][] = [['narrator', 'कथावाचक'], ['people', 'लोग (संवाद)'], ['sakshi', 'साक्षी (संवाद)'], ['record', 'अभिलेख'], ['chant', 'मंत्र (संवाद)'], ['refrain', 'टेक']];
+export const VOICES: [string, string][] = [['narrator', 'Narrator (caption)'], ['people', 'People (speech bubble)'], ['sakshi', 'Sakshi (speech bubble)'], ['record', 'Record (caption)'], ['chant', 'Chant (speech bubble)'], ['refrain', 'Refrain (caption)']];
 
 // Editable text that React never re-renders (so the caret never jumps). A new `key` remounts it with fresh text.
 const Ed = memo(function Ed({ init, onChange, onFocus }: { init: string; onChange: (t: string) => void; onFocus: () => void }) {
@@ -40,17 +40,20 @@ export function Overlay({ page, hidden, edit }: { page: Page; hidden?: boolean; 
   const drag = useRef<{ dx: number; dy: number } | null>(null);
   const [dragging, setDragging] = useState(false);
   const [more, setMore] = useState(false);
-  const [ctl, setCtl] = useState<{ left: number; top: number; flip: boolean } | null>(null);
+  const menu = useRef<HTMLDivElement>(null);
+  const [ctl, setCtl] = useState<{ left: number; top: number } | null>(null);
 
-  // Put the little controls beside the selected line.
+  // Context-menu behaviour: sit beside the selected line, but always stay fully inside the screen (flip left/up, then clamp).
   useLayoutEffect(() => {
     if (!edit) return;
-    const el = els.current[edit.sel], st = root.current?.parentElement;
+    const el = els.current[edit.sel], st = root.current?.parentElement, m = menu.current;
     if (!el || !st) return setCtl(null);
     const r = el.getBoundingClientRect(), s = st.getBoundingClientRect();
-    const flip = r.right - s.left > s.width - 150;
-    const n = { left: flip ? r.left - s.left : r.right - s.left, top: r.top - s.top, flip };
-    setCtl((c) => (c && c.left === n.left && c.top === n.top && c.flip === n.flip ? c : n));
+    const w = m?.offsetWidth ?? 190, h = m?.offsetHeight ?? 200, pad = 8;
+    let left = r.right - s.left + 6; if (left + w > s.width - pad) left = r.left - s.left - w - 6;
+    left = Math.min(Math.max(left, pad), s.width - w - pad);
+    let top = r.top - s.top; top = Math.min(Math.max(top, pad), s.height - h - pad);
+    setCtl((c) => (c && c.left === left && c.top === top ? c : { left, top }));
   });
 
   const node = (l: Line, abs: boolean, d: number) => {
@@ -85,35 +88,32 @@ export function Overlay({ page, hidden, edit }: { page: Page; hidden?: boolean; 
   };
   const endDrag = () => { drag.current = null; setDragging(false); };
   const selLine = edit ? all[edit.sel] : undefined;
-  const selPend = !!edit?.pending.has(edit?.sel ?? -1);
-
+  
   return (
     <div ref={root} className={`ovl ${hidden ? 'hidden' : ''}`}>
       {dragging && <div className="grid" style={{ ['--g' as any]: `${GRID}%` }} />}
       {flowBubs.length > 0 && <div className="bubs">{flowBubs.map((l, n) => node(l, false, 0.5 + n * 0.9))}</div>}
       {flowCaps.length > 0 && <div className={`caps ${bubs.length ? 'low' : ''}`}>{flowCaps.map((l, n) => node(l, false, 0.3 + n * 0.8))}</div>}
       {free.length > 0 && <div className="free">{free.map((l, n) => node(l, true, 0.3 + n * 0.5))}</div>}
-      {edit && ctl && selLine && (
-        <div className="ctl" style={{ left: ctl.left, top: ctl.top, transform: ctl.flip ? 'translateX(-100%)' : undefined }} onPointerDown={(e) => e.stopPropagation()}>
-          <button className="mv" title="move" aria-label="move" onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={endDrag}>✥</button>
-          {isSpeech(selLine.v) && (<>
-            <button aria-label="tail left" className={tail(selLine) === 'left' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'left')}>◢</button>
-            <button aria-label="tail right" className={tail(selLine) === 'right' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'right')}>◣</button>
-          </>)}
-          <button aria-label="speaker / voice" title="बोलने वाला / स्वर" className={more ? 'on' : ''} onClick={() => setMore((m) => !m)}>🗣</button>
-          <button aria-label="add line" title="पंक्ति जोड़ें" onClick={() => edit.onAdd(selLine.k)}>＋</button>
-          <button aria-label="delete line" title="पंक्ति हटाएँ" onClick={() => edit.onDel(selLine.k)}>🗑</button>
-          {selLine.lay?.x != null && <button aria-label="reset position" title="जगह रीसेट" onClick={() => edit.onResetPos(selLine.k)}>⌖</button>}
-          {selPend && (<>
-            <button className="ok" aria-label="save" disabled={edit.busy} onClick={edit.onSave}>✓</button>
-            <button className="no" aria-label="revert" disabled={edit.busy} onClick={() => edit.onRevert(selLine.k)}>↶</button>
-          </>)}
-          {more && (
-            <div className="more" style={ctl.flip ? { right: '100%' } : { left: '100%' }}>
-              <select value={selLine.v} onChange={(e) => edit.onVoice(selLine.k, e.target.value)}>{VOICES.map(([v, h]) => <option key={v} value={v}>{h}</option>)}</select>
-              <input value={selLine.who} placeholder="बोलने वाला" onChange={(e) => edit.onWho(selLine.k, e.target.value)} onKeyDown={(e) => e.stopPropagation()} />
+      {edit && selLine && (
+        <div ref={menu} className="ctl" style={{ left: ctl?.left ?? 0, top: ctl?.top ?? 0, visibility: ctl ? 'visible' : 'hidden' }} onPointerDown={(e) => e.stopPropagation()}>
+          <button className="mv" onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={endDrag}><i>✥</i>Move (drag)</button>
+          {isSpeech(selLine.v) && (
+            <div className="tails"><span>Bubble tail</span>
+              <button className={tail(selLine) === 'left' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'left')}>◀ Left</button>
+              <button className={tail(selLine) === 'right' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'right')}>Right ▶</button>
             </div>
           )}
+          <button className={more ? 'on' : ''} onClick={() => setMore((m) => !m)}><i>🗣</i>Speaker &amp; voice</button>
+          {more && (
+            <div className="more">
+              <select value={selLine.v} onChange={(e) => edit.onVoice(selLine.k, e.target.value)}>{VOICES.map(([v, h]) => <option key={v} value={v}>{h}</option>)}</select>
+              <input value={selLine.who} placeholder="Speaker name" onChange={(e) => edit.onWho(selLine.k, e.target.value)} onKeyDown={(e) => e.stopPropagation()} />
+            </div>
+          )}
+          <button onClick={() => edit.onAdd(selLine.k)}><i>＋</i>Add line below</button>
+          <button onClick={() => edit.onDel(selLine.k)}><i>🗑</i>Delete line</button>
+          {selLine.lay?.x != null && <button onClick={() => edit.onResetPos(selLine.k)}><i>⌖</i>Reset position</button>}
         </div>
       )}
     </div>

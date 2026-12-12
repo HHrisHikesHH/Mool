@@ -52,14 +52,14 @@ export default function Admin() {
     if (docs[epId] || !token) return;
     let live = true;
     (async () => {
-      let data: { pages: Page[] } = JSON.parse(JSON.stringify({ pages: ep.pages })), nl = true, from = 'अंतर्निहित प्रति (केवल देखने के लिए)';
+      let data: { pages: Page[] } = JSON.parse(JSON.stringify({ pages: ep.pages })), nl = true, from = 'bundled copy (view only)';
       if (token !== 'view') {
         try {
           const path = pathOf(epId);
-          let f = await readFile(token, path, BRANCH); from = `शाखा ${BRANCH}`;
+          let f = await readFile(token, path, BRANCH); from = `branch ${BRANCH}`;
           if (!f) { f = await readFile(token, path, 'main'); from = 'main'; }
           if (f) { data = JSON.parse(f.text); nl = f.text.endsWith('\n'); }
-        } catch (e: any) { setMsg({ ok: false, t: `लोड नहीं हुआ: ${e.message}` }); }
+        } catch (e: any) { setMsg({ ok: false, t: `Could not load: ${e.message}` }); }
       }
       if (live) setDocs((s) => ({ ...s, [epId]: { data, base: JSON.parse(JSON.stringify(data.pages)), nl, from } }));
     })();
@@ -70,7 +70,10 @@ export default function Admin() {
   const pages = doc?.data.pages ?? [];
   const page: Page | undefined = pages[Math.min(pi, Math.max(pages.length - 1, 0))];
   const pending = useMemo(() => pendingOf(doc, pi), [doc, pi]);
-  const dirtyEps = Object.keys(docs).filter((id) => JSON.stringify(docs[id].data.pages) !== JSON.stringify(docs[id].base));
+  const changedIdx = (d?: Doc) => (d ? d.data.pages.map((p, i) => (JSON.stringify(p) !== JSON.stringify(d.base[i]) ? i : -1)).filter((i) => i >= 0) : []);
+  const pageChanged = changedIdx(doc);
+  const totalChanged = Object.values(docs).reduce((n, d) => n + changedIdx(d).length, 0);
+  useEffect(() => { const f = (e: BeforeUnloadEvent) => { if (totalChanged) e.preventDefault(); }; addEventListener('beforeunload', f); return () => removeEventListener('beforeunload', f); }, [totalChanged]);
 
   const edit = (fn: (p: Page) => void) => setDocs((s) => {
     const d = s[epId]; const data = JSON.parse(JSON.stringify(d.data)); const p = data.pages[pi]; fn(p);
@@ -86,36 +89,34 @@ export default function Admin() {
   const onResetPos = (k: number) => edit((p) => { const l = lay(p); const c = { ...(l[k] ?? {}) }; delete c.x; delete c.y; l[k] = c.tail ? c : null; });
   const onAdd = (after: number) => { edit((p) => { arrs(p); const at = after + 1; p.text.splice(at, 0, 'नई पंक्ति'); p.voices!.splice(at, 0, 'narrator'); p.who!.splice(at, 0, ''); p.layout!.splice(at, 0, null); }); setSel(after + 1); setRev((r) => r + 1); };
   const onDel = (k: number) => { edit((p) => { arrs(p); p.text.splice(k, 1); p.voices!.splice(k, 1); p.who!.splice(k, 1); p.layout!.splice(k, 1); }); setSel(Math.max(0, k - 1)); setRev((r) => r + 1); };
-  const onRevert = (k: number) => {
-    edit((p) => {
-      const b = doc!.base[pi];
-      if (p.text.length !== b.text.length) { Object.assign(p, JSON.parse(JSON.stringify(b))); return; }
-      p.text[k] = b.text[k];
-      if (p.voices) p.voices[k] = b.voices?.[k] ?? (p.kind === 'source' ? 'record' : 'narrator');
-      if (p.who) p.who[k] = b.who?.[k] ?? '';
-      if (p.layout) { p.layout[k] = b.layout?.[k] ?? null; if (p.layout.every((x) => !x)) delete p.layout; }
-    }); setRev((r) => r + 1);
-  };
+  // Page-level reset: put this page back to its last committed state.
+  const resetPage = () => { if (!doc) return; edit((p) => { Object.assign(p, JSON.parse(JSON.stringify(doc.base[pi]))); if (!doc.base[pi].layout) delete p.layout; }); setRev((r) => r + 1); setMsg(null); };
 
-  const save = async () => {
-    if (!token || token === 'view') return;
+  // Page-level commit: only THIS page's change goes into a single commit on the edits branch (other pages' edits stay local).
+  const commitPage = async () => {
+    if (!token || token === 'view' || !page || !doc) return;
+    const pid = page.id, mine = JSON.parse(JSON.stringify(page)) as Page;
     setBusy(true); setMsg(null);
     try {
       const r = await gh(token, `git/ref/heads/${BRANCH}`);
       if (r.status === 404) {
         const m = await (await gh(token, 'git/ref/heads/main')).json();
         const c = await gh(token, 'git/refs', { method: 'POST', body: JSON.stringify({ ref: `refs/heads/${BRANCH}`, sha: m.object.sha }) });
-        if (!c.ok) throw new Error(`शाखा नहीं बनी (${c.status})`);
+        if (!c.ok) throw new Error(`Could not create the branch (${c.status})`);
       }
-      for (const id of dirtyEps) {
-        const path = pathOf(id), d = docs[id];
-        const cur = await readFile(token, path, BRANCH);
-        const text = JSON.stringify(d.data, null, 1) + (d.nl ? '\n' : '');
-        const put = await gh(token, `contents/${path}`, { method: 'PUT', body: JSON.stringify({ message: `Text edits: ${id} (admin page)`, content: enc(text), branch: BRANCH, ...(cur ? { sha: cur.sha } : {}) }) });
-        if (!put.ok) throw new Error(`${id} सहेजा नहीं (${put.status}): ${(await put.text()).slice(0, 160)}`);
-      }
-      setDocs((s) => Object.fromEntries(Object.entries(s).map(([k, v]) => [k, { ...v, base: JSON.parse(JSON.stringify(v.data.pages)), from: `शाखा ${BRANCH}` }])));
-      setMsg({ ok: true, t: `सहेजा गया → ${BRANCH}` });
+      const path = pathOf(epId);
+      const cur = (await readFile(token, path, BRANCH)) ?? (await readFile(token, path, 'main'));
+      if (!cur) throw new Error('Could not read the episode file from GitHub');
+      const remote = JSON.parse(cur.text) as { pages: Page[] };
+      const at = remote.pages.findIndex((p) => p.id === pid);
+      if (at < 0) throw new Error(`Page ${pid} not found on GitHub`);
+      remote.pages[at] = mine;
+      const text = JSON.stringify(remote, null, 1) + (cur.text.endsWith('\n') ? '\n' : '');
+      const onBranch = await readFile(token, path, BRANCH);
+      const put = await gh(token, `contents/${path}`, { method: 'PUT', body: JSON.stringify({ message: `Text edit: ${epId} ${pid} (admin page)`, content: enc(text), branch: BRANCH, ...(onBranch ? { sha: onBranch.sha } : {}) }) });
+      if (!put.ok) throw new Error(`Could not commit (${put.status}): ${(await put.text()).slice(0, 160)}`);
+      setDocs((s) => { const d = s[epId]; const base = JSON.parse(JSON.stringify(d.base)); base[d.data.pages.findIndex((p) => p.id === pid)] = mine; return { ...s, [epId]: { ...d, base, from: `branch ${BRANCH}` } }; });
+      setMsg({ ok: true, t: `Committed ${epId} ${pid} to ${BRANCH}` });
     } catch (e: any) { setMsg({ ok: false, t: e.message }); }
     setBusy(false);
   };
@@ -128,11 +129,11 @@ export default function Admin() {
 
   if (!token) return (
     <div className="adm-full"><div className="adm-box">
-      <h1>MOOL · संपादन</h1>
-      <p>GitHub का fine-grained token एक बार यहाँ चिपकाएँ। वह सिर्फ़ इसी ब्राउज़र में रहेगा। केवल इस repo (<code>{REPO}</code>) पर <b>Contents: Read and write</b> दें।</p>
+      <h1>MOOL · Admin</h1>
+      <p>Paste a GitHub fine-grained token once. It stays only in this browser. Grant it access to this repo only (<code>{REPO}</code>) with <b>Contents: Read and write</b>.</p>
       <input type="password" value={draftTok} onChange={(e) => setDraftTok(e.target.value)} placeholder="github_pat_…" />
-      <button className="primary" disabled={!draftTok.trim()} onClick={() => { localStorage.setItem(TOKEN_KEY, draftTok.trim()); setToken(draftTok.trim()); setDocs({}); }}>सहेजें और खोलें</button>
-      <button onClick={() => setToken('view')}>बिना token, सिर्फ़ देखूँगा</button>
+      <button className="primary" disabled={!draftTok.trim()} onClick={() => { localStorage.setItem(TOKEN_KEY, draftTok.trim()); setToken(draftTok.trim()); setDocs({}); }}>Save token and open</button>
+      <button onClick={() => setToken('view')}>View only, no token</button>
     </div></div>
   );
 
@@ -140,24 +141,31 @@ export default function Admin() {
     <div className="adm-full" data-season={ep.season}>
       <div className="adm-hot" aria-hidden />
       <header className="adm-bar">
-        <select value={epId} onChange={(e) => { setEpId(e.target.value); setPi(0); setSel(0); setRev((r) => r + 1); }}>{EPISODES.map((e) => <option key={e.id} value={e.id}>{e.id} — {e.title}</option>)}</select>
+        <select value={epId} onChange={(e) => { setEpId(e.target.value); setPi(0); setSel(0); setRev((r) => r + 1); }}>{EPISODES.map((e) => <option key={e.id} value={e.id}>{e.id} — {e.title}{changedIdx(docs[e.id]).length ? ' •' : ''}</option>)}</select>
         <button disabled={pi <= 0} onClick={() => go(pi - 1)}>←</button>
-        <select value={pi} onChange={(e) => go(+e.target.value)}>{pages.map((p, k) => <option key={p.id} value={k}>{k + 1}. {(p.text[0] ?? '').slice(0, 30)}</option>)}</select>
+        <select value={pi} onChange={(e) => go(+e.target.value)}>{pages.map((p, k) => <option key={p.id} value={k}>{k + 1}. {(p.text[0] ?? '').slice(0, 30)}{pageChanged.includes(k) ? ' •' : ''}</option>)}</select>
         <button disabled={pi >= pages.length - 1} onClick={() => go(pi + 1)}>→</button>
         <span className="sp" />
-        {token === 'view' && <span className="msg bad">सहेजना बंद (token नहीं)</span>}
-        <span>{doc?.from}</span>
-        <a href={`https://github.com/${REPO}/compare/main...${BRANCH}?expand=1`} target="_blank" rel="noopener noreferrer">PR ↗</a>
-        <button onClick={() => { localStorage.removeItem(TOKEN_KEY); setToken(''); setDocs({}); }}>token ✕</button>
+        {token === 'view' && <span className="msg bad">Committing disabled (no token)</span>}
+        <span>{doc?.from}{totalChanged ? ` · ${totalChanged} page(s) with uncommitted changes` : ''}</span>
+        <a href={`https://github.com/${REPO}/compare/main...${BRANCH}?expand=1`} target="_blank" rel="noopener noreferrer">Open PR page ↗</a>
+        <button onClick={() => { localStorage.removeItem(TOKEN_KEY); setToken(''); setDocs({}); }}>Remove token</button>
       </header>
+      {pageChanged.includes(pi) && (
+        <div className="adm-pill" role="group" aria-label="Page changes">
+          <span>Page {pi + 1} has unsaved changes</span>
+          <button onClick={resetPage} disabled={busy}>Reset page</button>
+          <button className="primary" onClick={commitPage} disabled={busy || token === 'view'}>{busy ? 'Committing…' : 'Commit page'}</button>
+        </div>
+      )}
       {msg && <div className={`adm-toast ${msg.ok ? 'ok' : 'bad'}`} onClick={() => setMsg(null)}>{msg.t}</div>}
-      {page && page.text.length === 0 && <button className="adm-addfirst" onClick={() => onAdd(-1)}>＋ पंक्ति जोड़ें</button>}
+      {page && page.text.length === 0 && <button className="adm-addfirst" onClick={() => onAdd(-1)}>＋ Add line</button>}
       {!page ? null : (
         <div className="stage" key={page.id}>
           <div className="panel-clip"><Panel dir={ep.artDir} page={page} meta={ep.images[page.image]} season={ep.season} /></div>
           <i className="vig" /><i className="frame" />
           {page.kind === 'silence' ? <div className="silent"><p>{page.text.join(' ')}</p></div> :
-            <Overlay page={page} edit={{ sel, rev, pending, busy: busy || token === 'view', onSel: setSel, onMove, onText, onTail, onSave: save, onRevert, onVoice, onWho, onResetPos, onAdd, onDel }} />}
+            <Overlay page={page} edit={{ sel, rev, pending, onSel: setSel, onMove, onText, onTail, onVoice, onWho, onResetPos, onAdd, onDel }} />}
         </div>
       )}
     </div>
