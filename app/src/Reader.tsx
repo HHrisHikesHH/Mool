@@ -2,13 +2,13 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { SOURCES, epsOf, type Ep, type Page } from './content';
 import { Panel, isSilent, usePanelWindow } from './Panel';
 import { Sheet } from './Sheet';
+import { Overlay } from './Overlay';
 import { SizeControl } from './SizeControl';
 import { FullscreenButton } from './FullscreenButton';
 import { go, savePos, useStore } from './store';
 import { T, TAG_HELP, TAG_LABEL } from './ui';
 
 const ringOf = (tags: string[]) => (tags.some((t) => t.startsWith('documented')) ? 'doc' : tags.includes('inferred') || tags.includes('tradition') ? 'inf' : 'inv');
-const isSpeech = (v?: string) => v === 'people' || v === 'sakshi';
 
 // A film frame: one 19.5:9 painting full-bleed. Narration = caption boxes over the image; dialogue = comic bubbles.
 // `theme` is the season whose look is applied (a preview shows Ep 1 in another season's film stock). No sound, ever.
@@ -37,12 +37,24 @@ export function Reader({ ep, theme, preview }: { ep: Ep; theme: number; preview?
   const nextEp = epsOf(ep.season).find((e) => e.episode === ep.episode + 1);
   const meta = page ? ep.images[page.image] : undefined;
   const silent = page ? isSilent(page) : false;
-  const lines = page ? page.text.map((t, k) => ({ t, v: page.voices?.[k] || (page.kind === 'source' ? 'record' : 'narrator'), who: page.who?.[k] ?? '' })) : [];
-  const caps = lines.filter((l) => !isSpeech(l.v));
-  const bubs = lines.filter((l) => isSpeech(l.v));
+
+  // Press and hold (mouse or touch) hides captions and bubbles so the painting shows clean; release brings them back.
+  const [hidden, setHidden] = useState(false);
+  const hold = useRef<{ t: number; x: number; y: number; fired: boolean } | null>(null);
+  const noHold = (el: EventTarget) => (el as HTMLElement).closest?.('.r-top, a, .sheet-wrap, .sheet, .endcard, .tag');
+  const holdDown = (e: React.PointerEvent) => {
+    if (noHold(e.target)) return;
+    const h = { t: 0, x: e.clientX, y: e.clientY, fired: false };
+    h.t = window.setTimeout(() => { h.fired = true; setHidden(true); }, 350);
+    hold.current = h;
+  };
+  const holdEnd = () => { const h = hold.current; if (!h) return; clearTimeout(h.t); setHidden(false); if (h.fired) { suppress.current = Date.now(); } hold.current = null; };
+  const holdMove = (e: React.PointerEvent) => { const h = hold.current; if (h && !h.fired && Math.hypot(e.clientX - h.x, e.clientY - h.y) > 12) { clearTimeout(h.t); hold.current = null; } };
+  const suppress = useRef(0);
+  const tapTo = (k: number) => { if (Date.now() - suppress.current < 400) return; to(k); };
 
   return (
-    <div className="reader" data-season={theme} data-kind={done ? 'end' : page!.kind}
+    <div className={`reader ${hidden ? 'peek' : ''}`} data-season={theme} onPointerDown={holdDown} onPointerUp={holdEnd} onPointerCancel={holdEnd} onPointerMove={holdMove} onContextMenu={(e) => e.preventDefault()} data-kind={done ? 'end' : page!.kind}
       onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
       onTouchEnd={(e) => { if (touch.current == null) return; const d = e.changedTouches[0].clientX - touch.current; touch.current = null; if (Math.abs(d) > 60) to(i + (d < 0 ? 1 : -1)); }}>
       <div className="stage" key={page?.id ?? 'end'}>
@@ -51,22 +63,7 @@ export function Reader({ ep, theme, preview }: { ep: Ep; theme: number; preview?
         {page && silent && <div className="silent"><p>{page.text.join(' ')}</p></div>}
         {page && !silent && (
           <>
-            {bubs.length > 0 && (
-              <div className="bubs">
-                {bubs.map((l, k) => (
-                  <p key={k} className={`bub ${k % 2 ? 'bl' : 'br'} ${l.v === 'chant' ? 'chant' : ''}`} style={{ ['--d' as any]: `${0.5 + k * 0.9}s` }}>
-                    {l.who && <b>{l.who}</b>}{l.t}
-                  </p>
-                ))}
-              </div>
-            )}
-            {caps.length > 0 && (
-              <div className={`caps ${bubs.length ? 'low' : ''}`}>
-                {caps.map((l, k) => (
-                  <p key={k} className={`cap v-${l.v}`} style={{ ['--d' as any]: `${0.3 + k * 0.8}s` }}>{l.t}</p>
-                ))}
-              </div>
-            )}
+            <Overlay page={page} hidden={hidden} />
           </>
         )}
         {done && (
@@ -79,7 +76,7 @@ export function Reader({ ep, theme, preview }: { ep: Ep; theme: number; preview?
             </div>
           </div>
         )}
-        {!done && <><button className="tap l" onClick={() => to(i - 1)} aria-label={T.prev} tabIndex={-1} /><button className="tap r" onClick={() => to(i + 1)} aria-label={T.next} tabIndex={-1} /></>}
+        {!done && <><button className="tap l" onClick={() => tapTo(i - 1)} aria-label={T.prev} tabIndex={-1} /><button className="tap r" onClick={() => tapTo(i + 1)} aria-label={T.next} tabIndex={-1} /></>}
         <header className="r-top">
           <button className="icon" onClick={() => go(exit)} aria-label={T.back}>←</button>
           <span className="r-title">{ep.title}</span>
