@@ -220,9 +220,11 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .editable.selected { outline: 2px solid #ffd166; outline-offset: 3px; }
 .editable.pend:not(.selected) { outline: 2px dashed #ff9b3d; outline-offset: 3px; }
 .grid { position: absolute; inset: 0; z-index: 8; pointer-events: none; background-image: linear-gradient(to right, rgba(255,255,255,.35) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,.35) 1px, transparent 1px); background-size: var(--g) var(--g); box-shadow: inset 0 0 0 1px rgba(255,255,255,.5); }
-.ctl { position: absolute; z-index: 12; display: flex; flex-direction: column; gap: 4px; padding: 0 6px; pointer-events: auto; font-size: 16px; }
-.ctl button { width: 34px; height: 34px; border-radius: 50%; border: 1px solid #0008; background: #2b1f17ee; color: #efe3c8; font-size: 17px; line-height: 1; cursor: pointer; padding: 0; }
-.ctl button.on { background: #c4593b; } .ctl button.ok { background: #2f7d3b; } .ctl button.no { background: #7d3b2f; } .ctl button:disabled { opacity: .4; } .ctl .mv { cursor: grab; touch-action: none; }
+.ctl { position: absolute; z-index: 12; width: 210px; display: flex; flex-direction: column; padding: 4px; background: #1f1812f7; border: 1px solid #5b4632; border-radius: 10px; box-shadow: 0 8px 24px #000a; pointer-events: auto; font: 14px system-ui, sans-serif; color: #efe3c8; }
+.ctl button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px 10px; border: 0; border-radius: 6px; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.ctl button:hover { background: #3a2d20; } .ctl button.on { background: #5b4632; } .ctl button:disabled { opacity: .4; }
+.ctl button i { font-style: normal; width: 20px; text-align: center; } .ctl .mv { cursor: grab; touch-action: none; }
+.ctl .tails { display: flex; align-items: center; gap: 4px; padding: 2px 6px; } .ctl .tails span { font-size: 12px; opacity: .7; margin-right: auto; } .ctl .tails button { width: auto; padding: 4px 8px; background: #2b2118; }
 
 /* Admin: the reader itself, edited in place */
 .adm-full { position: fixed; inset: 0; background: #0c0907; }
@@ -239,5 +241,8 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .adm-box { max-width: 560px; margin: 8vh auto; padding: 24px; color: #efe3c8; font: 15px/1.5 system-ui, sans-serif; } .adm-box * { box-sizing: border-box; } .adm-box input { width: 100%; margin: 12px 0; padding: 8px; background: #2b2118; color: inherit; border: 1px solid #5b4632; border-radius: 6px; }
 .adm-box button { padding: 8px 12px; margin-right: 8px; background: #2b2118; color: inherit; border: 1px solid #5b4632; border-radius: 6px; cursor: pointer; } .adm-box .primary { background: #c4593b; }
 
-.ctl .more { position: absolute; top: 0; display: flex; flex-direction: column; gap: 4px; width: 170px; padding: 6px; background: #1f1812f2; border: 1px solid #5b4632; border-radius: 8px; }
+.ctl .more { display: flex; flex-direction: column; gap: 4px; padding: 4px 6px 8px; }
 .ctl .more select, .ctl .more input { font: 13px system-ui, sans-serif; color: #efe3c8; background: #2b2118; border: 1px solid #5b4632; border-radius: 6px; padding: 4px 6px; width: 100%; }
+
+.adm-pill { position: fixed; right: 14px; bottom: 14px; z-index: 35; display: flex; gap: 8px; align-items: center; padding: 8px 10px; background: #1f1812f7; border: 1px solid #ffd166; border-radius: 10px; color: #efe3c8; font: 14px system-ui, sans-serif; box-shadow: 0 6px 20px #000a; }
+.adm-pill button { font: inherit; color: inherit; background: #2b2118; border: 1px solid #5b4632; border-radius: 6px; padding: 6px 12px; cursor: pointer; } .adm-pill button.primary { background: #2f7d3b; border-color: #2f7d3b; } .adm-pill button:disabled { opacity: .4; }
