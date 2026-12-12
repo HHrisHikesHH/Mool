@@ -27,7 +27,7 @@
     "citation": "V. Shinde et al., ‘An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers’, Cell 179 (3), 729–735.e10 (2019), doi:10.1016/j.cell.2019.08.048",
     "kind": "scientific-paper",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31495572/",
-    "status": "read-abstract-only"
+    "status": "read-cited-pages"
   },
   "rigveda-griffith": {
     "citation": "Ralph T. H. Griffith (tr.), The Hymns of the Rigveda (Benares, 1896–97); पाठ: sacred-texts.com",
@@ -99,6 +99,12 @@
     "citation": "VCA Animal Hospitals, ‘Breeding for Dog Owners: Caring from Birth to Weaning’ (पशु-चिकित्सा लेख)",
     "kind": "reference-article",
     "url": "https://vcahospitals.com/know-your-pet/breeding-for-dog-owners-caring-from-birth-to-weaning",
+    "status": "read-cited-pages"
+  },
+  "sharma1958": {
+    "citation": "R. S. Sharma, Śūdras in Ancient India: A Survey of the Position of the Lower Orders down to circa A.D. 500 (Delhi: Motilal Banarsidass, 1958; पहला संस्करण)",
+    "kind": "secondary",
+    "url": "https://archive.org/details/dli.ernet.51816",
     "status": "read-cited-pages"
   }
 }
