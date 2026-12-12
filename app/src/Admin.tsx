@@ -1,15 +1,13 @@
 import { useEffect, useMemo, useState } from 'react';
 import { EPISODES, type Page } from './content';
 import { Panel } from './Panel';
-import { Overlay, linesOf } from './Overlay';
+import { Overlay } from './Overlay';
 
 // Admin: edit captions, dialogue, bubble position and tail side. Saves go to ONE fixed branch via the GitHub API,
 // using a fine-grained token that lives only in this browser (localStorage). Nothing here touches main.
 const REPO = 'hhrishikeshh/mool';
 const BRANCH = 'text-edits';
 const TOKEN_KEY = 'mool.admin.token';
-const VOICES = ['narrator', 'people', 'sakshi', 'record', 'chant', 'refrain'];
-const VOICE_HI: Record<string, string> = { narrator: 'कथावाचक', people: 'लोग (संवाद)', sakshi: 'साक्षी (संवाद)', record: 'अभिलेख', chant: 'मंत्र/टेक (संवाद)', refrain: 'टेक' };
 
 const dec = (b64: string) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
 const enc = (s: string) => { const b = new TextEncoder().encode(s); let r = ''; b.forEach((c) => (r += String.fromCharCode(c))); return btoa(r); };
@@ -27,9 +25,17 @@ async function readFile(token: string, path: string, ref: string) {
   return { text: dec(j.content), sha: j.sha as string };
 }
 
-interface Doc { data: { pages: Page[] }; nl: boolean; dirty: boolean; from: string }
+interface Doc { data: { pages: Page[] }; base: Page[]; nl: boolean; from: string }
 type Msg = { ok: boolean; t: string } | null;
+const sig = (p: Page | undefined, k: number) => JSON.stringify([p?.text[k], p?.voices?.[k] || (p?.kind === 'source' ? 'record' : 'narrator'), p?.who?.[k] ?? '', p?.layout?.[k] ?? null]);
+// Lines changed since load/last save. If lines were added or deleted, every line on the page counts as changed (revert restores the page).
+const pendingOf = (d: Doc | undefined, pi: number) => {
+  const s = new Set<number>(); const p = d?.data.pages[pi], b = d?.base[pi]; if (!p) return s;
+  const struct = p.text.length !== b?.text.length;
+  p.text.forEach((_, k) => { if (struct || sig(p, k) !== sig(b, k)) s.add(k); }); return s;
+};
 
+// The reader, as readers see it, edited in place. Click a caption/bubble to type; drag its handle (grid appears, snaps to marks).
 export default function Admin() {
   const [token, setToken] = useState(() => localStorage.getItem(TOKEN_KEY) ?? '');
   const [draftTok, setDraftTok] = useState('');
@@ -37,26 +43,25 @@ export default function Admin() {
   const [docs, setDocs] = useState<Record<string, Doc>>({});
   const [pi, setPi] = useState(0);
   const [sel, setSel] = useState(0);
+  const [rev, setRev] = useState(0);
   const [msg, setMsg] = useState<Msg>(null);
   const [busy, setBusy] = useState(false);
   const ep = EPISODES.find((e) => e.id === epId)!;
 
-  // Load the episode: from the edits branch if it has it, else main (needs the token); without a token, the bundled copy (view only).
   useEffect(() => {
-    if (docs[epId]) return;
+    if (docs[epId] || !token) return;
     let live = true;
     (async () => {
-      const bundled = () => ({ data: JSON.parse(JSON.stringify({ pages: ep.pages })), nl: true, dirty: false, from: 'अंतर्निहित प्रति (केवल देखने के लिए)' });
-      let d: Doc = bundled();
-      if (token) {
+      let data: { pages: Page[] } = JSON.parse(JSON.stringify({ pages: ep.pages })), nl = true, from = 'अंतर्निहित प्रति (केवल देखने के लिए)';
+      if (token !== 'view') {
         try {
           const path = pathOf(epId);
-          let f = await readFile(token, path, BRANCH); let from = `शाखा ${BRANCH}`;
+          let f = await readFile(token, path, BRANCH); from = `शाखा ${BRANCH}`;
           if (!f) { f = await readFile(token, path, 'main'); from = 'main'; }
-          if (f) d = { data: JSON.parse(f.text), nl: f.text.endsWith('\n'), dirty: false, from };
+          if (f) { data = JSON.parse(f.text); nl = f.text.endsWith('\n'); }
         } catch (e: any) { setMsg({ ok: false, t: `लोड नहीं हुआ: ${e.message}` }); }
       }
-      if (live) setDocs((s) => ({ ...s, [epId]: d }));
+      if (live) setDocs((s) => ({ ...s, [epId]: { data, base: JSON.parse(JSON.stringify(data.pages)), nl, from } }));
     })();
     return () => { live = false; };
   }, [epId, token, docs, ep]);
@@ -64,113 +69,95 @@ export default function Admin() {
   const doc = docs[epId];
   const pages = doc?.data.pages ?? [];
   const page: Page | undefined = pages[Math.min(pi, Math.max(pages.length - 1, 0))];
-  const dirtyIds = useMemo(() => Object.keys(docs).filter((k) => docs[k].dirty), [docs]);
+  const pending = useMemo(() => pendingOf(doc, pi), [doc, pi]);
+  const dirtyEps = Object.keys(docs).filter((id) => JSON.stringify(docs[id].data.pages) !== JSON.stringify(docs[id].base));
 
   const edit = (fn: (p: Page) => void) => setDocs((s) => {
     const d = s[epId]; const data = JSON.parse(JSON.stringify(d.data)); const p = data.pages[pi]; fn(p);
-    return { ...s, [epId]: { ...d, data, dirty: true } };
+    return { ...s, [epId]: { ...d, data } };
   });
-  const ensure = (p: Page) => { const n = p.text.length; p.voices ??= []; p.who ??= []; p.layout ??= []; for (let k = 0; k < n; k++) { p.voices[k] ??= 'narrator'; p.who[k] ??= ''; p.layout[k] ??= null; } };
-  const setText = (k: number, v: string) => edit((p) => { p.text[k] = v; });
-  const setVoice = (k: number, v: string) => edit((p) => { ensure(p); p.voices![k] = v; });
-  const setWho = (k: number, v: string) => edit((p) => { ensure(p); p.who![k] = v; });
-  const setTail = (k: number, t: 'left' | 'right') => edit((p) => { ensure(p); p.layout![k] = { ...(p.layout![k] ?? {}), tail: t }; });
-  const move = (k: number, x: number, y: number) => edit((p) => { ensure(p); p.layout![k] = { ...(p.layout![k] ?? {}), x, y }; });
-  const resetPos = (k: number) => edit((p) => { ensure(p); const l = { ...(p.layout![k] ?? {}) }; delete l.x; delete l.y; p.layout![k] = l.tail ? l : null; });
-  const addLine = () => edit((p) => { ensure(p); p.text.push('नई पंक्ति'); p.voices!.push('narrator'); p.who!.push(''); p.layout!.push(null); });
-  const delLine = (k: number) => { if (!confirm('यह पंक्ति हटाएँ?')) return; edit((p) => { ensure(p); p.text.splice(k, 1); p.voices!.splice(k, 1); p.who!.splice(k, 1); p.layout!.splice(k, 1); }); setSel(0); };
+  const lay = (p: Page) => { p.layout ??= []; for (let k = 0; k < p.text.length; k++) p.layout[k] ??= null; return p.layout; };
+  const onText = (k: number, t: string) => edit((p) => { p.text[k] = t; });
+  const onMove = (k: number, x: number, y: number) => edit((p) => { const l = lay(p); l[k] = { ...(l[k] ?? {}), x, y }; });
+  const onTail = (k: number, t: 'left' | 'right') => edit((p) => { const l = lay(p); l[k] = { ...(l[k] ?? {}), tail: t }; });
+  const arrs = (p: Page) => { lay(p); p.voices ??= []; p.who ??= []; for (let k = 0; k < p.text.length; k++) { p.voices[k] ??= p.kind === 'source' ? 'record' : 'narrator'; p.who[k] ??= ''; } };
+  const onVoice = (k: number, v: string) => edit((p) => { arrs(p); p.voices![k] = v; });
+  const onWho = (k: number, w: string) => edit((p) => { arrs(p); p.who![k] = w; });
+  const onResetPos = (k: number) => edit((p) => { const l = lay(p); const c = { ...(l[k] ?? {}) }; delete c.x; delete c.y; l[k] = c.tail ? c : null; });
+  const onAdd = (after: number) => { edit((p) => { arrs(p); const at = after + 1; p.text.splice(at, 0, 'नई पंक्ति'); p.voices!.splice(at, 0, 'narrator'); p.who!.splice(at, 0, ''); p.layout!.splice(at, 0, null); }); setSel(after + 1); setRev((r) => r + 1); };
+  const onDel = (k: number) => { edit((p) => { arrs(p); p.text.splice(k, 1); p.voices!.splice(k, 1); p.who!.splice(k, 1); p.layout!.splice(k, 1); }); setSel(Math.max(0, k - 1)); setRev((r) => r + 1); };
+  const onRevert = (k: number) => {
+    edit((p) => {
+      const b = doc!.base[pi];
+      if (p.text.length !== b.text.length) { Object.assign(p, JSON.parse(JSON.stringify(b))); return; }
+      p.text[k] = b.text[k];
+      if (p.voices) p.voices[k] = b.voices?.[k] ?? (p.kind === 'source' ? 'record' : 'narrator');
+      if (p.who) p.who[k] = b.who?.[k] ?? '';
+      if (p.layout) { p.layout[k] = b.layout?.[k] ?? null; if (p.layout.every((x) => !x)) delete p.layout; }
+    }); setRev((r) => r + 1);
+  };
 
   const save = async () => {
-    if (!token) return;
+    if (!token || token === 'view') return;
     setBusy(true); setMsg(null);
     try {
-      // 1. make sure the edits branch exists (created from main the first time)
-      let r = await gh(token, `git/ref/heads/${BRANCH}`);
+      const r = await gh(token, `git/ref/heads/${BRANCH}`);
       if (r.status === 404) {
         const m = await (await gh(token, 'git/ref/heads/main')).json();
         const c = await gh(token, 'git/refs', { method: 'POST', body: JSON.stringify({ ref: `refs/heads/${BRANCH}`, sha: m.object.sha }) });
         if (!c.ok) throw new Error(`शाखा नहीं बनी (${c.status})`);
       }
-      // 2. one commit per changed episode
-      for (const id of dirtyIds) {
+      for (const id of dirtyEps) {
         const path = pathOf(id), d = docs[id];
         const cur = await readFile(token, path, BRANCH);
         const text = JSON.stringify(d.data, null, 1) + (d.nl ? '\n' : '');
         const put = await gh(token, `contents/${path}`, { method: 'PUT', body: JSON.stringify({ message: `Text edits: ${id} (admin page)`, content: enc(text), branch: BRANCH, ...(cur ? { sha: cur.sha } : {}) }) });
         if (!put.ok) throw new Error(`${id} सहेजा नहीं (${put.status}): ${(await put.text()).slice(0, 160)}`);
       }
-      setDocs((s) => Object.fromEntries(Object.entries(s).map(([k, v]) => [k, { ...v, dirty: false, from: `शाखा ${BRANCH}` }])));
-      setMsg({ ok: true, t: `सहेजा गया: ${dirtyIds.join(', ')} → शाखा ${BRANCH}` });
+      setDocs((s) => Object.fromEntries(Object.entries(s).map(([k, v]) => [k, { ...v, base: JSON.parse(JSON.stringify(v.data.pages)), from: `शाखा ${BRANCH}` }])));
+      setMsg({ ok: true, t: `सहेजा गया → ${BRANCH}` });
     } catch (e: any) { setMsg({ ok: false, t: e.message }); }
     setBusy(false);
   };
 
+  const go = (k: number) => { setPi(Math.min(Math.max(k, 0), pages.length - 1)); setSel(0); setRev((r) => r + 1); };
+  useEffect(() => {
+    const f = (e: KeyboardEvent) => { if ((e.target as HTMLElement).isContentEditable) return; if (e.key === 'ArrowRight') go(pi + 1); if (e.key === 'ArrowLeft') go(pi - 1); };
+    addEventListener('keydown', f); return () => removeEventListener('keydown', f);
+  });
+
   if (!token) return (
-    <div className="adm"><div className="adm-box">
-      <h1>MOOL · संपादन पन्ना</h1>
-      <p>GitHub का fine-grained token एक बार यहाँ चिपकाएँ। वह सिर्फ़ इसी ब्राउज़र में रहेगा, कहीं और नहीं जाएगा। केवल इस repo (<code>{REPO}</code>) पर <b>Contents: Read and write</b> की अनुमति दें।</p>
+    <div className="adm-full"><div className="adm-box">
+      <h1>MOOL · संपादन</h1>
+      <p>GitHub का fine-grained token एक बार यहाँ चिपकाएँ। वह सिर्फ़ इसी ब्राउज़र में रहेगा। केवल इस repo (<code>{REPO}</code>) पर <b>Contents: Read and write</b> दें।</p>
       <input type="password" value={draftTok} onChange={(e) => setDraftTok(e.target.value)} placeholder="github_pat_…" />
-      <div className="row"><button className="primary" disabled={!draftTok.trim()} onClick={() => { localStorage.setItem(TOKEN_KEY, draftTok.trim()); setToken(draftTok.trim()); setDocs({}); }}>सहेजें और खोलें</button>
-        <button onClick={() => setToken('view')}>बिना token, सिर्फ़ देखूँगा</button></div>
+      <button className="primary" disabled={!draftTok.trim()} onClick={() => { localStorage.setItem(TOKEN_KEY, draftTok.trim()); setToken(draftTok.trim()); setDocs({}); }}>सहेजें और खोलें</button>
+      <button onClick={() => setToken('view')}>बिना token, सिर्फ़ देखूँगा</button>
     </div></div>
   );
 
-  const readOnly = token === 'view';
-  const lines = page ? linesOf(page) : [];
   return (
-    <div className="adm">
-      <header className="adm-top">
-        <b>MOOL संपादन</b>
-        <select value={epId} onChange={(e) => { setEpId(e.target.value); setPi(0); setSel(0); }}>{EPISODES.map((e) => <option key={e.id} value={e.id}>{e.id} — {e.title}{docs[e.id]?.dirty ? ' •' : ''}</option>)}</select>
-        <span className="muted small">{doc?.from}</span>
+    <div className="adm-full" data-season={ep.season}>
+      <div className="adm-hot" aria-hidden />
+      <header className="adm-bar">
+        <select value={epId} onChange={(e) => { setEpId(e.target.value); setPi(0); setSel(0); setRev((r) => r + 1); }}>{EPISODES.map((e) => <option key={e.id} value={e.id}>{e.id} — {e.title}</option>)}</select>
+        <button disabled={pi <= 0} onClick={() => go(pi - 1)}>←</button>
+        <select value={pi} onChange={(e) => go(+e.target.value)}>{pages.map((p, k) => <option key={p.id} value={k}>{k + 1}. {(p.text[0] ?? '').slice(0, 30)}</option>)}</select>
+        <button disabled={pi >= pages.length - 1} onClick={() => go(pi + 1)}>→</button>
         <span className="sp" />
-        <button className="primary" disabled={busy || readOnly || !dirtyIds.length} onClick={save}>{busy ? 'सहेज रहा…' : `सहेजें (${dirtyIds.length})`}</button>
-        <a href={`https://github.com/${REPO}/compare/main...${BRANCH}?expand=1`} target="_blank" rel="noopener noreferrer">PR बनाएँ ↗</a>
-        <button onClick={() => { localStorage.removeItem(TOKEN_KEY); setToken(''); setDocs({}); }}>token हटाएँ</button>
+        {token === 'view' && <span className="msg bad">सहेजना बंद (token नहीं)</span>}
+        <span>{doc?.from}</span>
+        <a href={`https://github.com/${REPO}/compare/main...${BRANCH}?expand=1`} target="_blank" rel="noopener noreferrer">PR ↗</a>
+        <button onClick={() => { localStorage.removeItem(TOKEN_KEY); setToken(''); setDocs({}); }}>token ✕</button>
       </header>
-      {msg && <div className={`adm-msg ${msg.ok ? 'ok' : 'bad'}`}>{msg.t}</div>}
-      {readOnly && <div className="adm-msg bad">बिना token के सहेजना बंद है।</div>}
-      {!page ? <p className="adm-pad">लोड हो रहा…</p> : (
-        <div className="adm-body">
-          <div className="adm-left">
-            <div className="adm-stagewrap" data-season={ep.season}>
-              <div className="stage" key={page.id}>
-                <div className="panel-clip"><Panel dir={ep.artDir} page={page} meta={ep.images[page.image]} season={ep.season} /></div>
-                <i className="vig" /><i className="frame" />
-                {page.kind === 'silence' ? <div className="silent"><p>{page.text.join(' ')}</p></div> :
-                  <Overlay page={page} edit={{ sel, onSel: setSel, onMove: move }} />}
-              </div>
-            </div>
-            <div className="adm-nav">
-              <button disabled={pi <= 0} onClick={() => { setPi(pi - 1); setSel(0); }}>← पीछे</button>
-              <select value={pi} onChange={(e) => { setPi(+e.target.value); setSel(0); }}>{pages.map((p, k) => <option key={p.id} value={k}>{k + 1}. {p.id} — {(p.text[0] ?? '').slice(0, 40)}</option>)}</select>
-              <button disabled={pi >= pages.length - 1} onClick={() => { setPi(pi + 1); setSel(0); }}>आगे →</button>
-            </div>
-            <p className="muted small">बबल/कैप्शन को खींचकर सही जगह रखें। चुनी हुई पंक्ति पीली बिंदीदार रेखा से घिरी दिखती है।</p>
-          </div>
-          <div className="adm-right">
-            {lines.map((l) => (
-              <div key={l.k} className={`adm-line ${sel === l.k ? 'on' : ''}`} onClick={() => setSel(l.k)}>
-                <textarea rows={3} value={l.t} onChange={(e) => setText(l.k, e.target.value)} />
-                <div className="row">
-                  <select value={l.v} onChange={(e) => setVoice(l.k, e.target.value)}>{VOICES.map((v) => <option key={v} value={v}>{VOICE_HI[v]}</option>)}</select>
-                  {(l.v === 'people' || l.v === 'sakshi' || l.v === 'chant') && <input value={l.who} placeholder="बोलने वाला" onChange={(e) => setWho(l.k, e.target.value)} />}
-                </div>
-                <div className="row">
-                  {(l.v === 'people' || l.v === 'sakshi' || l.v === 'chant') && <>
-                    <span className="small">पूँछ:</span>
-                    {(['left', 'right'] as const).map((t) => {
-                      const bubs = lines.filter((x) => x.v === 'people' || x.v === 'sakshi' || x.v === 'chant'); const cur = l.lay?.tail ?? (bubs.indexOf(l) % 2 ? 'left' : 'right');
-                      return <button key={t} className={cur === t ? 'on' : ''} onClick={() => setTail(l.k, t)}>{t === 'left' ? '◀ बाएँ' : 'दाएँ ▶'}</button>;
-                    })}
-                  </>}
-                  {l.lay?.x != null && <button onClick={() => resetPos(l.k)}>जगह रीसेट</button>}
-                  <button className="danger" onClick={() => delLine(l.k)}>हटाएँ</button>
-                </div>
-              </div>
-            ))}
-            <button onClick={addLine}>+ पंक्ति जोड़ें</button>
-          </div>
+      {msg && <div className={`adm-toast ${msg.ok ? 'ok' : 'bad'}`} onClick={() => setMsg(null)}>{msg.t}</div>}
+      {page && page.text.length === 0 && <button className="adm-addfirst" onClick={() => onAdd(-1)}>＋ पंक्ति जोड़ें</button>}
+      {!page ? null : (
+        <div className="stage" key={page.id}>
+          <div className="panel-clip"><Panel dir={ep.artDir} page={page} meta={ep.images[page.image]} season={ep.season} /></div>
+          <i className="vig" /><i className="frame" />
+          {page.kind === 'silence' ? <div className="silent"><p>{page.text.join(' ')}</p></div> :
+            <Overlay page={page} edit={{ sel, rev, pending, busy: busy || token === 'view', onSel: setSel, onMove, onText, onTail, onSave: save, onRevert, onVoice, onWho, onResetPos, onAdd, onDel }} />}
         </div>
       )}
     </div>
