@@ -50,6 +50,56 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p11": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p12": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p13": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p14": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p15": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p16": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p17": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p18": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p19": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p20": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }
