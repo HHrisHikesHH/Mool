@@ -200,6 +200,36 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p41": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p42": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p43": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p44": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p45": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p46": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }

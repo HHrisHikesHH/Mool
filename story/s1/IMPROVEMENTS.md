@@ -1,6 +1,6 @@
 # MOOL image improvement sheet (Ep 1 and Ep 2)
 
-Same content as the Claude Doc https://claude.ai/artifact/GxUJTqUZZ8G18D951SBMhH; this file is kept in step every batch (user rule, 2026-12-12). Each flagged image: a direct link to the picture on the live preview (open and save), what is wrong, the fix, and an edit prompt to paste into ChatGPT with the saved image attached. Priority **Fix** = worth redoing, **Optional** = fine as it is. No image is story-breaking so far. Last updated: Ep 1 all 46 panels, Ep 2 panels 1-40.
+Same content as the Claude Doc https://claude.ai/artifact/GxUJTqUZZ8G18D951SBMhH; this file is kept in step every batch (user rule, 2026-12-12). Each flagged image: a direct link to the picture on the live preview (open and save), what is wrong, the fix, and an edit prompt to paste into ChatGPT with the saved image attached. Priority **Fix** = worth redoing, **Optional** = fine as it is. No image is story-breaking so far. Last updated: Ep 1 all 46 panels, Ep 2 all 46 panels.
 
 ## Episode 1
 | Image | Priority | What is wrong | Fix needed | Edit prompt (attach the image, paste this) |
@@ -18,7 +18,7 @@ Same content as the Claude Doc https://claude.ai/artifact/GxUJTqUZZ8G18D951SBMhH
 
 Accepted as they are: p02, p18, p20, p27, p37, p41.
 
-## Episode 2 (panels 1-40)
+## Episode 2 (all 46 panels)
 | Image | Priority | What is wrong | Fix needed | Edit prompt (attach the image, paste this) |
 |---|---|---|---|---|
 | [s1e02-p29](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e02/p29.webp) | Fix | The father smiles while he tells Vasu to keep Konda away from the fire. | Grave and tender, no smile. | Edit this image. Keep the hut, lamp, pose, the hand on the boy's head and the painting style exactly. Change only the faces: the father's expression is grave and tender, mouth closed, no smile; the boy's face is searching and worried, no smile. |
@@ -31,4 +31,4 @@ Accepted as they are: p02, p18, p20, p27, p37, p41.
 | [s1e02-p10](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e02/p10.webp) | Optional | Whole-dog shot, not the close view asked for; marks small. | None needed; or make the marks readable. | Edit this image. Keep the pose, the fire and the bulls exactly. Make the dog's marks clearer: LEFT ear folded, RIGHT ear up, LEFT front foot pale cream, a kinked tail tip. |
 | [s1e02-p07](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e02/p07.webp) | Optional | The toy cart reads as brick or wood, not clay. | Clay colour and texture. | Edit this image. Keep the hands and light exactly. Make the toy cart look like fired clay (smooth earthen surface, slightly uneven), keeping the patched wheel joint. |
 
-Accepted as they are: p04, p16, p21-p26, p28, p30-p40 (dog marks checked at full size in p24, p25, p33, p35, p36).
+Accepted as they are: p04, p16, p21-p26, p28, p30-p46 (dog marks checked at full size in p24, p25, p33, p35, p36; p41 Konda in the doorway looks taller than ten, harmless).
