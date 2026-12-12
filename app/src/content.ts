@@ -1,15 +1,16 @@
 export interface Page {
   id: string; scene: string; kind: 'scene' | 'silence' | 'find' | 'source' | 'reveal';
-  text: string[]; voices?: string[]; who?: string[]; brief?: string; image: string; tags: string[]; sources: string[]; note?: string;
+  text: string[]; voices?: string[]; who?: string[]; brief?: string; image: string; tags: string[]; sources: (string | SourceRef)[]; note?: string;
 }
 export interface Episode {
   id: string; season: number; episode: number; title: string; titleEn: string; dates: string; status: string;
-  sourcesPage?: { heading: string; notes: string[] };
+  sourcesPage?: { heading: string; notes: string[]; refs?: SourceRef[] };
 }
 export interface ImageMeta {
   kind: 'ai' | 'real'; why?: string; credit?: string; sourceUrl?: string; findAt?: string; target?: string; licence?: string;
 }
-export interface SourceRec { citation: string; kind: string; status: string }
+export interface SourceRec { citation: string; kind: string; status: string; url?: string }
+export interface SourceRef { id: string; loc?: string; url?: string }
 export interface Ep extends Episode { pages: Page[]; images: Record<string, ImageMeta>; artDir: string }
 
 const mods = import.meta.glob('../../story/s*/ep*/*.json', { eager: true, import: 'default' }) as Record<string, any>;

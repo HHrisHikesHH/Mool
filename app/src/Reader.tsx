@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { SOURCES, epsOf, type Ep, type Page } from './content';
+import { SOURCES, epsOf, type Ep, type Page, type SourceRef } from './content';
 import { Panel, isSilent, usePanelWindow } from './Panel';
 import { Sheet } from './Sheet';
 import { SizeControl } from './SizeControl';
@@ -72,7 +72,7 @@ export function Reader({ ep, theme, preview }: { ep: Ep; theme: number; preview?
         {done && (
           <div className="endcard">
             <p className="end-t">{T.finishedEp}</p>
-            {ep.sourcesPage && (<><h3>{ep.sourcesPage.heading}</h3><ul className="notes">{ep.sourcesPage.notes.map((x, k) => <li key={k}>{x}</li>)}</ul></>)}
+            {ep.sourcesPage && (<><h3>{ep.sourcesPage.heading}</h3><ul className="notes">{ep.sourcesPage.notes.map((x, k) => <li key={k}>{x}</li>)}</ul>{ep.sourcesPage.refs && <RefList refs={ep.sourcesPage.refs} />}</>)}
             <div className="end-actions">
               {nextEp && !preview && <button className="primary" onClick={() => go(`/s${ep.season}/${nextEp.episode}`)}>{T.nextEp} →</button>}
               <button className="link" onClick={() => go(exit)}>{T.toSeason}</button>
@@ -98,13 +98,31 @@ export function Reader({ ep, theme, preview }: { ep: Ep; theme: number; preview?
   );
 }
 
+function RefList({ refs }: { refs: SourceRef[] }) {
+  return (
+    <ul className="src-list">
+      {refs.map((r, k) => {
+        const rec = SOURCES[r.id];
+        const url = r.url ?? rec?.url;
+        return (
+          <li key={r.id + k}>
+            {rec?.citation ?? r.id}
+            {r.loc && <span className="src-loc"> — {r.loc}</span>}
+            {url && <> <a href={url} target="_blank" rel="noopener noreferrer" aria-label="स्रोत खोलें">↗</a></>}
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
 function SourcesSheet({ page, meta, onClose }: { page: Page; meta?: any; onClose: () => void }) {
   return (
     <Sheet title={T.sourcesTitle} onClose={onClose}>
       <div className="tags">{page.tags.map((t) => <div key={t} className={`tag t-${t}`}><b>{TAG_LABEL[t] ?? t}</b><span>{TAG_HELP[t]}</span></div>)}</div>
       {page.note && <><h3>{T.noteTitle}</h3><p>{page.note}</p></>}
       {page.brief && <><h3>{T.panelTitle}</h3><p className="small muted">{page.brief}</p></>}
-      {page.sources.length > 0 && <ul className="src-list">{page.sources.map((s) => <li key={s}>{SOURCES[s]?.citation ?? s}</li>)}</ul>}
+      {page.sources.length > 0 && <RefList refs={page.sources.map((s) => (typeof s === 'string' ? { id: s } : s))} />}
       {meta?.kind === 'real' && (
         <p className="small">{meta.credit ? <>{T.credit}: {meta.credit} {meta.sourceUrl && <a href={meta.sourceUrl} target="_blank" rel="noopener noreferrer">↗</a>}</> : meta.findAt && <a href={meta.findAt} target="_blank" rel="noopener noreferrer">{T.findPhoto} ↗</a>}</p>
       )}

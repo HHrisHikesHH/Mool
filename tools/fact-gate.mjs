@@ -15,6 +15,8 @@ const NEEDS_SOURCE = new Set(['documented-prescribed', 'documented-observed', 'd
 // Phrases that must never reach reader text (audit B13, J2, A5, reveal rule 9).
 const FORBIDDEN = ['Priest-King', 'पुरोहित-राजा', 'पुजारी-राजा', 'College of Priests', 'शूद्रों के पूर्वज',
   'आक्रमण', 'Sahni', 'साहनी'];
+// Standing rule (2026-12-12): never cite Wikipedia; never ship "unverified / original not read" notes.
+const BANNED_SOURCE_TALK = ['wikipedia', 'विकिपीडिया', 'अपुष्ट', 'पढ़ना बाक़ी', 'पढ़ना बाकी', 'पूरा पढ़ा नहीं', 'original not read', 'not yet read', 'unverified', 'via-wikipedia', 'pages-unchecked'];
 const REVEAL = ['2026', 'मोबाइल', 'छात्रा'];
 
 const errors = [];
@@ -27,10 +29,16 @@ for (const p of pages) {
   for (const t of p.tags ?? []) if (!TAGS.has(t)) errors.push(`${at}: unknown tag "${t}"`);
   const needs = (p.tags ?? []).some((t) => NEEDS_SOURCE.has(t));
   if (needs && !p.sources?.length) errors.push(`${at}: tagged ${p.tags} but cites no source`);
-  for (const s of p.sources ?? []) if (!sources[s]) errors.push(`${at}: source "${s}" is not in story/sources.json`);
+  for (const s of p.sources ?? []) {
+    const id = typeof s === 'string' ? s : s.id;
+    if (!sources[id]) errors.push(`${at}: source "${id}" is not in story/sources.json`);
+    if (typeof s === 'string' || !s.loc) errors.push(`${at}: source "${id}" has no locator (page, verse or section); every reference needs one`);
+  }
   if (p.image && p.image !== 'none' && !images[p.image]) errors.push(`${at}: image "${p.image}" is not in images.json`);
   if (p.kind !== 'silence' && !(p.text?.length)) errors.push(`${at}: empty text on a non-silent page`);
   const blob = (p.text ?? []).join(' ') + ' ' + (p.note ?? '');
+  const refBlob = JSON.stringify(p.sources ?? []);
+  for (const b of BANNED_SOURCE_TALK) if ((blob + refBlob).toLowerCase().includes(b.toLowerCase())) errors.push(`${at}: banned source wording "${b}" (no Wikipedia, no unverified notes)`);
   for (const f of [...FORBIDDEN, ...REVEAL]) if (blob.includes(f)) errors.push(`${at}: forbidden phrase "${f}"`);
   const img = images[p.image];
   if (img?.kind === 'real' && p.kind !== 'find' && p.kind !== 'reveal' && p.kind !== 'source')
@@ -41,6 +49,13 @@ for (const [id, img] of Object.entries(images)) {
   if (img.kind === 'real' && img.status === 'ready' && !img.credit) errors.push(`image ${id}: ready real image has no credit`);
   if (img.status === 'ready' && !existsSync(join('app/public/art', epId, `${id}.webp`))) errors.push(`image ${id}: marked ready but file is missing`);
 }
+const ep = JSON.parse(readFileSync(join(dir, 'episode.json'), 'utf8'));
+for (const n of ep.sourcesPage?.notes ?? []) for (const b of BANNED_SOURCE_TALK) if (n.toLowerCase().includes(b.toLowerCase())) errors.push(`sourcesPage note: banned source wording "${b}"`);
+for (const rf of ep.sourcesPage?.refs ?? []) {
+  if (!sources[rf.id]) errors.push(`sourcesPage ref "${rf.id}" is not in story/sources.json`);
+  if (!rf.loc) errors.push(`sourcesPage ref "${rf.id}" has no locator`);
+}
+for (const [id, rec] of Object.entries(sources)) if (!id.startsWith('_')) for (const b of BANNED_SOURCE_TALK.slice(0, 6)) if (JSON.stringify(rec).toLowerCase().includes(b.toLowerCase()) && !String(rec.citation).includes('sacred-texts')) errors.push(`source ${id}: banned wording "${b}"`);
 const warn = Object.entries(images).filter(([, i]) => i.status !== 'ready').length;
 if (errors.length) {
   console.error(`FACT GATE FAILED (${errors.length})`);

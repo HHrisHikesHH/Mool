@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# NOTE (2026-12-12): story/s1/epNN/pages.json and episode.json are now the source of truth for text, notes and sources (source-rules.md). Do not regenerate them from this script; copy only the prompt-pack parts.
 """Build the Ep 1 (v2, epic teller) image pack: 6 reference sheets + 45 panels, plus PLAN-v2.md.
 
 Source of truth for the plan: the PANELS list below (beat, camera, picture, planned words).

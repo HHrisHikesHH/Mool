@@ -24,7 +24,7 @@ This repo is the **story base**: the single versioned source of truth for the sp
 | `spine/` | The locked skeleton (v2), Sakshi, story rules |
 | `seasons/s1..s4/` | One file per episode, plus a season overview |
 | `research/` | Source library, gap list, unknown figures, fact-fix log |
-| `style/` | Tone guide, visual guide, ChatGPT prompt pack, character sheets |
+| `style/` | Tone guide, visual guide, ChatGPT prompt pack, character sheets, [source rules](style/source-rules.md) |
 | `story/hi/`, `story/en/` | Finished reading text (later) |
 | `app/` | The reading app (later, own stack) |
 
