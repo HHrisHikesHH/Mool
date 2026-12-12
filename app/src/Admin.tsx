@@ -25,6 +25,16 @@ async function readFile(token: string, path: string, ref: string) {
   return { text: dec(j.content), sha: j.sha as string };
 }
 
+export interface Issue { id: string; page: string; pageNo: number; target: string; excerpt?: string; note: string; status: 'open' | 'fixed'; created: string }
+const issuePath = (id: string) => `issues/${id}.json`;
+async function ensureBranch(token: string) {
+  const r = await gh(token, `git/ref/heads/${BRANCH}`);
+  if (r.status !== 404) return;
+  const m = await (await gh(token, 'git/ref/heads/main')).json();
+  const c = await gh(token, 'git/refs', { method: 'POST', body: JSON.stringify({ ref: `refs/heads/${BRANCH}`, sha: m.object.sha }) });
+  if (!c.ok) throw new Error(`Could not create the branch (${c.status})`);
+}
+
 interface Doc { data: { pages: Page[] }; base: Page[]; nl: boolean; from: string }
 type Msg = { ok: boolean; t: string } | null;
 const sig = (p: Page | undefined, k: number) => JSON.stringify([p?.text[k], p?.voices?.[k] || (p?.kind === 'source' ? 'record' : 'narrator'), p?.who?.[k] ?? '', p?.layout?.[k] ?? null]);
@@ -98,12 +108,7 @@ export default function Admin() {
     const pid = page.id, mine = JSON.parse(JSON.stringify(page)) as Page;
     setBusy(true); setMsg(null);
     try {
-      const r = await gh(token, `git/ref/heads/${BRANCH}`);
-      if (r.status === 404) {
-        const m = await (await gh(token, 'git/ref/heads/main')).json();
-        const c = await gh(token, 'git/refs', { method: 'POST', body: JSON.stringify({ ref: `refs/heads/${BRANCH}`, sha: m.object.sha }) });
-        if (!c.ok) throw new Error(`Could not create the branch (${c.status})`);
-      }
+      await ensureBranch(token);
       const path = pathOf(epId);
       const cur = (await readFile(token, path, BRANCH)) ?? (await readFile(token, path, 'main'));
       if (!cur) throw new Error('Could not read the episode file from GitHub');
@@ -123,9 +128,45 @@ export default function Admin() {
 
   const go = (k: number) => { setPi(Math.min(Math.max(k, 0), pages.length - 1)); setSel(0); setRev((r) => r + 1); };
   useEffect(() => {
-    const f = (e: KeyboardEvent) => { if ((e.target as HTMLElement).isContentEditable) return; if (e.key === 'ArrowRight') go(pi + 1); if (e.key === 'ArrowLeft') go(pi - 1); };
+    const f = (e: KeyboardEvent) => { const t = e.target as HTMLElement; if (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) return; if (e.key === 'ArrowRight') go(pi + 1); if (e.key === 'ArrowLeft') go(pi - 1); };
     addEventListener('keydown', f); return () => removeEventListener('keydown', f);
   });
+
+  // Issues: flag something while reading (image, caption or bubble); stored in issues/<episode>.json on the edits branch.
+  const [issues, setIssues] = useState<Record<string, Issue[]>>({});
+  const [flagOpen, setFlagOpen] = useState(false);
+  const [listOpen, setListOpen] = useState(false);
+  const [flagTarget, setFlagTarget] = useState<'image' | number>('image');
+  const [flagNote, setFlagNote] = useState('');
+  useEffect(() => {
+    if (!token || token === 'view' || issues[epId]) return;
+    (async () => {
+      try { const f = (await readFile(token, issuePath(epId), BRANCH)) ?? (await readFile(token, issuePath(epId), 'main')); setIssues((s) => ({ ...s, [epId]: f ? JSON.parse(f.text).issues ?? [] : [] })); }
+      catch { setIssues((s) => ({ ...s, [epId]: [] })); }
+    })();
+  }, [epId, token, issues]);
+  const writeIssues = async (fn: (l: Issue[]) => Issue[], message: string) => {
+    if (!token || token === 'view') return false;
+    setBusy(true); setMsg(null);
+    try {
+      await ensureBranch(token);
+      const onBranch = await readFile(token, issuePath(epId), BRANCH);
+      const cur = onBranch ?? (await readFile(token, issuePath(epId), 'main'));
+      const next = fn(cur ? JSON.parse(cur.text).issues ?? [] : []);
+      const put = await gh(token, `contents/${issuePath(epId)}`, { method: 'PUT', body: JSON.stringify({ message, content: enc(JSON.stringify({ issues: next }, null, 1) + '\n'), branch: BRANCH, ...(onBranch ? { sha: onBranch.sha } : {}) }) });
+      if (!put.ok) throw new Error(`Could not save the issue (${put.status}): ${(await put.text()).slice(0, 160)}`);
+      setIssues((s) => ({ ...s, [epId]: next })); setMsg({ ok: true, t: message }); setBusy(false); return true;
+    } catch (e: any) { setMsg({ ok: false, t: e.message }); setBusy(false); return false; }
+  };
+  const saveFlag = async () => {
+    if (!page || !flagNote.trim()) return;
+    const line = flagTarget === 'image' ? undefined : page.text[flagTarget];
+    const iss: Issue = { id: Date.now().toString(36), page: page.id, pageNo: pi + 1, target: flagTarget === 'image' ? 'image' : `line ${flagTarget + 1}`, ...(line ? { excerpt: line.slice(0, 80) } : {}), note: flagNote.trim(), status: 'open', created: new Date().toISOString().slice(0, 10) };
+    if (await writeIssues((l) => [...l, iss], `Issue flagged: ${epId} ${page.id} (${iss.target})`)) { setFlagOpen(false); setFlagNote(''); }
+  };
+  const setStatus = (id: string, status: 'open' | 'fixed') => writeIssues((l) => l.map((x) => (x.id === id ? { ...x, status } : x)), `Issue ${status === 'fixed' ? 'fixed' : 'reopened'}: ${epId} ${id}`);
+  const epIssues = issues[epId] ?? [];
+  const openCount = epIssues.filter((x) => x.status === 'open').length;
 
   if (!token) return (
     <div className="adm-full"><div className="adm-box">
@@ -156,6 +197,36 @@ export default function Admin() {
           <span>Page {pi + 1} has unsaved changes</span>
           <button onClick={resetPage} disabled={busy}>Reset page</button>
           <button className="primary" onClick={commitPage} disabled={busy || token === 'view'}>{busy ? 'Committing…' : 'Commit page'}</button>
+        </div>
+      )}
+      {token !== 'view' && (
+        <div className="adm-flags">
+          <button title="Flag an issue on this page" aria-label="Flag an issue" className={flagOpen ? 'on' : ''} onClick={() => { setFlagOpen((o) => !o); setListOpen(false); setFlagTarget('image'); }}>🚩</button>
+          <button title="Issues list" aria-label="Issues list" className={listOpen ? 'on' : ''} onClick={() => { setListOpen((o) => !o); setFlagOpen(false); }}>📋{openCount > 0 && <b>{openCount}</b>}</button>
+        </div>
+      )}
+      {flagOpen && page && (
+        <div className="adm-panel" role="dialog" aria-label="Flag an issue">
+          <h4>Flag an issue · page {pi + 1}</h4>
+          <label><input type="radio" checked={flagTarget === 'image'} onChange={() => setFlagTarget('image')} /> Image</label>
+          {page.text.map((t, k) => <label key={k}><input type="radio" checked={flagTarget === k} onChange={() => setFlagTarget(k)} /> Line {k + 1}: {t.slice(0, 40)}</label>)}
+          <textarea rows={3} value={flagNote} onChange={(e) => setFlagNote(e.target.value)} placeholder="What is wrong?" />
+          <div className="row"><button title="Cancel" aria-label="Cancel" onClick={() => setFlagOpen(false)}>✕</button><button className="primary" title="Save issue" aria-label="Save issue" disabled={busy || !flagNote.trim()} onClick={saveFlag}>✓</button></div>
+        </div>
+      )}
+      {listOpen && (
+        <div className="adm-panel list" role="dialog" aria-label="Issues">
+          <h4>Issues · {epId} ({openCount} open)</h4>
+          {epIssues.length === 0 && <p className="muted">No issues flagged.</p>}
+          {[...epIssues].sort((x, y) => (x.status === y.status ? x.pageNo - y.pageNo : x.status === 'open' ? -1 : 1)).map((x) => (
+            <div key={x.id} className={`iss ${x.status}`}>
+              <div><b>p{x.pageNo}</b> · {x.target}{x.excerpt ? ` “${x.excerpt}”` : ''}<br />{x.note}</div>
+              <div className="row">
+                <button title="Go to page" aria-label="Go to page" onClick={() => { const k = pages.findIndex((p) => p.id === x.page); if (k >= 0) go(k); }}>↗</button>
+                <button title={x.status === 'open' ? 'Mark fixed' : 'Reopen'} aria-label={x.status === 'open' ? 'Mark fixed' : 'Reopen'} disabled={busy} onClick={() => setStatus(x.id, x.status === 'open' ? 'fixed' : 'open')}>{x.status === 'open' ? '✓' : '↺'}</button>
+              </div>
+            </div>
+          ))}
         </div>
       )}
       {msg && <div className={`adm-toast ${msg.ok ? 'ok' : 'bad'}`} onClick={() => setMsg(null)}>{msg.t}</div>}
