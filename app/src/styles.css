@@ -87,15 +87,18 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .pill { font: 12px/1.2 'Kadwa', serif; color: #f0e6d2; padding: 7px 12px; border-radius: 99px; background: rgba(10,7,5,.6); border: 1px solid rgba(240,230,210,.3); max-width: 38vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* ---------- season page + preview index ---------- */
-.spage { position: relative; min-height: 100svh; display: grid; grid-template-columns: minmax(240px, 36%) 1fr; gap: 4vw; padding: 14px 4vw; background: var(--ground); }
+.spage { position: relative; height: 100svh; overflow: hidden; align-items: start; display: grid; grid-template-columns: minmax(240px, 36%) 1fr; gap: 4vw; padding: 14px 4vw; background: var(--ground); }
 .spage > * { position: relative; }
+.spage > .grain { position: absolute; }
 .sp-hero h1 { font-size: clamp(30px, 9vh, 56px); color: var(--accent); margin-top: 6px; }
 .sp-hero p { margin: 4px 0; }
 .sp-hero .size-ctl { margin-top: 16px; }
-.sp-list { padding-top: 40px; max-height: 100svh; overflow-y: auto; }
+.sp-hero { max-height: 100svh; overflow-y: auto; padding: 4px 0 14px; }
+.sp-hero .band-n { display: none; }
+.sp-list { padding: 14px 6px 24px 0; height: 100svh; overflow-y: auto; overscroll-behavior: contain; }
 .h-sm { font-size: 1.05em; color: var(--muted); margin-bottom: 10px; }
 .eps { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 10px; }
-.eps button { display: flex; gap: 14px; text-align: left; width: 100%; padding: 12px 14px; background: var(--cap-bg); color: var(--cap-ink); border: var(--cap-bd); box-shadow: var(--cap-sh); clip-path: var(--cap-clip); align-items: flex-start; }
+.eps button { display: flex; gap: 14px; text-align: left; width: 100%; padding: 10px 14px; background: var(--cap-bg); color: var(--cap-ink); border: var(--cap-bd); box-shadow: var(--cap-sh); clip-path: var(--cap-clip); align-items: flex-start; }
 .ep-no { font-family: var(--f-disp); font-size: 1.7em; color: var(--accent); line-height: 1.2; min-width: 1.2em; }
 [data-season="1"] .ep-no { color: #d9694a; }
 .ep-t b { display: block; font-weight: 400; font-family: var(--f-disp); line-height: 1.4; }
@@ -258,3 +261,14 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 /* Press-and-hold hardening for real phones: no browser pan/zoom/long-press menu stealing the touch */
 .reader { touch-action: none; }
 .reader .panel-img, .reader .panel-stand { pointer-events: none; -webkit-user-drag: none; }
+
+/* Short landscape phones: keep the title block and the episode list side by side, both fully visible */
+@media (max-height: 520px) {
+  .spage { grid-template-columns: minmax(200px, 38%) 1fr; gap: 3vw; padding: 8px 3vw; }
+  .sp-hero h1 { font-size: clamp(26px, 8vh, 40px); }
+  .sp-hero p { font-size: 13px; line-height: 1.35; margin: 2px 0; }
+  .sp-hero .size-ctl { margin-top: 10px; gap: 6px; font-size: 12px; flex-wrap: wrap; }
+  .sp-hero .size-ctl button { width: 32px; height: 32px; }
+  .eps { gap: 8px; } .eps button { padding: 8px 12px; gap: 10px; font-size: 14px; }
+  .ep-no { font-size: 1.5em; }
+}
