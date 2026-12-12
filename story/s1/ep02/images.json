@@ -1,4 +1,4 @@
 {
- "_readme": "Image plan. Panels are now generated per page from style/prompt-pack/s1-prompts.json (see style/prompt-pack/START.md); a panel file art-inbox/s1e0N/s1e0N-pNN.png is ingested by tools/ingest-art.py, which adds its entry here. Real archival photos, when chosen, are added here with credit and sourceUrl.",
+ "_readme": "Image plan. Panels are generated from style/prompt-pack/ep02 and ingested by tools/ingest-art.py, which adds each entry here.",
  "images": {}
 }
