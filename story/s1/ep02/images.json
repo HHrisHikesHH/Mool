@@ -1,4 +1,55 @@
 {
  "_readme": "Image plan. Panels are generated from style/prompt-pack/ep02 and ingested by tools/ingest-art.py, which adds each entry here.",
- "images": {}
+ "images": {
+  "p01": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p02": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p03": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p04": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p05": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p06": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p07": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p08": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p09": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p10": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  }
+ }
 }
