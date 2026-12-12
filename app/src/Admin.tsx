@@ -8,8 +8,6 @@ import { Overlay } from './Overlay';
 const REPO = 'hhrishikeshh/mool';
 const BRANCH = 'text-edits';
 const TOKEN_KEY = 'mool.admin.token';
-const VOICES = ['narrator', 'people', 'sakshi', 'record', 'chant', 'refrain'];
-const VOICE_HI: Record<string, string> = { narrator: 'कथावाचक', people: 'लोग (संवाद)', sakshi: 'साक्षी (संवाद)', record: 'अभिलेख', chant: 'मंत्र/टेक (संवाद)', refrain: 'टेक' };
 
 const dec = (b64: string) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
 const enc = (s: string) => { const b = new TextEncoder().encode(s); let r = ''; b.forEach((c) => (r += String.fromCharCode(c))); return btoa(r); };
@@ -29,10 +27,12 @@ async function readFile(token: string, path: string, ref: string) {
 
 interface Doc { data: { pages: Page[] }; base: Page[]; nl: boolean; from: string }
 type Msg = { ok: boolean; t: string } | null;
-const sig = (p: Page | undefined, k: number) => JSON.stringify([p?.text[k], p?.layout?.[k] ?? null]);
+const sig = (p: Page | undefined, k: number) => JSON.stringify([p?.text[k], p?.voices?.[k] || (p?.kind === 'source' ? 'record' : 'narrator'), p?.who?.[k] ?? '', p?.layout?.[k] ?? null]);
+// Lines changed since load/last save. If lines were added or deleted, every line on the page counts as changed (revert restores the page).
 const pendingOf = (d: Doc | undefined, pi: number) => {
   const s = new Set<number>(); const p = d?.data.pages[pi], b = d?.base[pi]; if (!p) return s;
-  p.text.forEach((_, k) => { if (sig(p, k) !== sig(b, k)) s.add(k); }); return s;
+  const struct = p.text.length !== b?.text.length;
+  p.text.forEach((_, k) => { if (struct || sig(p, k) !== sig(b, k)) s.add(k); }); return s;
 };
 
 // The reader, as readers see it, edited in place. Click a caption/bubble to type; drag its handle (grid appears, snaps to marks).
@@ -70,7 +70,7 @@ export default function Admin() {
   const pages = doc?.data.pages ?? [];
   const page: Page | undefined = pages[Math.min(pi, Math.max(pages.length - 1, 0))];
   const pending = useMemo(() => pendingOf(doc, pi), [doc, pi]);
-  const dirtyEps = Object.keys(docs).filter((id) => docs[id].data.pages.some((_, i) => pendingOf(docs[id], i).size));
+  const dirtyEps = Object.keys(docs).filter((id) => JSON.stringify(docs[id].data.pages) !== JSON.stringify(docs[id].base));
 
   const edit = (fn: (p: Page) => void) => setDocs((s) => {
     const d = s[epId]; const data = JSON.parse(JSON.stringify(d.data)); const p = data.pages[pi]; fn(p);
@@ -80,10 +80,22 @@ export default function Admin() {
   const onText = (k: number, t: string) => edit((p) => { p.text[k] = t; });
   const onMove = (k: number, x: number, y: number) => edit((p) => { const l = lay(p); l[k] = { ...(l[k] ?? {}), x, y }; });
   const onTail = (k: number, t: 'left' | 'right') => edit((p) => { const l = lay(p); l[k] = { ...(l[k] ?? {}), tail: t }; });
-  const onRevert = (k: number) => { edit((p) => {
-    const b = doc!.base[pi]; p.text[k] = b.text[k];
-    if (p.layout) { p.layout[k] = b.layout?.[k] ?? null; if (p.layout.every((x) => !x)) delete p.layout; }
-  }); setRev((r) => r + 1); };
+  const arrs = (p: Page) => { lay(p); p.voices ??= []; p.who ??= []; for (let k = 0; k < p.text.length; k++) { p.voices[k] ??= p.kind === 'source' ? 'record' : 'narrator'; p.who[k] ??= ''; } };
+  const onVoice = (k: number, v: string) => edit((p) => { arrs(p); p.voices![k] = v; });
+  const onWho = (k: number, w: string) => edit((p) => { arrs(p); p.who![k] = w; });
+  const onResetPos = (k: number) => edit((p) => { const l = lay(p); const c = { ...(l[k] ?? {}) }; delete c.x; delete c.y; l[k] = c.tail ? c : null; });
+  const onAdd = (after: number) => { edit((p) => { arrs(p); const at = after + 1; p.text.splice(at, 0, 'नई पंक्ति'); p.voices!.splice(at, 0, 'narrator'); p.who!.splice(at, 0, ''); p.layout!.splice(at, 0, null); }); setSel(after + 1); setRev((r) => r + 1); };
+  const onDel = (k: number) => { edit((p) => { arrs(p); p.text.splice(k, 1); p.voices!.splice(k, 1); p.who!.splice(k, 1); p.layout!.splice(k, 1); }); setSel(Math.max(0, k - 1)); setRev((r) => r + 1); };
+  const onRevert = (k: number) => {
+    edit((p) => {
+      const b = doc!.base[pi];
+      if (p.text.length !== b.text.length) { Object.assign(p, JSON.parse(JSON.stringify(b))); return; }
+      p.text[k] = b.text[k];
+      if (p.voices) p.voices[k] = b.voices?.[k] ?? (p.kind === 'source' ? 'record' : 'narrator');
+      if (p.who) p.who[k] = b.who?.[k] ?? '';
+      if (p.layout) { p.layout[k] = b.layout?.[k] ?? null; if (p.layout.every((x) => !x)) delete p.layout; }
+    }); setRev((r) => r + 1);
+  };
 
   const save = async () => {
     if (!token || token === 'view') return;
@@ -126,24 +138,26 @@ export default function Admin() {
 
   return (
     <div className="adm-full" data-season={ep.season}>
+      <div className="adm-hot" aria-hidden />
       <header className="adm-bar">
         <select value={epId} onChange={(e) => { setEpId(e.target.value); setPi(0); setSel(0); setRev((r) => r + 1); }}>{EPISODES.map((e) => <option key={e.id} value={e.id}>{e.id} — {e.title}</option>)}</select>
         <button disabled={pi <= 0} onClick={() => go(pi - 1)}>←</button>
         <select value={pi} onChange={(e) => go(+e.target.value)}>{pages.map((p, k) => <option key={p.id} value={k}>{k + 1}. {(p.text[0] ?? '').slice(0, 30)}</option>)}</select>
         <button disabled={pi >= pages.length - 1} onClick={() => go(pi + 1)}>→</button>
         <span className="sp" />
-        {msg && <span className={`msg ${msg.ok ? 'ok' : 'bad'}`}>{msg.t}</span>}
         {token === 'view' && <span className="msg bad">सहेजना बंद (token नहीं)</span>}
         <span>{doc?.from}</span>
         <a href={`https://github.com/${REPO}/compare/main...${BRANCH}?expand=1`} target="_blank" rel="noopener noreferrer">PR ↗</a>
         <button onClick={() => { localStorage.removeItem(TOKEN_KEY); setToken(''); setDocs({}); }}>token ✕</button>
       </header>
+      {msg && <div className={`adm-toast ${msg.ok ? 'ok' : 'bad'}`} onClick={() => setMsg(null)}>{msg.t}</div>}
+      {page && page.text.length === 0 && <button className="adm-addfirst" onClick={() => onAdd(-1)}>＋ पंक्ति जोड़ें</button>}
       {!page ? null : (
         <div className="stage" key={page.id}>
           <div className="panel-clip"><Panel dir={ep.artDir} page={page} meta={ep.images[page.image]} season={ep.season} /></div>
           <i className="vig" /><i className="frame" />
           {page.kind === 'silence' ? <div className="silent"><p>{page.text.join(' ')}</p></div> :
-            <Overlay page={page} edit={{ sel, rev, pending, busy: busy || token === 'view', onSel: setSel, onMove, onText, onTail, onSave: save, onRevert }} />}
+            <Overlay page={page} edit={{ sel, rev, pending, busy: busy || token === 'view', onSel: setSel, onMove, onText, onTail, onSave: save, onRevert, onVoice, onWho, onResetPos, onAdd, onDel }} />}
         </div>
       )}
     </div>

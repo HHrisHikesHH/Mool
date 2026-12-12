@@ -13,7 +13,10 @@ export interface EditApi {
   sel: number; rev: number; pending: Set<number>; busy?: boolean;
   onSel: (k: number) => void; onMove: (k: number, x: number, y: number) => void; onText: (k: number, t: string) => void;
   onTail: (k: number, t: 'left' | 'right') => void; onSave: () => void; onRevert: (k: number) => void;
+  onVoice: (k: number, v: string) => void; onWho: (k: number, w: string) => void; onResetPos: (k: number) => void;
+  onAdd: (after: number) => void; onDel: (k: number) => void;
 }
+export const VOICES: [string, string][] = [['narrator', 'कथावाचक'], ['people', 'लोग (संवाद)'], ['sakshi', 'साक्षी (संवाद)'], ['record', 'अभिलेख'], ['chant', 'मंत्र (संवाद)'], ['refrain', 'टेक']];
 
 // Editable text that React never re-renders (so the caret never jumps). A new `key` remounts it with fresh text.
 const Ed = memo(function Ed({ init, onChange, onFocus }: { init: string; onChange: (t: string) => void; onFocus: () => void }) {
@@ -36,6 +39,7 @@ export function Overlay({ page, hidden, edit }: { page: Page; hidden?: boolean; 
   const root = useRef<HTMLDivElement>(null);
   const drag = useRef<{ dx: number; dy: number } | null>(null);
   const [dragging, setDragging] = useState(false);
+  const [more, setMore] = useState(false);
   const [ctl, setCtl] = useState<{ left: number; top: number; flip: boolean } | null>(null);
 
   // Put the little controls beside the selected line.
@@ -96,10 +100,20 @@ export function Overlay({ page, hidden, edit }: { page: Page; hidden?: boolean; 
             <button aria-label="tail left" className={tail(selLine) === 'left' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'left')}>◢</button>
             <button aria-label="tail right" className={tail(selLine) === 'right' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'right')}>◣</button>
           </>)}
+          <button aria-label="speaker / voice" title="बोलने वाला / स्वर" className={more ? 'on' : ''} onClick={() => setMore((m) => !m)}>🗣</button>
+          <button aria-label="add line" title="पंक्ति जोड़ें" onClick={() => edit.onAdd(selLine.k)}>＋</button>
+          <button aria-label="delete line" title="पंक्ति हटाएँ" onClick={() => edit.onDel(selLine.k)}>🗑</button>
+          {selLine.lay?.x != null && <button aria-label="reset position" title="जगह रीसेट" onClick={() => edit.onResetPos(selLine.k)}>⌖</button>}
           {selPend && (<>
             <button className="ok" aria-label="save" disabled={edit.busy} onClick={edit.onSave}>✓</button>
             <button className="no" aria-label="revert" disabled={edit.busy} onClick={() => edit.onRevert(selLine.k)}>↶</button>
           </>)}
+          {more && (
+            <div className="more" style={ctl.flip ? { right: '100%' } : { left: '100%' }}>
+              <select value={selLine.v} onChange={(e) => edit.onVoice(selLine.k, e.target.value)}>{VOICES.map(([v, h]) => <option key={v} value={v}>{h}</option>)}</select>
+              <input value={selLine.who} placeholder="बोलने वाला" onChange={(e) => edit.onWho(selLine.k, e.target.value)} onKeyDown={(e) => e.stopPropagation()} />
+            </div>
+          )}
         </div>
       )}
     </div>
