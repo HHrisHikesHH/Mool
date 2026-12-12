@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { SOURCES, epsOf, type Ep, type Page } from './content';
-import { Panel, isSilent } from './Panel';
+import { Panel, isSilent, usePanelWindow } from './Panel';
 import { Sheet } from './Sheet';
 import { SizeControl } from './SizeControl';
 import { FullscreenButton } from './FullscreenButton';
@@ -32,6 +32,7 @@ export function Reader({ ep, theme, preview }: { ep: Ep; theme: number; preview?
     addEventListener('keydown', f); return () => removeEventListener('keydown', f);
   }, [to, i, sheet]);
   void posKey;
+  usePanelWindow(ep.artDir, ep.pages, i, preview);
 
   const nextEp = epsOf(ep.season).find((e) => e.episode === ep.episode + 1);
   const meta = page ? ep.images[page.image] : undefined;
