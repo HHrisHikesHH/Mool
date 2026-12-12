@@ -1,0 +1,40 @@
+{
+ "issues": [
+  {
+   "id": "mxjvx6pu",
+   "page": "p28",
+   "pageNo": 28,
+   "target": "image",
+   "note": "sakshi's ear is inconsistent",
+   "status": "open",
+   "created": "2026-12-12"
+  },
+  {
+   "id": "mxjvxm4x",
+   "page": "p35",
+   "pageNo": 35,
+   "target": "image",
+   "note": "sakshi's ear is inconsistent",
+   "status": "open",
+   "created": "2026-12-12"
+  },
+  {
+   "id": "mxjvz4yj",
+   "page": "p32",
+   "pageNo": 32,
+   "target": "image",
+   "note": "priya's hand is inconsistent",
+   "status": "open",
+   "created": "2026-12-12"
+  },
+  {
+   "id": "mxjw08no",
+   "page": "p36",
+   "pageNo": 36,
+   "target": "image",
+   "note": "priya's hand is inconsistent",
+   "status": "open",
+   "created": "2026-12-12"
+  }
+ ]
+}
