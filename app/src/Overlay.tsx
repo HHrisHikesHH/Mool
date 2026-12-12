@@ -49,7 +49,7 @@ export function Overlay({ page, hidden, edit }: { page: Page; hidden?: boolean; 
     const el = els.current[edit.sel], st = root.current?.parentElement, m = menu.current;
     if (!el || !st) return setCtl(null);
     const r = el.getBoundingClientRect(), s = st.getBoundingClientRect();
-    const w = m?.offsetWidth ?? 190, h = m?.offsetHeight ?? 200, pad = 8;
+    const w = m?.offsetWidth ?? 40, h = m?.offsetHeight ?? 200, pad = 8;
     let left = r.right - s.left + 6; if (left + w > s.width - pad) left = r.left - s.left - w - 6;
     left = Math.min(Math.max(left, pad), s.width - w - pad);
     let top = r.top - s.top; top = Math.min(Math.max(top, pad), s.height - h - pad);
@@ -97,23 +97,23 @@ export function Overlay({ page, hidden, edit }: { page: Page; hidden?: boolean; 
       {free.length > 0 && <div className="free">{free.map((l, n) => node(l, true, 0.3 + n * 0.5))}</div>}
       {edit && selLine && (
         <div ref={menu} className="ctl" style={{ left: ctl?.left ?? 0, top: ctl?.top ?? 0, visibility: ctl ? 'visible' : 'hidden' }} onPointerDown={(e) => e.stopPropagation()}>
-          <button className="mv" onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={endDrag}><i>✥</i>Move (drag)</button>
+          <button className="mv" title="Move (drag)" aria-label="Move" onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={endDrag} onPointerCancel={endDrag}>✥</button>
           {isSpeech(selLine.v) && (
-            <div className="tails"><span>Bubble tail</span>
-              <button className={tail(selLine) === 'left' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'left')}>◀ Left</button>
-              <button className={tail(selLine) === 'right' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'right')}>Right ▶</button>
+            <div className="tails">
+              <button title="Bubble tail: left" aria-label="Bubble tail left" className={tail(selLine) === 'left' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'left')}>◀</button>
+              <button title="Bubble tail: right" aria-label="Bubble tail right" className={tail(selLine) === 'right' ? 'on' : ''} onClick={() => edit.onTail(selLine.k, 'right')}>▶</button>
             </div>
           )}
-          <button className={more ? 'on' : ''} onClick={() => setMore((m) => !m)}><i>🗣</i>Speaker &amp; voice</button>
+          <button title="Speaker & voice" aria-label="Speaker and voice" className={more ? 'on' : ''} onClick={() => setMore((m) => !m)}>🗣</button>
           {more && (
             <div className="more">
               <select value={selLine.v} onChange={(e) => edit.onVoice(selLine.k, e.target.value)}>{VOICES.map(([v, h]) => <option key={v} value={v}>{h}</option>)}</select>
               <input value={selLine.who} placeholder="Speaker name" onChange={(e) => edit.onWho(selLine.k, e.target.value)} onKeyDown={(e) => e.stopPropagation()} />
             </div>
           )}
-          <button onClick={() => edit.onAdd(selLine.k)}><i>＋</i>Add line below</button>
-          <button onClick={() => edit.onDel(selLine.k)}><i>🗑</i>Delete line</button>
-          {selLine.lay?.x != null && <button onClick={() => edit.onResetPos(selLine.k)}><i>⌖</i>Reset position</button>}
+          <button title="Add line below" aria-label="Add line below" onClick={() => edit.onAdd(selLine.k)}>＋</button>
+          <button title="Delete line" aria-label="Delete line" onClick={() => edit.onDel(selLine.k)}>🗑</button>
+          {selLine.lay?.x != null && <button title="Reset position" aria-label="Reset position" onClick={() => edit.onResetPos(selLine.k)}>⌖</button>}
         </div>
       )}
     </div>
