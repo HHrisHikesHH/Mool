@@ -70,9 +70,10 @@
   "status": "pages-unchecked"
  },
  "bu-muller1884": {
-  "citation": "F. Max Müller (tr.), The Upanishads, Part II (Sacred Books of the East 15, Oxford 1884), Brihadaranyaka Upanishad 2.4, 3.6, 3.8; read on online mirrors",
+  "citation": "F. Max Müller (tr.), The Upanishads, Part II (Sacred Books of the East 15, Oxford 1884), Brihadaranyaka Upanishad: II.4.1-3 pp. 108-109; III.1.1-2 p. 121; III.6.1 pp. 130-131; III.8.1-2 p. 136, III.8.12 p. 139 (page numbers from the printed page markers on sacred-texts.com/hin/sbe15/)",
   "kind": "primary-translation",
-  "status": "edition-checked"
+  "url": "https://sacred-texts.com/hin/sbe15/",
+  "status": "read-cited-pages"
  },
  "chakravarti1993": {
   "citation": "Uma Chakravarti, Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State, Economic and Political Weekly 28(14), 1993",
@@ -128,6 +129,12 @@
  },
  "baws7": {
   "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 7 (Education Department, Govt. of Maharashtra, 1st ed. 14 April 1979; reprinted by Dr. Ambedkar Foundation 2014/2020): 'The Shudras: Brahmanic Status of the Shudras', pp. 49, 63",
+  "kind": "scholarly-primary-author",
+  "url": "https://drambedkarwritings.gov.in/",
+  "status": "read-cited-pages"
+ },
+ "baws1": {
+  "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 1 (Education Department, Govt. of Maharashtra, 1st ed. 14 April 1979; reprinted by Dr. Ambedkar Foundation 2014/2020): 'Castes in India: Their Mechanism, Genesis and Development' (1916), pp. 11-12",
   "kind": "scholarly-primary-author",
   "url": "https://drambedkarwritings.gov.in/",
   "status": "read-cited-pages"

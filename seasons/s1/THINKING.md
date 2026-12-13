@@ -35,3 +35,17 @@ Water, knowledge, "which womb?", Draupadi's question, the clay toy cart, the rot
 - Ep 2 felt flat to the user next to Ep 1; see `story/s1/ep02/ANALYSIS-AND-PROPOSAL.md`.
 - Ep 3-5 are still in the old voice and may not fit what Ep 1-2 now promise. [Recorded: `craft-and-art` memory]
 - Whether the quiet endings (a dog's ear, an eye) give enough payoff on their own for a mature reader; the user will tell us. [Reconstruction]
+
+## Ep 5, the finale, and the season's shape (added 2026-12-13)
+Per-episode note: [Ep 5](../../story/s1/ep05/THINKING.md). Ep 5 v2, *दो तीर* (Two Arrows), replaces the "woman's question in a hall" row above: it is set in Ep 4's town, five years on, and the hall comes in as a legend a widow teaches a carpenter's daughter. [Recorded: `story/s1/ep05/PLAN-v2.md`]
+
+How the five rewritten episodes now read as one season [Reconstruction]:
+| Ep | Where the wall stands | Who it closes |
+|---|---|---|
+| 1 | not yet: a lane with no ruler | nobody |
+| 2 | in a hymn | a body is sorted into ranks |
+| 3 | round a teacher's courtyard | a boy's ear |
+| 4 | at the town gate, read aloud | a whole people, priced |
+| 5 | inside a house, through a girl | a woman's body and voice, in the house that keeps the law |
+
+The finale ends the season of Construction on its first two refusals: a Brahmin widow asks two questions of the man who keeps the law, and a Shudra wife holds her husband's raised wrist. Neither wins; the question survives (a knot left loose, a chant outside the walls). That is the bridge to Season 2, "The Refusals". [Reconstruction]
