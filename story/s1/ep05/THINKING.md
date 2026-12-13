@@ -31,7 +31,7 @@ All invented, tagged so on the sources page.
 | **Shrutadeva** | the reciter from Ep 4's gate, so the law he read out comes home to his own daughter-in-law. Gentle, a quoter, never a villain; he cannot finish Yajnavalkya's threat. [Recorded: Ep 4 thread named him; Reconstruction for the arc] |
 | **Bhavadatta** | Babasaheb's "surplus woman" argument given a calm voice that counts on its fingers. The horror is the calm. [Recorded: `STORY-IDEAS.md`, "The arithmetic of a widow"] |
 | **Tulsi** | held back at the gate in Ep 4; here she holds her husband's wrist. Her two lines are the whole of her arc. [Recorded: Ep 4's last image, agreed with the Ep 4 thread] |
-| **Madhu** | the carpenter who must plank his own lattice for wages, and leaves one knot loose. [Reconstruction] |
+| **Madhu** | the carpenter who must plank his own lattice for wages, and leaves one knot loose. In Ep 4 he scrubbed the wrist where Punna's fingers touched his; in Ep 5 that is the wrist Tulsi grips. [Recorded: Ep 4 `pages.json` p46; Reconstruction for the echo] |
 | **Kesi** | from outside the walls (Ep 4): the question travels further than the law did. [Recorded: Ep 4 thread offered her for 1-2 panels] |
 | **Sakshi** | an adult with Ep 4's burn scar. She does not die (Ep 5 fails the death test in `style/sakshi-deaths.md`); her fight is to stand under the window and come back after being dragged away. [Recorded] |
 
