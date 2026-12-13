@@ -6,6 +6,7 @@ import { SizeControl } from './SizeControl';
 import { FullscreenButton } from './FullscreenButton';
 import { go, useStore } from './store';
 import { T } from './ui';
+import { Stage, STAGE } from './stage';
 
 // The palimpsest wall: a wall painted, plastered over and painted again, four times. Tap a band and its layer widens.
 export function Home() {
@@ -28,13 +29,14 @@ export function Home() {
                 <p className="band-e">{s.era}</p>
                 <svg className="band-dog" viewBox="-2 -34 70 36" aria-hidden><Dog x={0} y={0} s={1} season={s.n} /></svg>
                 <div className="band-more">
-                  <p>{s.line}</p>
+                  <p>{STAGE[s.n].hook}</p>
+                  {!has && <small className="band-soon">शीघ्र आ रहा है</small>}
                   <div className="band-btns">
                     {has && <button className="b-main" onClick={(e) => { e.stopPropagation(); go(`/s${s.n}`); }}>{T.openEps}</button>}
-                    <button className={has ? 'b-ghost' : 'b-main'} onClick={(e) => { e.stopPropagation(); go(`/preview/${s.n}`); }}>{T.openPreview}</button>
                     <button className="b-ghost" onClick={(e) => { e.stopPropagation(); setOpen(null); }}>✕</button>
                   </div>
                 </div>
+                {on && <Stage n={s.n} />}
                 {!on && <small className="band-tap">{T.tapWide}</small>}
               </div>
             </section>

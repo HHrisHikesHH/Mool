@@ -12,32 +12,57 @@ const BASE = import.meta.env.BASE_URL;
 const hash = (s: string) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 const rng = (seed: number) => () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
 
-// Keep decoded images for pages within ±R of the reader; drop the rest (HTTP cache still serves revisits).
-const R = 5;
-const win = new Map<string, HTMLImageElement>(); // loaded or loading
+// Loading strategy (slow links matter: workers.dev can crawl at ~100 KB/s from some networks):
+//  1. a tiny blurred preview (lq/<id>.webp, ~1 KB) for every page in the window, fetched first, so a panel is never black;
+//  2. the current page's full image gets the whole pipe: background preloads pause until it has arrived;
+//  3. preloads go forward-first (readers go forward), one or two at a time, each with a stall watchdog that restarts it.
+const FWD = 4, BACK = 1;
+const MAXC = 2;
+const STALL_MS = 12000;
+const win = new Map<string, HTMLImageElement>();
 let queue: string[] = [];
 let active = 0;
-const MAXC = 3; // few parallel preloads so the current page's image is never starved
+let current = 0; // full images the reader is waiting on right now
+const lqOf = (u: string) => u.replace(/\/([^/]+)\.webp$/, '/lq/$1.webp');
+export const setCurrentLoading = (d: number) => { current = Math.max(0, current + d); if (!current) pump(); };
+function load(u: string, tries = 0) {
+  const im = new Image(); im.decoding = 'async'; win.set(u, im); active++;
+  let over = false;
+  const finish = () => { if (over) return; over = true; clearTimeout(t); active--; pump(); };
+  const t = setTimeout(() => { // stalled: drop the connection and ask again
+    if (over) return; im.src = ''; over = true; active--; win.delete(u);
+    if (tries < 2) queue.unshift(u), retries.set(u, tries + 1);
+    pump();
+  }, STALL_MS);
+  im.onload = finish; im.onerror = () => { win.delete(u); finish(); };
+  im.src = u;
+}
+const retries = new Map<string, number>();
 function pump() {
+  if (current) return;
   while (active < MAXC && queue.length) {
     const u = queue.shift()!;
     if (win.has(u)) continue;
-    const im = new Image(); im.decoding = 'async'; win.set(u, im); active++;
-    const done = () => { active--; pump(); };
-    im.onload = done; im.onerror = () => { win.delete(u); done(); };
-    im.src = u;
+    load(u, retries.get(u) ?? 0);
   }
 }
+const lqSeen = new Set<string>();
 export function usePanelWindow(dir: string, pages: Page[], idx: number, off?: boolean) {
   useEffect(() => {
     if (off) return;
     const want: [string, number][] = [];
-    for (let k = Math.max(0, idx - R); k <= Math.min(pages.length - 1, idx + R); k++) {
+    for (let k = Math.max(0, idx - BACK); k <= Math.min(pages.length - 1, idx + FWD); k++) {
       const p = pages[k]; if (!p || isSilent(p)) continue;
-      want.push([`${BASE}art/${dir}/${panelId(p)}.webp`, Math.abs(k - idx)]);
+      want.push([`${BASE}art/${dir}/${panelId(p)}.webp`, k >= idx ? k - idx : 1000 + idx - k]);
+    }
+    // tiny previews for a wider window, all at once (they are ~1 KB)
+    for (let k = Math.max(0, idx - 3); k <= Math.min(pages.length - 1, idx + 12); k++) {
+      const p = pages[k]; if (!p || isSilent(p)) continue;
+      const u = lqOf(`${BASE}art/${dir}/${panelId(p)}.webp`);
+      if (!lqSeen.has(u)) { lqSeen.add(u); new Image().src = u; }
     }
     const keep = new Set(want.map(([u]) => u));
-    for (const [u, im] of win) if (!keep.has(u) && im.complete) win.delete(u); // drop loaded ones outside the window (never abort in-flight)
+    for (const [u, im] of win) if (!keep.has(u) && im.complete) win.delete(u);
     want.sort((a, b) => a[1] - b[1]);
     queue = want.map(([u]) => u).filter((u) => !win.has(u));
     pump();
@@ -47,10 +72,26 @@ export function usePanelWindow(dir: string, pages: Page[], idx: number, off?: bo
 // `showcase`: in the theme preview, try these files in art/showcase/ first (uploaded ChatGPT pictures), then the stand-in.
 export function Panel({ dir, page, meta, season, showcase }: { dir: string; page: Page; meta?: ImageMeta; season: number; showcase?: string[] }) {
   const [i, setI] = useState(0);
+  const [ok, setOk] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const id = panelId(page);
   const srcs = showcase ? showcase.flatMap((n) => EXT.map((e) => `${BASE}art/showcase/${n}.${e}`)) : EXT.map((e) => `${BASE}art/${dir}/${id}.${e}`);
+  const real = !showcase && i === 0;
+  // this page's full image owns the connection until it arrives; a stalled one is restarted (max 3 times)
+  useEffect(() => {
+    if (!real || ok) return;
+    setCurrentLoading(1);
+    const t = setTimeout(() => setAttempt((a) => (a < 3 ? a + 1 : a)), STALL_MS);
+    return () => { clearTimeout(t); setCurrentLoading(-1); };
+  }, [real, ok, attempt]);
   if (i >= srcs.length) return <Stand page={page} season={season} real={meta?.kind === 'real'} />;
-  return <img key={i} className="panel-img" src={srcs[i]} alt="" onError={() => setI(i + 1)} draggable={false} />;
+  const src = attempt ? `${srcs[i]}?r=${attempt}` : srcs[i];
+  return (
+    <>
+      {real && !ok && <img className="panel-img panel-lq" src={lqOf(srcs[0])} alt="" draggable={false} onError={(e) => (e.currentTarget.style.display = 'none')} />}
+      <img key={`${i}-${attempt}`} className={`panel-img${ok || !real ? '' : ' panel-wait'}`} src={src} alt="" fetchPriority="high" onLoad={() => setOk(true)} onError={() => setI(i + 1)} draggable={false} />
+    </>
+  );
 }
 
 /** Sakshi in four hands. Permanent marks: folded LEFT ear, right ear up, lean long legs, narrow muzzle, pale LEFT forepaw, kinked tail tip. */

@@ -24,6 +24,7 @@ for ep in eps:
         out = root / 'app' / 'public' / 'art' / ep; out.mkdir(parents=True, exist_ok=True)
         im = Image.open(f).convert('RGB'); im.thumbnail((1600, 1600))
         im.save(out / f'{pid}.webp', 'WEBP', quality=82, method=6)
+        (out / 'lq').mkdir(exist_ok=True); sm = im.copy(); sm.thumbnail((96, 96)); sm.save(out / 'lq' / f'{pid}.webp', 'WEBP', quality=40, method=6)
         page['image'] = pid; page.pop('brief', None)
         images['images'][pid] = {'kind': 'ai', 'status': 'ready', 'alt': page.get('alt', '')}
         done += 1
