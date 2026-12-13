@@ -15,11 +15,11 @@ const pathOf = (id: string) => { const m = id.match(/s(\d+)e(\d+)/)!; return `st
 
 async function gh(token: string, path: string, init?: RequestInit) {
   const r = await fetch(`https://api.github.com/repos/${REPO}/${path}`, { ...init, headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json', ...(init?.headers ?? {}) } });
-  if (!r.ok && r.status !== 404) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 200)}`);
+  if (!r.ok && ![404, 409, 422].includes(r.status)) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 200)}`);
   return r;
 }
 async function readFile(token: string, path: string, ref: string) {
-  const r = await gh(token, `contents/${path}?ref=${encodeURIComponent(ref)}`);
+  const r = await gh(token, `contents/${path}?ref=${encodeURIComponent(ref)}&_=${Date.now()}`, { cache: 'no-store' });
   if (r.status === 404) return null;
   const j = await r.json();
   return { text: dec(j.content), sha: j.sha as string };
@@ -27,6 +27,21 @@ async function readFile(token: string, path: string, ref: string) {
 
 export interface Issue { id: string; page: string; pageNo: number; target: string; excerpt?: string; note: string; status: 'open' | 'fixed'; created: string }
 const issuePath = (id: string) => `issues/${id}.json`;
+// Read-modify-write one file on the edits branch. GitHub can briefly serve a stale sha right after a commit (409/422),
+// so re-read fresh and re-apply on conflict instead of failing, up to 5 tries. `build` gets the current text and returns the new text.
+async function commitFile(token: string, path: string, message: string, build: (cur: string | null) => string) {
+  let last = '';
+  for (let i = 0; i < 5; i++) {
+    const onBranch = await readFile(token, path, BRANCH);
+    const base = onBranch ?? (await readFile(token, path, 'main'));
+    const put = await gh(token, `contents/${path}`, { method: 'PUT', body: JSON.stringify({ message, content: enc(build(base?.text ?? null)), branch: BRANCH, ...(onBranch ? { sha: onBranch.sha } : {}) }) });
+    if (put.ok) return;
+    last = `${put.status}: ${(await put.text()).slice(0, 160)}`;
+    if (put.status !== 409 && put.status !== 422) break;
+    await new Promise((r) => setTimeout(r, 800 * (i + 1)));
+  }
+  throw new Error(`Could not commit (${last})`);
+}
 async function ensureBranch(token: string) {
   const r = await gh(token, `git/ref/heads/${BRANCH}`);
   if (r.status !== 404) return;
@@ -109,17 +124,14 @@ export default function Admin() {
     setBusy(true); setMsg(null);
     try {
       await ensureBranch(token);
-      const path = pathOf(epId);
-      const cur = (await readFile(token, path, BRANCH)) ?? (await readFile(token, path, 'main'));
-      if (!cur) throw new Error('Could not read the episode file from GitHub');
-      const remote = JSON.parse(cur.text) as { pages: Page[] };
-      const at = remote.pages.findIndex((p) => p.id === pid);
-      if (at < 0) throw new Error(`Page ${pid} not found on GitHub`);
-      remote.pages[at] = mine;
-      const text = JSON.stringify(remote, null, 1) + (cur.text.endsWith('\n') ? '\n' : '');
-      const onBranch = await readFile(token, path, BRANCH);
-      const put = await gh(token, `contents/${path}`, { method: 'PUT', body: JSON.stringify({ message: `Text edit: ${epId} ${pid} (admin page)`, content: enc(text), branch: BRANCH, ...(onBranch ? { sha: onBranch.sha } : {}) }) });
-      if (!put.ok) throw new Error(`Could not commit (${put.status}): ${(await put.text()).slice(0, 160)}`);
+      await commitFile(token, pathOf(epId), `Text edit: ${epId} ${pid} (admin page)`, (cur) => {
+        if (!cur) throw new Error('Could not read the episode file from GitHub');
+        const remote = JSON.parse(cur) as { pages: Page[] };
+        const at = remote.pages.findIndex((p) => p.id === pid);
+        if (at < 0) throw new Error(`Page ${pid} not found on GitHub`);
+        remote.pages[at] = mine;
+        return JSON.stringify(remote, null, 1) + (cur.endsWith('\n') ? '\n' : '');
+      });
       setDocs((s) => { const d = s[epId]; const base = JSON.parse(JSON.stringify(d.base)); base[d.data.pages.findIndex((p) => p.id === pid)] = mine; return { ...s, [epId]: { ...d, base, from: `branch ${BRANCH}` } }; });
       setMsg({ ok: true, t: `Committed ${epId} ${pid} to ${BRANCH}` });
     } catch (e: any) { setMsg({ ok: false, t: e.message }); }
@@ -150,11 +162,8 @@ export default function Admin() {
     setBusy(true); setMsg(null);
     try {
       await ensureBranch(token);
-      const onBranch = await readFile(token, issuePath(epId), BRANCH);
-      const cur = onBranch ?? (await readFile(token, issuePath(epId), 'main'));
-      const next = fn(cur ? JSON.parse(cur.text).issues ?? [] : []);
-      const put = await gh(token, `contents/${issuePath(epId)}`, { method: 'PUT', body: JSON.stringify({ message, content: enc(JSON.stringify({ issues: next }, null, 1) + '\n'), branch: BRANCH, ...(onBranch ? { sha: onBranch.sha } : {}) }) });
-      if (!put.ok) throw new Error(`Could not save the issue (${put.status}): ${(await put.text()).slice(0, 160)}`);
+      let next: Issue[] = [];
+      await commitFile(token, issuePath(epId), message, (cur) => { next = fn(cur ? JSON.parse(cur).issues ?? [] : []); return JSON.stringify({ issues: next }, null, 1) + '\n'; });
       setIssues((s) => ({ ...s, [epId]: next })); setMsg({ ok: true, t: message }); setBusy(false); return true;
     } catch (e: any) { setMsg({ ok: false, t: e.message }); setBusy(false); return false; }
   };
