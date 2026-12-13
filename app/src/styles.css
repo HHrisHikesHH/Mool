@@ -239,7 +239,9 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .adm-full .cap, .adm-full .bub, .adm-full .panel-clip { animation: none !important; }
 .adm-hot { position: fixed; top: 0; left: 0; right: 0; height: 18px; z-index: 29; }
 .adm-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 30; display: flex; gap: 8px; align-items: center; padding: 6px 10px; background: #0c0907ee; color: #efe3c8; font: 13px system-ui, sans-serif; transform: translateY(-100%); transition: transform .2s; }
-.adm-hot:hover + .adm-bar, .adm-bar:hover, .adm-bar:focus-within { transform: none; }
+.adm-hot:hover + .adm-bar, .adm-bar:hover, .adm-bar:focus-within, .adm-bar.open { transform: none; }
+.adm-menu { position: fixed; top: 6px; left: 8px; z-index: 31; width: 34px; height: 34px; border-radius: 8px; border: 1px solid #5b4632; background: #1f1812f2; color: #efe3c8; font-size: 18px; cursor: pointer; padding: 0; } .adm-menu.on { background: #c4593b; }
+.adm-bar { padding-left: 52px; }
 .adm-toast { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 40; padding: 8px 14px; border-radius: 8px; color: #efe3c8; font: 14px system-ui, sans-serif; cursor: pointer; } .adm-toast.ok { background: #1f3d24; } .adm-toast.bad { background: #5a1e16; }
 .adm-addfirst { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 20; padding: 10px 16px; background: #2b2118; color: #efe3c8; border: 1px solid #5b4632; border-radius: 8px; cursor: pointer; }
 .adm-bar button, .adm-bar select, .adm-bar a { font: inherit; color: inherit; background: #2b2118; border: 1px solid #5b4632; border-radius: 6px; padding: 4px 8px; text-decoration: none; cursor: pointer; }
@@ -277,3 +279,4 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
   .eps { gap: 8px; } .eps button { padding: 8px 12px; gap: 10px; font-size: 14px; }
   .ep-no { font-size: 1.5em; }
 }
+.adm-bar { overflow-x: auto; flex-wrap: nowrap; white-space: nowrap; } .adm-bar > * { flex-shrink: 0; } .adm-bar .sp { flex: 1 0 0; min-width: 0; }
