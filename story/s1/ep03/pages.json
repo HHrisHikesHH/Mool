@@ -2,556 +2,644 @@
  "pages": [
   {
    "id": "p01",
-   "scene": "3.1",
+   "scene": "1.1",
    "kind": "scene",
    "text": [
-    "हम गिनती से शुरू करते हैं। गाय। सोना। कपड़ा। एक घोड़ा।"
+    "तुम आज जो चाहो, सुन सकते हो।",
+    "यह एक दीवार की कथा है, जिसके पार का सुनना एक क़ानून की किताब में जुर्म लिखा गया था।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "ECU, eye level, macro 100mm: Extreme close-up of a thin boy's ear and cheek pressed flat against a rough plastered mud-brick wall at dawn, eye closed, listening; the wall surface fills the frame.",
    "image": "none",
    "tags": [
+    "documented-prescribed",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A walled courtyard at dusk. A rich patron stands before a line of seated priests; cattle, bolts of cloth and a horse are laid out between them in the dust, counted in rows. Seen from very far, a frieze of tiny figures against a bleached sky."
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 12, सूत्र 4–6, पृ. 239–40",
+     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+    }
+   ],
+   "note": "गौतम धर्मसूत्र 12.4: शूद्र यदि वेद जानबूझकर सुने तो उसके कानों में पिघला रांगा (टिन) या लाख भरी जाए (ब्यूलर, 1879)। यह एक विधान है; कथा का क़स्बा, दीवार और पात्र हमारी रचना हैं।"
   },
   {
    "id": "p02",
-   "scene": "3.1",
+   "scene": "1.2",
    "kind": "scene",
    "text": [
-    "इतना काफ़ी होगा?",
-    "यज्ञ तब पूरा होता है, जब दक्षिणा पूरी हो।"
+    "आग वाली उस शाम को बहुत सदियाँ बीत चुकी थीं। ऋचाएँ अब भी लिखी नहीं जाती थीं, सिखाई जाती थीं: गुरु के आँगन में, कान से कान।",
+    "इस क़स्बे का कोई साल नहीं मिलता। नदी थी, कच्ची ईंटों के घर थे, और एक आँगन की ऊँची दीवार।"
    ],
    "voices": [
-    "people",
-    "people"
+    "narrator",
+    "narrator"
    ],
    "who": [
-    "यजमान",
-    "पुरोहित"
+    "",
+    ""
    ],
+   "brief": "EWS splash, low camera, 24mm: A small town of flat-roofed plastered mud-brick houses on a low river bank at first light, about 250 BCE, seen from across the river: one tall plain windowless wall of a ",
    "image": "none",
    "tags": [
+    "documented-text",
     "invented"
    ],
-   "sources": [],
-   "note": "रस्म और उसकी दक्षिणा का रिवाज़ अनुष्ठान-ग्रंथों में मिलता है; यह संवाद और इसकी गिनती हमारी रचना है।",
-   "brief": "Close, side view: the patron and the head priest face to face, the patron anxious, the priest still. Hard light from behind, both nearly black silhouettes with a thin bright rim."
+   "sources": [
+    {
+     "id": "rigveda-jb2014",
+     "loc": "भूमिका §II.A, पृ. 13–14: ‘composed entirely orally and transmitted entirely orally for a very long time’",
+     "url": "https://archive.org/details/the-rigveda-1"
+    }
+   ],
+   "note": "ऋचाएँ बहुत लंबे समय मौखिक रूप से ही सँभाली गईं। क़स्बा, उसका साल और आँगन हमारी रचना हैं; ‘लगभग 250 ई.पू.’ केवल चित्र की सुविधा के लिए है, किसी स्रोत का दावा नहीं।"
   },
   {
    "id": "p03",
-   "scene": "3.1",
+   "scene": "1.3",
    "kind": "scene",
    "text": [
-    "दीवार की छाँव। घी की गंध भीतर से आती है। बाहर बस राख और सूखी हड्डी।"
+    "दीवार के सामने बढ़ई भीमा का घर था। उसकी पत्नी राधा हर सुबह पहली रोटी चौखट पर रखती थी।",
+    "क्यों, यह उसे भी नहीं पता था। उसकी सास भी रखती थी।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "WS, eye level, 35mm, THE FIXED CAMERA: standing at the lane's mouth looking straight down it: Early morning: a woman lays one torn piece of flatbread on her doorstep; a carpenter works at his bench inside.",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "At knee height outside a high mud-brick wall, in its shadow: dust, a dry bone, a drain trickle. A thin dog's flank edges into the frame. Smell drifts over the wall as faint haze."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p04",
-   "scene": "3.2",
+   "scene": "1.4",
    "kind": "scene",
    "text": [
-    "दीवार के इस तरफ़ एक घर है। भीमा का। उसके बेटे का नाम हरी है।"
+    "भीमा की बनाई चौखटों में दीमक नहीं लगती, ऐसा क़स्बा कहता था।",
+    "कोने की अंगीठी पर लाख हर समय पिघलती रहती: चौखटों पर चढ़ाने के लिए।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "Insert CU, eye level, 85mm: Close view of a carpenter's big square calloused hands running a plane along a plank, pale wood curls falling; at the right edge, out of focus, a clay pot of molten deep-",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A low mud house against the foot of the great wall, a potter-labourer family at work in the yard: father kneading clay, mother sweeping, a boy of about nine sitting apart. Very far shot, small figures, one deep brick-red cloth."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p05",
-   "scene": "3.2",
+   "scene": "1.5",
    "kind": "scene",
    "text": [
-    "बापू, वो क्या गा रहे हैं?",
-    "पता नहीं। चल, मिट्टी उठा।"
+    "हरि, भीमा का इकलौता बेटा, नौ बरस का। बाप की छेनी अभी उसके हाथ में बड़ी पड़ती थी।",
+    "कान उसके बाप से भी तेज़ निकले थे।"
    ],
    "voices": [
-    "people",
-    "people"
+    "narrator",
+    "narrator"
    ],
    "who": [
-    "हरी",
-    "भीमा"
+    "",
+    ""
    ],
+   "brief": "CU two-shot, dog height, 50mm: At the foot of a tall plain mud-brick wall, a nine-year-old boy lies on his belly with his ear to a dark fist-sized hole in the wall, eyes shut; beside him an old brown d",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Medium shot, father and boy kneeling over a clay pit, the father not looking up, the boy turned toward the wall. Backlit, black silhouettes."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p06",
-   "scene": "3.2",
+   "scene": "1.6",
    "kind": "scene",
    "text": [
-    "शाम। लड़का दीवार से पीठ लगाकर बैठता है। वह उसके पाँव के पास।"
+    "दीवार के पाँव में एक ईंट खिसकी हुई थी। मुट्ठी भर जगह।",
+    "अंदर पंद्रह लड़के हर सुबह एक ही पंक्ति दोहराते थे। बाहर, उस मुट्ठी भर जगह पर, एक कान था।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "ECU, eye level, 100mm: Extreme close-up of a fist-sized hole where one brick is missing at the foot of a plastered mud-brick wall, a thin shaft of pale light from within and grains of dust hang",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Dusk: the boy sits with his back against the wall, the thin brown dog lying against his feet, his head tilted to the chanting inside. A frieze, the two small silhouettes under a bleached sky."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p07",
-   "scene": "3.2",
+   "scene": "1.7",
    "kind": "scene",
    "text": [
-    "तीन शब्द। वह उन्हें मुँह में घुमाता है, फिर वही तीन।"
+    "ताक पर मिट्टी की एक गाड़ी रखी थी, जिसका एक पहिया कभी जोड़ा गया था। किसने जोड़ा, घर में कोई नहीं जानता था।",
+    "हरि के दादा एक लय गुनगुनाते थे, इतना धीमे कि बाहर न जाए। शब्द उन्हें नहीं आते थे। एक सुबह हरि ने वही लय दीवार के उस पार से सुनी, और उसके शब्द भी।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "Insert CU, eye level, 85mm: The small hand-made clay toy cart on a wooden shelf among a carpenter's chisels (match the attached cart exactly), its mended wheel in the foreground, dust lit by a shaft",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Extreme close-up of a boy's mouth and chin, lips just parted, mouthing a word without sound; very shallow focus, the wall's brick texture behind."
+   "note": "गाड़ी और ‘दादा की लय’ एपिसोड 1–2 से आई कथा की डोर हैं। उस लय का इस पंक्ति से जुड़ना हमारी रचना है; कोई ऐतिहासिक दावा नहीं।"
   },
   {
    "id": "p08",
-   "scene": "3.2",
+   "scene": "1.8",
    "kind": "scene",
    "text": [
-    "भीतर से किसी ने देखा। आचार्य ने हरी से कुछ नहीं कहा। वे उसके पिता के पास गए।"
+    "साक्षी बूढ़ी हो चली थी। दीवार के पाँव में वह उसी जगह लेटती, जहाँ आवाज़ सबसे साफ़ आती थी।",
+    "इस चौखट पर भी वही नाम पुकारा जाता था।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "MS, dog height, 35mm: An old thin brown dog with a grey muzzle lies at the foot of the tall wall by the hole, her head toward it; a boy's bare feet at the edge of the frame.",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The tutor, an old thin teacher in white cloth with a sacred thread, walks alone across the dusty lane toward the potter's house; behind him a doorway of lamplight in the great wall. Very far, black silhouette."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p09",
-   "scene": "3.2",
+   "scene": "1.9",
    "kind": "scene",
    "text": [
-    "भीमा। तेरा लड़का दीवार पर बैठता है।",
-    "बच्चा है, आचार्य। मिट्टी से खेलता है बस।"
+    "राधा को ऋचाओं से कुछ लेना नहीं था। उसे बस इतना पता था कि दीवार के उस पार वालों के पास इस पार वालों का कम जाना भला है।",
+    "फिर दीवार से चिपका था?",
+    "साक्षी वहाँ लेटती है, अम्मा।",
+    "साक्षी को कोई नहीं पूछता। पानी ला।"
    ],
    "voices": [
+    "narrator",
+    "people",
     "people",
     "people"
    ],
    "who": [
-    "आचार्य",
-    "भीमा"
+    "",
+    "राधा",
+    "हरि",
+    "राधा"
    ],
+   "brief": "MS two-shot, eye level, 35mm: In a carpenter's workshop doorway a slim young mother holds out an empty clay water-pot to her nine-year-old son, who has wall-dust on his cheek and looks up at her; the ",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Two men at the potter's doorway: the tutor standing, upright and calm; the potter on his knees, clay on his hands, head down. Backlit silhouettes, hard rim light."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p10",
-   "scene": "3.2",
+   "scene": "1.10",
    "kind": "scene",
    "text": [
-    "मैं नियम बताने आया हूँ, ग़ुस्सा नहीं।",
-    "नियम क्या कहता है?"
+    "उस आँगन के गुरु वासुदत्त थे। क़स्बे में उनसे ज़्यादा अन्न कोई नहीं बाँटता था: हर पूर्णिमा नदी-पार की बस्ती के लिए अनाज की गाड़ी निकलती।"
    ],
    "voices": [
-    "people",
-    "people"
+    "narrator"
    ],
    "who": [
-    "आचार्य",
-    "भीमा"
+    ""
    ],
+   "brief": "WS, eye level, 35mm: A nine-year-old boy with a clay pot on his hip walks past the heavy wooden gate of a courtyard at the lane's edge; the gate stands half open, rows of boys in white seen f",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Close on the potter's face looking up, afraid and trying not to show it, lamplight on one cheek, the tutor's shadow lying across him."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p11",
-   "scene": "3.2",
-   "kind": "source",
+   "scene": "1.11",
+   "kind": "scene",
    "text": [
-    "अब यदि वह जानबूझकर वेद का पाठ सुने, तो उसके कानों में पिघला हुआ राँगा या लाख भर दी जाए।",
-    "यदि वह पाठ करे, तो उसकी जीभ काट दी जाए।",
-    "यदि वह उसे याद रखे, तो उसका शरीर दो टुकड़ों में चीर दिया जाए।"
+    "उस सुबह हरि घड़ा लिए फाटक के पास से गुज़रा, और जो लय उसके भीतर बैठ गई थी, वह उसके होंठों से निकल पड़ी।",
+    "तीसरे पद पर तेरा सुर उतर जाता है।"
    ],
    "voices": [
-    "record",
-    "record",
-    "record"
+    "narrator",
+    "people"
    ],
    "who": [
     "",
-    "",
-    ""
+    "वासुदत्त"
    ],
+   "brief": "MS two-shot, low camera at boy height, 35mm: A boy with a pot on his hip stops mid-step, mouth still half open from a hum, his eyes wide; a tall teacher in white at the gate beside him has one hand lifted as if he h",
    "image": "none",
    "tags": [
-    "documented-prescribed"
+    "invented"
    ],
-   "sources": [
-    "gautama-buhler1879"
-   ],
-   "note": "गौतम धर्मसूत्र 12.4–6, शूद्र के बारे में (बुहलर का अंग्रेज़ी अनुवाद, 1879; हिंदी भावानुवाद हमारा)। यह एक विधान है, जिसे ग्रंथ लिखता है। हम ऐसा कोई अभिलेख नहीं जानते जिसमें यह किसी पर कभी लागू हुआ। ओलिवेल का पाठ अभी पढ़ा नहीं गया; शब्द बदल सकते हैं।"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p12",
-   "scene": "3.2",
+   "scene": "1.12",
+   "kind": "scene",
+   "text": [
+    "कह देने के बाद उन्हें याद आया कि वे क्या कह गए।",
+    "सुर की चूक पकड़ लेना ही वह चीज़ थी, जो उन्होंने जीवन भर सबसे अच्छी तरह सिखाई थी।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "CU, eye level, 85mm: Close view of a tall lean teacher's face in low sunlight, eyes slightly widened, lips just closed, the look of a man who has said something he cannot take back.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p13",
+   "scene": "2.1",
+   "kind": "scene",
+   "text": [
+    "उस रात वासुदत्त देर तक जागे। धर्म के सूत्र उन्होंने भी बचपन में रटे थे, कान से कान।",
+    "एक सूत्र बार-बार लौटा, और उसमें एक शब्द: जानबूझकर। वे उस शब्द को देर तक पकड़े रहे। फिर सो गए, या सोने का बहाना किया।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "MS, eye level, 35mm: Night in a plain room lit by one small clay lamp: a tall lean teacher in white sits upright on a rope cot with open, unseeing eyes, his hands on his knees, unable to slee",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 12, सूत्र 4–6, पृ. 239–40",
+     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+    }
+   ],
+   "note": "गौतम धर्मसूत्र 12.4 में शर्त है ‘जानबूझकर’ (intentionally) सुनना: ब्यूलर, 1879। उस शब्द पर वासुदत्त का उलझना हमारी रचना है।"
+  },
+  {
+   "id": "p14",
+   "scene": "2.2",
+   "kind": "scene",
+   "text": [
+    "सुबह वे ख़ाली हाथ नहीं गए। वे कभी ख़ाली हाथ नहीं जाते थे: कंधे पर अनाज की बोरी थी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS, low camera, 35mm: Dawn: a tall lean teacher in white walks alone down the empty lane carrying a sack of grain on his shoulder.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p15",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "गुरुजी को चौखट पर देख भीमा उठ खड़ा हुआ, हाथ कपड़े से पोंछता हुआ। इस घर में ऐसा पहले कभी नहीं हुआ था।",
+    "गुरुजी! आप मेरे द्वार पर?",
+    "एक चौखट बनवानी है। और एक बात कहनी है।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "people"
+   ],
+   "who": [
+    "",
+    "भीमा",
+    "वासुदत्त"
+   ],
+   "brief": "WS, eye level, 35mm: In a carpenter's workshop a short broad carpenter rises from his bench, wiping his hands on a cloth; a tall teacher in white stands at the threshold with a sack of grain ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p16",
+   "scene": "2.4",
+   "kind": "scene",
+   "text": [
+    "कल सुबह तुम्हारे लड़के ने तीसरे पद पर सुर गिरा दिया।",
+    "कौन-से पद पर?",
+    "यही तो मैं कह रहा हूँ।"
+   ],
+   "voices": [
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "वासुदत्त",
+    "भीमा",
+    "वासुदत्त"
+   ],
+   "brief": "MS two-shot, eye level, 50mm: Two men sit facing each other on low stools in a workshop, a plank between them: a short broad carpenter with a blank, creased brow, and a tall lean teacher in white with",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p17",
+   "scene": "2.5",
+   "kind": "scene",
+   "text": [
+    "भीमा ने कभी कोई सूत्र नहीं सुना था। उसे सूत्र की ज़रूरत भी नहीं पड़ी: उसने गुरुजी का चेहरा देख लिया।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CU, eye level, 85mm: Close view of a carpenter's tired face lit by a brazier's glow as understanding arrives in his eyes, his jaw tightening; at the edge of the frame, out of focus, a teacher",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p18",
+   "scene": "2.6",
+   "kind": "scene",
+   "text": [
+    "जो कहा गया, वह वासुदत्त का अपना नहीं था। वह एक सूत्र था, जो उन्होंने बचपन में रटा था।",
+    "सुने तो कानों में पिघला रांगा या लाख। बोले तो जीभ कटे। याद रखे तो शरीर दो फाँक। ऐसा लिखा है, भीमा। मैंने नहीं लिखा।"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "वासुदत्त"
+   ],
+   "brief": "MS, low camera, 50mm: A tall teacher in white leans toward a seated carpenter and speaks quietly, one hand open and still; the carpenter sits motionless, his eyes lowered; between them a faint",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 12, सूत्र 4–6, पृ. 239–40",
+     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+    }
+   ],
+   "note": "गौतम धर्मसूत्र 12.4–6: सुनने पर कानों में पिघला रांगा या लाख, पाठ करने पर जीभ काटी जाए, याद रखने पर शरीर दो फाँक किया जाए (ब्यूलर, 1879)। हिंदी भावानुवाद हमारा है। अध्याय 12 की शुरुआत उन अपराधों से होती है जो शूद्र द्विजों के विरुद्ध करे (सूत्र 1–3)। यह विधान है; इसे किसी पर लागू किए जाने का उल्लेख हमें नहीं मिलता।"
+  },
+  {
+   "id": "p19",
+   "scene": "2.7",
+   "kind": "scene",
+   "text": [
+    "कोने की अंगीठी पर लाख उबल रही थी, लाल। भीमा ने सारी बातचीत में उसकी ओर एक बार नहीं देखा।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "Insert CU, eye level, 85mm: Close view of a clay pot on a small glowing brazier, molten deep-red lac bubbling slowly, one thread of it clinging to a wooden ladle; behind it, out of focus, the knees ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p20",
+   "scene": "2.8",
+   "kind": "scene",
+   "text": [
+    "कौन करता है यह? राजा? गाँव?",
+    "मैंने नहीं सुना कि किसी ने किया हो।",
+    "तो?",
+    "तो इसीलिए मैं ख़ुद आया।"
+   ],
+   "voices": [
+    "people",
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "भीमा",
+    "वासुदत्त",
+    "भीमा",
+    "वासुदत्त"
+   ],
+   "brief": "MS two-shot, eye level, 50mm: A short broad carpenter looks up sharply at a tall lean teacher who sits with lowered eyes, his hands now closed on his knees; brazier light on both faces.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p21",
+   "scene": "2.9",
+   "kind": "scene",
+   "text": [
+    "हरि ने सब सुना, तख़्तों के ढेर के पीछे से, कान लकड़ी से लगाए। इस बार दीवार के इस ओर, अपने ही घर में।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CU, low camera at boy height, 50mm: A nine-year-old boy crouches behind a tall stack of planks, his ear pressed against the wood, eyes wide; an old grey-muzzled dog's head rests against his knee.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p22",
+   "scene": "2.10",
+   "kind": "scene",
+   "text": [
+    "लौटते हुए गुरुजी के सामने हरि निकल आया। वह डरा हुआ भी था, और सुन भी चुका था।",
+    "गुरुजी, हम दीवार के इस तरफ़ क्यों हैं?",
+    "जैसा आचरण, वैसा जन्म, बेटा। उपनिषद यही कहते हैं।",
+    "मैं नौ बरस का हूँ। मेरा कौन-सा आचरण?",
+    "गुरुजी ने उत्तर नहीं दिया। जो पंक्ति उन्हें याद थी, उसमें अच्छे जन्मों की गिनती में उसके लिए जगह नहीं थी।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "people",
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "",
+    "हरि",
+    "वासुदत्त",
+    "हरि",
+    ""
+   ],
+   "brief": "MS two-shot, low camera at boy height, 35mm: On the lane beside a tall plain wall a nine-year-old boy stands straight, holding a clay pot in both hands, looking up at a tall teacher in white who stands half turned a",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "chandogya-muller1879",
+     "loc": "V, 10, 7, पृ. 82",
+     "url": "https://sacred-texts.com/hin/sbe01/sbe01104.htm"
+    }
+   ],
+   "note": "छांदोग्य 5.10.7 (मैक्स मूलर, 1879): अच्छे आचरण वाले ‘ब्राह्मण, क्षत्रिय या वैश्य’ का जन्म पाते हैं; बुरे आचरण वाले ‘कुत्ते, सूअर या चांडाल’ का। अच्छे जन्मों की गिनती में शूद्र का नाम नहीं है। बालक और गुरु का संवाद हमारी रचना है।"
+  },
+  {
+   "id": "p23",
+   "scene": "2.11",
    "kind": "silence",
    "text": [],
    "voices": [],
    "who": [],
+   "brief": "EWS silence, low camera, 35mm: A tall teacher in white walks away alone down the lane with empty hands; in the foreground at the carpenter's doorstep a sack of grain stands unopened.",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Silence: the potter's hands in the wet clay, not moving, the clay slowly dripping between his fingers."
-  },
-  {
-   "id": "p13",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "कितना सुना है उसने?",
-    "मुझे नहीं पता। इसीलिए आया हूँ।"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "भीमा",
-    "आचार्य"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The two men at the doorway seen from low and behind, the tutor turned to leave, the potter still kneeling; the boy as a tiny figure in the dark doorway behind them."
-  },
-  {
-   "id": "p14",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "भीमा के पसीने में खटास उतर आई। यह गंध वह पहले सूँघ चुकी है।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Dog's-eye view at the doorstep: the potter's bare feet, a dark patch of sweat-drops on the dust, the smell as a faint sour yellow haze."
-  },
-  {
-   "id": "p15",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "कल से दीवार की तरफ़ नहीं जाएगा।",
-    "क्यों?",
-    "क्योंकि मैं कह रहा हूँ।"
-   ],
-   "voices": [
-    "people",
-    "people",
-    "people"
-   ],
-   "who": [
-    "भीमा",
-    "हरी",
-    "भीमा"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Inside the house at night by one oil lamp: father seated, boy standing before him; the mother in the background with her back turned. Hard lamplight, deep black."
-  },
-  {
-   "id": "p16",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "उसने कुछ किया नहीं।",
-    "इसीलिए कह रहा हूँ।"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "लाली",
-    "भीमा"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Close on the mother's face in the dark, half lit by the lamp, looking at her husband."
-  },
-  {
-   "id": "p17",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "हरी ने कुछ नहीं कहा। तीन शब्द उसके मुँह में रह गए।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The boy lying awake on a mat, eyes open in the dark, one thin line of light from the doorway across his mouth. Close, near-black."
-  },
-  {
-   "id": "p18",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "अगली शाम। लड़का घर के भीतर है। उसके पिता का हाथ उसके कंधे पर। दीवार के पास वह अकेली।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Dusk: the great wall in the distance, the thin brown dog alone sitting at its foot; far off, in a tiny doorway, a man with a hand on a boy's shoulder. A very wide frieze."
-  },
-  {
-   "id": "p19",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "दीवार के उस पार से सुर उठता है। उसका गला उसके साथ उठता है। उसे नहीं पता यह क्यों अच्छा लगता है।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Extreme close-up of the dog's throat and raised muzzle, mid-howl against a bleached sky, long neck stretched; black silhouette with a thin rim."
-  },
-  {
-   "id": "p20",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "देखो! कुत्ता पाठ कर रहा है।",
-    "भगाओ इसे।"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "शिष्य",
-    "शिष्य"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Three boys of the priest's household in white cloth at the gate of the great wall, one pointing and laughing, one stooping to pick up a stone, the dog small and far in the dust."
-  },
-  {
-   "id": "p21",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "पहला कंकड़ पीठ पर। फिर दूसरा। वह सुर नहीं छोड़ती।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Dog's-eye view: small pebbles landing in the dust around her paws, boys' bare feet and white hems in blurred shallow focus above, the haze of their sweat in dull yellow."
-  },
-  {
-   "id": "p22",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "दीवार से दूर करो इसे।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "द्वारपाल"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A gatekeeper with a spear-staff stepping out of the gate, one arm raised with a stone, backlit black against the lit courtyard; the boys behind him."
-  },
-  {
-   "id": "p23",
-   "scene": "3.2",
-   "kind": "scene",
-   "text": [
-    "एक पत्थर। सिर पर। उसका गला रुक गया। सुर बीच में रुका रहा।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Extreme close-up of the dog's eye as the light goes out of it, one dull olive-brown glint, dust specks hanging frozen in the air."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p24",
-   "scene": "3.2",
+   "scene": "2.12",
    "kind": "scene",
    "text": [
-    "वह दीवार की छाँव में गिरी। मिट्टी में पूरे दिन की गर्मी बची थी। बायाँ कान मुड़ा पड़ा रहा।"
+    "उस दोपहर राधा ने फिर पहली रोटी चौखट पर रखी। साक्षी ने उसे उठाया नहीं। उसका मुँह दीवार की ओर था।"
    ],
    "voices": [
-    "sakshi"
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "Insert CU, dog height, 50mm: Close view of a woman's thin hand laying a torn piece of flatbread on a packed-earth doorstep; an old grey-muzzled dog beside it does not reach for it, her head turned to",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The thin brown dog lying on her side in the shadow at the foot of the great wall, her LEFT ear folded, still; seen from far and low, a small dark shape under a huge bleached wall and sky. No gore, no visible wound. The only red is a faint line of brick dust."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p25",
-   "scene": "3.2",
+   "scene": "3.1",
    "kind": "scene",
    "text": [
-    "भीतर पाठ चलता रहा। बीच का एक भी शब्द नहीं छूटा।"
+    "उस रात भीमा ने अंगीठी बुझने नहीं दी।",
+    "सच में कोई करता है यह?",
+    "गुरुजी ने कहा, उन्होंने नहीं सुना कि किसी ने किया हो।",
+    "तो डर किसका?"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "people",
+    "people",
+    "people"
    ],
    "who": [
-    ""
+    "",
+    "राधा",
+    "भीमा",
+    "राधा"
    ],
+   "brief": "MS two-shot, eye level, 35mm: Night in a poor house lit only by a small glowing brazier: a carpenter sits on the floor facing it, his back half to us; his wife stands behind him with her hand at her m",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The great wall from outside at night, lamplight glowing through one high window slit, a single line of figures seated within as tiny silhouettes; the small dark shape at the wall's foot barely visible."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p26",
@@ -560,291 +648,505 @@
    "text": [],
    "voices": [],
    "who": [],
+   "brief": "ECU silence, eye level, 100mm: Extreme close-up of a carpenter's eyes and brow lit from one side by a dim red-gold glow; a bead of sweat; no mouth.",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Silence: the boy in the doorway of the low house, mouth closed, looking toward the wall; nothing else in the frame."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p27",
-   "scene": "3.2",
+   "scene": "3.3",
    "kind": "scene",
    "text": [
-    "रात को हरी बाहर गया। उसने कान सीधा करना चाहा। वह सीधा नहीं हुआ।"
+    "पौ फटने से पहले भीमा ने हरि को जगाया और अंगीठी के सामने बिठा लिया।",
+    "देख।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "people"
    ],
    "who": [
-    ""
+    "",
+    "भीमा"
    ],
+   "brief": "MS two-shot, low camera, 35mm: Before dawn in a poor workshop: a carpenter seats his sleepy nine-year-old son on a low stool opposite himself at a glowing brazier, one hand on the boy's shoulder; the b",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Close on a boy's small hand resting at the folded left ear of the motionless dog, in the dark, one small oil-lamp glow from far behind; no face shown."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p28",
-   "scene": "3.2",
+   "scene": "3.4",
    "kind": "scene",
    "text": [
-    "तीन शब्द हरी के पास फिर लौटे या नहीं, हम नहीं जानते।"
+    "उसने कलछी से लाख उठाई और ज़मीन पर एक बूँद गिरने दी।",
+    "ठंडी होने में कितनी देर?",
+    "थोड़ी।",
+    "कान में जमे तो फिर निकलती नहीं।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "people",
+    "people",
+    "people"
    ],
    "who": [
-    ""
+    "",
+    "भीमा",
+    "हरि",
+    "भीमा"
    ],
+   "brief": "Insert CU, eye level, 85mm: Close view of a wooden ladle in a carpenter's thick hand tilted above a packed-earth floor, one thick drop of molten red lac falling from it and one already cooled on the",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The boy grown a little, sitting on the wall's dust with his back to it, hands on his knees, mouth shut, alone under a huge bleached sky. Very far."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p29",
-   "scene": "3.2",
-   "kind": "find",
+   "scene": "3.5",
+   "kind": "scene",
    "text": [
-    "यह एक विधान है, जो एक ग्रंथ में लिखा है।",
-    "हम कोई अभिलेख नहीं जानते कि इसे कभी, किसी पर, लागू किया गया।"
+    "गुरुजी ने कहा, किसी ने किया नहीं।",
+    "कहा।",
+    "तो फिर आप...",
+    "इसीलिए।"
    ],
    "voices": [
-    "record",
-    "record"
+    "people",
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "हरि",
+    "भीमा",
+    "हरि",
+    "भीमा"
+   ],
+   "brief": "CU two-shot, eye level, 85mm: Close view of a nine-year-old boy's face, dry-eyed, lips pressed, looking at his father, whose profile is out of focus at the edge of the frame, looking at the floor; bra",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p30",
+   "scene": "3.6",
+   "kind": "scene",
+   "text": [
+    "फिर उसने वह सिखाया, जो उसके अपने बाप ने उसे बिना बताए सिखाया था: बहरा बनना।",
+    "जब उस तरफ़ आवाज़ उठे, घड़ा उठा और नदी चला जा। जितनी देर लगे, लगा।",
+    "और जो सुन चुका?",
+    "भूल जा।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "",
+    "भीमा",
+    "हरि",
+    "भीमा"
+   ],
+   "brief": "MS two-shot, low camera, 50mm: A carpenter crouches to his nine-year-old son's height and holds out a clay water-pot; the boy takes it with both hands without looking at it; grey dawn light from the do",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p31",
+   "scene": "3.7",
+   "kind": "scene",
+   "text": [
+    "हरि रोज़ नदी गया। साक्षी रोज़ दीवार के पास रही।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS, low camera, 35mm, THE FIXED CAMERA down the lane: A small boy with a pot on his hip walks away down the lane toward the river; in the foreground an old grey-muzzled dog lies at the foot of the tall wall by the hole, her ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p32",
+   "scene": "3.8",
+   "kind": "scene",
+   "text": [
+    "रात को, जब घर सो जाता, हरि उसके कान में वही लय गुनगुनाता: दादा वाली, धीमे। अब तीसरे पद पर उसका सुर नहीं उतरता था।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CU two-shot, dog height, 85mm: Night on straw in a poor house: a nine-year-old boy lies beside an old brown dog with his lips close to her ear, humming very softly; her eyes are half closed; one small ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p33",
+   "scene": "3.9",
+   "kind": "scene",
+   "text": [
+    "साक्षी का बायाँ कान मुड़ा हुआ था। वह एक ही कान से सुनती थी। एक काफ़ी था।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "ECU, dog height, 100mm: Extreme close-up of an old brown dog's two ears at night in a moonbeam: the right ear upright and turned toward a sound, the left folded and hanging; grey hairs along the",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p34",
+   "scene": "3.10",
+   "kind": "scene",
+   "text": [
+    "जाड़ा आया। साक्षी ने खाना कम कर दिया।",
+    "राधा की रखी रोटी सुबह तक चौखट पर वैसी ही पड़ी रही।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
    ],
    "who": [
     "",
     ""
    ],
+   "brief": "EWS, high camera, 24mm: Winter dawn, a low mist along the lane: on the carpenter's doorstep a torn piece of flatbread lies untouched, and an old thin brown dog is curled beside it.",
    "image": "none",
    "tags": [
-    "documented-prescribed"
+    "invented"
    ],
-   "sources": [
-    "gautama-buhler1879"
-   ],
-   "note": "यह पन्ना इस प्रसंग की हद तय करता है: गौतम धर्मसूत्र शूद्र के लिए यह दंड बताता है। भीमा, हरी, आचार्य और कुतिया की मौत हमारी रचना हैं। ग्रंथ में कुत्ते का कोई उल्लेख नहीं है।"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p30",
-   "scene": "3.3",
+   "id": "p35",
+   "scene": "3.11",
    "kind": "scene",
    "text": [
-    "उसी महीने किसी और गाँव में एक बच्चा मरा। बुखार था। चार साल का।"
+    "उस रात हरि ने पूरी लय गुनगुनाई, पहली बार बिना रुके, तीसरे पद के सही सुर के साथ। उसकी साँस भाप बनकर बूढ़ी कुतिया के कान पर बैठती रही।"
    ],
    "voices": [
-    "storyteller"
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "CU two-shot, dog height, 85mm: Night in the cold: a nine-year-old boy kneels over an old thin brown dog lying on straw, one hand on her ribs, his mouth shaping a hum, his breath showing; her eyes are o",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A village riverbank at dawn: a small wrapped body on a plank at the edge of the water, a handful of mourners as far silhouettes, mist."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p31",
-   "scene": "3.3",
-   "kind": "scene",
-   "text": [
-    "मेरे बेटे ने क्या किया था?",
-    "उसका नहीं। पिछले जन्म का हिसाब है।"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "रूपा",
-    "पुरोहित"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A mother kneeling on the riverbank, face turned up to a priest who stands over her with his hand lowered; the priest is gentle, not stern. Backlit silhouettes."
-  },
-  {
-   "id": "p32",
-   "scene": "3.3",
-   "kind": "scene",
-   "text": [
-    "और मेरा हिसाब?",
-    "तेरा भी। इसलिए रो ले। फिर इस जन्म में अच्छा कर।"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "रूपा",
-    "पुरोहित"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Close on the priest's hand resting lightly on the mother's covered head; her face a dark mass below it."
-  },
-  {
-   "id": "p33",
-   "scene": "3.3",
+   "id": "p36",
+   "scene": "3.12",
    "kind": "silence",
    "text": [],
    "voices": [],
    "who": [],
+   "brief": "ECU silence, dog height, 100mm: Extreme close-up of an old brown dog's grey muzzle and closed eyes resting on straw, the last mist of her breath thinning above her nose; no people.",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Silence: the mother's face, still, eyes open, the question still in her mouth; the priest's hand just leaving the frame."
-  },
-  {
-   "id": "p34",
-   "scene": "3.3",
-   "kind": "scene",
-   "text": [
-    "पुरोहित की आवाज़ नरम है। रूपा सिर हिलाती है। सवाल उसके पेट में बैठ जाता है।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Dog's-eye view at the mother's bare feet in river mud, the priest's hem beside them; the mourning smell as a pale grey haze."
-  },
-  {
-   "id": "p35",
-   "scene": "3.7",
-   "kind": "scene",
-   "text": [
-    "एक आदमी का नाम परंपरा बृहस्पति बताती है। हम इतना ही जानते हैं।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A lone man seated under a tree at the edge of a field at dusk, a very small black silhouette under a huge bleached sky; no one near."
-  },
-  {
-   "id": "p36",
-   "scene": "3.7",
-   "kind": "scene",
-   "text": [
-    "किसने रचीं ये ऋचाएँ? जिसने भी रचीं, वह हमसे ज़्यादा जानता नहीं था।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "वह आदमी"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Close on the man's face speaking, weathered, calm, not angry, one eye catching the last light."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p37",
-   "scene": "3.7",
-   "kind": "source",
+   "scene": "3.13",
+   "kind": "scene",
    "text": [
-    "वेदों के तीन रचयिता थे: विदूषक, धूर्त और राक्षस।"
+    "सुबह साक्षी चौखट पर लेटी मिली, जैसे सुन रही हो।"
    ],
    "voices": [
-    "record"
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "WS, low camera, 35mm: Cold sunrise: an old thin brown dog lies dead on her side across the carpenter's doorstep, peaceful, eyes closed, no wounds; a boy kneels at her head, his mother's hand o",
    "image": "none",
    "tags": [
-    "documented-text"
+    "invented"
    ],
-   "sources": [
-    "cowell1882"
-   ],
-   "note": "सर्व-दर्शन-संग्रह (14वीं सदी, माधव), जहाँ चार्वाक मत का सार उसके विरोधियों की ओर से दिया गया है; अंग्रेज़ी में कॉवेल और गफ़ का अनुवाद (1882): \"the three authors of the Vedas were buffoons, knaves, and demons\"। पंक्ति इस मत की है, हमारी नहीं। पन्ना-संख्या अभी जाँची नहीं गई।"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p38",
-   "scene": "3.7",
+   "scene": "3.14",
    "kind": "scene",
    "text": [
-    "उसके अपने किसी ग्रंथ में ये शब्द नहीं मिलते। ये उसके विरोधियों की किताब में मिलते हैं, जो उन्हें काटने के लिए उन्हें दोहराती है।"
+    "भीमा ने गड्ढा दीवार के पाँव में खोदा, उस खिसकी हुई ईंट के ठीक नीचे।",
+    "यहीं सबसे साफ़ सुनाई देता था।",
+    "भीमा ने कुछ नहीं कहा। उसने गड्ढा और गहरा किया।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "people",
+    "narrator"
    ],
    "who": [
+    "",
+    "हरि",
     ""
    ],
+   "brief": "MS two-shot, low camera, 35mm: At the foot of a tall plain wall, directly beneath a dark fist-sized hole, a carpenter digs a small grave with a short spade; his nine-year-old son stands beside him hold",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A stack of bound palm-leaf manuscripts in a dim scriptorium lamp-pool, one leaf lifted and held by a hand; the rest of the frame black."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p39",
-   "scene": "3.7",
+   "scene": "4.1",
    "kind": "scene",
    "text": [
-    "उसके पैरों के पास एक पिल्ला बैठा है। उसका बायाँ कान मुड़ा है। वह सुन रहा है।"
+    "हरि बढ़ई बना, बाप की तरह। अंगीठी उसकी हो गई, लाख उसकी।",
+    "सुबह जब दीवार के उस पार आवाज़ उठती, वह घड़ा उठाकर नदी चला जाता। तीस बरस।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "WS, eye level, 35mm, THE FIXED CAMERA down the lane: Morning, thirty years later: a lean bearded man of about thirty-five with a pot on his hip walks away down the lane toward the river; the half-open gate of the courtyard ",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The seated man seen from behind and low, and at his feet a small pup, its LEFT ear folded and RIGHT ear upright, looking up at him; dusk sky bleached behind them."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p40",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "खिसकी हुई ईंट किसी ने सीधी कर दी थी। उसके नीचे की मिट्टी पर घास उग आई थी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "ECU, eye level, 85mm: Close view of the foot of a tall plastered mud-brick wall: where a hole once was, a new brick sits straight and neatly plastered; on the earth below it, a small patch of ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p41",
+   "scene": "4.3",
+   "kind": "scene",
+   "text": [
+    "यह सूत्र गौतम के धर्मसूत्र का है। इसका पक्का साल कोई नहीं बताता; विद्वान इसे ऋग्वेद से लगभग हज़ार बरस बाद, और ईसा से कुछ सदियाँ पहले के आसपास रखते हैं।",
+    "सूत्र नियम है, फ़ैसला नहीं: उसमें लिखा है कि क्या किया जाए, यह नहीं कि किसी ने किया।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "Insert CU, eye level, 85mm: A bundle of old palm-leaf manuscripts tied with cord on a wooden shelf, the top leaf curling at its edge, dust lit by a shaft of light; the leaves show only abstract line",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "inferred"
+   ],
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 12, सूत्र 4–6, पृ. 239–40",
+     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+    },
+    {
+     "id": "olivelle1999",
+     "loc": "भूमिका, पृ. xxxii–xxxiii"
+    }
+   ],
+   "note": "ओलिवेल (1999) के अनुसार गौतम की तारीख़ केवल अनुमान है (केन के ‘600–400 ई.पू.’ को वे ‘शिक्षित अटकल’ कहते हैं), और ‘यवन’ का उल्लेख इसे तीसरी सदी ई.पू. के मध्य के आसपास बाँधता है। ऋग्वेद से ‘लगभग हज़ार बरस’ हमारी गिनती है। सूत्र विधान है; लागू होने का प्रमाण हमें नहीं मिलता।"
+  },
+  {
+   "id": "p42",
+   "scene": "4.4",
+   "kind": "scene",
+   "text": [
+    "इसी ज़मीन पर एक उलटा स्वर भी उठा था, जो हमें आज विरोधी की किताब से मिलता है।",
+    "माधव ने उसे काटने के लिए दोहराया: ‘वेदों के तीनों रचयिता भाँड, धूर्त और निशाचर थे।’"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "Insert CU, eye level, 85mm: Close view of a scribe's hand copying with a reed pen on a palm leaf by the light of one lamp; beside it a second leaf with one line struck through; abstract marks only, ",
+   "image": "none",
+   "tags": [
+    "tradition",
+    "documented-text"
+   ],
+   "sources": [
+    {
+     "id": "cowell1882",
+     "loc": "अध्याय I (चार्वाक दर्शन), पृ. 10",
+     "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
+    }
+   ],
+   "note": "माधव (14वीं सदी) की ‘सर्वदर्शनसंग्रह’ चार्वाक मत को विरोधी की ओर से दोहराती है; बृहस्पति के नाम की पंक्ति ‘The three authors of the Vedas were buffoons, knaves, and demons’ (कॉवेल और गफ़, 1882, पृ. 10)। बृहस्पति नाम परंपरा का है; उनकी अपनी कोई रचना हमारे सामने नहीं।"
+  },
+  {
+   "id": "p43",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "हरि बूढ़ा हुआ। उसके चौखट पर सात बरस की एक पोती थी, जो हर बात में ‘क्यों’ पूछती।",
+    "बाबा, रात को आप क्या गुनगुनाते हैं?",
+    "कान इधर ला। होंठ बंद रखना।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "people"
+   ],
+   "who": [
+    "",
+    "पोती",
+    "हरि"
+   ],
+   "brief": "MS two-shot, low camera at the child's height, 35mm: Dusk: a thin white-bearded old man sits on a carpenter's low doorstep; his seven-year-old granddaughter with two plaits stands close by, head cocked, looking at him.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "हरि का होंठ बंद रखने को कहना हमारी रचना है: बेटे को चुप कराने वाला बाप, पोती को सुनना सिखाने वाला दादा।"
+  },
+  {
+   "id": "p44",
+   "scene": "4.6",
+   "kind": "scene",
+   "text": [
+    "उसने जो कुछ दिया, कान में दिया, ज़ुबान पर कभी नहीं।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CU two-shot, eye level, 85mm: Close view of an old man's lips at a seven-year-old girl's ear and his big hand lying lightly over her mouth; her eyes are wide and steady; dusk light from behind.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p45",
+   "scene": "4.7",
+   "kind": "scene",
+   "text": [
+    "चौखट पर पहला टुकड़ा रखा गया।",
+    "तुम्हें आज कोई नहीं रोकता। उन्हें रोका गया था, लिखकर।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WS, low camera, 35mm: Dusk: on the carpenter's low doorstep a torn piece of flatbread has been laid; the tall wall stands in black silhouette; far down the lane a faint ember of hearth-fire.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p46",
+   "scene": "4.8",
+   "kind": "scene",
+   "text": [
+    "गली के मोड़ पर एक दुबली भूरी कुतिया रुकी। उसका बायाँ कान मुड़ा हुआ था।",
+    "उसे किसी ने नाम से नहीं पुकारा। वह उस ओर चली, जहाँ धुआँ दीवारों के बाहर उठता था।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WS, dog height, 35mm: Dusk at the edge of a town: a thin young brown dog stands at the bend of a lane, seen from behind in black silhouette, looking toward thin smoke rising from a cluster of ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   }
  ]
 }
