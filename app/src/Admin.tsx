@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { EPISODES, SEASONS, type Page } from './content';
+import { EPISODES, type Page } from './content';
 import { Panel } from './Panel';
 import { Overlay } from './Overlay';
 
@@ -56,7 +56,6 @@ export default function Admin() {
   const [rev, setRev] = useState(0);
   const [msg, setMsg] = useState<Msg>(null);
   const [busy, setBusy] = useState(false);
-  const [barOpen, setBarOpen] = useState(true);
   const ep = EPISODES.find((e) => e.id === epId)!;
 
   useEffect(() => {
@@ -182,10 +181,8 @@ export default function Admin() {
   return (
     <div className="adm-full" data-season={ep.season}>
       <div className="adm-hot" aria-hidden />
-      <button className={`adm-menu ${barOpen ? 'on' : ''}`} title="Menu: season, episode, page" aria-label="Menu" onClick={() => setBarOpen((o) => !o)}>☰</button>
-      <header className={`adm-bar ${barOpen ? 'open' : ''}`}>
-        <select title="Season" aria-label="Season" value={ep.season} onChange={(e) => { const f = EPISODES.find((x) => x.season === +e.target.value); if (f) { setEpId(f.id); setPi(0); setSel(0); setRev((r) => r + 1); } }}>{SEASONS.map((s) => <option key={s.n} value={s.n} disabled={!EPISODES.some((x) => x.season === s.n)}>Season {s.n} · {s.en}{EPISODES.some((x) => x.season === s.n) ? '' : ' (no episodes yet)'}</option>)}</select>
-        <select title="Episode" aria-label="Episode" value={epId} onChange={(e) => { setEpId(e.target.value); setPi(0); setSel(0); setRev((r) => r + 1); }}>{EPISODES.filter((e) => e.season === ep.season).map((e) => <option key={e.id} value={e.id}>Ep {e.episode} · {e.title}{changedIdx(docs[e.id]).length ? ' •' : ''}</option>)}</select>
+      <header className="adm-bar">
+        <select value={epId} onChange={(e) => { setEpId(e.target.value); setPi(0); setSel(0); setRev((r) => r + 1); }}>{EPISODES.map((e) => <option key={e.id} value={e.id}>{e.id} — {e.title}{changedIdx(docs[e.id]).length ? ' •' : ''}</option>)}</select>
         <button disabled={pi <= 0} onClick={() => go(pi - 1)}>←</button>
         <select value={pi} onChange={(e) => go(+e.target.value)}>{pages.map((p, k) => <option key={p.id} value={k}>{k + 1}. {(p.text[0] ?? '').slice(0, 30)}{pageChanged.includes(k) ? ' •' : ''}</option>)}</select>
         <button disabled={pi >= pages.length - 1} onClick={() => go(pi + 1)}>→</button>
