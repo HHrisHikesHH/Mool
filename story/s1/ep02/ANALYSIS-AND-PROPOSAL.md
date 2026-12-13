@@ -41,3 +41,4 @@ Pick the feeling (above), then which of A-F to apply. Recommended: the secret-be
 - Image prompts for p22 (re-roll), p47, p48, p49: [`style/prompt-pack/ep02-revision/README.md`](../../../style/prompt-pack/ep02-revision/README.md). Until they are made, p47-49 show placeholders and p22 keeps the old image.
 - Fix p19, p27, p29 with the edit prompts on [`story/s1/IMPROVEMENTS.md`](../IMPROVEMENTS.md).
 - `PLAN-v2.md` still shows the old panel list; this file is the record of the change.
+- 2026-12-13: all four revision images (p22, p47, p48, p49) and the edits p27, p29, p13 are ingested. p19 left as is.
