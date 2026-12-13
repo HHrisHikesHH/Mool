@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 // What a season shows when its wall opens: a hook, a timeline and three pieces of the season's own painting.
 // Nothing here is clickable. It is part of the wall.
 export interface Beat { y: string; t: string }
@@ -13,7 +14,7 @@ export const STAGE: Record<number, StageData> = {
       { y: '900–200 ई.पू.', t: 'धर्मसूत्रों का युग' },
       { y: '200 ई.पू.–200 ई.', t: 'मनुस्मृति का दौर' },
     ],
-    imgs: ['s1a', 's1b'],
+    imgs: ['s1a', 's1law', 's1b', 's1e2p11', 's1e1p35'],
   },
   2: {
     hook: 'जब हर दरवाज़ा बंद किया जा रहा था, कुछ लोगों ने साफ़ कहा: नहीं। उस एक शब्द की क़ीमत उन्होंने सदियों तक चुकाई।',
@@ -23,7 +24,7 @@ export const STAGE: Record<number, StageData> = {
       { y: 'लगभग 185 ई.पू.', t: 'मौर्य साम्राज्य का अंत' },
       { y: '14वीं–17वीं सदी', t: 'कबीर, रैदास, चोखामेळा, तुकाराम' },
     ],
-    imgs: ['s2a', 's2b'], soon: true,
+    imgs: ['s2door', 's2edict', 's2nal', 's2a', 's2b'], soon: true,
   },
   3: {
     hook: 'छापाख़ाना, पाठशाला और क़लम। जिन्हें अछूत कहा गया, उन्होंने पहली बार अपनी क़िस्मत ख़ुद लिखने की ठानी।',
@@ -33,7 +34,7 @@ export const STAGE: Record<number, StageData> = {
       { y: '24 सितंबर 1932', t: 'पूना पैक्ट' },
       { y: '14 अक्टूबर 1956', t: 'नागपुर की दीक्षा' },
     ],
-    imgs: ['s3a', 's3b', 's3c'], soon: true,
+    imgs: ['s3a', 's3press', 's3c', 's3b', 's3vai'], soon: true,
   },
   4: {
     hook: 'क़ानून बदल गया। क्या गाँव बदला? जो लड़ाई काग़ज़ पर जीती गई, वह आज भी गलियों में लड़ी जा रही है।',
@@ -43,18 +44,35 @@ export const STAGE: Record<number, StageData> = {
       { y: '2016', t: 'रोहित वेमुला' },
       { y: '2020', t: 'हाथरस' },
     ],
-    imgs: ['s4a', 's4b'], soon: true,
+    imgs: ['s4a', 's4circle', 's4bag', 's4win'], soon: true,
   },
 };
 
-export const stageOpt = () => (new URLSearchParams(location.search).get('opt') || 'a').slice(0, 1);
+// Three frames on the wall. Frame 0 and 1 slowly trade places with a second painting, frame 2 stays.
+const SLOTS: number[][] = [[0, 3], [1, 4], [2]];
+
+function Frame({ imgs, cls, delay }: { imgs: string[]; cls: string; delay: number }) {
+  const [k, setK] = useState(0);
+  useEffect(() => {
+    if (imgs.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let t: number;
+    const tick = () => { setK((n) => (n + 1) % imgs.length); t = window.setTimeout(tick, 9000); };
+    t = window.setTimeout(tick, 5000 + delay);
+    return () => clearTimeout(t);
+  }, [imgs.length, delay]);
+  return (
+    <figure className={`sw-f ${cls}`}>
+      {imgs.map((m, i) => <img key={m} className={i === k ? 'on' : ''} src={`${B}art/app/stage/${m}.webp`} alt="" draggable={false} loading="lazy" />)}
+    </figure>
+  );
+}
 
 export function Stage({ n }: { n: number }) {
   const d = STAGE[n];
   return (
-    <div className={`stage-w sw-${stageOpt()}`} aria-hidden>
+    <div className="stage-w sw-a" aria-hidden>
       <div className="sw-imgs">
-        {d.imgs.map((m, i) => <figure key={m} className={`sw-f f${i}`}><img src={`${B}art/app/stage/${m}.webp`} alt="" draggable={false} loading="lazy" /></figure>)}
+        {SLOTS.map((sl, i) => { const im = sl.map((j) => d.imgs[j]).filter(Boolean); return im.length ? <Frame key={i} imgs={im} cls={`f${i}`} delay={i * 3000} /> : null; })}
       </div>
       <ol className="sw-line">
         {d.beats.map((b) => <li key={b.y}><b>{b.y}</b><span>{b.t}</span></li>)}

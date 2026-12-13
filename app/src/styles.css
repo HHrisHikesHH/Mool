@@ -72,7 +72,7 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .band-e { margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted); font-family: var(--f-cap); }
 .band-dog { width: min(16vw, 200px); margin-top: auto; opacity: .9; }
 .band-more { max-height: 0; overflow: hidden; opacity: 0; transition: max-height .6s .2s, opacity .5s .3s; font-family: var(--f-cap); }
-.band.on .band-more { max-height: 40vh; opacity: 1; }
+.band.on .band-more { max-height: 70vh; opacity: 1; }
 .band-more p { margin: 8px 0 12px; font-size: 15px; line-height: 1.6; }
 .band-btns { display: flex; gap: 10px; flex-wrap: wrap; }
 .band-btns button { padding: 9px 16px; border-radius: 3px; font-size: 14px; }
@@ -87,9 +87,13 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .pill { font: 12px/1.2 'Kadwa', serif; color: #f0e6d2; padding: 7px 12px; border-radius: 99px; background: rgba(10,7,5,.6); border: 1px solid rgba(240,230,210,.3); max-width: 38vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* chooser: each season's wall is its own material, ghosted from its own painting so text stays readable */
-.band[data-season="2"] { background: linear-gradient(rgba(216,208,182,.62), rgba(189,179,149,.78)), url('/art/app/bg-s2.webp') center/cover no-repeat #c8bfa4; }
-.band[data-season="3"] { background: radial-gradient(circle, rgba(20,18,15,.16) .8px, transparent 1.3px) 0 0/5px 5px, linear-gradient(rgba(227,220,196,.66), rgba(227,220,196,.8)), url('/art/app/bg-s3.webp') center/cover no-repeat #e3dcc4; }
-.band[data-season="4"] { background: radial-gradient(circle, rgba(42,23,8,.28) 1px, transparent 1.6px) 0 0/9px 9px, linear-gradient(rgba(138,106,76,.52), rgba(111,83,58,.7)), url('/art/app/bg-s4.webp') center/cover no-repeat #8a6a4c; }
+.band[data-season="2"] { background: linear-gradient(rgba(20,10,4,.18), rgba(20,10,4,.32)), url('/art/app/wall-s2.webp') center/cover no-repeat #3a2616; }
+.band[data-season="3"] { background: linear-gradient(rgba(20,10,4,.2), rgba(20,10,4,.36)), url('/art/app/wall-s3.webp') center/cover no-repeat #3a2a1a; }
+.band[data-season="4"] { background: linear-gradient(rgba(20,10,4,.18), rgba(20,10,4,.32)), url('/art/app/wall-s4.webp') center/cover no-repeat #4a321c; }
+/* the chooser walls are dark: light ink on every band (reader themes are untouched) */
+.band[data-season="2"], .band[data-season="3"], .band[data-season="4"] { --ink: #f0e4c8; --muted: #d4c19a; }
+.band[data-season="2"] { --accent: #e3a850; } .band[data-season="3"] { --accent: #e58a5e; } .band[data-season="4"] { --accent: #eab955; }
+.band[data-season="2"] .band-btns .b-ghost, .band[data-season="3"] .band-btns .b-ghost, .band[data-season="4"] .band-btns .b-ghost { color: var(--ink); border-color: var(--muted); }
 .band-more p { max-width: 24em; }
 .band-soon { display: block; margin: 0 0 12px; font-size: 12px; letter-spacing: .08em; color: var(--muted); }
 
@@ -98,32 +102,21 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 @keyframes swin { to { opacity: 1; } }
 .sw-imgs { position: absolute; inset: 0 0 24% 30%; }
 .band.on .band-in { padding-bottom: 19vh; }
-.sw-f { position: absolute; margin: 0; }
-.sw-f img { display: block; width: 100%; height: auto; }
+.sw-f { position: absolute; margin: 0; aspect-ratio: 3 / 2; }
+.sw-f img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 2.2s ease-in-out; }
+.sw-f img.on, .sw-f img:only-child { opacity: 1; }
 .sw-line { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 0; list-style: none; display: flex; justify-content: space-between; gap: 2vw; border-top: 2px solid var(--accent); }
 .sw-line li { position: relative; flex: 1 1 0; padding-top: 12px; min-width: 0; }
 .sw-line li::before { content: ''; position: absolute; top: -7px; left: 0; width: 12px; height: 12px; background: var(--accent); transform: rotate(45deg); }
 .sw-line b { display: block; font: 400 clamp(12px, 2.1vh, 16px)/1.3 var(--f-disp); color: var(--accent); }
 .sw-line span { display: block; font: clamp(11px, 1.9vh, 14px)/1.4 var(--f-cap); color: var(--ink); opacity: .85; }
-[data-season="2"] .sw-line b { color: #7c4f12; } [data-season="3"] .sw-line b { color: #8a3b22; } [data-season="4"] .sw-line b { color: #2a1708; }
-[data-season="4"] .sw-line { border-color: #2a1708; } [data-season="4"] .sw-line li::before { background: #2a1708; }
-[data-season="4"] .sw-line span { color: #1c1004; opacity: 1; }
 
-/* option A: fragments of the painting, torn plaster edges, pinned in a loose cascade */
+/* fragments of the painting, torn plaster edges, pinned in a loose cascade */
 .sw-a .sw-f { filter: drop-shadow(0 6px 14px rgba(0,0,0,.5)); }
 .sw-a .sw-f img { clip-path: polygon(1% 3%, 9% 0, 22% 2%, 40% 0, 58% 2%, 77% 0, 92% 2%, 100% 1%, 99% 20%, 100% 44%, 98% 70%, 100% 97%, 84% 100%, 64% 98%, 45% 100%, 25% 98%, 10% 100%, 0 97%, 2% 74%, 0 50%, 2% 24%); }
 .sw-a .f0 { left: 0; top: 0; width: 56%; transform: rotate(-1.4deg); }
 .sw-a .f1 { right: 0; top: 26%; width: 46%; transform: rotate(1.6deg); }
-.sw-a .f2 { left: 12%; bottom: 0; width: 38%; transform: rotate(-.8deg); }
-
-/* option B: paintings dissolve into the wall, hung along the timeline */
-.sw-b .sw-f img { -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 55%, transparent 100%); }
-.sw-b .f0 { left: -4%; top: -2%; width: 54%; } .sw-b .f1 { right: -4%; top: 16%; width: 54%; } .sw-b .f2 { left: 24%; bottom: -4%; width: 44%; }
-.sw-b .sw-line { border-top-style: dashed; }
-
-/* option C: one wide painting emerging from the wall, a second dissolving in beneath */
-.sw-c .sw-f img { -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 80%, transparent), linear-gradient(#000 60%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 22%, #000 80%, transparent), linear-gradient(#000 60%, transparent); mask-composite: intersect; }
-.sw-c .f0 { left: 0; top: 0; width: 100%; } .sw-c .f1 { right: 0; bottom: -2%; width: 40%; } .sw-c .f2 { display: none; }
+.sw-a .f2 { right: 30%; bottom: 0; width: 32%; transform: rotate(-.8deg); }
 
 @media (max-height: 460px) { .sw-f.f2 { display: none; } .band-in { padding-top: 12vh; } .band.on .band-in { padding-bottom: 24vh; } .band-more p { font-size: 13px; line-height: 1.5; margin: 6px 0 8px; } .stage-w { top: 10vh; bottom: 2.5vh; } .sw-imgs { inset: 0 0 30% 36%; } .sw-line span { display: none; } }
 
@@ -318,3 +311,4 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
   .eps { gap: 8px; } .eps button { padding: 8px 12px; gap: 10px; font-size: 14px; }
   .ep-no { font-size: 1.5em; }
 }
+.band[data-season="1"] .sw-line b { color: #e88a62; }
