@@ -60,14 +60,16 @@
   "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
  },
  "manu-buhler1886": {
-  "citation": "G. Bühler (tr.), The Laws of Manu (Sacred Books of the East 25, Oxford 1886); read on online mirrors (swaveda.com, redzambala.com) for verses 2.31, 8.270-271, 8.279-281, 10.51-55, 10.129",
+  "citation": "G. Bühler (tr.), The Laws of Manu (Sacred Books of the East 25, Oxford: Clarendon Press, 1886): VIII.270–272 p. 302; VIII.413–416 p. 326; X.51–54 p. 414 (pages as printed; page numbers cross-checked in the BAWS research thread, 2026-12-13; verse wording read on sacred-texts.com, which reproduces this translation)",
   "kind": "primary-translation",
-  "status": "edition-checked"
+  "status": "read-cited-pages",
+  "url": "https://sacred-texts.com/hin/manu.htm"
  },
  "fahien-legge": {
-  "citation": "J. Legge (tr.), A Record of Buddhistic Kingdoms: Fa-Hien (Oxford 1886), ch. 16",
+  "citation": "James Legge (tr.), A Record of Buddhistic Kingdoms: Being an Account by the Chinese Monk Fâ-Hien of his Travels in India and Ceylon (A.D. 399–414) (Oxford: Clarendon Press, 1886), ch. XVI, p. 43 (the Chandalas: 'live apart from others', strike a piece of wood at a city gate or market 'so that men know and avoid them')",
   "kind": "primary-translation",
-  "status": "pages-unchecked"
+  "status": "read-cited-pages",
+  "url": "https://www.gutenberg.org/files/2124/2124-h/2124-h.htm"
  },
  "bu-muller1884": {
   "citation": "F. Max Müller (tr.), The Upanishads, Part II (Sacred Books of the East 15, Oxford 1884), Brihadaranyaka Upanishad 2.4, 3.6, 3.8; read on online mirrors",
@@ -121,15 +123,20 @@
   "status": "read-cited-pages"
  },
  "baws3": {
-  "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 3 (Education Department, Govt. of Maharashtra, 1st ed. 14 April 1979; reprinted by Dr. Ambedkar Foundation 2014/2020): 'Philosophy of Hinduism', pp. 43–44; 'The Triumph of Brahmanism', p. 311",
+  "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 3 (Education Department, Govt. of Maharashtra, 1st ed. 14 April 1979; reprinted by Dr. Ambedkar Foundation 2014/2020): 'Philosophy of Hinduism', pp. 43–44; 'The Triumph of Brahmanism', p. 311; 'Revolution and Counter-Revolution in Ancient India', p. 240 (Manu 'after 185 B.C.')",
   "kind": "scholarly-primary-author",
   "url": "https://drambedkarwritings.gov.in/",
   "status": "read-cited-pages"
  },
  "baws7": {
-  "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 7 (Education Department, Govt. of Maharashtra, 1st ed. 14 April 1979; reprinted by Dr. Ambedkar Foundation 2014/2020): 'The Shudras: Brahmanic Status of the Shudras', pp. 49, 63",
+  "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 7 (Education Department, Govt. of Maharashtra, 1st ed. 14 April 1979; reprinted by Dr. Ambedkar Foundation 2014/2020): 'The Shudras: Brahmanic Status of the Shudras', pp. 49, 63; 'Who Were the Shudras?', pp. 54–55 (Manu 8.270–272 quoted), p. 200 (Manu 10.51 quoted)",
   "kind": "scholarly-primary-author",
   "url": "https://drambedkarwritings.gov.in/",
+  "status": "read-cited-pages"
+ },
+ "olivelle2005": {
+  "citation": "Patrick Olivelle, Manu's Code of Law: A Critical Edition and Translation of the Mānava-Dharmaśāstra (New York: Oxford University Press, 2005): Introduction p. 25 (date, 2nd–3rd century CE); 8.272 p. 182; 10.51–52 p. 210",
+  "kind": "primary-translation",
   "status": "read-cited-pages"
  }
 }
