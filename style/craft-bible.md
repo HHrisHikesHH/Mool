@@ -223,3 +223,7 @@ The approved beats in `seasons/s1/` and `style/sakshi-deaths.md` stay. This adds
 | "Sakshi never speaks and never thinks in words" | **Kept.** Her captions are senses, not thoughts |
 | "End on a revealed fact, not a lesson" | Kept, now as a Record or ring page |
 | Weight ladder, death rules, reveal protection | **Kept unchanged** |
+
+
+## Sources (standing rule, 2026-12-12)
+Never cite Wikipedia; never ship "unverified / original not read" notes; every claim is checked against the primary or scholarly source itself; every reference has a locator (page, verse or section) and an exact link where one exists. Full rules: [source-rules.md](source-rules.md).
