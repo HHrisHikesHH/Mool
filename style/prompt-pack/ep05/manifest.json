@@ -17,7 +17,7 @@
     "style-s1"
    ],
    "tier": 1,
-   "dependents": 29,
+   "dependents": 32,
    "role": "ref"
   },
   {
@@ -28,7 +28,7 @@
     "ref-madhu"
    ],
    "tier": 1,
-   "dependents": 26,
+   "dependents": 28,
    "role": "ref"
   },
   {
@@ -38,7 +38,7 @@
     "style-s1"
    ],
    "tier": 1,
-   "dependents": 19,
+   "dependents": 22,
    "role": "ref"
   },
   {
@@ -49,7 +49,7 @@
     "ref-reader"
    ],
    "tier": 1,
-   "dependents": 10,
+   "dependents": 11,
    "role": "ref"
   },
   {
@@ -60,6 +60,16 @@
    ],
    "tier": 1,
    "dependents": 5,
+   "role": "ref"
+  },
+  {
+   "id": "ref-sabha",
+   "title": "Sheet: the sung legend (Draupadi, Bhishma, Vikarna, Karna)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 3,
    "role": "ref"
   },
   {
@@ -339,11 +349,12 @@
   },
   {
    "id": "s1e05-p24",
-   "title": "Ep 5, panel 24 (The ledger, calm)",
+   "title": "Ep 5, panel 24 (The ledger, love)",
    "refs": [
     "style-s1",
     "ref-gauri",
-    "ref-gate"
+    "ref-revati",
+    "ref-house"
    ],
    "tier": 2,
    "dependents": 0,
@@ -351,7 +362,53 @@
   },
   {
    "id": "s1e05-p25",
-   "title": "Ep 5, panel 25 (The ledger, grief)",
+   "title": "Ep 5, panel 25 (The ledger, anger)",
+   "refs": [
+    "style-s1",
+    "ref-sabha"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p26",
+   "title": "Ep 5, panel 26 (The ledger, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sabha"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p27",
+   "title": "Ep 5, panel 27 (The ledger, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sabha"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p28",
+   "title": "Ep 5, panel 28 (The ledger, grief)",
+   "refs": [
+    "style-s1",
+    "ref-revati",
+    "ref-gauri",
+    "ref-house"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p29",
+   "title": "Ep 5, panel 29 (The ledger, calm)",
    "refs": [
     "style-s1",
     "ref-gauri",
@@ -362,59 +419,12 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p26",
-   "title": "Ep 5, panel 26 (Two arrows, wonder)",
-   "refs": [
-    "style-s1",
-    "ref-revati",
-    "ref-gauri",
-    "ref-house"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e05-p27",
-   "title": "Ep 5, panel 27 (Two arrows, wonder)",
-   "refs": [
-    "style-s1",
-    "ref-gargi"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e05-p28",
-   "title": "Ep 5, panel 28 (Two arrows, wonder)",
-   "refs": [
-    "style-s1",
-    "ref-gargi"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e05-p29",
-   "title": "Ep 5, panel 29 (Two arrows, dread)",
-   "refs": [
-    "style-s1",
-    "ref-gargi"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
    "id": "s1e05-p30",
-   "title": "Ep 5, panel 30 (Two arrows, calm)",
+   "title": "Ep 5, panel 30 (The ledger, grief)",
    "refs": [
     "style-s1",
     "ref-gauri",
-    "ref-revati",
-    "ref-house"
+    "ref-gate"
    ],
    "tier": 2,
    "dependents": 0,
@@ -425,7 +435,9 @@
    "title": "Ep 5, panel 31 (Two arrows, wonder)",
    "refs": [
     "style-s1",
-    "ref-gargi"
+    "ref-revati",
+    "ref-gauri",
+    "ref-house"
    ],
    "tier": 2,
    "dependents": 0,
@@ -433,7 +445,7 @@
   },
   {
    "id": "s1e05-p32",
-   "title": "Ep 5, panel 32 (Two arrows, calm)",
+   "title": "Ep 5, panel 32 (Two arrows, wonder)",
    "refs": [
     "style-s1",
     "ref-gargi"
@@ -444,11 +456,10 @@
   },
   {
    "id": "s1e05-p33",
-   "title": "Ep 5, panel 33 (Two arrows, calm)",
+   "title": "Ep 5, panel 33 (Two arrows, wonder)",
    "refs": [
     "style-s1",
-    "ref-revati",
-    "ref-house"
+    "ref-gargi"
    ],
    "tier": 2,
    "dependents": 0,
@@ -456,12 +467,10 @@
   },
   {
    "id": "s1e05-p34",
-   "title": "Ep 5, panel 34 (Two arrows, love)",
+   "title": "Ep 5, panel 34 (Two arrows, dread)",
    "refs": [
     "style-s1",
-    "ref-gauri",
-    "ref-revati",
-    "ref-house"
+    "ref-gargi"
    ],
    "tier": 2,
    "dependents": 0,
@@ -469,11 +478,11 @@
   },
   {
    "id": "s1e05-p35",
-   "title": "Ep 5, panel 35 (Two arrows, dread)",
+   "title": "Ep 5, panel 35 (Two arrows, calm)",
    "refs": [
     "style-s1",
-    "ref-teacher",
     "ref-gauri",
+    "ref-revati",
     "ref-house"
    ],
    "tier": 2,
@@ -482,12 +491,10 @@
   },
   {
    "id": "s1e05-p36",
-   "title": "Ep 5, panel 36 (Two arrows, dread)",
+   "title": "Ep 5, panel 36 (Two arrows, wonder)",
    "refs": [
-    "ref-sakshi",
-    "ref-gauri",
-    "ref-teacher",
-    "ref-house"
+    "style-s1",
+    "ref-gargi"
    ],
    "tier": 2,
    "dependents": 0,
@@ -495,12 +502,10 @@
   },
   {
    "id": "s1e05-p37",
-   "title": "Ep 5, panel 37 (Two arrows, dread)",
+   "title": "Ep 5, panel 37 (Two arrows, calm)",
    "refs": [
     "style-s1",
-    "ref-teacher",
-    "ref-revati",
-    "ref-house"
+    "ref-gargi"
    ],
    "tier": 2,
    "dependents": 0,
@@ -508,10 +513,10 @@
   },
   {
    "id": "s1e05-p38",
-   "title": "Ep 5, panel 38 (Two arrows, dread)",
+   "title": "Ep 5, panel 38 (Two arrows, calm)",
    "refs": [
     "style-s1",
-    "ref-teacher",
+    "ref-revati",
     "ref-house"
    ],
    "tier": 2,
@@ -520,11 +525,11 @@
   },
   {
    "id": "s1e05-p39",
-   "title": "Ep 5, panel 39 (Two arrows, anger)",
+   "title": "Ep 5, panel 39 (Two arrows, love)",
    "refs": [
     "style-s1",
+    "ref-gauri",
     "ref-revati",
-    "ref-teacher",
     "ref-house"
    ],
    "tier": 2,
@@ -537,7 +542,7 @@
    "refs": [
     "style-s1",
     "ref-teacher",
-    "ref-revati",
+    "ref-gauri",
     "ref-house"
    ],
    "tier": 2,
@@ -546,7 +551,84 @@
   },
   {
    "id": "s1e05-p41",
-   "title": "Ep 5, panel 41 (Two arrows, grief)",
+   "title": "Ep 5, panel 41 (Two arrows, dread)",
+   "refs": [
+    "ref-sakshi",
+    "ref-gauri",
+    "ref-teacher",
+    "ref-house"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p42",
+   "title": "Ep 5, panel 42 (Two arrows, dread)",
+   "refs": [
+    "style-s1",
+    "ref-teacher",
+    "ref-revati",
+    "ref-house"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p43",
+   "title": "Ep 5, panel 43 (Two arrows, dread)",
+   "refs": [
+    "style-s1",
+    "ref-teacher",
+    "ref-house"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p44",
+   "title": "Ep 5, panel 44 (Two arrows, anger)",
+   "refs": [
+    "style-s1",
+    "ref-revati",
+    "ref-teacher",
+    "ref-house"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p45",
+   "title": "Ep 5, panel 45 (Two arrows, dread)",
+   "refs": [
+    "style-s1",
+    "ref-teacher",
+    "ref-revati",
+    "ref-house"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p46",
+   "title": "Ep 5, panel 46 (Two arrows, dread)",
+   "refs": [
+    "style-s1",
+    "ref-teacher",
+    "ref-revati",
+    "ref-house"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e05-p47",
+   "title": "Ep 5, panel 47 (Two arrows, grief)",
    "refs": [
     "style-s1",
     "ref-revati",
@@ -557,8 +639,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p42",
-   "title": "Ep 5, panel 42 (The knot, dread)",
+   "id": "s1e05-p48",
+   "title": "Ep 5, panel 48 (The knot, dread)",
    "refs": [
     "style-s1",
     "ref-gauri",
@@ -569,8 +651,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p43",
-   "title": "Ep 5, panel 43 (The knot, anger)",
+   "id": "s1e05-p49",
+   "title": "Ep 5, panel 49 (The knot, anger)",
    "refs": [
     "style-s1",
     "ref-gauri"
@@ -580,8 +662,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p44",
-   "title": "Ep 5, panel 44 (The knot, grief)",
+   "id": "s1e05-p50",
+   "title": "Ep 5, panel 50 (The knot, grief)",
    "refs": [
     "style-s1",
     "ref-sakshi",
@@ -593,8 +675,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p45",
-   "title": "Ep 5, panel 45 (The knot, grief)",
+   "id": "s1e05-p51",
+   "title": "Ep 5, panel 51 (The knot, grief)",
    "refs": [
     "style-s1",
     "ref-gauri",
@@ -605,8 +687,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p46",
-   "title": "Ep 5, panel 46 (The knot, anger)",
+   "id": "s1e05-p52",
+   "title": "Ep 5, panel 52 (The knot, anger)",
    "refs": [
     "style-s1",
     "ref-sakshi",
@@ -617,8 +699,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p47",
-   "title": "Ep 5, panel 47 (The knot, love)",
+   "id": "s1e05-p53",
+   "title": "Ep 5, panel 53 (The knot, love)",
    "refs": [
     "style-s1",
     "ref-gauri",
@@ -629,8 +711,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p48",
-   "title": "Ep 5, panel 48 (The knot, calm)",
+   "id": "s1e05-p54",
+   "title": "Ep 5, panel 54 (The knot, calm)",
    "refs": [
     "style-s1"
    ],
@@ -639,8 +721,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p49",
-   "title": "Ep 5, panel 49 (The knot, calm)",
+   "id": "s1e05-p55",
+   "title": "Ep 5, panel 55 (The knot, calm)",
    "refs": [
     "style-s1",
     "ref-teacher"
@@ -650,8 +732,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p50",
-   "title": "Ep 5, panel 50 (The knot, love)",
+   "id": "s1e05-p56",
+   "title": "Ep 5, panel 56 (The knot, love)",
    "refs": [
     "style-s1",
     "ref-sakshi",
@@ -663,8 +745,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p51",
-   "title": "Ep 5, panel 51 (The knot, wonder)",
+   "id": "s1e05-p57",
+   "title": "Ep 5, panel 57 (The knot, wonder)",
    "refs": [
     "style-s1",
     "ref-gauri",
@@ -676,8 +758,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p52",
-   "title": "Ep 5, panel 52 (The knot, love)",
+   "id": "s1e05-p58",
+   "title": "Ep 5, panel 58 (The knot, love)",
    "refs": [
     "style-s1",
     "ref-sakshi",
@@ -689,8 +771,8 @@
    "role": "leaf"
   },
   {
-   "id": "s1e05-p53",
-   "title": "Ep 5, panel 53 (The knot, wonder)",
+   "id": "s1e05-p59",
+   "title": "Ep 5, panel 59 (The knot, wonder)",
    "refs": [
     "style-s1",
     "ref-sakshi",

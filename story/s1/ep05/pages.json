@@ -607,6 +607,161 @@
    "scene": "2.10",
    "kind": "scene",
    "text": [
+    "उस शाम गौरी ने बदले में एक कथा दी। मेले में एक सूत गाता था, और उसकी कथा के आगे कोई दीवार नहीं थी।",
+    "एक राजा जुए में सब हार गया: राज, भाई, फिर ख़ुद को। फिर उसने पत्नी को दाँव पर लगाया।"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "गौरी"
+   ],
+   "brief": "CU two-shot, eye level, 50mm, from the lane: Dusk: the girl outside tells a story through the red lattice with both hands moving like a singer's; the thin girl inside listens hard. THE RED LAC OF THE LATTICE IS THE ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "गौरी का कथा सुनाना और मेले का सूत हमारी रचना हैं। महाभारत की कथा मंदिर-आँगन के बाहर गाई-सुनाई जाती रही; यहाँ यह केवल कथा की बात है, किसी तारीख़ का दावा नहीं।"
+  },
+  {
+   "id": "p25",
+   "scene": "2.11",
+   "kind": "scene",
+   "text": [
+    "द्रौपदी को बालों से खींचकर सभा में लाया गया, एक ही वस्त्र में।",
+    "जाकर उस जुआरी से पूछो: पहले किसे हारा, ख़ुद को या मुझे?"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "द्रौपदी"
+   ],
+   "brief": "WS, low camera, 35mm: The told legend: a queen in a single plain cloth, her long hair loose and dishevelled from being dragged, stands upright and alone in the middle of a long pillared hall f",
+   "image": "none",
+   "tags": [
+    "tradition",
+    "documented-text"
+   ],
+   "sources": [
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)",
+     "url": "https://sacred-texts.com/hin/m02/m02066.htm"
+    }
+   ],
+   "note": "महाभारत, सभा पर्व (गांगुली का अनुवाद, प्रचलित पाठ), Section LXVI: द्रौपदी पूछती है कि राजा ने पहले किसे हारा, ख़ुद को या उसे; दुःशासन उसे बालों से पकड़कर सभा में लाता है; वह एक ही वस्त्र में है। यह महाकाव्य की परंपरा है, इतिहास नहीं। हिंदी भावानुवाद हमारा है।"
+  },
+  {
+   "id": "p26",
+   "scene": "2.12",
+   "kind": "scene",
+   "text": [
+    "सभा में बड़े-बूढ़े बैठे थे। सबसे बड़े ने इतना कहा: धर्म सूक्ष्म है।",
+    "एक ही युवक बोला, विकर्ण: जो ख़ुद को पहले हार चुका, वह पत्नी को दाँव पर नहीं लगा सकता; वह जीती नहीं गई। उसे चुप करा दिया गया।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "MS, eye level, 50mm: The told legend: in a pillared hall a very old white-bearded elder sits with lowered eyes, one hand half lifted; across from him a young prince has half risen from his se",
+   "image": "none",
+   "tags": [
+    "tradition",
+    "documented-text"
+   ],
+   "sources": [
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)",
+     "url": "https://sacred-texts.com/hin/m02/m02066.htm"
+    },
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVII (पृ. 130–135): विकर्ण, ‘having first lost himself offered her as a stake… I regard Draupadi as not won’; राजा चुप; कर्ण की फटकार",
+     "url": "https://sacred-texts.com/hin/m02/m02067.htm"
+    }
+   ],
+   "note": "भीष्म: ‘morality is subtle’ (Section LXVI, पृ. 129)। विकर्ण का तर्क कि राजा ने पहले ख़ुद को हारकर फिर द्रौपदी को दाँव पर लगाया, इसलिए वह जीती नहीं गई; सभा के राजा ‘एक शब्द भी नहीं’ बोले (Section LXVII)। गांगुली का अनुवाद प्रचलित (vulgate) पाठ का है; पुणे के आलोचनात्मक संस्करण में अध्याय-संख्या अलग है।"
+  },
+  {
+   "id": "p27",
+   "scene": "2.13",
+   "kind": "scene",
+   "text": [
+    "दास, बेटा और पत्नी सदा पराधीन हैं। वे धन नहीं कमा सकते; जो कमाएँ, वह स्वामी का।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "कर्ण"
+   ],
+   "brief": "CU, low camera, 85mm: The told legend: a powerful seated man with a heavy jaw speaks flatly, one fist on his knee; behind him, out of focus, a young man sits back down.",
+   "image": "none",
+   "tags": [
+    "tradition",
+    "documented-text"
+   ],
+   "sources": [
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXX, पृ. 137: ‘the slave, the son, and the wife are always dependent. They cannot earn wealth, for whatever they earn belongeth to their master’",
+     "url": "https://sacred-texts.com/hin/m02/m02070.htm"
+    },
+    {
+     "id": "manu-buhler1886",
+     "loc": "VIII.416 (‘A wife, a son, and a slave, these three are declared to have no property’), पृ. 326",
+     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
+    }
+   ],
+   "note": "कर्ण, सभा पर्व Section LXX (गांगुली, पृ. 137): ‘the slave, the son, and the wife are always dependent… whatever they earn belongeth to their master.’ यही बात मनु 8.416 में विधान के रूप में है (ब्यूलर, 1886, पृ. 326)।"
+  },
+  {
+   "id": "p28",
+   "scene": "2.14",
+   "kind": "scene",
+   "text": [
+    "यही वाक्य हमारे आँगन में भी पढ़ाया जाता है।",
+    "फाटक पर भी चिल्लाया गया था। अम्मा ने सुना था।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "रेवती",
+    "गौरी"
+   ],
+   "brief": "CU two-shot, eye level, 85mm, from the lane: Last dusk: through the red lattice a thin girl's face is very still; the girl outside looks at her, her own face changing as she understands. THE RED LAC OF THE LATTICE I",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "VIII.416 (‘A wife, a son, and a slave, these three are declared to have no property’), पृ. 326",
+     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
+    }
+   ],
+   "note": "एक ही वाक्य तीन जगह: महाकाव्य की सभा में (कर्ण), धर्मशास्त्र में (मनु 8.416), और एपिसोड 4 में फाटक पर। रेवती और गौरी के शब्द हमारे हैं।"
+  },
+  {
+   "id": "p29",
+   "scene": "2.15",
+   "kind": "scene",
+   "text": [
     "घर लौटकर गौरी ने माँ से पूछा। तुलसी कातती रही।",
     "अम्मा, बापू न रहे, तो तू भी कंद खाएगी?",
     "हमारे यहाँ औरत फिर घर बसा लेती है।",
@@ -642,8 +797,8 @@
    "note": "तुलसी की बात आंबेडकर के तर्क की छाया है: बंद जाति के लिए विधवा का पुनर्विवाह ख़तरा है, क्योंकि वह जाति की सीमा तोड़ सकता है (खंड 1, पृ. 11)। ‘हमारे यहाँ औरत फिर घर बसा लेती है’ एक पात्र का कथन है, किसी ख़ास जाति का ऐतिहासिक दावा नहीं।"
   },
   {
-   "id": "p25",
-   "scene": "2.11",
+   "id": "p30",
+   "scene": "2.16",
    "kind": "scene",
    "text": [
     "उस रात तकली देर तक चली।"
@@ -663,7 +818,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p26",
+   "id": "p31",
    "scene": "3.1",
    "kind": "scene",
    "text": [
@@ -687,7 +842,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p27",
+   "id": "p32",
    "scene": "3.2",
    "kind": "scene",
    "text": [
@@ -718,7 +873,7 @@
    "note": "बृहदारण्यक उपनिषद 3.1.1–2 (मैक्स मूलर, 1884): विदेह के जनक ने हज़ार गायें घेरीं, हर जोड़ी सींग पर दस पाद सोना बँधा; याज्ञवल्क्य ने शिष्य से कहा, ‘हाँक ले चल’, और ब्राह्मण भड़क उठे। यह उपनिषद की कथा है; सभा का कोई ऐतिहासिक साल नहीं मिलता।"
   },
   {
-   "id": "p28",
+   "id": "p33",
    "scene": "3.3",
    "kind": "scene",
    "text": [
@@ -752,7 +907,7 @@
    "note": "बृहदारण्यक 3.6.1: गार्गी वाचक्नवी पूछती है, ‘यह सब जल में ताने-बाने की तरह बुना है, तो जल किसमें?’ और फिर हवा, आकाश, लोक-लोक होते हुए ब्रह्म तक। भावानुवाद हमारा है।"
   },
   {
-   "id": "p29",
+   "id": "p34",
    "scene": "3.4",
    "kind": "scene",
    "text": [
@@ -783,7 +938,7 @@
    "note": "बृहदारण्यक 3.6.1 (मैक्स मूलर, 1884, पृ. 131): ‘Do not ask too much, lest thy head should fall off’, और ‘उसके बाद गार्गी वाचक्नवी चुप हो गई।’"
   },
   {
-   "id": "p30",
+   "id": "p35",
    "scene": "3.5",
    "kind": "scene",
    "text": [
@@ -807,7 +962,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p31",
+   "id": "p36",
    "scene": "3.6",
    "kind": "scene",
    "text": [
@@ -838,7 +993,7 @@
    "note": "बृहदारण्यक 3.8.1–2 (मैक्स मूलर, 1884, पृ. 136): गार्गी सभा से कहती है कि वह दो प्रश्न पूछेगी, और स्वयं को काशी या विदेह के उस योद्धा-पुत्र जैसा बताती है जो धनुष चढ़ाकर ‘दो नुकीले, शत्रु-भेदी तीर’ लिए उठता है। भावानुवाद हमारा है।"
   },
   {
-   "id": "p32",
+   "id": "p37",
    "scene": "3.7",
    "kind": "scene",
    "text": [
@@ -872,7 +1027,7 @@
    "note": "बृहदारण्यक 3.8.12 (मैक्स मूलर, 1884, पृ. 139): ‘इन्हें प्रणाम करके छूट जाओ, तो बड़ी बात समझना’, और ‘उसके बाद वाचक्नवी चुप हो गई।’ ग्रंथ इस चुप्पी का कारण नहीं देता; पढ़ने वाले इसे हार, आदर या चतुराई, अलग-अलग पढ़ते हैं। हम नहीं चुनते।"
   },
   {
-   "id": "p33",
+   "id": "p38",
    "scene": "3.8",
    "kind": "scene",
    "text": [
@@ -906,7 +1061,7 @@
    "note": "ग्रंथ गार्गी की हार या जीत नहीं कहता: वह दो बार चुप होती है (3.6.1 और 3.8.12)। रेवती और गौरी का संवाद हमारी रचना है।"
   },
   {
-   "id": "p34",
+   "id": "p39",
    "scene": "3.9",
    "kind": "scene",
    "text": [
@@ -933,7 +1088,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p35",
+   "id": "p40",
    "scene": "3.10",
    "kind": "scene",
    "text": [
@@ -954,7 +1109,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p36",
+   "id": "p41",
    "scene": "3.11",
    "kind": "scene",
    "text": [
@@ -975,7 +1130,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p37",
+   "id": "p42",
    "scene": "3.12",
    "kind": "scene",
    "text": [
@@ -1008,7 +1163,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p38",
+   "id": "p43",
    "scene": "3.13",
    "kind": "scene",
    "text": [
@@ -1047,14 +1202,14 @@
    "note": "मनु 4.80–81 (ब्यूलर, 1886): जो शूद्र को धर्म समझाए या उसे प्रायश्चित्त बताए, वह उसके साथ ‘असंवृत’ नाम के नरक में डूबता है। मनु 9.18: स्त्रियों के लिए मंत्र नहीं। श्रुतदेव का उद्धरण देना हमारी रचना है।"
   },
   {
-   "id": "p39",
+   "id": "p44",
    "scene": "3.14",
    "kind": "scene",
    "text": [
     "तेरह बरस की विधवा उठकर खड़ी हुई।",
     "आप गार्गी को पढ़ाते हैं। उसने कहा था, मैं दो प्रश्न लेकर उठी हूँ। मेरे भी दो हैं।",
     "पहला: गार्गी आज इस घर में होती, तो किस कमरे में रहती?",
-    "दूसरा: चार बार देखे आदमी के लिए मेरा उम्र भर का उपवास उनके लिए है, या आपके कुल के लिए?"
+    "दूसरा द्रौपदी का है: आपका बेटा पहले ख़ुद को हार गया। जो ख़ुद को हार चुका, उसका मुझ पर क्या दाँव बचा? मैं अब किसकी हूँ?"
    ],
    "voices": [
     "narrator",
@@ -1071,23 +1226,63 @@
    "brief": "MS, low camera, 35mm: Night: a thin thirteen-year-old widow stands fully upright with her chin up and speaks to a tall man at the edge of the frame; the lamp throws her shadow huge on the wall",
    "image": "none",
    "tags": [
-    "invented"
+    "invented",
+    "tradition"
    ],
    "sources": [
     {
      "id": "bu-muller1884",
      "loc": "बृहदारण्यक III, 8, 1–2 (‘I shall ask him two questions’; योद्धा-पुत्र और ‘two pointed foe-piercing arrows’), पृ. 136; III, 8, 12 (‘you may consider it a great thing, if you get off by bowing before him’; ‘held her peace’), पृ. 139",
      "url": "https://sacred-texts.com/hin/sbe15/sbe15071.htm"
+    },
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)",
+     "url": "https://sacred-texts.com/hin/m02/m02066.htm"
     }
    ],
-   "note": "रेवती के दोनों प्रश्न हमारी रचना हैं, गार्गी के ‘दो प्रश्न’ (बृहदारण्यक 3.8.1–2) के ढाँचे पर।"
+   "note": "रेवती के दोनों प्रश्न हमारी रचना हैं: पहला गार्गी के ‘दो प्रश्न’ (बृहदारण्यक 3.8.1–2) के ढाँचे पर, दूसरा द्रौपदी के प्रश्न ‘पहले किसे हारा, ख़ुद को या मुझे?’ (महाभारत, सभा पर्व, गांगुली Section LXVI) के तर्क पर।"
   },
   {
-   "id": "p40",
+   "id": "p45",
    "scene": "3.15",
    "kind": "scene",
    "text": [
-    "रेवती, अति-प्रश्न मत कर। कहीं...",
+    "धर्म सूक्ष्म है, रेवती।",
+    "उस सभा में भीष्म ने भी यही कहा था।",
+    "तो पहला?"
+   ],
+   "voices": [
+    "people",
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "श्रुतदेव",
+    "",
+    "रेवती"
+   ],
+   "brief": "MS two-shot, eye level, 50mm: By lamplight a tall old teacher turns his face half away toward the doorway, one hand lifting slightly and dropping; a thin girl stands waiting for an answer.",
+   "image": "none",
+   "tags": [
+    "tradition",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)",
+     "url": "https://sacred-texts.com/hin/m02/m02066.htm"
+    }
+   ],
+   "note": "भीष्म का उत्तर ‘morality is subtle’ (सभा पर्व, गांगुली Section LXVI, पृ. 129)। श्रुतदेव का उसे दोहराना हमारी रचना है।"
+  },
+  {
+   "id": "p46",
+   "scene": "3.16",
+   "kind": "scene",
+   "text": [
+    "अति-प्रश्न मत कर। कहीं...",
     "बाक़ी पंक्ति उन्होंने नहीं कही। दोनों जानते थे कि वह कहाँ ख़त्म होती है।"
    ],
    "voices": [
@@ -1114,8 +1309,8 @@
    "note": "श्रुतदेव गार्गी को दी गई चेतावनी दोहराते हैं (बृहदारण्यक 3.6.1): ‘अति-प्रश्न मत कर, कहीं तेरा सिर न गिर पड़े।’ उनका पंक्ति अधूरी छोड़ना हमारी रचना है।"
   },
   {
-   "id": "p41",
-   "scene": "3.16",
+   "id": "p47",
+   "scene": "3.17",
    "kind": "scene",
    "text": [
     "उसके बाद रेवती चुप हो गई।"
@@ -1141,7 +1336,7 @@
    "note": "उपनिषद का वाक्य ‘उसके बाद वह चुप हो गई’ यहाँ रेवती पर लौटता है। दृश्य हमारी रचना है।"
   },
   {
-   "id": "p42",
+   "id": "p48",
    "scene": "4.1",
    "kind": "scene",
    "text": [
@@ -1162,7 +1357,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p43",
+   "id": "p49",
    "scene": "4.2",
    "kind": "scene",
    "text": [
@@ -1195,7 +1390,7 @@
    "note": "तुलसी का कलाई पकड़ना हमारी रचना है; ‘उस दिन फाटक पर’ एपिसोड 4 का दृश्य है, जहाँ मनु 8.416 पढ़ा गया।"
   },
   {
-   "id": "p44",
+   "id": "p50",
    "scene": "4.3",
    "kind": "scene",
    "text": [
@@ -1219,7 +1414,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p45",
+   "id": "p51",
    "scene": "4.4",
    "kind": "scene",
    "text": [
@@ -1240,7 +1435,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p46",
+   "id": "p52",
    "scene": "4.5",
    "kind": "scene",
    "text": [
@@ -1261,7 +1456,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p47",
+   "id": "p53",
    "scene": "4.6",
    "kind": "scene",
    "text": [
@@ -1282,7 +1477,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p48",
+   "id": "p54",
    "scene": "4.7",
    "kind": "scene",
    "text": [
@@ -1312,7 +1507,7 @@
    "note": "आंबेडकर, ‘Castes in India’ (1916), Writings and Speeches खंड 1, पृ. 11: ‘First: burn her on the funeral pyre of her deceased husband and get rid of her.’ / ‘The second remedy is to enforce widowhood on her for the rest of her life.’ यह उनका तर्क है कि जाति अपने भीतर बंद कैसे रहती है; यह किसी एक घर या साल का अभिलेख नहीं। मनुस्मृति विधवा के लिए दूसरा रास्ता लिखती है (5.157–158)।"
   },
   {
-   "id": "p49",
+   "id": "p55",
    "scene": "4.8",
    "kind": "scene",
    "text": [
@@ -1347,7 +1542,7 @@
    "note": "आंबेडकर, खंड 3, पृ. 432: जनक-सुलभा, याज्ञवल्क्य-गार्गी, याज्ञवल्क्य-मैत्रेयी के संवाद दिखाते हैं कि ‘मनु से पहले के समय में भारतीय स्त्रियाँ विद्या की सबसे ऊँची चोटी तक जा सकती थीं।’ (उनकी सूची में शंकराचार्य-विद्याधरी भी है, जो मनु के बहुत बाद के हैं; हम केवल गार्गी और मैत्रेयी लेते हैं।) ‘मंत्र बंद’ मनु 9.18 है।"
   },
   {
-   "id": "p50",
+   "id": "p56",
    "scene": "4.9",
    "kind": "scene",
    "text": [
@@ -1371,7 +1566,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p51",
+   "id": "p57",
    "scene": "4.10",
    "kind": "scene",
    "text": [
@@ -1405,7 +1600,7 @@
    "note": "केसी एपिसोड 4 की पात्र है। गार्गी की पंक्ति बृहदारण्यक 3.8.2 से; दृश्य हमारी रचना है।"
   },
   {
-   "id": "p52",
+   "id": "p58",
    "scene": "4.11",
    "kind": "scene",
    "text": [
@@ -1429,7 +1624,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p53",
+   "id": "p59",
    "scene": "4.12",
    "kind": "scene",
    "text": [

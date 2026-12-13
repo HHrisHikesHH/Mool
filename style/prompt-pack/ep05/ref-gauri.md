@@ -6,7 +6,7 @@ New ChatGPT chat, outside any Project. Attach the images below, then copy the wh
 
 **Attach:** style-s1.png, ref-madhu.png
 
-**Why this image:** Gauri, Tulsi or Madhu are in 26 of the 53 pictures.
+**Why this image:** Gauri, Tulsi or Madhu are in 28 of the 53 pictures.
 
 ## Prompt
 ```text
@@ -26,5 +26,5 @@ The subjects: MADHU, Gauri's father, about forty: a broad carpenter, thick forea
 
 Everyone is fully clothed in opaque plain cotton wraps in earth colours (the carpenter's family in undyed, patched cloth; the teacher's household in clean white cotton; the young bride in a plain ochre-yellow wrap, the widow in a plain undyed wrap); bare feet; no gold, no armour, no weapons, no turbans, no sacred thread, no forehead marks, no vermilion in the hair parting. ALL people have the same range of South Asian brown skin tones in every group: do not make any group lighter or darker than another, and no ethnic caricature. Adults look clearly adult, children and girls look their age; nobody is sexualised.
 
-Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, open wounds, gore, any dog or animal, scenery, props other than described, weapons, modern objects, gold.
+Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, open wounds, gore, any dog or animal, scenery, props other than described, weapons, modern objects, nudity, gold.
 ```

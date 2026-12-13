@@ -145,5 +145,11 @@
   "citation": "Patrick Olivelle, Manu's Code of Law: A Critical Edition and Translation of the Mānava-Dharmaśāstra (New York: Oxford University Press, 2005): Introduction p. 25 (date, 2nd–3rd century CE); 8.272 p. 182; 10.51–52 p. 210",
   "kind": "primary-translation",
   "status": "read-cited-pages"
+ },
+ "mbh-ganguli": {
+  "citation": "Kisari Mohan Ganguli (tr.), The Mahabharata of Krishna-Dwaipayana Vyasa, Book 2: Sabha Parva (Calcutta: Bharata Press, 1883-1896), Sections LXVI (pp. 126-129), LXVII (pp. 130-135), LXX (p. 137); translation of the vulgate text, not the Pune critical edition; printed pages from the page markers on sacred-texts.com",
+  "kind": "primary-translation",
+  "url": "https://sacred-texts.com/hin/m02/",
+  "status": "read-cited-pages"
  }
 }

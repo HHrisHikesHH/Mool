@@ -36,7 +36,7 @@ CLOTH = ("Everyone is fully clothed in opaque plain cotton wraps in earth colour
 NEGX = ', temples, idols, gods or deities, palaces, weapons, swastikas, a child being hurt, an animal being killed, blood, modern objects'
 GOLD = ', gold'
 RED = 'THE RED LAC OF THE LATTICE IS THE ONLY RED IN THE PICTURE.'
-LEGEND = {27, 28, 29, 31, 32}
+LEGEND = {27, 28, 29, 31, 32, 23.2, 23.3, 23.4}
 LEGEND_LOOK = ("This panel is the TOLD LEGEND, a story inside the story: same core look, but composed as a frieze, figures in strict profile or "
                "frontal like an ancient relief come alive, a haze of pale dust in the hard light, the far background dissolving into bleached sky.")
 
@@ -53,6 +53,11 @@ CH = {
     'gargi': "GARGI VACHAKNAVI, a woman of about forty in the told legend: tall, upright, a plain unbleached wrap drawn over one shoulder, her hair in a heavy knot, a face of great stillness",
     'yajna': "YAJNAVALKYA in the told legend: a lean sage of about fifty, a dark beard, matted hair knotted high, a bark-cloth wrap, sharp amused eyes",
     'janaka': "KING JANAKA in the told legend: a heavy calm man on a low plain wooden seat, in a fine white wrap, no crown, no jewels",
+    'draupadi': "DRAUPADI in the told legend: a queen of about thirty, tall, dark-brown skin, in ONE plain unbleached cloth, her long black hair loose and dishevelled, standing upright, her face fierce and dry-eyed",
+    'bhishma': "BHISHMA in the told legend: a very old tall warrior-elder, a long white beard, a white wrap, seated, eyes lowered",
+    'vikarna': "VIKARNA in the told legend: a young prince of about twenty, slim, a plain fine wrap, half risen from his seat, one hand out",
+    'karna': "KARNA in the told legend: a powerful man of about thirty-five, a heavy jaw, a plain fine wrap, seated, one fist on his knee",
+    'kings': "the HALL of the told legend: rows of seated men in fine plain wraps, most looking down or away",
     'assembly': "the ASSEMBLY of the told legend: rows of seated learned men in white, seen as a frieze",
 }
 
@@ -68,7 +73,7 @@ ACTS = {1: 'The window', 2: 'The ledger', 3: 'Two arrows', 4: 'The knot'}
 
 
 def act_of(n):
-    return 1 if n <= 14 else 2 if n <= 25 else 3 if n <= 41 else 4
+    return ACT[n]
 
 
 # n, location refs, dog, emotion, camera, scene, (words, filled below), extra negative
@@ -142,6 +147,21 @@ PANELS = [
  (23, ['house'], None, 'grief',
   "CU, eye level, 85mm, from the lane through the lattice. Light: dusk light in squares. Blocking: REVATI's thinned face frame centre behind the red lattice, hair loose and unoiled, speaking steadily, her eyes dry and very old. Quiet zone: the plastered wall around.",
   LANE + " Close view through the red lattice of a thin thirteen-year-old widow's face, hair loose and unoiled, speaking steadily, dry-eyed. " + RED, ''),
+ (23.1, ['house'], None, 'love',
+  "CU two-shot, eye level, 50mm, from the lane. Light: dusk. Blocking: GAURI frame right, close to the red lattice, telling a story with both hands moving like a singer's; REVATI's eyes frame left through the holes, listening hard. Quiet zone: the wall, upper.",
+  LANE + " Dusk: the girl outside tells a story through the red lattice with both hands moving like a singer's; the thin girl inside listens hard. " + RED, ''),
+ (23.2, [], None, 'anger',
+  "WS, low camera, 35mm. Light: hard light from high windows, shafts in dust. Blocking: DRAUPADI standing alone frame centre in a long pillared hall, in one cloth, her loose hair wild, her chin up, speaking toward the far end; the HALL of seated men along both sides as a frieze, most looking down. Quiet zone: the dark roof.",
+  "The told legend: a queen in a single plain cloth, her long hair loose and dishevelled from being dragged, stands upright and alone in the middle of a long pillared hall full of seated men, and asks her question toward the far end; most of the men look down or away. No one touches her.", ', anyone touching her, nudity, a woman being dragged'),
+ (23.3, [], None, 'dread',
+  "MS, eye level, 50mm. Light: hard light from frame left. Blocking: BHISHMA seated frame left, eyes lowered, one hand lifted slightly and dropped; VIKARNA frame right half risen, one hand out, speaking; between them the dark rows of the HALL. Quiet zone: the black above.",
+  "The told legend: in a pillared hall a very old white-bearded elder sits with lowered eyes, one hand half lifted; across from him a young prince has half risen from his seat, one hand out, protesting; the seated rows behind are silent.", ''),
+ (23.4, [], None, 'dread',
+  "CU, low camera, 85mm. Light: hard light from frame right. Blocking: KARNA frame right, seated, heavy jaw, one fist on his knee, speaking flatly; the young prince sitting back down, out of focus, frame left. Quiet zone: the black left.",
+  "The told legend: a powerful seated man with a heavy jaw speaks flatly, one fist on his knee; behind him, out of focus, a young man sits back down.", ''),
+ (23.5, ['house'], None, 'grief',
+  "CU two-shot, eye level, 85mm, from the lane. Light: last dusk. Blocking: REVATI's face frame left behind the red lattice, very still; GAURI frame right, her face changing as she understands. Quiet zone: the wall, upper.",
+  LANE + " Last dusk: through the red lattice a thin girl's face is very still; the girl outside looks at her, her own face changing as she understands. " + RED, ''),
  (24, ['workshop'], None, 'calm',
   "MS two-shot, eye level, 35mm. Light: one lamp on the floor. Blocking: TULSI sitting frame left spinning, eyes on the thread; GAURI frame right sitting close, knees up, asking; MADHU asleep in the dark background. Quiet zone: the black above.",
   WORKSHOP + " Night: a mother sits spinning thread by one lamp without looking up; her fifteen-year-old daughter sits close beside her, asking something.", ''),
@@ -193,6 +213,9 @@ PANELS = [
  (40, ['house'], None, 'dread',
   "CU two-shot, eye level, 85mm. Light: the lamp between them. Blocking: SHRUTADEVA frame left, his mouth just closing on an unfinished sentence, his eyes troubled; REVATI's face frame right, unmoving, looking straight at him. Quiet zone: the black above.",
   "Close two-shot by lamplight: a tall old teacher's mouth just closing on an unfinished sentence, his eyes troubled; a thin girl's face looks straight back at him, unmoving.", ''),
+ (39.5, ['house'], None, 'dread',
+  "MS two-shot, eye level, 50mm. Light: the lamp between them. Blocking: SHRUTADEVA frame left, turning his face half away toward the doorway, one hand lifting slightly and dropping; REVATI frame right, standing, waiting. Quiet zone: the black above.",
+  "By lamplight a tall old teacher turns his face half away toward the doorway, one hand lifting slightly and dropping; a thin girl stands waiting for an answer.", ''),
  (41, ['house'], None, 'grief',
   "WS silence, eye level, 35mm. Light: the lamp gone; only a little moonlight through the red lattice. Blocking: REVATI sitting on the floor frame right, small, hands in her lap, eyes open; the doorway at frame left empty. Quiet zone: the black upper half.",
   HOUSE + " Night: a thin girl sits small on the floor of the dark room, hands in her lap, eyes open; the doorway is empty; moonlight falls through the red lattice. " + RED, ''),
@@ -259,6 +282,11 @@ TEXT = {
  21: [(N, '', "उस दिन से रेवती की थाली में कंद और फल आए। दिन में एक बार।"), (N, '', "श्लोक में एक छोटा-सा शब्द था: ‘चाहे तो’। आँगन में वह किसी को याद नहीं रहा।")],
  22: [(N, '', "गौरी रोटी के टुकड़े करती और जाली के छेदों से एक-एक भीतर सरकाती। रेवती अँधेरे में खाती, चबाने की आवाज़ भी दबाकर।")],
  23: [(P, 'रेवती', "पति को देवता मानना है, गुण हों या न हों। ऐसा लिखा है।"), (P, 'रेवती', "चार बार देखा था उन्हें, गौरी। चार बार के देवता के लिए उम्र भर का उपवास।")],
+ 23.1: [(N, '', "उस शाम गौरी ने बदले में एक कथा दी। मेले में एक सूत गाता था, और उसकी कथा के आगे कोई दीवार नहीं थी।"), (P, 'गौरी', "एक राजा जुए में सब हार गया: राज, भाई, फिर ख़ुद को। फिर उसने पत्नी को दाँव पर लगाया।")],
+ 23.2: [(N, '', "द्रौपदी को बालों से खींचकर सभा में लाया गया, एक ही वस्त्र में।"), (P, 'द्रौपदी', "जाकर उस जुआरी से पूछो: पहले किसे हारा, ख़ुद को या मुझे?")],
+ 23.3: [(N, '', "सभा में बड़े-बूढ़े बैठे थे। सबसे बड़े ने इतना कहा: धर्म सूक्ष्म है।"), (N, '', "एक ही युवक बोला, विकर्ण: जो ख़ुद को पहले हार चुका, वह पत्नी को दाँव पर नहीं लगा सकता; वह जीती नहीं गई। उसे चुप करा दिया गया।")],
+ 23.4: [(P, 'कर्ण', "दास, बेटा और पत्नी सदा पराधीन हैं। वे धन नहीं कमा सकते; जो कमाएँ, वह स्वामी का।")],
+ 23.5: [(P, 'रेवती', "यही वाक्य हमारे आँगन में भी पढ़ाया जाता है।"), (P, 'गौरी', "फाटक पर भी चिल्लाया गया था। अम्मा ने सुना था।")],
  24: [(N, '', "घर लौटकर गौरी ने माँ से पूछा। तुलसी कातती रही।"), (P, 'गौरी', "अम्मा, बापू न रहे, तो तू भी कंद खाएगी?"), (P, 'तुलसी', "हमारे यहाँ औरत फिर घर बसा लेती है।"), (P, 'गौरी', "उनके यहाँ क्यों नहीं?"), (P, 'तुलसी', "उनकी औरत के भीतर उनकी जात रहती है। उसे वे बाहर नहीं जाने देते।")],
  25: [(N, '', "उस रात तकली देर तक चली।")],
  26: [(N, '', "एक शाम रेवती ने कथा नहीं सुनाई। उसने पाठ सिखाना शुरू किया, जैसे आँगन में लड़कों को सिखाया जाता था: पद-पद, सुर के साथ।"), (P, 'रेवती', "यह पूरा याद रखना। मेरे बाद भी।")],
@@ -274,8 +302,9 @@ TEXT = {
  36: [(N, '', "गौरी भागी। साक्षी नहीं भागी। वह जाली के नीचे खड़ी रही, गर्दन के बाल खड़े, और भौंकती रही।")],
  37: [(N, '', "उस रात श्रुतदेव पहली बार उस कमरे में आए, जहाँ उनके बेटे की विधवा रहती थी।"), (P, 'श्रुतदेव', "किसने सिखाया उसे?"), (P, 'रेवती', "मैंने।"), (P, 'श्रुतदेव', "और तुझे?"), (P, 'रेवती', "आपकी दीवार ने।")],
  38: [(N, '', "उन्होंने ऊँचा नहीं बोला। उन्हें कभी ऊँचा बोलने की ज़रूरत नहीं पड़ी थी।"), (P, 'श्रुतदेव', "जो शूद्र को धर्म समझाए, वह उसके साथ असंवृत नरक में डूबता है। ऐसा लिखा है।"), (P, 'श्रुतदेव', "और स्त्री के लिए मंत्र नहीं। यह भी लिखा है।")],
- 39: [(N, '', "तेरह बरस की विधवा उठकर खड़ी हुई।"), (P, 'रेवती', "आप गार्गी को पढ़ाते हैं। उसने कहा था, मैं दो प्रश्न लेकर उठी हूँ। मेरे भी दो हैं।"), (P, 'रेवती', "पहला: गार्गी आज इस घर में होती, तो किस कमरे में रहती?"), (P, 'रेवती', "दूसरा: चार बार देखे आदमी के लिए मेरा उम्र भर का उपवास उनके लिए है, या आपके कुल के लिए?")],
- 40: [(P, 'श्रुतदेव', "रेवती, अति-प्रश्न मत कर। कहीं..."), (N, '', "बाक़ी पंक्ति उन्होंने नहीं कही। दोनों जानते थे कि वह कहाँ ख़त्म होती है।")],
+ 39: [(N, '', "तेरह बरस की विधवा उठकर खड़ी हुई।"), (P, 'रेवती', "आप गार्गी को पढ़ाते हैं। उसने कहा था, मैं दो प्रश्न लेकर उठी हूँ। मेरे भी दो हैं।"), (P, 'रेवती', "पहला: गार्गी आज इस घर में होती, तो किस कमरे में रहती?"), (P, 'रेवती', "दूसरा द्रौपदी का है: आपका बेटा पहले ख़ुद को हार गया। जो ख़ुद को हार चुका, उसका मुझ पर क्या दाँव बचा? मैं अब किसकी हूँ?")],
+ 39.5: [(P, 'श्रुतदेव', "धर्म सूक्ष्म है, रेवती।"), (N, '', "उस सभा में भीष्म ने भी यही कहा था।"), (P, 'रेवती', "तो पहला?")],
+ 40: [(P, 'श्रुतदेव', "अति-प्रश्न मत कर। कहीं..."), (N, '', "बाक़ी पंक्ति उन्होंने नहीं कही। दोनों जानते थे कि वह कहाँ ख़त्म होती है।")],
  41: [(N, '', "उसके बाद रेवती चुप हो गई।")],
  42: [(N, '', "उस रात श्रुतदेव का आदमी माधु के घर आया, और चला गया। उसके जाते ही माधु ने गौरी पर हाथ उठाया।")],
  43: [(N, '', "हाथ उतरा नहीं। तुलसी ने कलाई पकड़ ली थी।"), (P, 'तुलसी', "उस दिन फाटक पर तुमने मुझे रोका था। आज मैं रोकती हूँ।"), (N, '', "माधु ने कलाई छुड़ाई नहीं।")],
@@ -305,6 +334,10 @@ M5 = {'id': 'manu-buhler1886', 'loc': 'V.157–158 (‘let her emaciate her body
 M5154 = {'id': 'manu-buhler1886', 'loc': 'V.154 (‘a husband must be constantly worshipped as a god by a faithful wife’)', 'url': MANU + 'manu05.htm'}
 M480 = {'id': 'manu-buhler1886', 'loc': 'IV.80–81 (‘he who explains the sacred law (to a Sudra)... will sink together with that (man) into the hell (called) Asamvrita’)', 'url': MANU + 'manu04.htm'}
 M8416 = {'id': 'manu-buhler1886', 'loc': 'VIII.416 (‘A wife, a son, and a slave, these three are declared to have no property’), पृ. 326', 'url': MANU + 'manu08.htm'}
+GG = 'https://sacred-texts.com/hin/m02/'
+MB66 = {'id': 'mbh-ganguli', 'loc': 'सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)', 'url': GG + 'm02066.htm'}
+MB67 = {'id': 'mbh-ganguli', 'loc': 'सभा पर्व, Section LXVII (पृ. 130–135): विकर्ण, ‘having first lost himself offered her as a stake… I regard Draupadi as not won’; राजा चुप; कर्ण की फटकार', 'url': GG + 'm02067.htm'}
+MB70 = {'id': 'mbh-ganguli', 'loc': 'सभा पर्व, Section LXX, पृ. 137: ‘the slave, the son, and the wife are always dependent. They cannot earn wealth, for whatever they earn belongeth to their master’', 'url': GG + 'm02070.htm'}
 B1 = {'id': 'baws1', 'loc': 'Castes in India (1916), पृ. 11: ‘First: burn her on the funeral pyre of her deceased husband and get rid of her.’ / ‘The second remedy is to enforce widowhood on her for the rest of her life.’'}
 B3W = {'id': 'baws3', 'loc': 'Revolution and Counter-Revolution, ‘Woman and the Counter-Revolution’, पृ. 431 (‘Women have no knowledge of religion because they have no right to know the Vedas’) और पृ. 432 (गार्गी, मैत्रेयी: ‘Indian women in pre-Manu\'s time could rise to the highest pinnacle of learning and education’)'}
 
@@ -319,6 +352,11 @@ META = {
  19: (['documented-prescribed', 'invented'], [M5, M93], 'मनु 5.157–158 (ब्यूलर, 1886): पति के मरने पर स्त्री ‘चाहे तो’ (at her pleasure) फूल, कंद और फल खाकर देह सुखाए; किसी दूसरे पुरुष का नाम तक न ले, मरने तक सहनशील, संयमी और पवित्र रहे। ‘रक्षा’ मनु 9.3 और 5.147–148 से है: बचपन में पिता, यौवन में पति, बुढ़ापे में पुत्र रक्षा करें; स्त्री कभी स्वतंत्र न रहे। हिंदी भावानुवाद हमारा है।'),
  21: (['documented-prescribed', 'invented'], [M5], 'मनु 5.157 (ब्यूलर, 1886) देह सुखाने को विधवा की इच्छा पर छोड़ता है: ‘At her pleasure let her emaciate her body by (living on) pure flowers, roots, and fruit’। दूसरे पुरुष का नाम न लेना (5.157) और मरने तक संयम (5.158) ‘must’ हैं। घर का ‘चाहे तो’ भूल जाना, और ‘दिन में एक बार’, हमारी रचना है।'),
  23: (['documented-prescribed', 'invented'], [M5154], 'मनु 5.154 (ब्यूलर, 1886): पति गुणहीन हो, तब भी पतिव्रता पत्नी उसे सदा देवता की तरह पूजे। आंबेडकर इसी श्लोक को उद्धृत करते हैं (खंड 3, पृ. 432)। रेवती के शब्द हमारे हैं।'),
+ 23.1: (['invented'], [], 'गौरी का कथा सुनाना और मेले का सूत हमारी रचना हैं। महाभारत की कथा मंदिर-आँगन के बाहर गाई-सुनाई जाती रही; यहाँ यह केवल कथा की बात है, किसी तारीख़ का दावा नहीं।'),
+ 23.2: (['tradition', 'documented-text'], [MB66], 'महाभारत, सभा पर्व (गांगुली का अनुवाद, प्रचलित पाठ), Section LXVI: द्रौपदी पूछती है कि राजा ने पहले किसे हारा, ख़ुद को या उसे; दुःशासन उसे बालों से पकड़कर सभा में लाता है; वह एक ही वस्त्र में है। यह महाकाव्य की परंपरा है, इतिहास नहीं। हिंदी भावानुवाद हमारा है।'),
+ 23.3: (['tradition', 'documented-text'], [MB66, MB67], 'भीष्म: ‘morality is subtle’ (Section LXVI, पृ. 129)। विकर्ण का तर्क कि राजा ने पहले ख़ुद को हारकर फिर द्रौपदी को दाँव पर लगाया, इसलिए वह जीती नहीं गई; सभा के राजा ‘एक शब्द भी नहीं’ बोले (Section LXVII)। गांगुली का अनुवाद प्रचलित (vulgate) पाठ का है; पुणे के आलोचनात्मक संस्करण में अध्याय-संख्या अलग है।'),
+ 23.4: (['tradition', 'documented-text'], [MB70, M8416], 'कर्ण, सभा पर्व Section LXX (गांगुली, पृ. 137): ‘the slave, the son, and the wife are always dependent… whatever they earn belongeth to their master.’ यही बात मनु 8.416 में विधान के रूप में है (ब्यूलर, 1886, पृ. 326)।'),
+ 23.5: (['documented-prescribed', 'invented'], [M8416], 'एक ही वाक्य तीन जगह: महाकाव्य की सभा में (कर्ण), धर्मशास्त्र में (मनु 8.416), और एपिसोड 4 में फाटक पर। रेवती और गौरी के शब्द हमारे हैं।'),
  24: (['inferred', 'invented'], [B1], 'तुलसी की बात आंबेडकर के तर्क की छाया है: बंद जाति के लिए विधवा का पुनर्विवाह ख़तरा है, क्योंकि वह जाति की सीमा तोड़ सकता है (खंड 1, पृ. 11)। ‘हमारे यहाँ औरत फिर घर बसा लेती है’ एक पात्र का कथन है, किसी ख़ास जाति का ऐतिहासिक दावा नहीं।'),
  27: (['documented-text', 'tradition'], [BU31], 'बृहदारण्यक उपनिषद 3.1.1–2 (मैक्स मूलर, 1884): विदेह के जनक ने हज़ार गायें घेरीं, हर जोड़ी सींग पर दस पाद सोना बँधा; याज्ञवल्क्य ने शिष्य से कहा, ‘हाँक ले चल’, और ब्राह्मण भड़क उठे। यह उपनिषद की कथा है; सभा का कोई ऐतिहासिक साल नहीं मिलता।'),
  28: (['documented-text', 'tradition'], [BU36], 'बृहदारण्यक 3.6.1: गार्गी वाचक्नवी पूछती है, ‘यह सब जल में ताने-बाने की तरह बुना है, तो जल किसमें?’ और फिर हवा, आकाश, लोक-लोक होते हुए ब्रह्म तक। भावानुवाद हमारा है।'),
@@ -327,7 +365,8 @@ META = {
  32: (['documented-text', 'tradition'], [BU38], 'बृहदारण्यक 3.8.12 (मैक्स मूलर, 1884, पृ. 139): ‘इन्हें प्रणाम करके छूट जाओ, तो बड़ी बात समझना’, और ‘उसके बाद वाचक्नवी चुप हो गई।’ ग्रंथ इस चुप्पी का कारण नहीं देता; पढ़ने वाले इसे हार, आदर या चतुराई, अलग-अलग पढ़ते हैं। हम नहीं चुनते।'),
  33: (['documented-text', 'invented'], [BU38], 'ग्रंथ गार्गी की हार या जीत नहीं कहता: वह दो बार चुप होती है (3.6.1 और 3.8.12)। रेवती और गौरी का संवाद हमारी रचना है।'),
  38: (['documented-prescribed', 'invented'], [M480, M918], 'मनु 4.80–81 (ब्यूलर, 1886): जो शूद्र को धर्म समझाए या उसे प्रायश्चित्त बताए, वह उसके साथ ‘असंवृत’ नाम के नरक में डूबता है। मनु 9.18: स्त्रियों के लिए मंत्र नहीं। श्रुतदेव का उद्धरण देना हमारी रचना है।'),
- 39: (['invented'], [BU38], 'रेवती के दोनों प्रश्न हमारी रचना हैं, गार्गी के ‘दो प्रश्न’ (बृहदारण्यक 3.8.1–2) के ढाँचे पर।'),
+ 39: (['invented', 'tradition'], [BU38, MB66], 'रेवती के दोनों प्रश्न हमारी रचना हैं: पहला गार्गी के ‘दो प्रश्न’ (बृहदारण्यक 3.8.1–2) के ढाँचे पर, दूसरा द्रौपदी के प्रश्न ‘पहले किसे हारा, ख़ुद को या मुझे?’ (महाभारत, सभा पर्व, गांगुली Section LXVI) के तर्क पर।'),
+ 39.5: (['tradition', 'invented'], [MB66], 'भीष्म का उत्तर ‘morality is subtle’ (सभा पर्व, गांगुली Section LXVI, पृ. 129)। श्रुतदेव का उसे दोहराना हमारी रचना है।'),
  40: (['documented-text', 'invented'], [BU36], 'श्रुतदेव गार्गी को दी गई चेतावनी दोहराते हैं (बृहदारण्यक 3.6.1): ‘अति-प्रश्न मत कर, कहीं तेरा सिर न गिर पड़े।’ उनका पंक्ति अधूरी छोड़ना हमारी रचना है।'),
  41: (['invented'], [BU36], 'उपनिषद का वाक्य ‘उसके बाद वह चुप हो गई’ यहाँ रेवती पर लौटता है। दृश्य हमारी रचना है।'),
  43: (['invented'], [M8416], 'तुलसी का कलाई पकड़ना हमारी रचना है; ‘उस दिन फाटक पर’ एपिसोड 4 का दृश्य है, जहाँ मनु 8.416 पढ़ा गया।'),
@@ -360,6 +399,9 @@ SHEETS = [
  ('house', 'Sheet: the back room, its red lattice window and the side lane', ['style-s1'],
   'Three views of the SAME place on a plain ground: (top) the back room from inside: the rope cot, the water pot, the small square window with the red lac lattice in the outer wall, the bare inner wall; (bottom left) the side lane outside: the plain plastered wall with the small red lattice window at a standing girl\'s face height; (bottom right) the same window closed with three rough planks nailed across it, one plank with a dark knot. No people, no animals.',
   [HOUSE, LANE], 'The room and the lane are in {n} of the 53 pictures; every view of the window depends on it. ' + RED),
+ ('sabha', 'Sheet: the sung legend (Draupadi, Bhishma, Vikarna, Karna)', ['style-s1'],
+  'Four standing figures side by side, front view, same scale, on a plain ground: (left) BHISHMA, (second) VIKARNA, (third) DRAUPADI, (right) KARNA; above them, a head-and-shoulders close-up of Draupadi in strict profile, like a figure on an ancient relief. Draupadi is fully covered by her single cloth.',
+  [CH['bhishma'], CH['vikarna'], CH['draupadi'], CH['karna']], 'The figures of the sung legend are in {n} pictures (the hall, Gauri\'s story).'),
  ('gargi', 'Sheet: the told legend (Gargi, Yajnavalkya, Janaka)', ['style-s1'],
   'Three standing figures side by side, front view, same scale, on a plain ground: (left) KING JANAKA, (centre) GARGI VACHAKNAVI, (right) YAJNAVALKYA; above them, a head-and-shoulders close-up of Gargi in strict profile, like a figure on an ancient relief.',
   [CH['janaka'], CH['gargi'], CH['yajna']], 'The legend figures are in {n} pictures (panels 27-32).'),
@@ -370,6 +412,7 @@ REF_DESC = {
     'revati': 'character sheet: copy the identity of this girl as a twelve-year-old bride and as a thirteen-year-old widow; ignore its layout',
     'teacher': 'character sheet: copy the identity of this teacher, his elder brother and the look of the pupils; ignore its layout',
     'house': 'location sheet: copy the back room, the small square red lac lattice window and the side lane outside it; ignore its layout and viewpoint',
+    'sabha': 'character sheet for the sung legend: copy the identity of the old elder, the young prince, the queen Draupadi and the heavy-jawed man; ignore its layout',
     'gargi': 'character sheet for the told legend: copy the identity of the king, the woman Gargi and the sage; ignore its layout',
 
     'sakshi': 'Sakshi at three ages: copy her anatomy and her three marks exactly at the age shown in the scene; ignore its layout',
@@ -380,10 +423,11 @@ REF_DESC = {
     EP4['reciter']: 'Episode 4 character sheet: the same reciter Shrutadeva five years younger; copy his face only',
     EP4['gate']: 'Episode 4 location sheet: copy the walled town, the lane from the gate with the carpenter\'s workshop on its LEFT, and the burning ground outside by the river; ignore its layout and viewpoint',
 }
-for k in ('gauri', 'revati', 'teacher', 'house', 'gargi', 'sakshi'):
+for k in ('gauri', 'revati', 'teacher', 'house', 'gargi', 'sabha', 'sakshi'):
     REF_DESC['ref-' + k] = REF_DESC[k]
 
 _cast = {
+    23.1: ['gauri', 'revati-w'], 23.2: ['draupadi', 'kings'], 23.3: ['bhishma', 'vikarna', 'kings'], 23.4: ['karna', 'vikarna'], 23.5: ['revati-w', 'gauri'], 39.5: ['shruta', 'revati-w'],
     1: ['tulsi'], 3: ['gauri', 'madhu'], 5: ['madhu'], 6: ['madhu'], 7: ['gauri'], 8: ['revati', 'gauri'], 9: ['revati'], 10: ['gauri', 'revati'],
     11: ['gauri'], 12: ['gauri', 'revati'], 13: ['revati'], 14: ['gauri', 'revati'], 16: ['revati-w'], 17: ['shruta', 'uncle'],
     18: ['uncle', 'shruta'], 19: ['shruta'], 20: ['revati-w'], 21: ['revati-w'], 22: ['gauri', 'revati-w'], 23: ['revati-w'],
@@ -395,7 +439,8 @@ _cast = {
 }
 KEYREF = {'gauri': 'ref-gauri', 'tulsi': 'ref-gauri', 'madhu': 'ref-gauri', 'revati': 'ref-revati', 'revati-w': 'ref-revati',
           'shruta': 'ref-teacher', 'uncle': 'ref-teacher', 'pupil': 'ref-teacher', 'kesi': EP4['kesi'],
-          'gargi': 'ref-gargi', 'yajna': 'ref-gargi', 'janaka': 'ref-gargi', 'assembly': None}
+          'gargi': 'ref-gargi', 'yajna': 'ref-gargi', 'janaka': 'ref-gargi', 'assembly': None,
+          'draupadi': 'ref-sabha', 'bhishma': 'ref-sabha', 'vikarna': 'ref-sabha', 'karna': 'ref-sabha', 'kings': None}
 LOCREF = {'house': 'ref-house', 'town': EP4['gate'], 'workshop': EP4['gate']}
 
 
@@ -461,7 +506,7 @@ def build():
         else:
             parts.append('The subjects: ' + ' '.join(d + '.' for d in descs) + ' Fictional people, painted as real faces, never idealised.')
             parts.append(CLOTH)
-            negs = NEG + ', any dog or animal, scenery, props other than described, weapons, modern objects' + ('' if sid == 'gargi' else ', gold') + '.'
+            negs = NEG + ', any dog or animal, scenery, props other than described, weapons, modern objects, nudity' + ('' if sid == 'gargi' else ', gold') + '.'
         parts.append(negs)
         body = head + '\n\n'.join(parts)
         name = 'ref-' + sid
@@ -488,7 +533,7 @@ def build():
     print(f'Wrote {len(items)} prompts ({len(SHEETS)} sheets + {len(PANELS)} panels), manifest and README to {OUT.relative_to(ROOT)}')
 
 
-INTRO = """# Episode 5 image pack: 5 reference sheets + 53 panels
+INTRO = """# Episode 5 image pack: 6 reference sheets + 59 panels
 
 Plan: [`story/s1/ep05/PLAN-v2.md`](../../../story/s1/ep05/PLAN-v2.md). Prompts are generated by `tools/build-ep05-pack.py`; edit that file, not the prompts. Same approved looks-v4 S1 core as Episodes 1-4.
 
@@ -496,22 +541,22 @@ Plan: [`story/s1/ep05/PLAN-v2.md`](../../../story/s1/ep05/PLAN-v2.md). Prompts a
 
 **How:** make them in table order, **a new ChatGPT chat for each**, attaching what the row says. **The first rows are the new reference sheets: rename each one exactly as the row says**, because later prompts attach them. The rest are panels: **keep ChatGPT's file names**, in table order.
 
-**Every panel with Sakshi attaches `ref-sakshi.png` and carries her description** (checked by `tools/check-prompt-refs.py`). Check every Sakshi: LEFT ear folded, RIGHT ear up, pale LEFT front foot, kinked tail tip, and from Episode 4 on a **pale hairless burn scar on her RIGHT shoulder** (panels 4, 44, 46, 50, 52, 53 show it).
+**Every panel with Sakshi attaches `ref-sakshi.png` and carries her description** (checked by `tools/check-prompt-refs.py`). Check every Sakshi: LEFT ear folded, RIGHT ear up, pale LEFT front foot, kinked tail tip, and from Episode 4 on a **pale hairless burn scar on her RIGHT shoulder** (panels 4, 50, 52, 56, 58, 59 show it).
 
 **The red:** the window lattice is varnished with red lac (the same lac that waited on the brazier in Episode 3). It is the one red in the episode. Keep every other red out.
 
-**The told legend** (panels 27-32: Janaka's cows, Gargi, the two arrows) is the same painted look, composed like an ancient relief come alive.
+**The two legends** (panels 25-27: Draupadi's hall, the story Gauri heard from a singer; panels 32-37: Janaka's cows, Gargi, the two arrows, the text Revati heard through a wall) are the same painted look, composed like an ancient relief come alive.
 
 """
 
 PLAN_HEAD = """# Ep 5 plan v2: Two Arrows (Season 1 finale)
 
-Status: **written for review, 2026-12-13.** The user asked that Ep 4-5 get climax treatment and said no input was needed before writing. Plan, image pack and full Hindi text (`pages.json`, 53 panels, checked by `tools/fact-gate.mjs`) are written the Ep 1-3 way. Title **दो तीर / Two Arrows**. The old Ep 5 map (`seasons/s1/ep05.md`: Gargi in her own time, a Rig Veda verse, Sita, Draupadi) is **replaced by one story** set in Ep 4's town and era; Gargi and Maitreyi come in as a story one girl teaches another.
+Status: **written for review, 2026-12-13.** The user asked that Ep 4-5 get climax treatment and said no input was needed before writing. Plan, image pack and full Hindi text (`pages.json`, 59 panels, checked by `tools/fact-gate.mjs`) are written the Ep 1-3 way. Title **दो तीर / Two Arrows**. The old Ep 5 map (`seasons/s1/ep05.md`: Gargi in her own time, a Rig Veda verse, Sita, Draupadi) is **replaced by one story** set in Ep 4's town and era; Gargi and Maitreyi come in as the text one girl teaches another, and Draupadi as the song the other girl gives back. Sita and RV 8.33.17 are dropped (see decisions).
 
-Voice (as Ep 1-3): one unnamed teller who speaks to you (तुम) only at the opening (panel 1) and the close (panel 52), never says मैं, leads with narration; spoken bubbles only where the words are the event. Sakshi never speaks. No Sakshi death (Ep 5 fails the death test: `style/sakshi-deaths.md`).
+Voice (as Ep 1-3): one unnamed teller who speaks to you (तुम) only at the opening (panel 1) and the close (panel 58), never says मैं, leads with narration; spoken bubbles only where the words are the event. Sakshi never speaks. No Sakshi death (Ep 5 fails the death test: `style/sakshi-deaths.md`).
 
 ## The one story
-Five years after the gate. Madhu the carpenter (Hari's line) is hired by Shrutadeva, the reciter who read the law at the gate, to make a lattice for the back room of his son's 12-year-old bride, Revati. Madhu varnishes it red with lac. Gauri, 15, brings her father's bread and meets the eye behind the lattice. Bread goes in, stories come out: Revati hears the courtyard lessons through her inner wall. The groom dies of fever; the men of the house reckon the widow like grain (Babasaheb's 1916 "ledger") and Shrutadeva gently recites Manu 5.157-158 as her "protection". Revati, starving on roots, decides to teach Gauri the forbidden text itself: Gargi's two stands in Janaka's assembly (BU 3.6, 3.8), the warning "lest your head fall off", the return "like a warrior with two arrows". Shrutadeva hears his own text in a carpenter's girl's mouth, in tune. In the back room Revati answers "your wall taught me" and asks him her own two questions. He starts Yajnavalkya's warning and cannot finish it. She falls silent, as Gargi did. That night Madhu raises his hand to Gauri and Tulsi, who was held back from the gate by his arm, holds his wrist. Next morning Madhu nails planks over his own lattice for full wages, and leaves one knot loose. Gauri gives the two arrows to Kesi outside the walls. The law reached the gate; the question went beyond it.
+Five years after the gate. Madhu the carpenter (Hari's line) is hired by Shrutadeva, the reciter who read the law at the gate, to make a lattice for the back room of his son's 12-year-old bride, Revati. Madhu varnishes it red with lac. Gauri, 15, brings her father's bread and meets the eye behind the lattice. Bread goes in, stories come out: Revati hears the courtyard lessons through her inner wall. The groom dies of fever; the men of the house reckon the widow like grain (Babasaheb's 1916 "ledger") and Shrutadeva gently recites Manu 5.157-158 as her "protection". Gauri gives back the story a singer sings at the fair: Draupadi in the dice hall asking "whom did he lose first, himself or me?", the elder's "dharma is subtle", and Karna's "the slave, the son and the wife own nothing", the very sentence taught in Revati's courtyard and shouted at Ep 4's gate. Revati, starving on roots, decides to teach Gauri the forbidden text in return: Gargi's two stands in Janaka's assembly (BU 3.6, 3.8), the warning "lest your head fall off", the return "like a warrior with two arrows". Shrutadeva hears his own text in a carpenter's girl's mouth, in tune. In the back room Revati answers "your wall taught me" and asks him two questions: Gargi's (where would she live in this house?) and Draupadi's (your son lost himself first; whose am I now?). He answers the second with Bhishma's "dharma is subtle" and starts Yajnavalkya's warning against the first, and cannot finish it. She falls silent, as Gargi did. That night Madhu raises his hand to Gauri and Tulsi, who was held back from the gate by his arm, holds his wrist. Next morning Madhu nails planks over his own lattice for full wages, and leaves one knot loose. Gauri gives the two arrows to Kesi outside the walls. The law reached the gate; the question went beyond it.
 
 ## Feeling
 | Ep | Feeling | Shape |
@@ -519,7 +564,7 @@ Five years after the gate. Madhu the carpenter (Hari's line) is hired by Shrutad
 | 1 | Wonder, love, grief | A wide ring: a lane and a city |
 | 2 | Cold dread | An outsider at the fire |
 | 3 | Held breath, then a tender horror | One lane, one wall, one hole |
-| 4 | (Ep 4 thread) | The gate |
+| 4 | Anger, then dignity | The gate: the hall reads, the herald shouts |
 | **5** | **Warmth, then slow suffocation, then defiance: the season's first stand** | A window between two girls; a house in which the wall runs through a woman; the legend bursts open in the middle |
 
 ## Cast and what each wants
@@ -531,21 +576,22 @@ Five years after the gate. Madhu the carpenter (Hari's line) is hired by Shrutad
 | **Bhavadatta**, ~65 | his elder brother; reckons people like grain (invented; Babasaheb's argument) | the blood kept inside the house |
 | **Tulsi**, ~35 | Gauri's mother; held back at the gate in Ep 4, silent since (invented) | for her daughter not to be stopped as she was |
 | **Madhu**, ~40 | carpenter, Hari's line (invented) | to eat, and for his daughter to be safe |
+| **Draupadi, Bhishma, Vikarna, Karna** | the sung legend (Mahabharata, Sabha Parva, Ganguli's translation) | (3 panels) the open story set against the locked one |
 | **Kesi**, ~17 | corpse-burner's daughter outside the walls (Ep 4) | (1 panel) to receive the question |
 | **Sakshi** | adult, the burn scar from Ep 4 on her right shoulder | the window |
 
 ## The four acts
 1. **The window** (1-14): Tulsi's hands; the town five years on; the first roti; the order for a lattice; the red lac; the eye; "I listen"; bread in, a story out; Maitreyi and a laugh; fingertips through the lattice. *Warmth.*
-2. **The ledger** (15-25): the fever and the pyre (Punna); four times she saw him; the council without her; the reckoning; Manu 5.157-158 recited as care; the wall carries the sentence; roots and fruit; bread in pieces; "a god I saw four times"; Tulsi: "their woman carries their caste inside her". *Suffocation.*
-3. **Two arrows** (26-41): the lesson begins; the legend (Janaka's cows, Gargi's questions, the warning, the silence, the return with two arrows, the second silence); "lost or won?"; Revati corrects Gauri's pitch as the teacher would; Shrutadeva hears; Sakshi stands; "your wall taught me"; Manu 4.80-81 and 9.18; Revati's two questions; the warning left unfinished; "after that Revati held her peace". *Defiance, peak.*
-4. **The knot** (42-53): the raised hand and Tulsi's grip; the planks for full wages; Sakshi dragged away twice, returning; the loose knot; the honest panels (Babasaheb's 1916 ledger; Gargi as his evidence and Manu 9.18); arrows through the knot-hole; Kesi; the season close; the hook to Season 2. *The question outlives the law.*
+2. **The ledger** (15-30): the fever and the pyre (Punna); four times she saw him; the council without her; the reckoning; Manu 5.157-158 recited as care; the wall carries the sentence; roots and fruit; bread in pieces; "a god I saw four times"; Gauri's story in return: Draupadi's question, "dharma is subtle", Vikarna silenced, Karna's "slave, son and wife own nothing", the same sentence as the courtyard and the gate; Tulsi: "their woman carries their caste inside her". *Suffocation.*
+3. **Two arrows** (31-47): the lesson begins; the legend (Janaka's cows, Gargi's questions, the warning, the silence, the return with two arrows, the second silence); "lost or won?"; Revati corrects Gauri's pitch as the teacher would; Shrutadeva hears; Sakshi stands; "your wall taught me"; Manu 4.80-81 and 9.18; Revati's two questions (Gargi's and Draupadi's); "dharma is subtle"; the warning left unfinished; "after that Revati held her peace". *Defiance, peak.*
+4. **The knot** (48-59): the raised hand and Tulsi's grip; the planks for full wages; Sakshi dragged away twice, returning; the loose knot; the honest panels (Babasaheb's 1916 ledger; Gargi as his evidence and Manu 9.18); arrows through the knot-hole; Kesi; the season close; the hook to Season 2. *The question outlives the law.*
 
 ## Rules for the writing (from the study, applied)
-- Every spoken exchange is introduced by the teller. Most are two or three lines; Revati's two questions (39) are the one long speech, and they are questions, not a speech at anyone.
-- ओज only at panels 27, 31, 39, 43; the teller addresses you only at 1 and 52.
-- No villain: Shrutadeva quotes, Bhavadatta counts, Madhu obeys for wages. The cruelty is the law and the arithmetic, and nobody is struck (42-43 the hand never comes down; 46 Sakshi is dragged, not beaten).
-- The refrain is the Upanishad's own: "उसके बाद वह चुप हो गई" (29, 32, 41).
-- Facts go to the sources panel; Babasaheb's argument is labelled as his reading (18, 24, 48).
+- Every spoken exchange is introduced by the teller. Most are two or three lines; Revati's two questions (44) are the one long speech, and they are questions, not a speech at anyone.
+- ओज only at panels 25, 32, 36, 44, 49; the teller addresses you only at 1 and 58.
+- No villain: Shrutadeva quotes, Bhavadatta counts, Madhu obeys for wages. The cruelty is the law and the arithmetic, and nobody is struck (48-49 the hand never comes down; 52 Sakshi is dragged, not beaten; Draupadi is never shown being dragged, only standing after it, 25).
+- The refrain is the Upanishad's own: "उसके बाद वह चुप हो गई" (34, 37, 47).
+- Facts go to the sources panel; Babasaheb's argument is labelled as his reading (18, 29, 54).
 
 ## Panel list
 Linked prompts below. Image numbers match the pack: panel N is `s1e05-pNN`.
@@ -554,19 +600,19 @@ Linked prompts below. Image numbers match the pack: panel N is `s1e05-pNN`.
 
 PLAN_TAIL = """
 ## Image plan
-- 5 new reference sheets first (Gauri's family at 15, Revati bride and widow, Shrutadeva and his brother, the back room and lane, the legend figures), then 53 panels. Reused: `style-s1`, `ref-sakshi` (Ep 1), and the Ep 4 sheets `ref-madhu` (family), `ref-punna` (Kesi), `ref-reader` (Shrutadeva), `ref-gate` (town, workshop, burning ground). Index with a link for every prompt: [`style/prompt-pack/ep05/README.md`](../../../style/prompt-pack/ep05/README.md).
-- The red lac lattice is the one red (from panel 6 to 52, glimpsed through the knot in 47 and 52).
-- Sakshi appears in {dogn} of the 53 panels, always an adult with the healed burn on her right shoulder.
+- 6 new reference sheets first (Gauri's family at 15, Revati bride and widow, Shrutadeva and his brother, the back room and lane, the Gargi legend, the Draupadi legend), then 59 panels. Reused: `style-s1`, `ref-sakshi` (Ep 1), and the Ep 4 sheets `ref-madhu` (family), `ref-punna` (Kesi), `ref-reader` (Shrutadeva), `ref-gate` (town, workshop, burning ground). Index with a link for every prompt: [`style/prompt-pack/ep05/README.md`](../../../style/prompt-pack/ep05/README.md).
+- The red lac lattice is the one red (from panel 6 to 58, glimpsed through the knot in 53 and 58).
+- Sakshi appears in {dogn} of the 59 panels, always an adult with the healed burn on her right shoulder.
 
 ## Decisions I made (shout if you disagree)
 1. **Gargi is told, not visited.** Season 1 ends in Manu's time; the Upanishad comes in as the text the house teaches and a widow passes on. Babasaheb used exactly this pair, Gargi and Maitreyi, as his evidence of women before Manu (vol. 3 p. 432).
-2. **The old map's Sita, Draupadi and RV 8.33.17 are dropped.** They need readings we have not done (critical editions), and they would turn the finale into a list.
-3. **The ledger is Babasaheb's argument, staged as a family council** and labelled so (panels 18, 48). Burning is only named in his words (48), never shown and never said to have happened in this town.
+2. **Draupadi is in; Sita and RV 8.33.17 are out.** The user's rule (2026-12-13): add them only if they carry real story impact. Draupadi does: her question is the same logic as Revati's case, Karna's line is Manu 8.416 in other words, and hers is the story a Shudra girl could hear openly, against Gargi's locked text. Read in Ganguli's translation (vulgate; sections LXVI, LXVII, LXX, with pages); the Pune critical edition could not be opened from here, so the section numbers are Ganguli's. Sita (Uttara Kanda) and RV 8.33.17 would only be mentions, so they stay out.
+3. **The ledger is Babasaheb's argument, staged as a family council** and labelled so (panels 18, 54). Burning is only named in his words (48), never shown and never said to have happened in this town.
 4. **Shrutadeva is the reciter of Ep 4's gate**, so the law comes home to the house that read it out. He is not a villain: he quotes, gently.
-5. **Tulsi's grip (43)** answers Ep 4's last image (her held back by Madhu's arm). It is the season's first refusal inside a Shudra house; Revati's questions (39) are the first inside a Brahmin house.
+5. **Tulsi's grip (49)** answers Ep 4's last image (her held back by Madhu's arm). It is the season's first refusal inside a Shudra house; Revati's questions (44) are the first inside a Brahmin house.
 6. **Madhu planks his own lattice** for full wages, and leaves one knot loose: a carpenter's silent refusal, echoing Ep 3's loose brick.
 7. **No pups, no death.** Sakshi's fight is to stand under the window and come back after being dragged off.
-8. **Panel 53** points the reader back in time to Season 2 (the Buddha's age) with no factual claim.
+8. **Panel 59** points the reader back in time to Season 2 (the Buddha's age) with no factual claim.
 """
 
 
@@ -610,11 +656,12 @@ def write_pages():
             'गौरी, रेवती, श्रुतदेव, भवदत्त, तुलसी, माधु, केसी, क़स्बा, खिड़की और सारे संवाद हमारी रचना हैं (invented)। ‘पहली रोटी’, लाख और ‘साक्षी’ पिछले एपिसोडों से आई कथा की डोर हैं, कोई ऐतिहासिक दावा नहीं।',
             'स्त्रियों के विधान मनुस्मृति के हैं (ब्यूलर, 1886): ब्याह की उम्र 9.94; स्त्री के लिए मंत्र नहीं 9.18; रक्षा और स्वतंत्र न होना 9.3, 5.147–148; पति देवता 5.154; विधवा का कंद-फल, दूसरे पुरुष का नाम तक नहीं, मरने तक संयम 5.157–158; शूद्र को धर्म समझाने वाला नरक में 4.80–81; पत्नी, पुत्र, दास की संपत्ति नहीं 8.416 (पृ. 326)। ये विधान हैं: उनमें लिखा है कि क्या किया जाए, यह नहीं कि किसी घर में कब किया गया। हिंदी भावानुवाद हमारा है।',
             'गार्गी और मैत्रेयी बृहदारण्यक उपनिषद से हैं (मैक्स मूलर, SBE 15, 1884): जनक की सभा 3.1.1–2 (पृ. 121); गार्गी के प्रश्न और चेतावनी 3.6.1 (पृ. 130–131); ‘दो तीर’ 3.8.1–2 (पृ. 136) और अंत 3.8.12 (पृ. 139); मैत्रेयी 2.4.1–3 (पृ. 108–109)। ग्रंथ गार्गी की चुप्पी का कारण नहीं देता: उसे हार, आदर या चतुराई, अलग-अलग पढ़ा गया है। हम नहीं चुनते।',
+            'द्रौपदी की सभा महाभारत (सभा पर्व) की परंपरा है, इतिहास नहीं। हमने किसारी मोहन गांगुली का अनुवाद पढ़ा (1883–96, प्रचलित पाठ): Section LXVI में द्रौपदी का प्रश्न ‘पहले किसे हारा, ख़ुद को या मुझे?’ और भीष्म का ‘धर्म सूक्ष्म है’ (पृ. 126–129); Section LXVII में विकर्ण का तर्क और सभा की चुप्पी (पृ. 130–135); Section LXX में कर्ण: ‘दास, बेटा और पत्नी सदा पराधीन हैं; जो कमाएँ, स्वामी का’ (पृ. 137)। पुणे के आलोचनात्मक संस्करण में अध्याय-संख्या अलग है। सीता और ऋग्वेद 8.33.17 इस कथा में नहीं लिए गए।',
             'आंबेडकर, ‘Castes in India’ (1916), Writings and Speeches खंड 1, पृ. 11: बंद जाति के सामने पति खो चुकी स्त्री के लिए दो ‘उपाय’, चिता पर जलाना या उम्र भर का वैधव्य। यह उनका तर्क है कि जाति अपने भीतर ब्याह से कैसे बँधी रहती है; कथा का ‘हिसाब’ उसी तर्क पर बना है और उसी नाम से बताया गया है। कथा में किसी को जलाया नहीं जाता।',
             'आंबेडकर, खंड 3, पृ. 431–432 (‘Woman and the Counter-Revolution’): स्त्रियों से वेद का अधिकार लिया गया; और गार्गी, मैत्रेयी जैसे संवाद ‘मनु से पहले’ स्त्रियों की विद्या का प्रमाण हैं। यह उनका पढ़ना है। उनकी सूची में शंकराचार्य-विद्याधरी भी है, जो मनु के बहुत बाद के हैं, इसलिए हम केवल गार्गी और मैत्रेयी लेते हैं। आंबेडकर 8.416 को ‘IX. 416’ छापते हैं; ब्यूलर में यह 8.416 है, और हम वही देते हैं।',
             'मनुस्मृति की तारीख़: ओलिवेल ईसा की दूसरी-तीसरी सदी रखते हैं; बाबासाहेब ने इसे 185 ई.पू. के बाद का माना (खंड 3, पृ. 240)। तारीख़ का पूरा नोट एपिसोड 4 में है।',
         ],
-        'refs': [dict(M994), dict(M918), dict(M93), dict(M5154), dict(M5), dict(M480), dict(M8416), dict(BU31), dict(BU36), dict(BU38), dict(BU24), dict(B1), dict(B3W)],
+        'refs': [dict(M994), dict(M918), dict(M93), dict(M5154), dict(M5), dict(M480), dict(M8416), dict(BU31), dict(BU36), dict(BU38), dict(BU24), dict(MB66), dict(MB67), dict(MB70), dict(B1), dict(B3W)],
     }
     (EDIR / 'episode.json').write_text(json.dumps(ep, ensure_ascii=False, indent=1) + '\n')
 
@@ -623,6 +670,20 @@ def _words(n):
     return ' '.join(('H: ' if v == 'chant' else 'B: ' if v == 'people' else 'T: ') + (w + ' ' if w and v != 'narrator' else '') + t for v, w, t in TEXT[n]) or '(silence)'
 
 
+# Renumber: panels were authored with fractional keys for inserted scenes (e.g. 23.1); number them 1..N in order.
+def _act_key(k):
+    return 1 if k <= 14 else 2 if k <= 25 else 3 if k <= 41 else 4
+
+
+_keys = sorted(q[0] for q in PANELS)
+_new = {k: i + 1 for i, k in enumerate(_keys)}
+ACT = {_new[k]: _act_key(k) for k in _keys}
+PANELS = sorted(PANELS, key=lambda q: q[0])
+PANELS = [(_new[q[0]],) + q[1:] for q in PANELS]
+TEXT = {_new[k]: v for k, v in TEXT.items()}
+META = {_new[k]: v for k, v in META.items()}
+_cast = {_new[k]: v for k, v in _cast.items()}
+LEGEND = {_new[k] for k in LEGEND}
 PANELS = [q[:6] + (_words(q[0]), q[6]) for q in PANELS]
 
 

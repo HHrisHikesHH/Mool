@@ -6,7 +6,7 @@ New ChatGPT chat, outside any Project. Attach the images below, then copy the wh
 
 **Attach:** style-s1.png
 
-**Why this image:** Revati is in 19 pictures; the bride and the widow must read as one girl.
+**Why this image:** Revati is in 22 pictures; the bride and the widow must read as one girl.
 
 ## Prompt
 ```text
@@ -25,5 +25,5 @@ The subjects: REVATI at twelve: a slight Brahmin girl, large serious eyes, a lon
 
 Everyone is fully clothed in opaque plain cotton wraps in earth colours (the carpenter's family in undyed, patched cloth; the teacher's household in clean white cotton; the young bride in a plain ochre-yellow wrap, the widow in a plain undyed wrap); bare feet; no gold, no armour, no weapons, no turbans, no sacred thread, no forehead marks, no vermilion in the hair parting. ALL people have the same range of South Asian brown skin tones in every group: do not make any group lighter or darker than another, and no ethnic caricature. Adults look clearly adult, children and girls look their age; nobody is sexualised.
 
-Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, open wounds, gore, any dog or animal, scenery, props other than described, weapons, modern objects, gold.
+Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, open wounds, gore, any dog or animal, scenery, props other than described, weapons, modern objects, nudity, gold.
 ```
