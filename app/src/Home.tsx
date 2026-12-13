@@ -31,7 +31,6 @@ export function Home() {
                   <p>{s.line}</p>
                   <div className="band-btns">
                     {has && <button className="b-main" onClick={(e) => { e.stopPropagation(); go(`/s${s.n}`); }}>{T.openEps}</button>}
-                    <button className={has ? 'b-ghost' : 'b-main'} onClick={(e) => { e.stopPropagation(); go(`/preview/${s.n}`); }}>{T.openPreview}</button>
                     <button className="b-ghost" onClick={(e) => { e.stopPropagation(); setOpen(null); }}>✕</button>
                   </div>
                 </div>
