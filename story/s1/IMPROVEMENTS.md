@@ -34,3 +34,12 @@ Accepted as they are: p02, p18, p20, p27, p37, p41.
 |---|---|---|---|---|
 
 Accepted as they are: p04, p16, p21-p26, p28, p30-p46 (dog marks checked at full size in p24, p25, p33, p35, p36; p41 Konda in the doorway looks taller than ten, harmless).
+
+## Episode 3 (panels 1-20 of 46 so far)
+| Image | Priority | What is wrong | Fix needed | Edit prompt (attach the image, paste this) |
+|---|---|---|---|---|
+| [s1e03-p05](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e03/p05.webp) | Fix | The dog faces right, so we should see her RIGHT side, but the near ear is the folded one and the near front foot is pale: her marks are mirrored. | Near ear upright, near front foot brown. | Edit this image. Keep the boy, the wall, the hole, the light and the painting style exactly. Change only the dog: she faces right, so the ear nearest us is her upright, pricked RIGHT ear, and her near front foot is plain brown, not pale. Her folded LEFT ear is on the far side, hidden behind her head. Change nothing else. |
+| [s1e03-p08](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e03/p08.webp) | Fix | The near front foot is pale. Only her LEFT front foot is pale, and the left side is the far side here. | Make the near front foot brown. | Edit this image. Keep the lane, the wall, the hole and the dog's pose exactly. Change only the dog's near front foot: it is plain brown like her other feet, with no pale cream. Change nothing else. |
+| [s1e03-p12](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e03/p12.webp) | Optional | Vasudatta looks serene. The beat is a man who has just said something he cannot take back. | A flicker of alarm in the eyes. | Edit this image. Keep the light, the pose, the gate behind him and the painting style exactly. Change only his expression: eyes slightly widened, lips just closed, the look of a man who has just said something he cannot take back; no smile. |
+
+Accepted as they are: p01-p04, p06, p07, p09-p11, p13-p20. p04 shows both faces where hands only were asked, harmless. The lac in p19 reads a little like blood, which suits the beat. The small red cloths in p01, p07, p09, p10, p11, p16, p20 are accents, not errors. Sheets ref-hari (updated), ref-bhima, ref-teacher, ref-town approved 2026-12-13.
