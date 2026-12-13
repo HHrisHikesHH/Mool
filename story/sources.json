@@ -1,110 +1,123 @@
 {
-  "_readme": "Source registry. A page may only cite ids that exist here. Each citation on a page is {id, loc[, url]}: loc = exact page, verse or section; url = link to the item (or a more exact page). Rule (2026-12-12): never cite Wikipedia; never ship 'unverified' or 'original not read' notes; every claim is checked against the source itself, and a reference must give book, edition, page and paragraph or verse. status: read-cited-pages = the cited pages were read in full text; read-abstract-only = only the abstract was read.",
-  "kenoyer1998": {
-    "citation": "J. M. Kenoyer, Ancient Cities of the Indus Valley Civilization (Karachi: Oxford University Press / American Institute of Pakistan Studies, 1998)",
-    "kind": "secondary",
-    "url": "https://archive.org/details/ancient-cities-of-the-indus-valley-civilization",
-    "status": "read-cited-pages"
-  },
-  "marshall1931": {
-    "citation": "John Marshall (ed.), Mohenjo-daro and the Indus Civilization, खंड I (London: Arthur Probsthain, 1931)",
-    "kind": "excavation-report",
-    "url": "https://archive.org/details/in.ernet.dli.2015.722",
-    "status": "read-cited-pages"
-  },
-  "mackay1938": {
-    "citation": "E. J. H. Mackay, Further Excavations at Mohenjo-daro (Government of India, 1938)",
-    "kind": "excavation-report",
-    "status": "pages-unchecked"
-  },
-  "narasimhan2019": {
-    "citation": "V. M. Narasimhan et al., ‘The formation of human populations in South and Central Asia’, Science 365 (6457), eaat7487 (2019), doi:10.1126/science.aat7487",
-    "kind": "scientific-paper",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822619/",
-    "status": "read-cited-pages"
-  },
-  "shinde2019": {
-    "citation": "V. Shinde et al., ‘An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers’, Cell 179 (3), 729–735.e10 (2019), doi:10.1016/j.cell.2019.08.048",
-    "kind": "scientific-paper",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/31495572/",
-    "status": "read-cited-pages"
-  },
-  "rigveda-griffith": {
-    "citation": "Ralph T. H. Griffith (tr.), The Hymns of the Rigveda (Benares, 1896–97); पाठ: sacred-texts.com",
-    "kind": "primary-translation",
-    "url": "https://www.sacred-texts.com/hin/rigveda/rv10090.htm",
-    "status": "read-second-translation"
-  },
-  "rigveda-jb2014": {
-    "citation": "Stephanie W. Jamison and Joel P. Brereton (trs.), The Rigveda: The Earliest Religious Poetry of India, 3 खंड (New York: Oxford University Press, 2014)",
-    "kind": "primary-translation",
-    "url": "https://archive.org/details/the-rigveda-1",
-    "status": "read-cited-pages"
-  },
-  "thapar2002": {
-    "citation": "Romila Thapar, Early India: From the Origins to AD 1300 (Penguin / University of California Press, 2002)",
-    "kind": "secondary",
-    "url": "https://archive.org/details/HistoryOfEarlyIndiaFromTheOriginsToAD1300Thapar",
-    "status": "read-cited-pages"
-  },
-  "gautama-buhler1879": {
-    "citation": "G. Bühler (tr.), The Sacred Laws of the Āryas, Part I: Gautama (Sacred Books of the East 2, Oxford 1879), Gautama Dharmasutra 12.4–6",
-    "kind": "primary-translation",
-    "status": "edition-checked"
-  },
-  "cowell1882": {
-    "citation": "E. B. Cowell and A. E. Gough (tr.), The Sarva-Darsana-Samgraha of Madhava Acarya (Trübner, London 1882), the Charvaka chapter",
-    "kind": "primary-translation",
-    "status": "pages-unchecked"
-  },
-  "manu-buhler1886": {
-    "citation": "G. Bühler (tr.), The Laws of Manu (Sacred Books of the East 25, Oxford 1886); read on online mirrors (swaveda.com, redzambala.com) for verses 2.31, 8.270-271, 8.279-281, 10.51-55, 10.129",
-    "kind": "primary-translation",
-    "status": "edition-checked"
-  },
-  "fahien-legge": {
-    "citation": "J. Legge (tr.), A Record of Buddhistic Kingdoms: Fa-Hien (Oxford 1886), ch. 16",
-    "kind": "primary-translation",
-    "status": "pages-unchecked"
-  },
-  "bu-muller1884": {
-    "citation": "F. Max Müller (tr.), The Upanishads, Part II (Sacred Books of the East 15, Oxford 1884), Brihadaranyaka Upanishad 2.4, 3.6, 3.8; read on online mirrors",
-    "kind": "primary-translation",
-    "status": "edition-checked"
-  },
-  "chakravarti1993": {
-    "citation": "Uma Chakravarti, Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State, Economic and Political Weekly 28(14), 1993",
-    "kind": "secondary",
-    "status": "pages-unchecked"
-  },
-  "aufrecht1877": {
-    "citation": "Theodor Aufrecht (ed.), Die Hymnen des Rigveda, खंड 2 (Bonn, 1877): संस्कृत मूल पाठ (रोमन लिप्यंतरण)",
-    "kind": "primary-text",
-    "url": "https://archive.org/details/diehymnendesrig01aufrgoog",
-    "status": "read-cited-pages"
-  },
-  "grassmann1873": {
-    "citation": "Hermann Grassmann, Wörterbuch zum Rig-Veda (Leipzig: Brockhaus, 1873–75), शब्द ‘śūdrá’, p. 1410; डिजिटल पाठ: Cologne Digital Sanskrit Dictionaries",
-    "kind": "reference-lexicon",
-    "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?key=zUdra&filter=roman&accent=yes&dict=GRA",
-    "status": "read-cited-pages"
-  },
-  "bausch2021": {
-    "citation": "Lauren M. Bausch, ‘Dual varṇa in Vedic texts’, in P. M. Scharf (ed.), Śabdānugamaḥ: Indian Linguistic Studies in Honor of George Cardona, खंड II (Providence: The Sanskrit Library, 2021), p. 294",
-    "kind": "secondary",
-    "url": "https://drbu.edu/wp-content/uploads/2019/12/Bausch_Dual_varṇa_in_Vedic_texts.pdf",
-    "status": "read-cited-pages"
-  },
-  "vca-puppies": {
-    "citation": "VCA Animal Hospitals, ‘Breeding for Dog Owners: Caring from Birth to Weaning’ (पशु-चिकित्सा लेख)",
-    "kind": "reference-article",
-    "url": "https://vcahospitals.com/know-your-pet/breeding-for-dog-owners-caring-from-birth-to-weaning",
-    "status": "read-cited-pages"
-  },
-  "sharma1958": {
-    "citation": "R. S. Sharma, Śūdras in Ancient India: A Survey of the Position of the Lower Orders down to circa A.D. 500 (Delhi: Motilal Banarsidass, 1958; पहला संस्करण)",
-    "kind": "secondary",
-    "url": "https://archive.org/details/dli.ernet.51816",
-    "status": "read-cited-pages"
-  }
+ "_readme": "Source registry. A page may only cite ids that exist here. Each citation on a page is {id, loc[, url]}: loc = exact page, verse or section; url = link to the item (or a more exact page). Rule (2026-12-12): never cite Wikipedia; never ship 'unverified' or 'original not read' notes; every claim is checked against the source itself, and a reference must give book, edition, page and paragraph or verse. status: read-cited-pages = the cited pages were read in full text; read-abstract-only = only the abstract was read.",
+ "kenoyer1998": {
+  "citation": "J. M. Kenoyer, Ancient Cities of the Indus Valley Civilization (Karachi: Oxford University Press / American Institute of Pakistan Studies, 1998)",
+  "kind": "secondary",
+  "url": "https://archive.org/details/ancient-cities-of-the-indus-valley-civilization",
+  "status": "read-cited-pages"
+ },
+ "marshall1931": {
+  "citation": "John Marshall (ed.), Mohenjo-daro and the Indus Civilization, खंड I (London: Arthur Probsthain, 1931)",
+  "kind": "excavation-report",
+  "url": "https://archive.org/details/in.ernet.dli.2015.722",
+  "status": "read-cited-pages"
+ },
+ "mackay1938": {
+  "citation": "E. J. H. Mackay, Further Excavations at Mohenjo-daro (Government of India, 1938)",
+  "kind": "excavation-report",
+  "status": "pages-unchecked"
+ },
+ "narasimhan2019": {
+  "citation": "V. M. Narasimhan et al., ‘The formation of human populations in South and Central Asia’, Science 365 (6457), eaat7487 (2019), doi:10.1126/science.aat7487",
+  "kind": "scientific-paper",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822619/",
+  "status": "read-cited-pages"
+ },
+ "shinde2019": {
+  "citation": "V. Shinde et al., ‘An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers’, Cell 179 (3), 729–735.e10 (2019), doi:10.1016/j.cell.2019.08.048",
+  "kind": "scientific-paper",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31495572/",
+  "status": "read-cited-pages"
+ },
+ "rigveda-griffith": {
+  "citation": "Ralph T. H. Griffith (tr.), The Hymns of the Rigveda (Benares, 1896–97); पाठ: sacred-texts.com",
+  "kind": "primary-translation",
+  "url": "https://www.sacred-texts.com/hin/rigveda/rv10090.htm",
+  "status": "read-second-translation"
+ },
+ "rigveda-jb2014": {
+  "citation": "Stephanie W. Jamison and Joel P. Brereton (trs.), The Rigveda: The Earliest Religious Poetry of India, 3 खंड (New York: Oxford University Press, 2014)",
+  "kind": "primary-translation",
+  "url": "https://archive.org/details/the-rigveda-1",
+  "status": "read-cited-pages"
+ },
+ "thapar2002": {
+  "citation": "Romila Thapar, Early India: From the Origins to AD 1300 (Penguin / University of California Press, 2002)",
+  "kind": "secondary",
+  "url": "https://archive.org/details/HistoryOfEarlyIndiaFromTheOriginsToAD1300Thapar",
+  "status": "read-cited-pages"
+ },
+ "gautama-buhler1879": {
+  "citation": "G. Bühler (tr.), The Sacred Laws of the Āryas, Part I: Gautama (Sacred Books of the East 2, Oxford 1879), Gautama Dharmasutra 12.1–7, p. 239",
+  "kind": "primary-translation",
+  "status": "read-cited-pages",
+  "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+ },
+ "cowell1882": {
+  "citation": "E. B. Cowell and A. E. Gough (tr.), The Sarva-Darsana-Samgraha of Madhava Acarya (Trübner, London 1882), chapter I (the Charvaka system), p. 10",
+  "kind": "primary-translation",
+  "status": "read-cited-pages",
+  "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
+ },
+ "manu-buhler1886": {
+  "citation": "G. Bühler (tr.), The Laws of Manu (Sacred Books of the East 25, Oxford 1886); read on online mirrors (swaveda.com, redzambala.com) for verses 2.31, 8.270-271, 8.279-281, 10.51-55, 10.129",
+  "kind": "primary-translation",
+  "status": "edition-checked"
+ },
+ "fahien-legge": {
+  "citation": "J. Legge (tr.), A Record of Buddhistic Kingdoms: Fa-Hien (Oxford 1886), ch. 16",
+  "kind": "primary-translation",
+  "status": "pages-unchecked"
+ },
+ "bu-muller1884": {
+  "citation": "F. Max Müller (tr.), The Upanishads, Part II (Sacred Books of the East 15, Oxford 1884), Brihadaranyaka Upanishad 2.4, 3.6, 3.8; read on online mirrors",
+  "kind": "primary-translation",
+  "status": "edition-checked"
+ },
+ "chakravarti1993": {
+  "citation": "Uma Chakravarti, Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State, Economic and Political Weekly 28(14), 1993",
+  "kind": "secondary",
+  "status": "pages-unchecked"
+ },
+ "aufrecht1877": {
+  "citation": "Theodor Aufrecht (ed.), Die Hymnen des Rigveda, खंड 2 (Bonn, 1877): संस्कृत मूल पाठ (रोमन लिप्यंतरण)",
+  "kind": "primary-text",
+  "url": "https://archive.org/details/diehymnendesrig01aufrgoog",
+  "status": "read-cited-pages"
+ },
+ "grassmann1873": {
+  "citation": "Hermann Grassmann, Wörterbuch zum Rig-Veda (Leipzig: Brockhaus, 1873–75), शब्द ‘śūdrá’, p. 1410; डिजिटल पाठ: Cologne Digital Sanskrit Dictionaries",
+  "kind": "reference-lexicon",
+  "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?key=zUdra&filter=roman&accent=yes&dict=GRA",
+  "status": "read-cited-pages"
+ },
+ "bausch2021": {
+  "citation": "Lauren M. Bausch, ‘Dual varṇa in Vedic texts’, in P. M. Scharf (ed.), Śabdānugamaḥ: Indian Linguistic Studies in Honor of George Cardona, खंड II (Providence: The Sanskrit Library, 2021), p. 294",
+  "kind": "secondary",
+  "url": "https://drbu.edu/wp-content/uploads/2019/12/Bausch_Dual_varṇa_in_Vedic_texts.pdf",
+  "status": "read-cited-pages"
+ },
+ "vca-puppies": {
+  "citation": "VCA Animal Hospitals, ‘Breeding for Dog Owners: Caring from Birth to Weaning’ (पशु-चिकित्सा लेख)",
+  "kind": "reference-article",
+  "url": "https://vcahospitals.com/know-your-pet/breeding-for-dog-owners-caring-from-birth-to-weaning",
+  "status": "read-cited-pages"
+ },
+ "sharma1958": {
+  "citation": "R. S. Sharma, Śūdras in Ancient India: A Survey of the Position of the Lower Orders down to circa A.D. 500 (Delhi: Motilal Banarsidass, 1958; पहला संस्करण)",
+  "kind": "secondary",
+  "url": "https://archive.org/details/dli.ernet.51816",
+  "status": "read-cited-pages"
+ },
+ "chandogya-muller1879": {
+  "citation": "F. Max Müller (tr.), The Upanishads, Part I (Sacred Books of the East 1, Oxford 1879), Chandogya Upanishad V, 10, 7 (p. 82)",
+  "kind": "primary-translation",
+  "url": "https://sacred-texts.com/hin/sbe01/sbe01104.htm",
+  "status": "read-cited-pages"
+ },
+ "olivelle1999": {
+  "citation": "Patrick Olivelle (tr.), Dharmasūtras: The Law Codes of Ancient India (Oxford World's Classics, Oxford University Press, 1999), Introduction pp. xxviii–xxxiii on the date of Gautama",
+  "kind": "scholarly",
+  "status": "read-cited-pages"
+ }
 }
