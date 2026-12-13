@@ -15,6 +15,12 @@ This repo is the **story base**: the single versioned source of truth for the sp
 - Every scene is tagged `documented`, `inferred`, or `invented`. Emotion leads; sources make it hit harder, never softer.
 - Sakshi is an ordinary, non-magical dog lineage and a **fighter**, not a passive witness. The final reveal (the last dog found by a girl also named Sakshi) is never shown early.
 
+## The thinking behind the stories
+For each episode and season: what it set out to convey, who the characters are and why, where it came from, and what is recorded versus reconstructed. Template: [`story/THINKING-TEMPLATE.md`](story/THINKING-TEMPLATE.md).
+- Season 1: [`seasons/s1/THINKING.md`](seasons/s1/THINKING.md)
+- Ep 1, *ईंटों की गली*: [`story/s1/ep01/THINKING.md`](story/s1/ep01/THINKING.md)
+- Ep 2, *आग का किनारा*: [`story/s1/ep02/THINKING.md`](story/s1/ep02/THINKING.md)
+
 ## Structure
 | Folder | What lives there |
 |---|---|
@@ -24,7 +30,7 @@ This repo is the **story base**: the single versioned source of truth for the sp
 | `spine/` | The locked skeleton (v2), Sakshi, story rules |
 | `seasons/s1..s4/` | One file per episode, plus a season overview |
 | `research/` | Source library, gap list, unknown figures, fact-fix log |
-| `style/` | Tone guide, visual guide, ChatGPT prompt pack, character sheets |
+| `style/` | Tone guide, visual guide, ChatGPT prompt pack, character sheets, [source rules](style/source-rules.md) |
 | `story/hi/`, `story/en/` | Finished reading text (later) |
 | `app/` | The reading app (later, own stack) |
 

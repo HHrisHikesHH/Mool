@@ -1,0 +1,573 @@
+{
+ "dest": "art-inbox/s1e02",
+ "existing": [
+  "style-s1",
+  "sakshi-s1-turn",
+  "ref-sakshi",
+  "ref-cart"
+ ],
+ "order": [
+  {
+   "id": "ref-konda",
+   "title": "Reference sheet: Konda at 10 and 30, his grandmother and his son",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 24,
+   "role": "ref"
+  },
+  {
+   "id": "ref-vasu",
+   "title": "Reference sheet: Vasu, his father the singer, and the elder",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 24,
+   "role": "ref"
+  },
+  {
+   "id": "ref-village",
+   "title": "Reference sheet: the village, the fire-ground and the edge",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 10,
+   "role": "ref"
+  },
+  {
+   "id": "s1e02-p01",
+   "title": "Ep 2, panel 01 (The edge, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p02",
+   "title": "Ep 2, panel 02 (The edge, wonder)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p03",
+   "title": "Ep 2, panel 03 (The edge, dread)",
+   "refs": [
+    "style-s1",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p04",
+   "title": "Ep 2, panel 04 (The edge, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p05",
+   "title": "Ep 2, panel 05 (The edge, calm)",
+   "refs": [
+    "style-s1",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p06",
+   "title": "Ep 2, panel 06 (The edge, calm)",
+   "refs": [
+    "style-s1",
+    "ref-konda",
+    "ref-vasu",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p07",
+   "title": "Ep 2, panel 07 (The edge, love)",
+   "refs": [
+    "style-s1",
+    "ref-konda",
+    "ref-vasu",
+    "ref-cart"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p08",
+   "title": "Ep 2, panel 08 (The edge, hope)",
+   "refs": [
+    "style-s1",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p09",
+   "title": "Ep 2, panel 09 (The edge, calm)",
+   "refs": [
+    "style-s1",
+    "ref-konda",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p10",
+   "title": "Ep 2, panel 10 (The edge, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p11",
+   "title": "Ep 2, panel 11 (The fire, dread)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p12",
+   "title": "Ep 2, panel 12 (The fire, hope)",
+   "refs": [
+    "style-s1",
+    "ref-vasu",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p13",
+   "title": "Ep 2, panel 13 (The fire, dread)",
+   "refs": [
+    "style-s1",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p14",
+   "title": "Ep 2, panel 14 (The fire, wonder)",
+   "refs": [
+    "style-s1",
+    "ref-konda",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p15",
+   "title": "Ep 2, panel 15 (The fire, dread)",
+   "refs": [
+    "style-s1",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p16",
+   "title": "Ep 2, panel 16 (The fire, dread)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p17",
+   "title": "Ep 2, panel 17 (The fire, dread)",
+   "refs": [
+    "style-s1",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p18",
+   "title": "Ep 2, panel 18 (The fire, dread)",
+   "refs": [
+    "style-s1",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p19",
+   "title": "Ep 2, panel 19 (The fire, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p20",
+   "title": "Ep 2, panel 20 (The fire, dread)",
+   "refs": [
+    "style-s1",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p21",
+   "title": "Ep 2, panel 21 (The fire, dread)",
+   "refs": [
+    "style-s1",
+    "ref-vasu",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p22",
+   "title": "Ep 2, panel 22 (The fire, grief)",
+   "refs": [
+    "style-s1",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p23",
+   "title": "Ep 2, panel 23 (The fire, dread)",
+   "refs": [
+    "style-s1",
+    "ref-konda",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p24",
+   "title": "Ep 2, panel 24 (The fire, anger)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p25",
+   "title": "Ep 2, panel 25 (The fire, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-konda",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p26",
+   "title": "Ep 2, panel 26 (The fire, dread)",
+   "refs": [
+    "style-s1",
+    "ref-konda",
+    "ref-vasu",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p27",
+   "title": "Ep 2, panel 27 (The generous man, grief)",
+   "refs": [
+    "style-s1",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p28",
+   "title": "Ep 2, panel 28 (The generous man, grief)",
+   "refs": [
+    "style-s1",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p29",
+   "title": "Ep 2, panel 29 (The generous man, grief)",
+   "refs": [
+    "style-s1",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p30",
+   "title": "Ep 2, panel 30 (The generous man, calm)",
+   "refs": [
+    "style-s1",
+    "ref-vasu",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p31",
+   "title": "Ep 2, panel 31 (The generous man, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-vasu",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p32",
+   "title": "Ep 2, panel 32 (The generous man, grief)",
+   "refs": [
+    "style-s1",
+    "ref-vasu",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p33",
+   "title": "Ep 2, panel 33 (The generous man, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p34",
+   "title": "Ep 2, panel 34 (The generous man, grief)",
+   "refs": [
+    "style-s1",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p35",
+   "title": "Ep 2, panel 35 (The generous man, hope)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p36",
+   "title": "Ep 2, panel 36 (The generous man, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-konda",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p37",
+   "title": "Ep 2, panel 37 (The generous man, love)",
+   "refs": [
+    "style-s1",
+    "ref-konda",
+    "ref-vasu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p38",
+   "title": "Ep 2, panel 38 (The generous man, grief)",
+   "refs": [
+    "style-s1",
+    "ref-vasu",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p39",
+   "title": "Ep 2, panel 39 (The rhythm, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-konda",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p40",
+   "title": "Ep 2, panel 40 (The rhythm, hope)",
+   "refs": [
+    "style-s1",
+    "ref-konda",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p41",
+   "title": "Ep 2, panel 41 (The rhythm, grief)",
+   "refs": [
+    "style-s1",
+    "ref-konda"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p42",
+   "title": "Ep 2, panel 42 (The rhythm, love)",
+   "refs": [
+    "style-s1",
+    "ref-cart"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p43",
+   "title": "Ep 2, panel 43 (The rhythm, dread)",
+   "refs": [
+    "style-s1",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p44",
+   "title": "Ep 2, panel 44 (The rhythm, dread)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p45",
+   "title": "Ep 2, panel 45 (The rhythm, hope)",
+   "refs": [
+    "style-s1",
+    "ref-konda",
+    "ref-village"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e02-p46",
+   "title": "Ep 2, panel 46 (The rhythm, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  }
+ ]
+}
