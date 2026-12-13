@@ -1,4 +1,4 @@
-# Ep 2: why it felt flat, and a small-change proposal (NOT APPLIED, awaiting approval)
+# Ep 2: why it felt flat, and the small changes (APPROVED 2026-12-13: secret-between-children feeling, A-F applied to the text; 4 images pending)
 
 User, 2026-12-13: likes Ep 1 more; Ep 2 "a bit flat". Keep the story; small changes only (a little story shift, about 5-10 images); each episode should have its own feeling. Labels: **[Counted]** from `PLAN-v2.md` / `pages.json`; **[Reading]** my judgement.
 
@@ -35,3 +35,9 @@ The kind-giver priest and his unshown second face (user, 2026-12-13); Konda, Vas
 
 ## Decision needed
 Pick the feeling (above), then which of A-F to apply. Recommended: the secret-between-children feeling with A, B, C, D, E, F.
+
+## Applied 2026-12-13
+- Text and order changed in `pages.json` (48 pages): new p47, p48 after p07; new p49 after p40; p16 folded into p15 (its source note moved there); p43 now carries the undated-evening note and the single use of "शूद्र", p44 is a wordless image page, and both come before the cart (p42).
+- Image prompts for p22 (re-roll), p47, p48, p49: [`style/prompt-pack/ep02-revision/README.md`](../../../style/prompt-pack/ep02-revision/README.md). Until they are made, p47-49 show placeholders and p22 keeps the old image.
+- Fix p19, p27, p29 with the edit prompts on [`story/s1/IMPROVEMENTS.md`](../IMPROVEMENTS.md).
+- `PLAN-v2.md` still shows the old panel list; this file is the record of the change.
