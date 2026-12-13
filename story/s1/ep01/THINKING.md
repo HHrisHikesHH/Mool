@@ -68,3 +68,6 @@ The clay toy cart with the mended wheel (Priya carries it out, panel 41) and the
 ## Open doubts
 - The lane's folk hyperbole (panel 5) and the epithets risk sounding heroic about a society we know little about. [Reconstruction: our own worry]
 - Priya spans 9, 25 and 55 across 46 panels, so the images must keep one face. Known image problems are tracked in [`IMAGE-ERRORS.md`](IMAGE-ERRORS.md) and [`../IMPROVEMENTS.md`](../IMPROVEMENTS.md). [Recorded]
+
+## Updates after the user's review (2026-12-13)
+- The epithets and folk sayings **stay as they are**. The user likes Ep 1 more than Ep 2 and wants it left alone for now. The user also praises how Ep 1 set up Ep 2 while carrying its own feeling: that is the model for later episodes. [Recorded: user message]

@@ -32,5 +32,6 @@ Water, knowledge, "which womb?", Draupadi's question, the clay toy cart, the rot
 4. A source audit then fixed the citations in both episodes. [Recorded: `research/VERIFICATION.md`, commit d3d04e4]
 
 ## Open doubts for the season
+- Ep 2 felt flat to the user next to Ep 1; see `story/s1/ep02/ANALYSIS-AND-PROPOSAL.md`.
 - Ep 3-5 are still in the old voice and may not fit what Ep 1-2 now promise. [Recorded: `craft-and-art` memory]
 - Whether the quiet endings (a dog's ear, an eye) give enough payoff on their own for a mature reader; the user will tell us. [Reconstruction]

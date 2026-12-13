@@ -67,3 +67,8 @@ The hummed rhythm and the "boy outside the wall" proposal: Hari, of Konda's line
 - The Hindi for the hymn lines is a free rendering of the English translation; it is ours, not a published Hindi translation. [Recorded: note 2]
 - Whether making the singer a sympathetic giver softens the hymn too much for readers who feel its harm directly. The user can say so. [Reconstruction: our own worry]
 - Panels 27, 29 and 19 have image faults to re-roll (smiles, heads not turning). [Recorded: `ep-pack-workflow` memory; see `../IMPROVEMENTS.md`]
+
+## Updates after the user's review (2026-12-13)
+- The priest stays a **kind giver**. His possible second face is left unshown for now; "we won't tell, at least now". The user likes that some of them are kind and still stuck inside their own system. [Recorded: user message]
+- The user finds Ep 2 "a bit flat" next to Ep 1. Analysis and a proposal for small fixes (not applied): [`ANALYSIS-AND-PROPOSAL.md`](ANALYSIS-AND-PROPOSAL.md). [Recorded]
+- Rule from the user: each episode is its own story but sets up the next; each episode should have its own feeling, unless two truly share one. [Recorded: user message]
