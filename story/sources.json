@@ -78,9 +78,9 @@
   "status": "read-cited-pages"
  },
  "chakravarti1993": {
-  "citation": "Uma Chakravarti, Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State, Economic and Political Weekly 28(14), 1993",
+  "citation": "Uma Chakravarti, 'Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State', Economic and Political Weekly 28(14), 3 April 1993, pp. 579-585; cited: p. 579",
   "kind": "secondary",
-  "status": "pages-unchecked"
+  "status": "read-cited-pages"
  },
  "aufrecht1877": {
   "citation": "Theodor Aufrecht (ed.), Die Hymnen des Rigveda, खंड 2 (Bonn, 1877): संस्कृत मूल पाठ (रोमन लिप्यंतरण)",
@@ -150,6 +150,12 @@
   "citation": "Kisari Mohan Ganguli (tr.), The Mahabharata of Krishna-Dwaipayana Vyasa, Book 2: Sabha Parva (Calcutta: Bharata Press, 1883-1896), Sections LXVI (pp. 126-129), LXVII (pp. 130-135), LXX (p. 137); translation of the vulgate text, not the Pune critical edition; printed pages from the page markers on sacred-texts.com",
   "kind": "primary-translation",
   "url": "https://sacred-texts.com/hin/m02/",
+  "status": "read-cited-pages"
+ },
+ "mbh-ce-sabha": {
+  "citation": "The Mahābhārata, for the first time critically edited, vol. 2: The Sabhāparvan, ed. Franklin Edgerton (Poona: Bhandarkar Oriental Research Institute, 1944): 2.60.7, 2.60.22, 2.60.40; 2.61.12-26; 2.63.1. Read in the Devanagari text of the critical edition distributed by sanskritdocuments.org (mbh-02.pdf), cited by chapter and verse",
+  "kind": "primary-text",
+  "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html",
   "status": "read-cited-pages"
  }
 }
