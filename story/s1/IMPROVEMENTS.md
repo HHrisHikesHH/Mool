@@ -34,3 +34,18 @@ Accepted as they are: p02, p18, p20, p27, p37, p41.
 |---|---|---|---|---|
 
 Accepted as they are: p04, p16, p21-p26, p28, p30-p46 (dog marks checked at full size in p24, p25, p33, p35, p36; p41 Konda in the doorway looks taller than ten, harmless).
+
+## Episode 3 (panels 1-20 of 46 so far)
+| Image | Priority | What is wrong | Fix needed | Edit prompt (attach the image, paste this) |
+|---|---|---|---|---|
+| [s1e03-p05](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e03/p05.webp) | Fix | The dog faces right, so we should see her RIGHT side, but the near ear is the folded one and the near front foot is pale: her marks are mirrored. | Near ear upright, near front foot brown. | Edit this image. Keep the boy, the wall, the hole, the light and the painting style exactly. Change only the dog: she faces right, so the ear nearest us is her upright, pricked RIGHT ear, and her near front foot is plain brown, not pale. Her folded LEFT ear is on the far side, hidden behind her head. Change nothing else. |
+| [s1e03-p08](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e03/p08.webp) | Fix | The near front foot is pale. Only her LEFT front foot is pale, and the left side is the far side here. | Make the near front foot brown. | Edit this image. Keep the lane, the wall, the hole and the dog's pose exactly. Change only the dog's near front foot: it is plain brown like her other feet, with no pale cream. Change nothing else. |
+| [s1e03-p12](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e03/p12.webp) | Done 2026-12-13 | Edited: eyes widened, lips just closed; reads as a man who has said something he cannot take back. | Nothing further. | (applied) |
+
+Accepted as they are: p01-p04, p06, p07, p09-p11, p13-p20. p04 shows both faces where hands only were asked, harmless. The lac in p19 reads a little like blood, which suits the beat. The small red cloths in p01, p07, p09, p10, p11, p16, p20 are accents, not errors. Sheets ref-hari (updated), ref-bhima, ref-teacher, ref-town approved 2026-12-13.
+
+Ep 3 panels 21-30 (ingested 2026-12-14): all in order and good. Two Optional dog-side notes (same pattern as p08): p21 and p24 show the dog's near front foot pale while she faces right (her right side); only the LEFT front foot is pale. Edit prompt for either: "Edit this image. Keep everything exactly. Change only the dog's near front foot: plain brown like her other feet, no pale cream. Change nothing else." Panels 31-46 prompts now carry a SIDE RULE line so this does not repeat. Accepted: p22-p23, p25-p30.
+
+Ep 3 panels 31-40 (ingested 2026-12-14): p31-p34 and p36-p40 in, all good; Sakshi's marks check out at full size in p32 (folded left ear, pale left foot, kinked tail) and p37 (her left side). **p35 (Hari kneeling over the dying dog) is not made yet.** Accepted: all nine.
+
+Ep 3 panels 41-46 and p35 (ingested 2026-12-14): all 46 panels of Ep 3 are now in. Order matched the prompts. p46 (young dog, folded left ear, pale left front foot, kinked tail) and p35 (dying old dog, Hari's hand on her) checked at full size: Sakshi's marks are right. No new Fix items. Open Optional dog-foot edits remain: p21, p24 (p05, p08 are Fix, user chose to leave them).

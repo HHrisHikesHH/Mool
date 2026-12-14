@@ -2,515 +2,718 @@
  "pages": [
   {
    "id": "p01",
-   "scene": "5.1",
+   "scene": "1.1",
    "kind": "scene",
    "text": [
-    "एक राजा की सभा। विद्वान ब्राह्मण बैठे हैं। दरवाज़े पर एक कुत्ता।"
+    "तुम्हें फाटक याद है। एक औरत को उसके आदमी की बाँह ने पीछे रोक लिया था, और उसने फिर भी सब सुना था।",
+    "उसके बाद तुलसी कम बोली। उसकी उँगलियाँ तकली पर दिन भर चलती रहीं।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "ECU, eye level, macro 100mm: Extreme close-up of a thin woman's hands spinning cotton thread on a simple hand spindle, the fingers sure and tense, morning light on them.",
    "image": "none",
    "tags": [
+    "documented-prescribed",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A great pillared assembly hall seen from its doorway at dusk: rows of seated learned men in white as dark silhouettes, one lamp, and in the foreground the black silhouette of a lean brown dog at the threshold. Very far, frieze."
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "VIII.416 (‘A wife, a son, and a slave, these three are declared to have no property’), पृ. 326",
+     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
+    }
+   ],
+   "note": "एपिसोड 4 में फाटक पर मनु 8.416 पढ़ा गया था: ‘पत्नी, पुत्र और दास, इन तीनों के पास अपनी कोई संपत्ति नहीं’ (ब्यूलर, 1886)। तुलसी, उसकी चुप्पी और तकली हमारी रचना हैं।"
   },
   {
    "id": "p02",
-   "scene": "5.1",
+   "scene": "1.2",
    "kind": "scene",
    "text": [
-    "घी। पसीना। पुरुषों की आवाज़ें, एक के बाद एक।"
+    "पाँच बरस बीते। क़स्बा वही था, नदी वही।",
+    "विधान अब फाटक पर पढ़ा नहीं जाता था। वह घरों के भीतर उतर चुका था, जैसे पानी नींव में उतरता है।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "EWS splash, low camera, 24mm: A small town of flat-roofed plastered mud-brick houses on a low river bank at first light, seen from across the river, five years later than the town gate scene: one larg",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Dog's-eye view from the threshold: a forest of bare legs and hems of seated men across a polished floor, warm haze of ghee and sweat."
+   "note": "क़स्बा और ‘पाँच बरस’ हमारी रचना हैं। कथा का समय वही है जो एपिसोड 4 का: मनुस्मृति का समय, जिसे ओलिवेल ईसा की दूसरी-तीसरी सदी में रखते हैं।"
   },
   {
    "id": "p03",
-   "scene": "5.1",
+   "scene": "1.3",
    "kind": "scene",
    "text": [
-    "एक औरत खड़ी होती है। गार्गी। उसके पास सवाल हैं।"
+    "माधु बढ़ई की बेटी गौरी पंद्रह की हो गई थी। बाप की छेनी अब उसके हाथ में बड़ी नहीं पड़ती थी।",
+    "पहली रोटी अब वही चौखट पर रखती।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "narrator"
    ],
    "who": [
+    "",
     ""
    ],
+   "brief": "WS, eye level, 35mm: Dawn: a fifteen-year-old girl lays one torn piece of flatbread on the doorstep; her father works at his bench inside; a brown dog waits in the lane.",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A single woman rising among the seated men, upright, head covered with a plain cloth, the only standing figure in the hall; backlit black silhouette with a thin rim."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p04",
-   "scene": "5.1",
+   "scene": "1.4",
    "kind": "scene",
    "text": [
-    "याज्ञवल्क्य। मैं पूछती हूँ।",
-    "पूछ, गार्गी।"
+    "साक्षी रोटी उठाती, और वहाँ ले जाती जहाँ उसे ले जाना होता।",
+    "दाएँ कंधे का जला भर गया था, पर वहाँ बाल नहीं लौटे थे। खाल चिकनी और पीली थी, जैसे किसी ने मुहर लगा दी हो।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "CU, dog height, 85mm: Close view of a brown village dog's head and right shoulder as she carries a torn piece of flatbread in her mouth; an old healed burn scar, a pale smooth hairless patch, ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p05",
+   "scene": "1.5",
+   "kind": "scene",
+   "text": [
+    "उस बरस श्रुतदेव के घर से बुलावा आया: वही श्रुतदेव, जिनकी आवाज़ फाटक पर गूँजी थी।",
+    "पिछवाड़े के कमरे की खिड़की पर जाली चाहिए थी। घर में नई बहू आई थी।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "MS two-shot, eye level, 35mm: A servant in a clean white wrap stands at the carpenter's threshold describing a small square window with his hands; the carpenter listens, wiping his hands.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p06",
+   "scene": "1.6",
+   "kind": "scene",
+   "text": [
+    "माधु ने जाली ऐसी काटी कि हवा भीतर आए, नज़र नहीं।",
+    "फिर उस पर लाख चढ़ाई। लाल।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "Insert CU, eye level, 85mm: Close view of a carpenter's thick hands brushing molten deep-red lac onto a small carved square wooden window lattice lying on a bench, the lac pot steaming beside it. TH",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p07",
+   "scene": "1.7",
+   "kind": "scene",
+   "text": [
+    "दोपहर को गौरी बाप की रोटी लेकर पिछली गली में आई। जाली के पीछे से एक आँख उसे देख रही थी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS, eye level, 35mm: Noon: a fifteen-year-old girl carrying a cloth bundle has stopped in the lane and looks at the small red lattice window, behind which one dark eye is watching her. THE RE",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p08",
+   "scene": "1.8",
+   "kind": "scene",
+   "text": [
+    "रेवती बारह बरस की थी। ब्याह को तीन महीने हुए थे; दूल्हा तीस का था। विधान में यही जोड़ी गिनाई गई थी।",
+    "तू दिन भर यहाँ अकेली क्या करती है?",
+    "सुनती हूँ।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "people"
+   ],
+   "who": [
+    "",
+    "गौरी",
+    "रेवती"
+   ],
+   "brief": "MS two-shot, eye level, 50mm, from INSIDE the dim room: From inside the dim back room: a twelve-year-old bride stands at the red lattice, her face lit in small squares of light; through the holes a carpenter's daughter's face ",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "IX.94 (‘A man, aged thirty years, shall marry a maiden of twelve...’)",
+     "url": "https://sacred-texts.com/hin/manu/manu09.htm"
+    }
+   ],
+   "note": "मनु 9.94 (ब्यूलर, 1886): तीस बरस का पुरुष बारह बरस की कन्या से, या चौबीस का आठ बरस की से ब्याह करे। यह विधान है; रेवती का ब्याह हमारी रचना है।"
+  },
+  {
+   "id": "p09",
+   "scene": "1.9",
+   "kind": "scene",
+   "text": [
+    "कमरे की भीतरी दीवार के उस पार श्रुतदेव का आँगन था। सुबह वहाँ लड़के पाठ दोहराते, और रेवती दीवार से कान लगाए बैठी रहती।",
+    "स्त्री के लिए मंत्र नहीं, ऐसा विधान था। दीवार को किसी ने नहीं बताया था।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "MS, eye level, 35mm: A twelve-year-old girl in an ochre wrap sits on the floor of the dim room with her ear pressed to the inner wall, eyes shut, listening to chanting beyond it. THE RED LAC ",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "IX.18 (‘For women no (sacramental) rite (is performed) with sacred texts’)",
+     "url": "https://sacred-texts.com/hin/manu/manu09.htm"
+    },
+    {
+     "id": "baws3",
+     "loc": "Revolution and Counter-Revolution, ‘Woman and the Counter-Revolution’, पृ. 431 (‘Women have no knowledge of religion because they have no right to know the Vedas’) और पृ. 432 (गार्गी, मैत्रेयी: ‘Indian women in pre-Manu's time could rise to the highest pinnacle of learning and education’)"
+    }
+   ],
+   "note": "मनु 9.18 (ब्यूलर, 1886): स्त्रियों के संस्कार मंत्रों के साथ नहीं होते, यही नियम है। आंबेडकर: ‘स्त्रियों को धर्म का ज्ञान नहीं, क्योंकि उन्हें वेद जानने का अधिकार नहीं’ (खंड 3, पृ. 431)। दीवार से सुनना हमारी रचना है।"
+  },
+  {
+   "id": "p10",
+   "scene": "1.10",
+   "kind": "scene",
+   "text": [
+    "अगले दिन गौरी आधी रोटी लाई और जाली के सबसे नीचे वाले छेद से भीतर सरका दी।",
+    "बढ़ई के घर की? किसी ने देख लिया तो?",
+    "तो कहना, कुतिया लाई थी।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "people"
+   ],
+   "who": [
+    "",
+    "रेवती",
+    "गौरी"
+   ],
+   "brief": "CU two-shot, low camera, 50mm, outside in the lane: A girl's hand pushes half a flatbread through the lowest hole of the red lattice; thin fingers inside take it; a brown dog sits at the foot of the wall looking up. THE RE",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p11",
+   "scene": "1.11",
+   "kind": "scene",
+   "text": [
+    "फिर यह रोज़ का हुआ। रोटी भीतर जाती, बाहर एक कथा आती।",
+    "जो रेवती दीवार से सुनती, वह जाली से निकल जाता।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WS, eye level, 35mm: Afternoon: a girl sits in the empty lane with her back against the wall under the red lattice window, head tilted back to listen to a voice inside; a dog sleeps across he",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p12",
+   "scene": "1.12",
+   "kind": "scene",
+   "text": [
+    "एक ऋषि घर छोड़ने लगे, तो पत्नी से बोले: जो है, उसका बँटवारा कर देता हूँ। मैत्रेयी ने पूछा, धन से भरी पूरी धरती मेरी हो जाए, तो क्या मैं अमर हो जाऊँगी? नहीं? तो जिससे अमर न होऊँ, उसका मैं क्या करूँ?",
+    "हमें कोई आधी रोटी नहीं देता, और वह पूरी धरती लौटा रही थी!"
    ],
    "voices": [
     "people",
     "people"
    ],
    "who": [
-    "गार्गी",
-    "याज्ञवल्क्य"
+    "रेवती",
+    "गौरी"
    ],
+   "brief": "MS two-shot, eye level, 50mm, from the lane: Two girls talk through the red lattice window: the one outside laughs with her head thrown back; the one inside tells a story with one raised hand. THE RED LAC OF THE LAT",
    "image": "none",
    "tags": [
+    "documented-text",
     "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The woman and the old sage facing each other across the hall floor, the sage seated and calm, the woman standing; the seated men as a dark ring around them."
-  },
-  {
-   "id": "p05",
-   "scene": "5.1",
-   "kind": "scene",
-   "text": [
-    "वह पूछती है। वह जवाब देता है। वह फिर पूछती है। हर जवाब के बाद सभा थोड़ी और सीधी बैठ जाती है।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A wide frieze of the hall: the standing woman at the centre, the rows of men gradually leaning back, spines straightening, a long line of dark shoulders; bleached light from the doorway."
-  },
-  {
-   "id": "p06",
-   "scene": "5.1",
-   "kind": "scene",
-   "text": [
-    "गार्गी, ज़्यादा मत पूछ। नहीं तो तेरा सिर गिर पड़ेगा।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "याज्ञवल्क्य"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Close on the old sage's face, calm, one eye catching the light, not angry; the woman's shoulder out of focus in the foreground."
-  },
-  {
-   "id": "p07",
-   "scene": "5.1",
-   "kind": "source",
-   "text": [
-    "ज़्यादा मत पूछ, नहीं तो तेरा सिर गिर पड़ेगा।"
-   ],
-   "voices": [
-    "record"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "documented-text"
    ],
    "sources": [
-    "bu-muller1884"
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक II, 4, 1–3 (‘if this whole earth, full of wealth, belonged to me’; ‘What should I do with that by which I do not become immortal?’), पृ. 108–109",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15061.htm"
+    }
    ],
-   "note": "बृहदारण्यक उपनिषद 3.6 (मैक्स म्यूलर का अनुवाद, SBE 15: \"Do not ask too much, lest thy head should fall off\")। ओलिवेल का अनुवाद (\"shatter apart\") अभी पढ़ा नहीं गया। सभा का दृश्य और बाक़ी बातें हमारी रचना हैं।"
-  },
-  {
-   "id": "p08",
-   "scene": "5.1",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Silence: the woman's face, still, lit on one side, her mouth closed, eyes open."
-  },
-  {
-   "id": "p09",
-   "scene": "5.1",
-   "kind": "scene",
-   "text": [
-    "वह बैठ जाती है। उसकी साँस की गंध बदलती नहीं। बस ठहर जाती है।"
-   ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Dog's-eye view: the woman's bare feet folding under her as she sits, the hem of her cloth settling in the dust of the floor; a pale grey smell-haze."
-  },
-  {
-   "id": "p10",
-   "scene": "5.1",
-   "kind": "scene",
-   "text": [
-    "सभा आगे बढ़ गई। एक और पूछने वाला। एक और जवाब।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The hall from above and far: small figures standing and sitting in turn, the lamps burning lower; time passing as three different lamp-heights in one frame."
-  },
-  {
-   "id": "p11",
-   "scene": "5.1",
-   "kind": "scene",
-   "text": [
-    "वह फिर उठी।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The woman rising a second time, now with her cloth drawn back from her head, her hands empty at her sides, facing the sage across the whole length of the hall; very far, tiny against huge pillars."
-  },
-  {
-   "id": "p12",
-   "scene": "5.1",
-   "kind": "source",
-   "text": [
-    "ब्राह्मणो, मैं इससे दो सवाल पूछूँगी।",
-    "जैसे काशी या विदेह का कोई योद्धा-पुत्र ढीली प्रत्यंचा चढ़ाकर दो पैने तीर हाथ में ले ले, वैसे मैं दो सवालों के साथ तुमसे लड़ने उठी हूँ।"
-   ],
-   "voices": [
-    "record",
-    "record"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "documented-text"
-   ],
-   "sources": [
-    "bu-muller1884"
-   ],
-   "note": "बृहदारण्यक उपनिषद 3.8 (म्यूलर: \"Venerable Brahmanas, I shall ask him two questions\"; \"as the son of a warrior from the Kasis or Videhas might string his loosened bow … take two pointed foe-piercing arrows in his hand … I have risen to fight thee with two questions\")। हिंदी भावानुवाद हमारा।"
+   "note": "बृहदारण्यक उपनिषद 2.4.1–3 (मैक्स मूलर, 1884): याज्ञवल्क्य घर छोड़ते हुए संपत्ति बाँटना चाहते हैं; मैत्रेयी पूछती है कि धन से भरी पूरी धरती से क्या वह अमर होगी, और कहती है, ‘जिससे मैं अमर न होऊँ, उसका मैं क्या करूँ?’ रेवती का सुनाना और गौरी की हँसी हमारी रचना हैं।"
   },
   {
    "id": "p13",
-   "scene": "5.1",
+   "scene": "1.13",
    "kind": "scene",
    "text": [
-    "सब चुप। ताड़ का पंखा हिलता रहा। उसके हाथ नहीं काँपे।"
+    "रेवती हँसी, मुँह पर हाथ दबाकर। उस घर में हँसी की भी आवाज़ होती थी, और आवाज़ों पर कान।"
    ],
    "voices": [
-    "sakshi"
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "CU, eye level, 85mm, from INSIDE: Close view of a twelve-year-old girl laughing with her hand pressed hard over her mouth, eyes wet with laughter, glancing sideways at the wall behind which people may hea",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Close on the woman's two open hands at her sides, perfectly still, in front of a blur of men's dark robes; a single palm-leaf fan swaying out of focus above."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p14",
-   "scene": "5.1",
-   "kind": "source",
+   "scene": "1.14",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "ECU silence, eye level, 100mm: Extreme close-up of two girls' fingertips touching through one square hole of a red-lacquered wooden lattice, one hand from each side; below it, out of focus, a brown dog",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p15",
+   "scene": "2.1",
+   "kind": "scene",
    "text": [
-    "ब्राह्मणो, अगर तुम उसके आगे झुककर निकल जाओ, तो उसे बड़ी बात समझना।",
-    "ब्रह्म के विषय में उसे कोई नहीं हरा पाएगा।"
+    "उस बरसात बुख़ार आया। श्रुतदेव का बेटा सोमदत्त सात दिन में चला गया।",
+    "चिता क़स्बे के बाहर जली। उसे पुन्ना ने सँभाला: आख़िरी हाथ उसी के थे।"
    ],
    "voices": [
-    "record",
-    "record"
+    "narrator",
+    "narrator"
    ],
    "who": [
     "",
     ""
    ],
-   "image": "none",
-   "tags": [
-    "documented-text"
-   ],
-   "sources": [
-    "bu-muller1884"
-   ],
-   "note": "बृहदारण्यक उपनिषद 3.8, गार्गी के अंतिम शब्द (म्यूलर: \"Venerable Brahmans, you may consider it a great thing, if you get off by bowing before him. No one, I believe, will defeat him in any argument concerning Brahman\")। हिंदी भावानुवाद हमारा। अनुवाद-शब्द ओलिवेल के पाठ से बदल सकते हैं।"
-  },
-  {
-   "id": "p15",
-   "scene": "5.1",
-   "kind": "scene",
-   "text": [
-    "फिर वह चुप हो गई। ग्रंथ यह नहीं बताता कि क्यों।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
+   "brief": "EWS, low camera, 24mm: Outside a small town in the monsoon, by the river: a funeral pyre burns in the middle distance; a lean corpse-burner tends it with a long pole; a group of men in white st",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The woman seated again among the men, small among their dark shapes; the sage at the far end, still; the lamp between them burning."
+   "note": "सोमदत्त की मृत्यु और चिता हमारी रचना हैं। पुन्ना एपिसोड 4 का पात्र है।"
   },
   {
    "id": "p16",
-   "scene": "5.2",
+   "scene": "2.2",
    "kind": "scene",
    "text": [
-    "उसी ऋषि के घर में एक और औरत थी। मैत्रेयी। वह घर छोड़ने वाला था। संपत्ति बँटनी थी।"
+    "रेवती तेरह की थी। अपने आदमी को उसने चार बार देखा था।"
    ],
    "voices": [
-    "storyteller"
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "MS, eye level, 35mm: A thirteen-year-old girl sits alone on the floor of the dim room untying the string of small clay beads at her throat, her face blank. THE RED LAC OF THE LATTICE IS THE O",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A modest courtyard house at dawn: the old sage standing at the gate with a staff, two women in the courtyard, one of them turned toward him; far, backlit."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p17",
-   "scene": "5.2",
-   "kind": "source",
+   "scene": "2.3",
+   "kind": "scene",
    "text": [
-    "जिससे मैं अमर न बनूँ, उसका मैं क्या करूँगी?"
+    "तेरहवें दिन आँगन में घर के मर्द बैठे। बात रेवती की थी। रेवती वहाँ नहीं थी।"
    ],
    "voices": [
-    "record"
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "WS, eye level, 35mm: Night in a walled courtyard: four men in white sit in a ring on mats around one small clay lamp, talking low; behind them, a dark doorway leads to a back room.",
    "image": "none",
    "tags": [
-    "documented-text"
+    "invented"
    ],
-   "sources": [
-    "bu-muller1884"
-   ],
-   "note": "बृहदारण्यक उपनिषद 2.4.3 (म्यूलर: \"What should I do with that by which I do not become immortal?\")। संदर्भ: याज्ञवल्क्य गृहस्थ-जीवन छोड़ने से पहले संपत्ति बाँटना चाहते हैं (2.4.1)। हिंदी भावानुवाद हमारा।"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p18",
-   "scene": "5.2",
+   "scene": "2.4",
    "kind": "scene",
    "text": [
-    "दहलीज़ पर मिट्टी। मैत्रेयी के पाँव उस पर रुके। वह वहीं बैठी है, जहाँ वह खड़ा था।"
+    "श्रुतदेव के बड़े भाई भवदत्त ने हिसाब रखा, जैसे बही में अनाज रखा जाता है।",
+    "जवान है। बेऔलाद है। मायका दूर है।",
+    "किसी दूसरे घर गई, तो हमारा ख़ून कहाँ-कहाँ जाएगा, कौन गिनेगा?"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "people",
+    "people"
    ],
    "who": [
-    ""
+    "",
+    "भवदत्त",
+    "भवदत्त"
    ],
+   "brief": "MS, low camera, 50mm: Lamplight from below on a heavy old man in white who counts on the fingers of one hand as he speaks, calm as a man reckoning grain; a tall man beside him listens with low",
    "image": "none",
    "tags": [
+    "inferred",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Low, dog's-eye: a woman's feet resting at the house threshold, the dust marked with the print of another pair of feet that lead away toward a pale road."
+   "sources": [
+    {
+     "id": "baws1",
+     "loc": "Castes in India (1916), पृ. 11: ‘First: burn her on the funeral pyre of her deceased husband and get rid of her.’ / ‘The second remedy is to enforce widowhood on her for the rest of her life.’"
+    }
+   ],
+   "note": "भवदत्त का ‘हिसाब’ आंबेडकर के 1916 के तर्क से बना है: जो जाति अपने भीतर ही ब्याह करे, उसे पति खो चुकी स्त्री को ‘ठिकाने लगाना’ पड़ता है, ताकि वह जाति के बाहर न जाए (खंड 1, पृ. 11)। यह उनका विश्लेषण है, किसी घर का अभिलेख नहीं। संवाद हमारे हैं।"
   },
   {
    "id": "p19",
-   "scene": "5.3",
+   "scene": "2.5",
    "kind": "scene",
    "text": [
-    "कथाएँ एक और कमरे की चलती हैं। एक सभा। जुए के बाद।"
+    "श्रुतदेव ने वही किया जो वे जानते थे: विधान दोहराया। धीमे, जैसे कोई वैद्य परहेज़ बताता है।",
+    "फूल, कंद और फल खाकर देह सुखाए। किसी दूसरे पुरुष का नाम तक मुँह पर न लाए। मरने तक सहे, संयम से।",
+    "यही उसकी रक्षा है।"
    ],
    "voices": [
-    "storyteller"
+    "narrator",
+    "people",
+    "people"
    ],
    "who": [
-    ""
+    "",
+    "श्रुतदेव",
+    "श्रुतदेव"
    ],
+   "brief": "CU, eye level, 85mm: Close view of a tall grave teacher's face in lamplight, speaking softly with half-closed eyes as if reciting a remedy, one open hand lifted a little.",
    "image": "none",
    "tags": [
+    "documented-prescribed",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A vast dark hall of a royal court at night, rows of crowned men as silhouettes seated on both sides of a long aisle, a single torch; very far, huge pillars."
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "V.157–158 (‘let her emaciate her body by (living on) pure flowers, roots, and fruit’; ‘she must never even mention the name of another man’; ‘Until death let her be patient’)",
+     "url": "https://sacred-texts.com/hin/manu/manu05.htm"
+    },
+    {
+     "id": "manu-buhler1886",
+     "loc": "IX.3 (‘Her father protects (her) in childhood...’); V.147–148",
+     "url": "https://sacred-texts.com/hin/manu/manu09.htm"
+    }
+   ],
+   "note": "मनु 5.157–158 (ब्यूलर, 1886): पति के मरने पर स्त्री ‘चाहे तो’ (at her pleasure) फूल, कंद और फल खाकर देह सुखाए; किसी दूसरे पुरुष का नाम तक न ले, मरने तक सहनशील, संयमी और पवित्र रहे। ‘रक्षा’ मनु 9.3 और 5.147–148 से है: बचपन में पिता, यौवन में पति, बुढ़ापे में पुत्र रक्षा करें; स्त्री कभी स्वतंत्र न रहे। हिंदी भावानुवाद हमारा है।"
   },
   {
    "id": "p20",
-   "scene": "5.3",
+   "scene": "2.6",
    "kind": "scene",
    "text": [
-    "एक औरत को पुरुषों की सभा में लाया गया है। द्रौपदी।"
+    "दीवार ने यह भी पहुँचा दिया, जैसे पाठ पहुँचाती थी।"
    ],
    "voices": [
-    "storyteller"
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "CU, eye level, 85mm: Close view in near darkness of a thirteen-year-old girl's face, her cheek pressed against a plastered wall, eyes wide open, listening.",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A woman standing alone in the middle of the long aisle of the hall, dishevelled, upright, hands at her sides, the whole court turned toward her as dark masses; backlit."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p21",
-   "scene": "5.3",
+   "scene": "2.7",
    "kind": "scene",
    "text": [
-    "दरवाज़े पर एक कुत्ता। भीतर पुरुषों की गंध, पसीना, मदिरा। और एक औरत का ग़ुस्सा, जो अब भी सीधा खड़ा है।"
+    "उस दिन से रेवती की थाली में कंद और फल आए। दिन में एक बार।",
+    "श्लोक में एक छोटा-सा शब्द था: ‘चाहे तो’। आँगन में वह किसी को याद नहीं रहा।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "Insert CU, eye level, 85mm: Close view of a small clay bowl on an earth floor holding two boiled roots and one small fruit; beside it a broken string of clay beads; a thin girl's hand rests near it ",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "V.157–158 (‘let her emaciate her body by (living on) pure flowers, roots, and fruit’; ‘she must never even mention the name of another man’; ‘Until death let her be patient’)",
+     "url": "https://sacred-texts.com/hin/manu/manu05.htm"
+    }
+   ],
+   "note": "मनु 5.157 (ब्यूलर, 1886) देह सुखाने को विधवा की इच्छा पर छोड़ता है: ‘At her pleasure let her emaciate her body by (living on) pure flowers, roots, and fruit’। दूसरे पुरुष का नाम न लेना (5.157) और मरने तक संयम (5.158) ‘must’ हैं। घर का ‘चाहे तो’ भूल जाना, और ‘दिन में एक बार’, हमारी रचना है।"
+  },
+  {
+   "id": "p22",
+   "scene": "2.8",
+   "kind": "scene",
+   "text": [
+    "गौरी रोटी के टुकड़े करती और जाली के छेदों से एक-एक भीतर सरकाती। रेवती अँधेरे में खाती, चबाने की आवाज़ भी दबाकर।"
+   ],
+   "voices": [
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "CU two-shot, eye level, 50mm, from the lane: Dusk: a girl tears a flatbread into small pieces and pushes them one by one through the holes of the red lattice; a thin hand inside takes them; a dog presses against her",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Dog's-eye view at the doorway of the dark hall: rows of bare feet and gem-set sandals, a long aisle toward a distant standing woman, hazes of sweat and wine in dull yellow-grey."
-  },
-  {
-   "id": "p22",
-   "scene": "5.3",
-   "kind": "scene",
-   "text": [
-    "पहले उन्होंने अपने को दाँव पर लगाया था, या मुझे? बताइए।"
-   ],
-   "voices": [
-    "people"
-   ],
-   "who": [
-    "द्रौपदी"
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Close on the standing woman's face, lit from the side, eyes level, no tears, speaking to the whole hall."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p23",
-   "scene": "5.3",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Silence: the elders of the court seated in a row, their heads lowered, faces in shadow; one old man looking at the floor."
-  },
-  {
-   "id": "p24",
-   "scene": "5.3",
+   "scene": "2.9",
    "kind": "scene",
    "text": [
-    "इनके सवाल का जवाब दीजिए। नहीं तो यह हमारे कुल की हार है।"
+    "पति को देवता मानना है, गुण हों या न हों। ऐसा लिखा है।",
+    "चार बार देखा था उन्हें, गौरी। चार बार के देवता के लिए उम्र भर का उपवास।"
    ],
    "voices": [
+    "people",
     "people"
    ],
    "who": [
-    "विकर्ण"
+    "रेवती",
+    "रेवती"
    ],
+   "brief": "CU, eye level, 85mm, from the lane through the lattice: Close view through the red lattice of a thin thirteen-year-old widow's face, hair loose and unoiled, speaking steadily, dry-eyed. THE RED LAC OF THE LATTICE IS THE ONLY R",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "V.154 (‘a husband must be constantly worshipped as a god by a faithful wife’)",
+     "url": "https://sacred-texts.com/hin/manu/manu05.htm"
+    }
+   ],
+   "note": "मनु 5.154 (ब्यूलर, 1886): पति गुणहीन हो, तब भी पतिव्रता पत्नी उसे सदा देवता की तरह पूजे। आंबेडकर इसी श्लोक को उद्धृत करते हैं (खंड 3, पृ. 432)। रेवती के शब्द हमारे हैं।"
+  },
+  {
+   "id": "p24",
+   "scene": "2.10",
+   "kind": "scene",
+   "text": [
+    "उस शाम गौरी ने बदले में एक कथा दी। मेले में एक सूत गाता था, और उसकी कथा के आगे कोई दीवार नहीं थी।",
+    "एक राजा जुए में सब हार गया: राज, भाई, फिर ख़ुद को। फिर उसने पत्नी को दाँव पर लगाया।"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "गौरी"
+   ],
+   "brief": "CU two-shot, eye level, 50mm, from the lane: Dusk: the girl outside tells a story through the red lattice with both hands moving like a singer's; the thin girl inside listens hard. THE RED LAC OF THE LATTICE IS THE ",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A young prince rising from the seated men and stepping forward into the aisle, one arm raised, a lone standing silhouette among the seated; the court around him motionless."
+   "note": "गौरी का कथा सुनाना और मेले का सूत हमारी रचना हैं। महाभारत की कथा मंदिर-आँगन के बाहर गाई-सुनाई जाती रही; यहाँ यह केवल कथा की बात है, किसी तारीख़ का दावा नहीं।"
   },
   {
    "id": "p25",
-   "scene": "5.3",
+   "scene": "2.11",
    "kind": "scene",
    "text": [
-    "बैठ जा, विकर्ण। तू अभी बच्चा है।"
+    "द्रौपदी को बालों से खींचकर सभा में लाया गया, एक ही वस्त्र में।",
+    "जाकर उस जुआरी से पूछो: पहले किसे हारा, ख़ुद को या मुझे?"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "द्रौपदी"
+   ],
+   "brief": "WS, low camera, 35mm: The told legend: a queen in a single plain cloth, her long hair loose and dishevelled from being dragged, stands upright and alone in the middle of a long pillared hall f",
+   "image": "none",
+   "tags": [
+    "tradition",
+    "documented-text"
+   ],
+   "sources": [
+    {
+     "id": "mbh-ce-sabha",
+     "loc": "2.60.7 (‘किं नु पूर्वं पराजैषीर् आत्मानं मां नु भारत’), 2.60.22 (दुःशासन ‘जग्राह केशेषु’), 2.60.40 (भीष्म: ‘न धर्मसौक्ष्म्यात् सुभगे विवेक्तुं शक्नोमि ते प्रश्नम् इमं यथावत्’)",
+     "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
+    },
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)",
+     "url": "https://sacred-texts.com/hin/m02/m02066.htm"
+    }
+   ],
+   "note": "महाभारत, सभा पर्व, पुणे आलोचनात्मक संस्करण (एजर्टन, 1944) 2.60.7: द्रौपदी पूछती है, ‘पहले किसे हारा, ख़ुद को या मुझे?’; 2.60.22: दुःशासन उसे बालों से पकड़ता है। गांगुली के अनुवाद (प्रचलित पाठ) में यह Section LXVI है, जहाँ वह ‘एक ही वस्त्र’ में है (पृ. 127)। यह महाकाव्य की परंपरा है, इतिहास नहीं। हिंदी भावानुवाद हमारा है।"
+  },
+  {
+   "id": "p26",
+   "scene": "2.12",
+   "kind": "scene",
+   "text": [
+    "सभा में बड़े-बूढ़े बैठे थे। सबसे बड़े ने इतना कहा: धर्म सूक्ष्म है; मैं तेरे प्रश्न का ठीक उत्तर नहीं दे सकता।",
+    "एक ही युवक बोला, विकर्ण: जो ख़ुद को पहले हार चुका, वह पत्नी को दाँव पर नहीं लगा सकता; वह जीती नहीं गई। उसे चुप करा दिया गया।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "MS, eye level, 50mm: The told legend: in a pillared hall a very old white-bearded elder sits with lowered eyes, one hand half lifted; across from him a young prince has half risen from his se",
+   "image": "none",
+   "tags": [
+    "tradition",
+    "documented-text"
+   ],
+   "sources": [
+    {
+     "id": "mbh-ce-sabha",
+     "loc": "2.60.7 (‘किं नु पूर्वं पराजैषीर् आत्मानं मां नु भारत’), 2.60.22 (दुःशासन ‘जग्राह केशेषु’), 2.60.40 (भीष्म: ‘न धर्मसौक्ष्म्यात् सुभगे विवेक्तुं शक्नोमि ते प्रश्नम् इमं यथावत्’)",
+     "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
+    },
+    {
+     "id": "mbh-ce-sabha",
+     "loc": "2.61.12 (विकर्ण बोलता है), 2.61.17 (राजा ‘साधु या असाधु’ कुछ नहीं बोले), 2.61.23–24 (‘जितेन पूर्वं चानेन पाण्डवेन कृतः पणः’; ‘मन्ये न विजिताम् इमाम्’), 2.61.26 (कर्ण क्रोध में)",
+     "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
+    },
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)",
+     "url": "https://sacred-texts.com/hin/m02/m02066.htm"
+    },
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVII (पृ. 130–135): विकर्ण, ‘having first lost himself offered her as a stake… I regard Draupadi as not won’; राजा चुप; कर्ण की फटकार",
+     "url": "https://sacred-texts.com/hin/m02/m02067.htm"
+    }
+   ],
+   "note": "आलोचनात्मक संस्करण 2.60.40: भीष्म, ‘धर्म की सूक्ष्मता के कारण मैं तेरे प्रश्न का ठीक-ठीक निर्णय नहीं कर सकता’ (गांगुली LXVI: ‘morality is subtle’, पृ. 129)। 2.61.12–24: विकर्ण का तर्क कि पांडव ख़ुद हारने के बाद दाँव लगा रहा था, इसलिए वह उसे जीती हुई नहीं मानता; 2.61.17: राजा कुछ नहीं बोले (गांगुली LXVII)। फिर कर्ण उसे झिड़कता है (2.61.26 आगे)। हिंदी भावानुवाद हमारा है।"
+  },
+  {
+   "id": "p27",
+   "scene": "2.13",
+   "kind": "scene",
+   "text": [
+    "तीन के पास अपना धन नहीं होता: दास, शिष्य, और वह स्त्री जो स्वतंत्र नहीं।"
    ],
    "voices": [
     "people"
@@ -518,119 +721,967 @@
    "who": [
     "कर्ण"
    ],
+   "brief": "CU, low camera, 85mm: The told legend: a powerful seated man with a heavy jaw speaks flatly, one fist on his knee; behind him, out of focus, a young man sits back down.",
    "image": "none",
    "tags": [
-    "invented"
+    "tradition",
+    "documented-text"
    ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "A broad armoured warrior turning in his seat toward the young prince, one hand cutting the air downward; hard side light."
-  },
-  {
-   "id": "p26",
-   "scene": "5.3",
-   "kind": "scene",
-   "text": [
-    "पहरेदार उसे दरवाज़े से खदेड़ता है। वह बाहर जाती है। फिर दरवाज़े पर लौट आती है।"
+   "sources": [
+    {
+     "id": "mbh-ce-sabha",
+     "loc": "2.63.1 (कर्ण: ‘त्रयः किलेमे अधना भवन्ति दासः शिष्यश् चास्वतन्त्रा च नारी’)",
+     "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
+    },
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXX, पृ. 137: ‘the slave, the son, and the wife are always dependent. They cannot earn wealth, for whatever they earn belongeth to their master’",
+     "url": "https://sacred-texts.com/hin/m02/m02070.htm"
+    },
+    {
+     "id": "manu-buhler1886",
+     "loc": "VIII.416 (‘A wife, a son, and a slave, these three are declared to have no property’), पृ. 326",
+     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
+    }
    ],
-   "voices": [
-    "sakshi"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The guard swinging a stick at the dog at the great doorway, the dog small and low in the dust, and in the next beat of the same frame the dog returning to the same spot; a double-exposure frieze, lean brown dog, black silhouettes."
-  },
-  {
-   "id": "p27",
-   "scene": "5.3",
-   "kind": "scene",
-   "text": [
-    "कथा में आगे धृतराष्ट्र वर देते हैं, और द्रौपदी छूट जाती है। सवाल अपनी जगह रहता है।"
-   ],
-   "voices": [
-    "storyteller"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The same long hall at the end of the night, torches burnt low, the aisle empty, the seated men beginning to rise as dark shapes; the woman gone from the frame."
+   "note": "आलोचनात्मक संस्करण 2.63.1, कर्ण: ‘तीन के पास धन नहीं होता: दास, शिष्य, और अस्वतंत्र स्त्री’। गांगुली के प्रचलित पाठ (Section LXX, पृ. 137) में ‘the slave, the son, and the wife’ है। मनु 8.416 में यही विधान ‘पत्नी, पुत्र और दास’ के रूप में है (ब्यूलर, 1886, पृ. 326)।"
   },
   {
    "id": "p28",
-   "scene": "5.4",
-   "kind": "find",
+   "scene": "2.14",
+   "kind": "scene",
    "text": [
-    "इतिहासकार उमा चक्रवर्ती का तर्क: जाति की शुद्धता औरत की देह पर टिकी है।",
-    "उसे कहाँ जाना है, किससे मिलना है, किससे संतान होनी है, यह तय करने से जाति बची रहती है।",
-    "इसे वे ‘ब्राह्मणवादी पितृसत्ता’ कहती हैं। यह एक विद्वान की व्याख्या है, ग्रंथ का वाक्य नहीं।"
+    "हमारे आँगन में भी यही पढ़ाया जाता है: पत्नी, बेटा और दास, तीनों का अपना कुछ नहीं।",
+    "फाटक पर भी चिल्लाया गया था। अम्मा ने सुना था।"
    ],
    "voices": [
-    "record",
-    "record",
-    "record"
+    "people",
+    "people"
    ],
    "who": [
-    "",
-    "",
-    ""
+    "रेवती",
+    "गौरी"
    ],
+   "brief": "CU two-shot, eye level, 85mm, from the lane: Last dusk: through the red lattice a thin girl's face is very still; the girl outside looks at her, her own face changing as she understands. THE RED LAC OF THE LATTICE I",
    "image": "none",
    "tags": [
-    "inferred"
+    "documented-prescribed",
+    "invented"
    ],
    "sources": [
-    "chakravarti1993"
+    {
+     "id": "manu-buhler1886",
+     "loc": "VIII.416 (‘A wife, a son, and a slave, these three are declared to have no property’), पृ. 326",
+     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
+    },
+    {
+     "id": "mbh-ce-sabha",
+     "loc": "2.63.1 (कर्ण: ‘त्रयः किलेमे अधना भवन्ति दासः शिष्यश् चास्वतन्त्रा च नारी’)",
+     "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
+    }
    ],
-   "note": "उमा चक्रवर्ती, \"Conceptualising Brahmanical Patriarchy in Early India\", Economic and Political Weekly (1993)। हमने उनके तर्क का सार लिखा है; लेख पूरा पढ़ा नहीं गया, पन्ना-संख्या जाँचनी बाक़ी है।"
+   "note": "एक ही बात तीन जगह: महाकाव्य की सभा में (कर्ण, 2.63.1: दास, शिष्य, अस्वतंत्र स्त्री), धर्मशास्त्र में (मनु 8.416: पत्नी, पुत्र, दास), और एपिसोड 4 में फाटक पर। रेवती और गौरी के शब्द हमारे हैं।"
   },
   {
    "id": "p29",
-   "scene": "5.4",
+   "scene": "2.15",
    "kind": "scene",
    "text": [
-    "सभा ख़ाली होती है। दरवाज़े पर वह बैठी है। भीतर एक कोने में एक औरत अब भी खड़ी है।"
+    "घर लौटकर गौरी ने माँ से पूछा। तुलसी कातती रही।",
+    "अम्मा, बापू न रहे, तो तू भी कंद खाएगी?",
+    "हमारे यहाँ औरत फिर घर बसा लेती है।",
+    "उनके यहाँ क्यों नहीं?",
+    "उनकी औरत के भीतर उनकी जात रहती है। उसे वे बाहर नहीं जाने देते।"
    ],
    "voices": [
-    "sakshi"
+    "narrator",
+    "people",
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "",
+    "गौरी",
+    "तुलसी",
+    "गौरी",
+    "तुलसी"
+   ],
+   "brief": "MS two-shot, eye level, 35mm: Night: a mother sits spinning thread by one lamp without looking up; her fifteen-year-old daughter sits close beside her, asking something.",
+   "image": "none",
+   "tags": [
+    "inferred",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "baws1",
+     "loc": "Castes in India (1916), पृ. 11: ‘First: burn her on the funeral pyre of her deceased husband and get rid of her.’ / ‘The second remedy is to enforce widowhood on her for the rest of her life.’"
+    },
+    {
+     "id": "chakravarti1993",
+     "loc": "पृ. 579: ‘The purity of women has a centrality in brahmanical patriarchy, as we shall see, because the purity of caste is contingent upon it.’"
+    }
+   ],
+   "note": "तुलसी की बात आंबेडकर के तर्क की छाया है: बंद जाति के लिए विधवा का पुनर्विवाह ख़तरा है, क्योंकि वह जाति की सीमा तोड़ सकता है (खंड 1, पृ. 11)। उमा चक्रवर्ती (EPW, 3 अप्रैल 1993, पृ. 579): ब्राह्मणवादी पितृसत्ता में स्त्री की ‘पवित्रता’ केंद्र में है, ‘because the purity of caste is contingent upon it’। ‘हमारे यहाँ औरत फिर घर बसा लेती है’ एक पात्र का कथन है, किसी ख़ास जाति का ऐतिहासिक दावा नहीं।"
+  },
+  {
+   "id": "p30",
+   "scene": "2.16",
+   "kind": "scene",
+   "text": [
+    "उस रात तकली देर तक चली।"
+   ],
+   "voices": [
+    "narrator"
    ],
    "who": [
     ""
    ],
+   "brief": "WS silence, eye level, 35mm: Late night: a woman's spindle still turns by a guttering lamp; her daughter lies awake on a mat with open eyes.",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "The emptied hall at dawn: the lean brown dog seated at the threshold in the foreground, black against the bleached sky; far inside, a single standing woman as a tiny silhouette in the aisle, facing the empty seats."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p30",
-   "scene": "5.4",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
+   "id": "p31",
+   "scene": "3.1",
+   "kind": "scene",
+   "text": [
+    "एक शाम रेवती ने कथा नहीं सुनाई। उसने पाठ सिखाना शुरू किया, जैसे आँगन में लड़कों को सिखाया जाता था: पद-पद, सुर के साथ।",
+    "यह पूरा याद रखना। मेरे बाद भी।"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "रेवती"
+   ],
+   "brief": "CU two-shot, eye level, 50mm, from the lane: Dusk: through the red lattice a thin girl inside marks time with one raised finger like a teacher; the girl outside has her ear to the lattice, eyes closed, lips moving a",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य हमारी रचना है।",
-   "brief": "Silence: the standing woman's profile in the empty hall, a thin rim of dawn light on her cheek; nothing else."
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p32",
+   "scene": "3.2",
+   "kind": "scene",
+   "text": [
+    "विदेह के राजा जनक ने हज़ार गायें घेरीं, और हर एक के सींगों पर सोना बँधवाया। कहा: तुममें जो सबसे बड़ा ज्ञानी हो, ले जाए।",
+    "याज्ञवल्क्य ने अपने शिष्य से कहा: हाँक ले चल। सभा भड़क उठी।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "EWS splash, low camera, 24mm: The told legend: an ancient open assembly ground at a king's sacrifice; a vast herd of a thousand cows penned together, each pair of horns tied with small pale gold ornam",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "tradition"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 1, 1–2 (जनक की हज़ार गायें, ‘Drive them away, my dear’), पृ. 121",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15064.htm"
+    }
+   ],
+   "note": "बृहदारण्यक उपनिषद 3.1.1–2 (मैक्स मूलर, 1884): विदेह के जनक ने हज़ार गायें घेरीं, हर जोड़ी सींग पर दस पाद सोना बँधा; याज्ञवल्क्य ने शिष्य से कहा, ‘हाँक ले चल’, और ब्राह्मण भड़क उठे। यह उपनिषद की कथा है; सभा का कोई ऐतिहासिक साल नहीं मिलता।"
+  },
+  {
+   "id": "p33",
+   "scene": "3.3",
+   "kind": "scene",
+   "text": [
+    "प्रश्न करने वालों में एक स्त्री थी: गार्गी वाचक्नवी।",
+    "यह सब जल में ताने-बाने-सा बुना है। तो जल किसमें बुना है?",
+    "वह पूछती गई, लोक के पार लोक, जब तक ब्रह्म तक न पहुँची।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "",
+    "गार्गी",
+    ""
+   ],
+   "brief": "WS, low camera, 35mm: The told legend: in an assembly of seated learned men, one tall upright woman stands among them, one hand open, asking a question of a lean sage who sits facing her; ever",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "tradition"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 6, 1 (‘Do not ask too much, lest thy head should fall off’; ‘After that Gârgî Vâkaknavî held her peace’), पृ. 130–131",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15069.htm"
+    }
+   ],
+   "note": "बृहदारण्यक 3.6.1: गार्गी वाचक्नवी पूछती है, ‘यह सब जल में ताने-बाने की तरह बुना है, तो जल किसमें?’ और फिर हवा, आकाश, लोक-लोक होते हुए ब्रह्म तक। भावानुवाद हमारा है।"
+  },
+  {
+   "id": "p34",
+   "scene": "3.4",
+   "kind": "scene",
+   "text": [
+    "गार्गी, अति-प्रश्न मत कर, कहीं तेरा सिर न गिर पड़े।",
+    "उसके बाद गार्गी वाचक्नवी चुप हो गई।"
+   ],
+   "voices": [
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "याज्ञवल्क्य",
+    ""
+   ],
+   "brief": "MS two-shot, eye level, 50mm: The told legend: a lean sage raises one flat hand toward a standing woman in warning, his eyes hard; she stands still, half in shadow, her lips closed.",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "tradition"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 6, 1 (‘Do not ask too much, lest thy head should fall off’; ‘After that Gârgî Vâkaknavî held her peace’), पृ. 130–131",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15069.htm"
+    }
+   ],
+   "note": "बृहदारण्यक 3.6.1 (मैक्स मूलर, 1884, पृ. 131): ‘Do not ask too much, lest thy head should fall off’, और ‘उसके बाद गार्गी वाचक्नवी चुप हो गई।’"
+  },
+  {
+   "id": "p35",
+   "scene": "3.5",
+   "kind": "scene",
+   "text": [
+    "बस? चुप हो गई?",
+    "उस दिन। फिर वह लौटी।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "गौरी",
+    "रेवती"
+   ],
+   "brief": "CU two-shot, eye level, 50mm, from the lane: Two girls at the red lattice at dusk: the one outside frowns and asks; the one inside answers with steady eyes. THE RED LAC OF THE LATTICE IS THE ONLY RED IN THE PICTURE.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p36",
+   "scene": "3.6",
+   "kind": "scene",
+   "text": [
+    "सभा फिर बैठी, और गार्गी फिर खड़ी हुई।",
+    "जैसे काशी या विदेह का कोई योद्धा-पुत्र उतरा हुआ धनुष फिर चढ़ाए, और बेधने वाले दो नुकीले तीर हाथ में लेकर उठे, वैसे ही मैं दो प्रश्न लेकर तुम्हारे सामने उठी हूँ।"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "गार्गी"
+   ],
+   "brief": "EWS splash, low camera, 24mm: The told legend, the great moment: a tall woman rises alone from an assembly of seated men, backlit, a pure black silhouette with a rim of light; behind her, on the brigh",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "tradition"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 8, 1–2 (‘I shall ask him two questions’; योद्धा-पुत्र और ‘two pointed foe-piercing arrows’), पृ. 136; III, 8, 12 (‘you may consider it a great thing, if you get off by bowing before him’; ‘held her peace’), पृ. 139",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15071.htm"
+    }
+   ],
+   "note": "बृहदारण्यक 3.8.1–2 (मैक्स मूलर, 1884, पृ. 136): गार्गी सभा से कहती है कि वह दो प्रश्न पूछेगी, और स्वयं को काशी या विदेह के उस योद्धा-पुत्र जैसा बताती है जो धनुष चढ़ाकर ‘दो नुकीले, शत्रु-भेदी तीर’ लिए उठता है। भावानुवाद हमारा है।"
+  },
+  {
+   "id": "p37",
+   "scene": "3.7",
+   "kind": "scene",
+   "text": [
+    "उसने दोनों तीर छोड़े। याज्ञवल्क्य ने उत्तर दिए।",
+    "आदरणीय ब्राह्मणो, इन्हें प्रणाम करके छूट जाओ, तो इसे भी बड़ी बात समझना।",
+    "उसके बाद वाचक्नवी फिर चुप हो गई।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "",
+    "गार्गी",
+    ""
+   ],
+   "brief": "WS, eye level, 35mm: The told legend: a tall woman turns to an assembly of seated men and, with an open palm, presents the sage seated opposite her; the men look at one another.",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "tradition"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 8, 1–2 (‘I shall ask him two questions’; योद्धा-पुत्र और ‘two pointed foe-piercing arrows’), पृ. 136; III, 8, 12 (‘you may consider it a great thing, if you get off by bowing before him’; ‘held her peace’), पृ. 139",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15071.htm"
+    }
+   ],
+   "note": "बृहदारण्यक 3.8.12 (मैक्स मूलर, 1884, पृ. 139): ‘इन्हें प्रणाम करके छूट जाओ, तो बड़ी बात समझना’, और ‘उसके बाद वाचक्नवी चुप हो गई।’ ग्रंथ इस चुप्पी का कारण नहीं देता; पढ़ने वाले इसे हार, आदर या चतुराई, अलग-अलग पढ़ते हैं। हम नहीं चुनते।"
+  },
+  {
+   "id": "p38",
+   "scene": "3.8",
+   "kind": "scene",
+   "text": [
+    "हारी या जीती?",
+    "ग्रंथ नहीं बताता। पढ़ने वाले आज तक झगड़ते हैं।",
+    "पर वह उस सभा में खड़ी हुई थी, गौरी। दो बार।"
+   ],
+   "voices": [
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "गौरी",
+    "रेवती",
+    "रेवती"
+   ],
+   "brief": "CU, eye level, 85mm, from the lane: Night: close view of a thin girl's face behind the red lattice, speaking quietly and firmly. THE RED LAC OF THE LATTICE IS THE ONLY RED IN THE PICTURE.",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 8, 1–2 (‘I shall ask him two questions’; योद्धा-पुत्र और ‘two pointed foe-piercing arrows’), पृ. 136; III, 8, 12 (‘you may consider it a great thing, if you get off by bowing before him’; ‘held her peace’), पृ. 139",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15071.htm"
+    }
+   ],
+   "note": "ग्रंथ गार्गी की हार या जीत नहीं कहता: वह दो बार चुप होती है (3.6.1 और 3.8.12)। रेवती और गौरी का संवाद हमारी रचना है।"
+  },
+  {
+   "id": "p39",
+   "scene": "3.9",
+   "kind": "scene",
+   "text": [
+    "...वैसे ही मैं दो प्रश्न लेकर तुम्हारे सामने उठी हूँ।",
+    "‘दो प्रश्न’ पर तेरा सुर गिरता है। ऊपर रख।",
+    "रेवती ने उसे वैसे ही टोका, जैसे आँगन में श्रुतदेव टोकते थे। यह भी उसने दीवार से सीखा था।"
+   ],
+   "voices": [
+    "people",
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "गौरी",
+    "रेवती",
+    ""
+   ],
+   "brief": "CU two-shot, eye level, 50mm, from the lane: At the red lattice a girl outside recites with her chin lifted, marking the beat with one hand; the girl inside raises one finger to correct her pitch, almost smiling. TH",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p40",
+   "scene": "3.10",
+   "kind": "scene",
+   "text": [
+    "उसी शाम श्रुतदेव पिछली गली से लौट रहे थे। उन्होंने अपना पाठ सुना: बढ़ई की लड़की के मुँह से, सही सुर में।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS, eye level, 35mm: Dusk: at the far end of the narrow lane a tall teacher in white has stopped mid-step, his head turned; near the red lattice window a girl recites with her back to him. TH",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p41",
+   "scene": "3.11",
+   "kind": "scene",
+   "text": [
+    "गौरी भागी। साक्षी नहीं भागी। वह जाली के नीचे खड़ी रही, गर्दन के बाल खड़े, और भौंकती रही।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "MS, low camera at dog height, 35mm: Dusk: a girl runs off out of the frame; a brown dog stands four-square under the red lattice with her hackles up, barking at a tall teacher in white who stands still and ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p42",
+   "scene": "3.12",
+   "kind": "scene",
+   "text": [
+    "उस रात श्रुतदेव पहली बार उस कमरे में आए, जहाँ उनके बेटे की विधवा रहती थी।",
+    "किसने सिखाया उसे?",
+    "मैंने।",
+    "और तुझे?",
+    "आपकी दीवार ने।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "",
+    "श्रुतदेव",
+    "रेवती",
+    "श्रुतदेव",
+    "रेवती"
+   ],
+   "brief": "MS two-shot, eye level, 35mm: Night: a tall teacher in white bends his head under the lintel of the back room, a lamp in his hand; a thin thirteen-year-old widow stands against the far wall by the red",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p43",
+   "scene": "3.13",
+   "kind": "scene",
+   "text": [
+    "उन्होंने ऊँचा नहीं बोला। उन्हें कभी ऊँचा बोलने की ज़रूरत नहीं पड़ी थी।",
+    "जो शूद्र को धर्म समझाए, वह उसके साथ असंवृत नरक में डूबता है। ऐसा लिखा है।",
+    "और स्त्री के लिए मंत्र नहीं। यह भी लिखा है।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "people"
+   ],
+   "who": [
+    "",
+    "श्रुतदेव",
+    "श्रुतदेव"
+   ],
+   "brief": "CU, eye level, 85mm: Close view of a tall grave teacher's face lit from below by the lamp in his hand, speaking low and evenly.",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "IV.80–81 (‘he who explains the sacred law (to a Sudra)... will sink together with that (man) into the hell (called) Asamvrita’)",
+     "url": "https://sacred-texts.com/hin/manu/manu04.htm"
+    },
+    {
+     "id": "manu-buhler1886",
+     "loc": "IX.18 (‘For women no (sacramental) rite (is performed) with sacred texts’)",
+     "url": "https://sacred-texts.com/hin/manu/manu09.htm"
+    }
+   ],
+   "note": "मनु 4.80–81 (ब्यूलर, 1886): जो शूद्र को धर्म समझाए या उसे प्रायश्चित्त बताए, वह उसके साथ ‘असंवृत’ नाम के नरक में डूबता है। मनु 9.18: स्त्रियों के लिए मंत्र नहीं। श्रुतदेव का उद्धरण देना हमारी रचना है।"
+  },
+  {
+   "id": "p44",
+   "scene": "3.14",
+   "kind": "scene",
+   "text": [
+    "तेरह बरस की विधवा उठकर खड़ी हुई।",
+    "आप गार्गी को पढ़ाते हैं। उसने कहा था, मैं दो प्रश्न लेकर उठी हूँ। मेरे भी दो हैं।",
+    "पहला: गार्गी आज इस घर में होती, तो किस कमरे में रहती?",
+    "दूसरा द्रौपदी का है: आपका बेटा पहले ख़ुद को हार गया। जो ख़ुद को हार चुका, उसका मुझ पर क्या दाँव बचा? मैं अब किसकी हूँ?"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "",
+    "रेवती",
+    "रेवती",
+    "रेवती"
+   ],
+   "brief": "MS, low camera, 35mm: Night: a thin thirteen-year-old widow stands fully upright with her chin up and speaks to a tall man at the edge of the frame; the lamp throws her shadow huge on the wall",
+   "image": "none",
+   "tags": [
+    "invented",
+    "tradition"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 8, 1–2 (‘I shall ask him two questions’; योद्धा-पुत्र और ‘two pointed foe-piercing arrows’), पृ. 136; III, 8, 12 (‘you may consider it a great thing, if you get off by bowing before him’; ‘held her peace’), पृ. 139",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15071.htm"
+    },
+    {
+     "id": "mbh-ce-sabha",
+     "loc": "2.60.7 (‘किं नु पूर्वं पराजैषीर् आत्मानं मां नु भारत’), 2.60.22 (दुःशासन ‘जग्राह केशेषु’), 2.60.40 (भीष्म: ‘न धर्मसौक्ष्म्यात् सुभगे विवेक्तुं शक्नोमि ते प्रश्नम् इमं यथावत्’)",
+     "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
+    },
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)",
+     "url": "https://sacred-texts.com/hin/m02/m02066.htm"
+    }
+   ],
+   "note": "रेवती के दोनों प्रश्न हमारी रचना हैं: पहला गार्गी के ‘दो प्रश्न’ (बृहदारण्यक 3.8.1–2) के ढाँचे पर, दूसरा द्रौपदी के प्रश्न ‘पहले किसे हारा, ख़ुद को या मुझे?’ (महाभारत, सभा पर्व 2.60.7; गांगुली Section LXVI) के तर्क पर।"
+  },
+  {
+   "id": "p45",
+   "scene": "3.15",
+   "kind": "scene",
+   "text": [
+    "धर्म सूक्ष्म है, रेवती।",
+    "उस सभा में भीष्म ने भी यही कहा था, और यह भी कि वे उत्तर नहीं दे सकते।",
+    "तो पहला?"
+   ],
+   "voices": [
+    "people",
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "श्रुतदेव",
+    "",
+    "रेवती"
+   ],
+   "brief": "MS two-shot, eye level, 50mm: By lamplight a tall old teacher turns his face half away toward the doorway, one hand lifting slightly and dropping; a thin girl stands waiting for an answer.",
+   "image": "none",
+   "tags": [
+    "tradition",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "mbh-ce-sabha",
+     "loc": "2.60.7 (‘किं नु पूर्वं पराजैषीर् आत्मानं मां नु भारत’), 2.60.22 (दुःशासन ‘जग्राह केशेषु’), 2.60.40 (भीष्म: ‘न धर्मसौक्ष्म्यात् सुभगे विवेक्तुं शक्नोमि ते प्रश्नम् इमं यथावत्’)",
+     "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
+    },
+    {
+     "id": "mbh-ganguli",
+     "loc": "सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)",
+     "url": "https://sacred-texts.com/hin/m02/m02066.htm"
+    }
+   ],
+   "note": "भीष्म का उत्तर: ‘धर्म की सूक्ष्मता के कारण मैं तेरे प्रश्न का ठीक निर्णय नहीं कर सकता’ (सभा पर्व 2.60.40; गांगुली Section LXVI, पृ. 129: ‘morality is subtle’)। श्रुतदेव का उसे दोहराना हमारी रचना है।"
+  },
+  {
+   "id": "p46",
+   "scene": "3.16",
+   "kind": "scene",
+   "text": [
+    "अति-प्रश्न मत कर। कहीं...",
+    "बाक़ी पंक्ति उन्होंने नहीं कही। दोनों जानते थे कि वह कहाँ ख़त्म होती है।"
+   ],
+   "voices": [
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "श्रुतदेव",
+    ""
+   ],
+   "brief": "CU two-shot, eye level, 85mm: Close two-shot by lamplight: a tall old teacher's mouth just closing on an unfinished sentence, his eyes troubled; a thin girl's face looks straight back at him, unmoving",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 6, 1 (‘Do not ask too much, lest thy head should fall off’; ‘After that Gârgî Vâkaknavî held her peace’), पृ. 130–131",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15069.htm"
+    }
+   ],
+   "note": "श्रुतदेव गार्गी को दी गई चेतावनी दोहराते हैं (बृहदारण्यक 3.6.1): ‘अति-प्रश्न मत कर, कहीं तेरा सिर न गिर पड़े।’ उनका पंक्ति अधूरी छोड़ना हमारी रचना है।"
+  },
+  {
+   "id": "p47",
+   "scene": "3.17",
+   "kind": "scene",
+   "text": [
+    "उसके बाद रेवती चुप हो गई।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS silence, eye level, 35mm: Night: a thin girl sits small on the floor of the dark room, hands in her lap, eyes open; the doorway is empty; moonlight falls through the red lattice. THE RED LAC OF TH",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 6, 1 (‘Do not ask too much, lest thy head should fall off’; ‘After that Gârgî Vâkaknavî held her peace’), पृ. 130–131",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15069.htm"
+    }
+   ],
+   "note": "उपनिषद का वाक्य ‘उसके बाद वह चुप हो गई’ यहाँ रेवती पर लौटता है। दृश्य हमारी रचना है।"
+  },
+  {
+   "id": "p48",
+   "scene": "4.1",
+   "kind": "scene",
+   "text": [
+    "उस रात श्रुतदेव का आदमी माधु के घर आया, और चला गया। उसके जाते ही माधु ने गौरी पर हाथ उठाया।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "MS, eye level, 35mm: Night by a brazier: a carpenter, half risen, lifts his open hand high above his fifteen-year-old daughter, who sits looking up at him without flinching; his wife in the s",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p49",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "हाथ उतरा नहीं। तुलसी ने कलाई पकड़ ली थी।",
+    "उस दिन फाटक पर तुमने मुझे रोका था। आज मैं रोकती हूँ।",
+    "माधु ने कलाई छुड़ाई नहीं।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "",
+    "तुलसी",
+    ""
+   ],
+   "brief": "ECU, eye level, 100mm: Extreme close-up of a thin woman's hand clamped hard round a man's thick raised wrist, holding it in the air; brazier glow.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "VIII.416 (‘A wife, a son, and a slave, these three are declared to have no property’), पृ. 326",
+     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
+    }
+   ],
+   "note": "तुलसी का कलाई पकड़ना हमारी रचना है; ‘उस दिन फाटक पर’ एपिसोड 4 का दृश्य है, जहाँ मनु 8.416 पढ़ा गया।"
+  },
+  {
+   "id": "p50",
+   "scene": "4.3",
+   "kind": "scene",
+   "text": [
+    "कल सुबह बुलाया है। जाली पर तख़्ते ठोकने।",
+    "किसी ने कुछ नहीं कहा। अंगीठी चटकती रही।"
+   ],
+   "voices": [
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "माधु",
+    ""
+   ],
+   "brief": "WS, eye level, 35mm: A carpenter sits down heavily on his bench, hands hanging; his wife stands; his daughter watches; a dog lies in the doorway with her head up.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p51",
+   "scene": "4.4",
+   "kind": "scene",
+   "text": [
+    "जो जाली माधु ने हवा के लिए काटी थी, उस पर उसने अपने हाथों से तख़्ते ठोके। मज़दूरी पूरी मिली।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "MS, eye level, 35mm, from the lane: Morning: a carpenter nails rough planks across the small red lattice window with a mallet, two already in place; a servant of the house watches; far down the lane a girl ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p52",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "साक्षी को दो बार घसीटकर गली के बाहर छोड़ा गया। दोनों बार वह लौट आई, और तख़्तों के नीचे लेट गई।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS, low camera at dog height, 35mm: Morning: a servant drags a brown dog away down the lane by the scruff of her neck; her legs are braced and her head is turned back toward the planked-over window. Nobody ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p53",
+   "scene": "4.6",
+   "kind": "scene",
+   "text": [
+    "आख़िरी तख़्ते में एक गाँठ थी, जो उँगली से दबाओ तो निकल जाती। माधु ने उसे भरा नहीं।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "ECU, eye level, 100mm: Extreme close-up of a carpenter's thumb resting on a loose dark knot in a rough new plank nailed over a window; through the thin gap around the knot a sliver of the red l",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p54",
+   "scene": "4.7",
+   "kind": "scene",
+   "text": [
+    "उन्नीस सौ सोलह में बाबासाहेब आंबेडकर ने यही हिसाब लिखा: जो जाति अपने भीतर बंद रहना चाहे, उसके पास पति खो चुकी स्त्री के लिए दो ही रास्ते बचते हैं। पति की चिता पर जला दो, या उम्र भर विधवा रखो।",
+    "यह उनका तर्क है, किसी घर का अभिलेख नहीं। इस घर ने दूसरा रास्ता चुना, और उसे रक्षा कहा।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "Insert CU, eye level, 85mm: Close view by lamplight of an old palm-leaf account book open on a low desk, rows of tally marks, small counted piles of grain beside it and a reed pen laid across; no pe",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "inferred"
+   ],
+   "sources": [
+    {
+     "id": "baws1",
+     "loc": "Castes in India (1916), पृ. 11: ‘First: burn her on the funeral pyre of her deceased husband and get rid of her.’ / ‘The second remedy is to enforce widowhood on her for the rest of her life.’"
+    }
+   ],
+   "note": "आंबेडकर, ‘Castes in India’ (1916), Writings and Speeches खंड 1, पृ. 11: ‘First: burn her on the funeral pyre of her deceased husband and get rid of her.’ / ‘The second remedy is to enforce widowhood on her for the rest of her life.’ यह उनका तर्क है कि जाति अपने भीतर बंद कैसे रहती है; यह किसी एक घर या साल का अभिलेख नहीं। मनुस्मृति विधवा के लिए दूसरा रास्ता लिखती है (5.157–158)।"
+  },
+  {
+   "id": "p55",
+   "scene": "4.8",
+   "kind": "scene",
+   "text": [
+    "गार्गी की सभा का कोई साल नहीं मिलता। बाबासाहेब ने गार्गी और मैत्रेयी की कथाओं को इसका प्रमाण माना कि मनु से पहले के समय में स्त्री विद्या की सबसे ऊँची चोटी तक जा सकती थी।",
+    "गार्गी का नाम उसी ग्रंथ में बचा रहा, जिसके मंत्र उसकी बेटियों के लिए बंद कर दिए गए।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WS, eye level, 35mm: A walled courtyard in morning sun: rows of boys in white sit chanting before a teacher, seen from far; in the foreground, out of focus, the plain plastered back wall of a",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "documented-prescribed"
+   ],
+   "sources": [
+    {
+     "id": "baws3",
+     "loc": "Revolution and Counter-Revolution, ‘Woman and the Counter-Revolution’, पृ. 431 (‘Women have no knowledge of religion because they have no right to know the Vedas’) और पृ. 432 (गार्गी, मैत्रेयी: ‘Indian women in pre-Manu's time could rise to the highest pinnacle of learning and education’)"
+    },
+    {
+     "id": "manu-buhler1886",
+     "loc": "IX.18 (‘For women no (sacramental) rite (is performed) with sacred texts’)",
+     "url": "https://sacred-texts.com/hin/manu/manu09.htm"
+    }
+   ],
+   "note": "आंबेडकर, खंड 3, पृ. 432: जनक-सुलभा, याज्ञवल्क्य-गार्गी, याज्ञवल्क्य-मैत्रेयी के संवाद दिखाते हैं कि ‘मनु से पहले के समय में भारतीय स्त्रियाँ विद्या की सबसे ऊँची चोटी तक जा सकती थीं।’ (उनकी सूची में शंकराचार्य-विद्याधरी भी है, जो मनु के बहुत बाद के हैं; हम केवल गार्गी और मैत्रेयी लेते हैं।) ‘मंत्र बंद’ मनु 9.18 है।"
+  },
+  {
+   "id": "p56",
+   "scene": "4.9",
+   "kind": "scene",
+   "text": [
+    "रात को गौरी गाँठ के छेद पर होंठ रखती और पहला तीर भीतर भेजती। भीतर से दूसरा लौटता।",
+    "रेवती उस कमरे में कितने बरस रही, यह किसी बही में नहीं लिखा।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "CU two-shot, eye level, 85mm: Night: a girl's lips at a small knot-hole in rough planks nailed over a window, whispering; through the hole one dark eye looks out from inside; a brown dog's upright ear",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p57",
+   "scene": "4.10",
+   "kind": "scene",
+   "text": [
+    "गौरी ने दोनों तीर केसी को दिए, क़स्बे के बाहर, जहाँ धुआँ उठता था।",
+    "...वैसे ही मैं दो प्रश्न लेकर तुम्हारे सामने उठी हूँ।",
+    "विधान फाटक तक पहुँचा था। सवाल फाटक के बाहर तक।"
+   ],
+   "voices": [
+    "narrator",
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "",
+    "केसी",
+    ""
+   ],
+   "brief": "WS, low camera, 35mm: Dusk outside a town wall near a burning ground: two young women sit on the ground face to face, knees almost touching; the darker, older one recites with her chin lifted ",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "bu-muller1884",
+     "loc": "बृहदारण्यक III, 8, 1–2 (‘I shall ask him two questions’; योद्धा-पुत्र और ‘two pointed foe-piercing arrows’), पृ. 136; III, 8, 12 (‘you may consider it a great thing, if you get off by bowing before him’; ‘held her peace’), पृ. 139",
+     "url": "https://sacred-texts.com/hin/sbe15/sbe15071.htm"
+    }
+   ],
+   "note": "केसी एपिसोड 4 की पात्र है। गार्गी की पंक्ति बृहदारण्यक 3.8.2 से; दृश्य हमारी रचना है।"
+  },
+  {
+   "id": "p58",
+   "scene": "4.11",
+   "kind": "scene",
+   "text": [
+    "तुमने अब तक दीवारें बाहर से देखीं: गली की, आँगन की, फाटक की। यह दीवार घर के भीतर उठी थी, औरत की देह पर।",
+    "पर बढ़ई जानते हैं: हर तख़्ते में कहीं न कहीं गाँठ होती है।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "ECU, eye level, 100mm, split by the plank: Night: a girl's palm lies flat on rough planks nailed over a small window; below, a brown dog lies against the wall with her ear to it; through a knot-hole in the planks ",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p59",
+   "scene": "4.12",
+   "kind": "scene",
+   "text": [
+    "अगली कथा पीछे लौटती है: इस किताब से सदियों पहले, जब इसी धरती पर कोई घर छोड़कर निकला था, यह पूछने कि दुख किसमें बुना है।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "EWS, low camera, 24mm: Dawn on a wide river: a brown dog stands small on the bank, seen from behind as a black silhouette, looking upriver to where a road leaves the plain toward far low hills;",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "अगली कथा का संकेत, कोई ऐतिहासिक दावा नहीं। सीज़न 2 बुद्ध के समय से शुरू होता है।"
   }
  ]
 }

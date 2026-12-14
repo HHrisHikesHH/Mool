@@ -1,4 +1,4 @@
 {
- "_readme": "Ep 4 images are all AI panels; prompts in style/prompt-pack/s1-prompts.json (panels s1e04-pNN). Ingested by tools/ingest-art.py.",
+ "_readme": "Image plan. Panels are generated from style/prompt-pack/ep04 and ingested by tools/ingest-art.py, which adds each entry here.",
  "images": {}
 }

@@ -34,7 +34,7 @@ All invented, all tagged so on the sources page. [Recorded: `episode.json` note 
 ## Where it came from
 - **Story:** the planned Ep 3 map (`seasons/s1/ep03.md`) had three pillars (knowledge, karma, middleman); we kept knowledge as the whole story, folded karma into one exchange (Chandogya 5.10.7), and dropped the fees and the Ashvamedha so it would not read as a list. [Recorded: `PLAN-v2.md`; the user's earlier rejection of topic-box-ticking is in the project notes, 2026-12-08]
 - **Craft:** the Ep 1 v2 / Ep 2 v2 method (teller voice, one crisis window, silences, no villain in the room). [Recorded: `story/s1/ep01/PLAN-v2.md`, `story/s1/ep02/THINKING.md`]
-- **Real sources:** Gautama 12.4–6 (Bühler 1879, p. 239–40); Chandogya V.10.7 (Müller 1879, p. 82); Olivelle 1999 on Gautama's date (pp. xxxii–xxxiii); Madhava's Charvaka verses (Cowell & Gough 1882, p. 10).
+- **Real sources:** Ambedkar, *Writings and Speeches* vol. 3 pp. 43–44, 311 and vol. 7 pp. 49, 63 (quotes Gautama, calls the ban "barbarous", argues reading and writing were tied to Veda study; added 2026-12-13 on the user's suggestion to use Babasaheb as a source, checked against Bühler's text); Gautama 12.4–6 (Bühler 1879, p. 239–40); Chandogya V.10.7 (Müller 1879, p. 82); Olivelle 1999 on Gautama's date (pp. xxxii–xxxiii); Madhava's Charvaka verses (Cowell & Gough 1882, p. 10).
 
 ## Key craft choices
 - **No punishment is ever carried out.** The honest teller panels (41, 42) say a rule is not a verdict. [Recorded: sources note 2]

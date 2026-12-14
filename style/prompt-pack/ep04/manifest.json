@@ -1,0 +1,658 @@
+{
+ "dest": "art-inbox/s1e04",
+ "existing": [
+  "style-s1",
+  "sakshi-s1-turn",
+  "ref-sakshi",
+  "ref-cart",
+  "ref-hari"
+ ],
+ "order": [
+  {
+   "id": "ref-gate",
+   "title": "Location sheet: the walled town, the gate, the burning ground",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 21,
+   "role": "ref"
+  },
+  {
+   "id": "ref-madhu",
+   "title": "Ref sheet: Madhu, Tulsi, Gauri and Sukhu",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 19,
+   "role": "ref"
+  },
+  {
+   "id": "ref-punna",
+   "title": "Ref sheet: Punna and Kesi",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 18,
+   "role": "ref"
+  },
+  {
+   "id": "ref-reader",
+   "title": "Ref sheet: Shrutadeva, the herald, the king",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 14,
+   "role": "ref"
+  },
+  {
+   "id": "s1e04-p01",
+   "title": "Ep 4, panel 01 (Beyond the smoke, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p02",
+   "title": "Ep 4, panel 02 (Beyond the smoke, wonder)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p03",
+   "title": "Ep 4, panel 03 (Beyond the smoke, dread)",
+   "refs": [
+    "style-s1",
+    "ref-hari"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p04",
+   "title": "Ep 4, panel 04 (Beyond the smoke, wonder)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p05",
+   "title": "Ep 4, panel 05 (Beyond the smoke, calm)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p06",
+   "title": "Ep 4, panel 06 (Beyond the smoke, calm)",
+   "refs": [
+    "style-s1",
+    "ref-punna",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p07",
+   "title": "Ep 4, panel 07 (Beyond the smoke, love)",
+   "refs": [
+    "style-s1",
+    "ref-punna"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p08",
+   "title": "Ep 4, panel 08 (Beyond the smoke, calm)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-punna",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p09",
+   "title": "Ep 4, panel 09 (Beyond the smoke, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p10",
+   "title": "Ep 4, panel 10 (Beyond the smoke, calm)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-gate",
+    "ref-punna"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p11",
+   "title": "Ep 4, panel 11 (Beyond the smoke, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-madhu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p12",
+   "title": "Ep 4, panel 12 (Beyond the smoke, love)",
+   "refs": [
+    "style-s1",
+    "ref-madhu",
+    "ref-cart"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p13",
+   "title": "Ep 4, panel 13 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-gate",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p14",
+   "title": "Ep 4, panel 14 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p15",
+   "title": "Ep 4, panel 15 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-reader",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p16",
+   "title": "Ep 4, panel 16 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-madhu",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p17",
+   "title": "Ep 4, panel 17 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p18",
+   "title": "Ep 4, panel 18 (Two readings, grief)",
+   "refs": [
+    "style-s1",
+    "ref-reader",
+    "ref-madhu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p19",
+   "title": "Ep 4, panel 19 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p20",
+   "title": "Ep 4, panel 20 (Two readings, grief)",
+   "refs": [
+    "style-s1",
+    "ref-madhu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p21",
+   "title": "Ep 4, panel 21 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p22",
+   "title": "Ep 4, panel 22 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-madhu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p23",
+   "title": "Ep 4, panel 23 (Two readings, wonder)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-gate",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p24",
+   "title": "Ep 4, panel 24 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p25",
+   "title": "Ep 4, panel 25 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p26",
+   "title": "Ep 4, panel 26 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-reader",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p27",
+   "title": "Ep 4, panel 27 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-reader",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p28",
+   "title": "Ep 4, panel 28 (Two readings, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-punna"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p29",
+   "title": "Ep 4, panel 29 (Two readings, dread)",
+   "refs": [
+    "style-s1",
+    "ref-punna",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p30",
+   "title": "Ep 4, panel 30 (The night, grief)",
+   "refs": [
+    "style-s1",
+    "ref-madhu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p31",
+   "title": "Ep 4, panel 31 (The night, grief)",
+   "refs": [
+    "style-s1",
+    "ref-madhu",
+    "ref-cart"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p32",
+   "title": "Ep 4, panel 32 (The night, dread)",
+   "refs": [
+    "style-s1",
+    "ref-madhu",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p33",
+   "title": "Ep 4, panel 33 (The night, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-madhu",
+    "ref-punna"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p34",
+   "title": "Ep 4, panel 34 (The night, dread)",
+   "refs": [
+    "style-s1",
+    "ref-punna"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p35",
+   "title": "Ep 4, panel 35 (The night, calm)",
+   "refs": [
+    "style-s1",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p36",
+   "title": "Ep 4, panel 36 (The night, love)",
+   "refs": [
+    "style-s1",
+    "ref-punna",
+    "ref-madhu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p37",
+   "title": "Ep 4, panel 37 (The night, dread)",
+   "refs": [
+    "style-s1",
+    "ref-punna",
+    "ref-madhu",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p38",
+   "title": "Ep 4, panel 38 (The night, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-punna",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p39",
+   "title": "Ep 4, panel 39 (The night, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p40",
+   "title": "Ep 4, panel 40 (The night, dread)",
+   "refs": [
+    "style-s1",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p41",
+   "title": "Ep 4, panel 41 (The night, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-madhu",
+    "ref-punna"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p42",
+   "title": "Ep 4, panel 42 (The night, grief)",
+   "refs": [
+    "ref-sakshi",
+    "ref-punna",
+    "ref-madhu",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p43",
+   "title": "Ep 4, panel 43 (The ash, calm)",
+   "refs": [
+    "style-s1",
+    "ref-punna",
+    "ref-madhu",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p44",
+   "title": "Ep 4, panel 44 (The ash, love)",
+   "refs": [
+    "style-s1",
+    "ref-punna",
+    "ref-madhu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p45",
+   "title": "Ep 4, panel 45 (The ash, grief)",
+   "refs": [
+    "style-s1",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p46",
+   "title": "Ep 4, panel 46 (The ash, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-madhu",
+    "ref-punna"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p47",
+   "title": "Ep 4, panel 47 (The ash, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-punna"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p48",
+   "title": "Ep 4, panel 48 (The ash, calm)",
+   "refs": [
+    "style-s1",
+    "ref-reader"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p49",
+   "title": "Ep 4, panel 49 (The ash, dread)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-punna"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p50",
+   "title": "Ep 4, panel 50 (The ash, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-madhu"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e04-p51",
+   "title": "Ep 4, panel 51 (The ash, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-madhu",
+    "ref-gate"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  }
+ ]
+}

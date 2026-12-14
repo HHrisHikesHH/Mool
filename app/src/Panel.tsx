@@ -18,32 +18,68 @@ const rng = (seed: number) => () => { seed = (Math.imul(seed, 1664525) + 1013904
 //  3. preloads go forward-first (readers go forward), one or two at a time, each with a stall watchdog that restarts it.
 const FWD = 4, BACK = 1;
 const MAXC = 2;
-const STALL_MS = 12000;
-const win = new Map<string, HTMLImageElement>();
+const STALL_MS = 8000; // no bytes for this long: drop the connection and RESUME (Range) from where it stopped
+const blobs = new Map<string, string>();
+const inflight = new Map<string, Promise<string>>();
 let queue: string[] = [];
 let active = 0;
 let current = 0; // full images the reader is waiting on right now
 const lqOf = (u: string) => u.replace(/\/([^/]+)\.webp$/, '/lq/$1.webp');
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 export const setCurrentLoading = (d: number) => { current = Math.max(0, current + d); if (!current) pump(); };
-function load(u: string, tries = 0) {
-  const im = new Image(); im.decoding = 'async'; win.set(u, im); active++;
-  let over = false;
-  const finish = () => { if (over) return; over = true; clearTimeout(t); active--; pump(); };
-  const t = setTimeout(() => { // stalled: drop the connection and ask again
-    if (over) return; im.src = ''; over = true; active--; win.delete(u);
-    if (tries < 2) queue.unshift(u), retries.set(u, tries + 1);
-    pump();
-  }, STALL_MS);
-  im.onload = finish; im.onerror = () => { win.delete(u); finish(); };
-  im.src = u;
+
+/** Download an image as a blob, never giving up on a slow link: a stalled connection is dropped and resumed with a Range request, so progress is kept. Rejects only if the file does not exist. */
+function download(u: string): Promise<string> {
+  const have = blobs.get(u); if (have) return Promise.resolve(have);
+  const run = inflight.get(u); if (run) return run;
+  const p = (async () => {
+    let chunks: Uint8Array[] = [], got = 0, fails = 0;
+    for (;;) {
+      const ctrl = new AbortController(); let timer = 0;
+      const arm = () => { clearTimeout(timer); timer = window.setTimeout(() => ctrl.abort(), STALL_MS); };
+      try {
+        arm();
+        const r = await fetch(u, { signal: ctrl.signal, headers: got ? { Range: `bytes=${got}-` } : {} });
+        if (r.status === 404) throw 'missing';
+        if (!r.ok) throw new Error('http ' + r.status);
+        const ct = r.headers.get('content-type') ?? '';
+        if (!ct.startsWith('image/')) throw 'missing'; // SPA fallback page for a file that is not there
+        if (got && r.status !== 206) { chunks = []; got = 0; } // server ignored Range: start over
+        const rd = r.body!.getReader();
+        for (;;) { const { done, value } = await rd.read(); if (done) break; chunks.push(value); got += value.length; arm(); }
+        clearTimeout(timer);
+        const url = URL.createObjectURL(new Blob(chunks as BlobPart[], { type: 'image/webp' }));
+        blobs.set(u, url); return url;
+      } catch (e) {
+        clearTimeout(timer);
+        if (e === 'missing') throw e;
+        fails++; await sleep(Math.min(400 * fails, 3000));
+      }
+    }
+  })();
+  inflight.set(u, p);
+  p.then(() => inflight.delete(u), () => inflight.delete(u));
+  return p;
 }
-const retries = new Map<string, number>();
+export const useImage = (u: string | null, on: boolean) => {
+  const [src, setSrc] = useState<string | null>(u ? blobs.get(u) ?? null : null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    setFailed(false); setSrc(u ? blobs.get(u) ?? null : null);
+    if (!u || !on) return;
+    let live = true;
+    download(u).then((b) => live && setSrc(b), () => live && setFailed(true));
+    return () => { live = false; };
+  }, [u, on]);
+  return { src, failed };
+};
 function pump() {
   if (current) return;
   while (active < MAXC && queue.length) {
     const u = queue.shift()!;
-    if (win.has(u)) continue;
-    load(u, retries.get(u) ?? 0);
+    if (blobs.has(u) || inflight.has(u)) continue;
+    active++;
+    download(u).catch(() => {}).finally(() => { active--; pump(); });
   }
 }
 const lqSeen = new Set<string>();
@@ -62,9 +98,8 @@ export function usePanelWindow(dir: string, pages: Page[], idx: number, off?: bo
       if (!lqSeen.has(u)) { lqSeen.add(u); new Image().src = u; }
     }
     const keep = new Set(want.map(([u]) => u));
-    for (const [u, im] of win) if (!keep.has(u) && im.complete) win.delete(u);
     want.sort((a, b) => a[1] - b[1]);
-    queue = want.map(([u]) => u).filter((u) => !win.has(u));
+    queue = want.map(([u]) => u).filter((u) => !blobs.has(u) && !inflight.has(u));
     pump();
   }, [dir, pages, idx, off]);
 }
@@ -72,24 +107,19 @@ export function usePanelWindow(dir: string, pages: Page[], idx: number, off?: bo
 // `showcase`: in the theme preview, try these files in art/showcase/ first (uploaded ChatGPT pictures), then the stand-in.
 export function Panel({ dir, page, meta, season, showcase }: { dir: string; page: Page; meta?: ImageMeta; season: number; showcase?: string[] }) {
   const [i, setI] = useState(0);
-  const [ok, setOk] = useState(false);
-  const [attempt, setAttempt] = useState(0);
   const id = panelId(page);
   const srcs = showcase ? showcase.flatMap((n) => EXT.map((e) => `${BASE}art/showcase/${n}.${e}`)) : EXT.map((e) => `${BASE}art/${dir}/${id}.${e}`);
   const real = !showcase && i === 0;
-  // this page's full image owns the connection until it arrives; a stalled one is restarted (max 3 times)
-  useEffect(() => {
-    if (!real || ok) return;
-    setCurrentLoading(1);
-    const t = setTimeout(() => setAttempt((a) => (a < 3 ? a + 1 : a)), STALL_MS);
-    return () => { clearTimeout(t); setCurrentLoading(-1); };
-  }, [real, ok, attempt]);
+  // the reader's own page downloads through download(): stalls resume instead of restarting, and it owns the connection until it arrives
+  const { src: blob, failed } = useImage(real ? srcs[0] : null, real);
+  useEffect(() => { if (real && !blob && !failed) { setCurrentLoading(1); return () => setCurrentLoading(-1); } }, [real, blob, failed]);
+  useEffect(() => { if (failed) setI(1); }, [failed]);
   if (i >= srcs.length) return <Stand page={page} season={season} real={meta?.kind === 'real'} />;
-  const src = attempt ? `${srcs[i]}?r=${attempt}` : srcs[i];
   return (
     <>
-      {real && !ok && <img className="panel-img panel-lq" src={lqOf(srcs[0])} alt="" draggable={false} onError={(e) => (e.currentTarget.style.display = 'none')} />}
-      <img key={`${i}-${attempt}`} className={`panel-img${ok || !real ? '' : ' panel-wait'}`} src={src} alt="" fetchPriority="high" onLoad={() => setOk(true)} onError={() => setI(i + 1)} draggable={false} />
+      {real && !blob && <img className="panel-img panel-lq" src={lqOf(srcs[0])} alt="" draggable={false} onError={(e) => (e.currentTarget.style.display = 'none')} />}
+      {real ? (blob && <img className="panel-img" src={blob} alt="" draggable={false} />)
+        : <img key={i} className="panel-img" src={srcs[i]} alt="" draggable={false} onError={() => setI(i + 1)} />}
     </>
   );
 }

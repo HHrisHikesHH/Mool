@@ -60,24 +60,27 @@
   "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
  },
  "manu-buhler1886": {
-  "citation": "G. Bühler (tr.), The Laws of Manu (Sacred Books of the East 25, Oxford 1886); read on online mirrors (swaveda.com, redzambala.com) for verses 2.31, 8.270-271, 8.279-281, 10.51-55, 10.129",
+  "citation": "G. Bühler (tr.), The Laws of Manu (Sacred Books of the East 25, Oxford: Clarendon Press, 1886): VIII.270–272 p. 302; VIII.413–416 p. 326; X.51–54 p. 414 (pages as printed; page numbers cross-checked in the BAWS research thread, 2026-12-13; verse wording read on sacred-texts.com, which reproduces this translation)",
   "kind": "primary-translation",
-  "status": "edition-checked"
+  "status": "read-cited-pages",
+  "url": "https://sacred-texts.com/hin/manu.htm"
  },
  "fahien-legge": {
-  "citation": "J. Legge (tr.), A Record of Buddhistic Kingdoms: Fa-Hien (Oxford 1886), ch. 16",
+  "citation": "James Legge (tr.), A Record of Buddhistic Kingdoms: Being an Account by the Chinese Monk Fâ-Hien of his Travels in India and Ceylon (A.D. 399–414) (Oxford: Clarendon Press, 1886), ch. XVI, p. 43 (the Chandalas: 'live apart from others', strike a piece of wood at a city gate or market 'so that men know and avoid them')",
   "kind": "primary-translation",
-  "status": "pages-unchecked"
+  "status": "read-cited-pages",
+  "url": "https://www.gutenberg.org/files/2124/2124-h/2124-h.htm"
  },
  "bu-muller1884": {
-  "citation": "F. Max Müller (tr.), The Upanishads, Part II (Sacred Books of the East 15, Oxford 1884), Brihadaranyaka Upanishad 2.4, 3.6, 3.8; read on online mirrors",
+  "citation": "F. Max Müller (tr.), The Upanishads, Part II (Sacred Books of the East 15, Oxford 1884), Brihadaranyaka Upanishad: II.4.1-3 pp. 108-109; III.1.1-2 p. 121; III.6.1 pp. 130-131; III.8.1-2 p. 136, III.8.12 p. 139 (page numbers from the printed page markers on sacred-texts.com/hin/sbe15/)",
   "kind": "primary-translation",
-  "status": "edition-checked"
+  "url": "https://sacred-texts.com/hin/sbe15/",
+  "status": "read-cited-pages"
  },
  "chakravarti1993": {
-  "citation": "Uma Chakravarti, Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State, Economic and Political Weekly 28(14), 1993",
+  "citation": "Uma Chakravarti, 'Conceptualising Brahmanical Patriarchy in Early India: Gender, Caste, Class and State', Economic and Political Weekly 28(14), 3 April 1993, pp. 579-585; cited: p. 579",
   "kind": "secondary",
-  "status": "pages-unchecked"
+  "status": "read-cited-pages"
  },
  "aufrecht1877": {
   "citation": "Theodor Aufrecht (ed.), Die Hymnen des Rigveda, खंड 2 (Bonn, 1877): संस्कृत मूल पाठ (रोमन लिप्यंतरण)",
@@ -118,6 +121,41 @@
  "olivelle1999": {
   "citation": "Patrick Olivelle (tr.), Dharmasūtras: The Law Codes of Ancient India (Oxford World's Classics, Oxford University Press, 1999), Introduction pp. xxviii–xxxiii on the date of Gautama",
   "kind": "scholarly",
+  "status": "read-cited-pages"
+ },
+ "baws3": {
+  "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 3 (Education Department, Govt. of Maharashtra, 1st ed. 14 April 1979; reprinted by Dr. Ambedkar Foundation 2014/2020): 'Philosophy of Hinduism', pp. 43–44; 'The Triumph of Brahmanism', p. 311; 'Revolution and Counter-Revolution in Ancient India', p. 240 (Manu 'after 185 B.C.'); 'Revolution and Counter-Revolution in Ancient India', ch. 'Woman and the Counter-Revolution', pp. 431–432",
+  "kind": "scholarly-primary-author",
+  "url": "https://drambedkarwritings.gov.in/",
+  "status": "read-cited-pages"
+ },
+ "baws7": {
+  "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 7 (Education Department, Govt. of Maharashtra, 1st ed. 14 April 1979; reprinted by Dr. Ambedkar Foundation 2014/2020): 'The Shudras: Brahmanic Status of the Shudras', pp. 49, 63; 'Who Were the Shudras?', pp. 54–55 (Manu 8.270–272 quoted), p. 200 (Manu 10.51 quoted)",
+  "kind": "scholarly-primary-author",
+  "url": "https://drambedkarwritings.gov.in/",
+  "status": "read-cited-pages"
+ },
+ "baws1": {
+  "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 1 (Education Department, Govt. of Maharashtra, 1st ed. 14 April 1979; reprinted by Dr. Ambedkar Foundation 2014/2020): 'Castes in India: Their Mechanism, Genesis and Development' (1916), pp. 11-12",
+  "kind": "scholarly-primary-author",
+  "url": "https://drambedkarwritings.gov.in/",
+  "status": "read-cited-pages"
+ },
+ "olivelle2005": {
+  "citation": "Patrick Olivelle, Manu's Code of Law: A Critical Edition and Translation of the Mānava-Dharmaśāstra (New York: Oxford University Press, 2005): Introduction p. 25 (date, 2nd–3rd century CE); 8.272 p. 182; 10.51–52 p. 210",
+  "kind": "primary-translation",
+  "status": "read-cited-pages"
+ },
+ "mbh-ganguli": {
+  "citation": "Kisari Mohan Ganguli (tr.), The Mahabharata of Krishna-Dwaipayana Vyasa, Book 2: Sabha Parva (Calcutta: Bharata Press, 1883-1896), Sections LXVI (pp. 126-129), LXVII (pp. 130-135), LXX (p. 137); translation of the vulgate text, not the Pune critical edition; printed pages from the page markers on sacred-texts.com",
+  "kind": "primary-translation",
+  "url": "https://sacred-texts.com/hin/m02/",
+  "status": "read-cited-pages"
+ },
+ "mbh-ce-sabha": {
+  "citation": "The Mahābhārata, for the first time critically edited, vol. 2: The Sabhāparvan, ed. Franklin Edgerton (Poona: Bhandarkar Oriental Research Institute, 1944): 2.60.7, 2.60.22, 2.60.40; 2.61.12-26; 2.63.1. Read in the Devanagari text of the critical edition distributed by sanskritdocuments.org (mbh-02.pdf), cited by chapter and verse",
+  "kind": "primary-text",
+  "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html",
   "status": "read-cited-pages"
  }
 }
