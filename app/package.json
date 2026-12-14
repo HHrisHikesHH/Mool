@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "gate": "cd .. && node tools/fact-gate.mjs story/s1/ep01 && node tools/fact-gate.mjs story/s1/ep02 && node tools/fact-gate.mjs story/s1/ep03 && node tools/fact-gate.mjs story/s1/ep04 && node tools/fact-gate.mjs story/s1/ep05",
+    "gate": "cd .. && node tools/check-lq.mjs && node tools/fact-gate.mjs story/s1/ep01 && node tools/fact-gate.mjs story/s1/ep02 && node tools/fact-gate.mjs story/s1/ep03 && node tools/fact-gate.mjs story/s1/ep04 && node tools/fact-gate.mjs story/s1/ep05",
     "build": "npm run gate && tsc --noEmit && vite build",
     "preview": "vite preview"
   },
