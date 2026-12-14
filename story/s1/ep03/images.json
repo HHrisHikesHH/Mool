@@ -150,6 +150,51 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p31": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p32": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p33": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p34": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p36": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p37": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p38": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p39": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p40": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }
