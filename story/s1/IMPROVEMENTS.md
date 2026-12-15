@@ -89,3 +89,26 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | [s1e03-p25](/art/s1e03/p25.webp) | Optional (ingested) | The scene asks for a young dog following; Sakshi with four pups appears (marks and side correct, hole at the neem root, gate left of the neem, lac pot ok) | Leave as is |
 | [s1e03-p27](/art/s1e03/p27.webp) | Optional (ingested) | The brazier flame reads red-orange; in Ep 3 red is for lac only | Edit: "Recolour the flame to amber gold, no red." |
 | s1e03-p29 | FAIL (not ingested) | Sakshi faces frame-right but her NEAR front foot is pale cream and the folded ear reads near (mirrored side rule); the lamp stands on the bench instead of in Vasudatta's hands (he must hold the small oil lamp); four pups are not named in the scene; the carpenter is lit, he should be a silhouette | Re-roll or edit: "Redraw: Sakshi faces frame-right so we see her RIGHT side: near ear upright, near front foot plain brown, folded ear and pale cream foot only on the far side. Vasudatta holds a small clay oil lamp in one hand, other hand empty, tall white cloth. Remove the four puppies. The carpenter inside is only a dark silhouette. No red except the lac pot." |
+
+### Ep 3 v4, kept v2 pictures re-check
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p02](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p02.webp) | FAIL (kept v2 picture stays on the preview) | Small red cloth on the middle house (red is lac only) | Edit: "Recolour the hanging cloth on the middle house to pale cream. No red anywhere in the picture. Change nothing else." |
+| [s1e03-p04](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p04.webp) | FAIL (kept v2 picture stays on the preview) | Red smear on the wall, and no hole | Edit: "Replace the red smear on the wall with a small dark ground-level hole at the wall foot, touching nothing red. Keep the boy's face, hair and the wall texture. No red anywhere." |
+| [s1e03-p31](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p31.webp) | FAIL (kept v2 picture stays on the preview) | Large red cloth at lower right | Edit: "Recolour the red cloth at lower right to undyed cream cotton. No red anywhere. Change nothing else." |
+| [s1e03-p60](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p60.webp) | FAIL (kept v2 picture stays on the preview) | Pale foot on the wrong leg | Edit: "Seen from behind, the dog's right front foot (frame-right) must be plain brown and her LEFT front foot (frame-left) pale cream. Right ear up, left ear folded. Keep everything else." |
+| [s1e03-p26](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p26.webp) | Optional | Minor: brazier flame hue reads red-orange (red is lac only) | Edit: "Make the brazier glow amber gold, no red." |
+| [s1e03-p28](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p28.webp) | Optional | Minor: brazier flame hue reads red-orange (red is lac only) | Edit: "Make the brazier glow amber gold, no red." |
+| [s1e03-p30](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p30.webp) | Optional | Minor: brazier flame hue reads red-orange (red is lac only) | Edit: "Make the brazier glow amber gold, no red." |
+| s1e03-p09 (file s1e03-p09-edit.png) | Accepted as is by the user's call | none | |
+
+### Ep 3 v4, batch 5 (edits and re-rolls)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p09](/art/s1e03/p09.webp) | PASS (ingested; replaces the p09 from p09-edit) | Minor: the hole itself is hidden behind the boy's head | Optional |
+| [s1e03-p12](/art/s1e03/p12.webp) | PASS (ingested, from p12-edit) | none: red cloth gone, near foot brown, no pups | |
+| [s1e03-p17](/art/s1e03/p17.webp) | PASS minor (ingested, from p17-new) | The pupils read about 16-17; headcloths are on the crowd only. The p17-edits file was rejected (pupils read 18-20, muscular) | Optional |
+| [s1e03-p20](/art/s1e03/p20.webp) | PASS (ingested, from p20-edits) | none: red gone, Sakshi's marks right, 4 pups | |
+| s1e03-p15 (p15-new) | FAIL (not ingested) | Three puppies in the bottom-left vignette (the scene says no pups) | Edit: "In the bottom-left vignette remove the three nursing puppies; the mother dog stands alone, facing the same way. Change nothing else." |
+| s1e03-p19 (p19-new) | FAIL (not ingested) | Three puppies at the left (the scene says one dog, no puppies) | Edit: "Remove the three puppies at the left edge. Keep the one dog tugging the boy's cloth, the overhead view and everything else." |
+| s1e03-p29 (p29-new) | FAIL (not ingested) | Only the foot is wrong: Sakshi faces frame-right but her NEAR front foot is pale cream | Edit: "Make the near (frame-right, closer) front foot plain brown and the far front foot (further from the viewer) pale cream. Keep everything else: lamp in Vasudatta's hand, no puppies, carpenter silhouette." |
