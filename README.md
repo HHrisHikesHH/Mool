@@ -4,8 +4,10 @@
 
 This repo is the **story base**: the single versioned source of truth for the spine, episodes, research, style, and (later) the finished story text and the reading app.
 
+> **New Claude session or new account? Read [`HANDOFF.md`](HANDOFF.md) first.** It holds the vision, every standing rule, the current state and a file map, and it wins over older files.
+
 ## Current phase
-**Phase 0–1: rebuild the base.** No story writing yet. See [`PLAN.md`](PLAN.md).
+Season 1 is being written and illustrated (Ep 1-2 done, Ep 3 being rebuilt). Live status: [`HANDOFF.md`](HANDOFF.md) section 4. The early rebuild steps are in [`PLAN.md`](PLAN.md) (done).
 
 ## Ground rules
 - Everything free except ChatGPT image generation (user has ChatGPT Go).
