@@ -115,6 +115,21 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p12": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p17": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p20": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }

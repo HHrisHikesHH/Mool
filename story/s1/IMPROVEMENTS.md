@@ -101,3 +101,14 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | [s1e03-p28](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p28.webp) | Optional | Minor: brazier flame hue reads red-orange (red is lac only) | Edit: "Make the brazier glow amber gold, no red." |
 | [s1e03-p30](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p30.webp) | Optional | Minor: brazier flame hue reads red-orange (red is lac only) | Edit: "Make the brazier glow amber gold, no red." |
 | s1e03-p09 (file s1e03-p09-edit.png) | Accepted as is by the user's call | none | |
+
+### Ep 3 v4, batch 5 (edits and re-rolls)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p09](/art/s1e03/p09.webp) | PASS (ingested; replaces the p09 from p09-edit) | Minor: the hole itself is hidden behind the boy's head | Optional |
+| [s1e03-p12](/art/s1e03/p12.webp) | PASS (ingested, from p12-edit) | none: red cloth gone, near foot brown, no pups | |
+| [s1e03-p17](/art/s1e03/p17.webp) | PASS minor (ingested, from p17-new) | The pupils read about 16-17; headcloths are on the crowd only. The p17-edits file was rejected (pupils read 18-20, muscular) | Optional |
+| [s1e03-p20](/art/s1e03/p20.webp) | PASS (ingested, from p20-edits) | none: red gone, Sakshi's marks right, 4 pups | |
+| s1e03-p15 (p15-new) | FAIL (not ingested) | Three puppies in the bottom-left vignette (the scene says no pups) | Edit: "In the bottom-left vignette remove the three nursing puppies; the mother dog stands alone, facing the same way. Change nothing else." |
+| s1e03-p19 (p19-new) | FAIL (not ingested) | Three puppies at the left (the scene says one dog, no puppies) | Edit: "Remove the three puppies at the left edge. Keep the one dog tugging the boy's cloth, the overhead view and everything else." |
+| s1e03-p29 (p29-new) | FAIL (not ingested) | Only the foot is wrong: Sakshi faces frame-right but her NEAR front foot is pale cream | Edit: "Make the near (frame-right, closer) front foot plain brown and the far front foot (further from the viewer) pale cream. Keep everything else: lamp in Vasudatta's hand, no puppies, carpenter silhouette." |
