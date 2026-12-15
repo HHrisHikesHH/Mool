@@ -112,3 +112,8 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | s1e03-p15 (p15-new) | FAIL (not ingested) | Three puppies in the bottom-left vignette (the scene says no pups) | Edit: "In the bottom-left vignette remove the three nursing puppies; the mother dog stands alone, facing the same way. Change nothing else." |
 | s1e03-p19 (p19-new) | FAIL (not ingested) | Three puppies at the left (the scene says one dog, no puppies) | Edit: "Remove the three puppies at the left edge. Keep the one dog tugging the boy's cloth, the overhead view and everything else." |
 | s1e03-p29 (p29-new) | FAIL (not ingested) | Only the foot is wrong: Sakshi faces frame-right but her NEAR front foot is pale cream | Edit: "Make the near (frame-right, closer) front foot plain brown and the far front foot (further from the viewer) pale cream. Keep everything else: lamp in Vasudatta's hand, no puppies, carpenter silhouette." |
+
+### Ep 3 v4, p29 accepted by the user's call
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p29](/art/s1e03/p29.webp) | Accepted by the user's call (ingested, from p29-new) | Minor: Sakshi faces right but her near front foot is pale | Optional: "Make the near (frame-right, closer) front foot plain brown and the far front foot (further from the viewer) pale cream. Keep everything else: lamp in Vasudatta's hand, no puppies, carpenter silhouette." |
