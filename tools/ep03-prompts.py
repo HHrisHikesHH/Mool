@@ -49,6 +49,14 @@ SIDE = ("SIDE RULE for Sakshi (check before drawing): decide which way she faces
         "If she faces frame-LEFT we see her LEFT side: the near ear is the folded flap and the near front foot is the pale one. If she faces us or away, the folded ear must still be on HER left. Make whichever marks are visible large enough to read, even in shadow; only the one left front foot is pale.")
 TEXT_AREA = "TEXT AREA: leave one calm, low-detail area (sky, wall, dark mass, still water or ground) where a caption box or speech bubble can sit without covering a face or the key action; choose the area that suits this composition."
 PANEL_JOB = "PANEL JOB: the reader must feel {emo}. Show it through posture, hands and where the eyes look, never through a grin or frown label. The one thing that must read at a glance: {glance}."
+JOB = {  # hand-written "one thing at a glance" lines for the signature panels
+ 9: "the measuring stick Bhima carved, frozen in mid-air above the lane like a verdict, with Hari and Sakshi small beneath it and the neem, the hole and the gate readable below",
+ 19: "one boy stepping out of a closed ring of dark heads into the bare circle of dust, small and alone in the middle, the dog tugging at his wrap",
+ 20: "Hari reciting in a shaft of sun, chest out and hands open, every face in the crowd turned to him: the same light that lifts him also marks him",
+ 23: "a wall of open shouting mouths seen from below, and in the middle the wanderer small, still and unheard: an argument answered with noise",
+ 38: "rows of seated white-clad heads seen from straight above and ONE boy standing, a single vertical in a grid of everyone sitting",
+ 43: "a fist-sized hole in a dark wall blazing with white daylight, a dog's head thrown back howling inside it, and every seated man's silhouette turned toward it: the Veda stopped by a dog's voice",
+}
 CROWDWORDS = ('crowd','market','assembly','rows','ring of','heads','pupils','elders','men ')
 PEOPLE_REF = {'hari': 'ref-hari', 'bhima': 'ref-bhima', 'radha': 'ref-bhima', 'teacher': 'ref-teacher', 'wanderer': 'ref-wanderer'}
 
@@ -94,8 +102,8 @@ def build_panel(p):
     if n == 7: parts.append('CART ONLY: the clay-and-wood cart is a small background object on a shelf, copied from the attached sheet; do NOT draw the old woman, any person, or any bead necklace from that sheet, and no red beads.')
     if n in GHAT: parts.append(ST['GH'])
     if n in SQUARE: parts.append(ST['SQ'])
-    glance = scene.split(';')[0].rstrip('.')
-    parts.append(PANEL_JOB.format(emo=emo, glance=glance[0].lower() + glance[1:]))
+    glance = JOB.get(n) or scene.split(';')[0].rstrip('.')
+    parts.append(PANEL_JOB.format(emo=emo, glance=glance if n in JOB else glance[0].lower() + glance[1:]))
     parts.append('Scene: ' + scene)
     sl = scene.lower() + ' ' + cam.lower()
     if cast and not any(w in sl for w in CROWDWORDS):
