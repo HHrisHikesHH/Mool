@@ -34,3 +34,14 @@ Problems: (1) the carpenter's workshop (bench, plane, planks, red lac pot) is IN
 ### p06 (hole on the wrong side)
 Problem: the hole at the neem's root is on the side AWAY from the gate; it must be on the gate side. The lane is also mirrored (wall on the left); acceptable, but then keep the hole toward the gate. Edit prompt:
 > Edit this image. In the root of the neem tree, close up the dark hole on the left side of the trunk (fill with roots and earth). Add one fist-sized dark hole in the wall at ground level on the RIGHT side of the trunk, between the trunk and the gate. Change nothing else. (Optional: the red patch on Radha's wrap may be made dull brown-grey.)
+
+## Round 3 (user: "the previous signature image is not accurate to the geography")
+Checked p04 (the panel just before p05) and p09 (the speed-ramp signature shot).
+
+### p04 (kept old picture): no hole, ear flat on the wall
+Problem: Hari's ear is pressed on plain wall; the story is an ear at THE HOLE. Edit prompt (extends the earlier red-smear fix):
+> Edit this image. Remove the red smear on the wall. In the wall beside his ear, at the level of his ear, show one fist-sized dark hole in the mud plaster, his ear pressed just against its rim; the edge of a thick neem root curls into the frame at the lower left. Keep his face, hair with wood shavings, the cloth and the light unchanged.
+
+### p09 (signature stick-throw): gate far, lane mirrored
+Problems: the gate is shown very far away (it stands only about four paces beyond the neem); the wall runs on the LEFT (everywhere else it is on the right). Hole side is correct. Edit prompt, or re-roll:
+> Edit this image. Mirror it left to right so the tall wall and the neem tree are on the RIGHT and the houses on the LEFT. Then move the courtyard gate (two plank doors with a lintel) much nearer: it should stand in the wall only about four paces beyond the neem's roots, clearly visible just behind the boy and the dog. Keep the hole at the neem's root on the gate side, the spinning stick, the sun and the low angle.
