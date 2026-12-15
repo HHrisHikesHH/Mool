@@ -14,6 +14,7 @@ O, L = B.O, B.L
 MAP = ("FIXED MAP (obey exactly; the attached location sheet shows it). The lane is a packed-earth street. A tall, plain, windowless mud-brick COURTYARD WALL, about three men high, runs along ONE side of it. "
        "ONE old NEEM tree grows against the wall's foot on the lane side, its heavy trunk and thick roots pressed to the wall, its crown spreading over the wall top. "
        "Exactly ONE hole: fist-sized, at GROUND level in the wall, directly beside the neem's roots on the GATE side of the trunk (between trunk and gate), with a thin crack above it; never two holes, never high in the wall. "
+       "THE HOLE, outside and inside (always the same single hole): from the lane it is a fist-sized dark opening at ground level at the wall's foot, touching the neem's root on the gate side; from INSIDE the courtyard it is the same opening low in the foot of the gate wall, about four paces to the LEFT of the gate as you face that wall, just left of and behind the teaching platform, with a small pale spot of daylight showing through it and a thin crack above it; the neem's root is NOT visible inside. "
        "The courtyard GATE (two heavy plank doors, iron studs, a plain lintel) is in the SAME wall about four paces beyond the neem; there is no other gate. "
        "Opposite the wall, on the other side of the lane, stands the carpenter's open WORKSHOP (low tiled roof on posts, plank bench with a hand-plane, leaning planks, wood shavings, a squat black pot of deep-red lac on a clay stand). "
        "INSIDE the courtyard there is only bare packed earth, rows of reed mats, a low earthen platform with a small brick fire-altar, a stack of logs and the stacked round sticks: NO workshop, bench or lac pot inside. "
@@ -27,15 +28,16 @@ ST = {
  'G': "CAMERA STATION G: the camera stands in the lane facing the gate straight on, gate at frame centre. The neem trunk is at the RIGHT edge of the frame and the single hole at ground level between the gate and the trunk (right of the gate). The workshop is behind the camera.",
  'N': "CAMERA STATION N: the camera is at ground level close to the neem's root, facing the wall. The trunk fills the RIGHT of the frame, the wall face behind it, the single fist-sized hole at the LEFT foot of the trunk (gate side), and the scraped dog-hollow under the root touching the hole. The gate is just out of frame at the LEFT.",
  'H': "CAMERA STATION H (through the hole): the camera IS the hole, lying at ground level in the wall about four paces from the gate, so the view is very low (a seated boy's knee height) along the INSIDE face of that wall; the gate is in that same wall, close at the frame's LEFT edge, its inside face seen almost edge-on, never facing us across the courtyard. The carpenter's workshop is OUTSIDE across the lane and must not appear.",
- 'I': "CAMERA STATION I: inside the courtyard, facing the gate wall. The heavy gate is in the wall; the hole is low in the SAME wall about four paces to the LEFT of the gate; the neem's crown hangs over the wall top; behind the camera are the platform and altar.",
+ 'I': "CAMERA STATION I: inside the courtyard, facing the gate wall. The heavy gate is in the wall; the single hole is low at the foot of the SAME wall about four paces to the LEFT of the gate, a fist-sized dark opening with a pale spot of daylight in it; the neem's crown hangs over the wall top; behind the camera are the platform and altar.",
+ 'I2': "CAMERA STATION I2 (the howl, seen from inside): the camera is inside the courtyard, low, at the height of a seated boy's knee, facing the gate wall. In frame: the single fist-sized hole at ground level at frame centre-LEFT, blazing with white daylight, a dog's head in it; the wall runs to the RIGHT edge of the frame, with the gate's inside face seen almost edge-on about four paces to the RIGHT of the hole; in the foreground rows of seated white-clad men seen from behind as silhouettes, their heads turned toward the hole. The neem's root is not visible; the carpenter's workshop is not in frame.",
  'A': "CAMERA STATION A: inside the courtyard, facing the platform and fire-altar. The gate and the hole are BEHIND the camera and NOT in frame; the walls are plain.",
  'J': "CAMERA STATION J: inside the courtyard, facing the wall where the hole was: the glossy red brick sits low in that wall; the gate is at the RIGHT edge of the frame.",
  'U': "CAMERA STATION U: low on the ground in the lane near the workshop, looking up and across at the wall. The gate is at the LEFT of the frame, clearly visible about four paces from the neem; the neem trunk is right of the gate; the single hole at the LEFT foot of the trunk. The wall runs on the RIGHT side of the lane.",
  'B': "CAMERA STATION B: an extreme close view of the wall's face at the neem's root, the neem's root at the frame edge; the gate is out of frame.",
  'GH': "THE GHAT (identical in every picture): a broad flight of about ten wide rough stone steps descends from the town bank at the LEFT of the frame to a wide slow river; at the top a low mud wall and the first houses; across the river on the far bank a line of palms; low sun over the water to the RIGHT. No temples, no towers, no boats.",
- 'SQ': "THE SQUARE (identical in every picture): a wide packed-earth town square ringed by low plastered mud-brick houses; cloth awnings on poles over baskets of grain and cloth on the near side; at the centre one worn round stone step; the town's wooden gate (two plank doors under a plain lintel, in a mud-brick wall) at the far end, the road beyond. No temples, no towers.",
+ 'SQ': "THE SQUARE (identical in every picture): a wide packed-earth town square ringed by low plastered mud-brick houses; cloth awnings on poles over baskets of grain and cloth on the near side, ALL cloth undyed bleached cotton in cream, grey and earth-brown (NO red, no saffron, no coloured cloth anywhere); under a bleached ivory DAYLIGHT sky (never night, never a black sky); at the centre ONE single-tier worn round stone step, low and flat-topped; the town's wooden gate (two plank doors under a plain lintel, in a mud-brick wall) at the far end, the road beyond. This overrides the accent rule above: NO red or accent colour at all in this place. No temples, no towers.",
 }
-STATION = {3:'F',5:'H',6:'D',8:'W',9:'U',10:'W',11:'W',25:'F',29:'K',35:'N',36:'F',37:'I',38:'A',39:'G',40:'A',43:'H',44:'A',46:'A',47:'F',49:'N',50:'F',51:'F',52:'F',53:'F',54:'F',55:'J',56:'F',59:'F',58:'B'}
+STATION = {3:'F',5:'H',6:'D',8:'W',9:'U',10:'W',11:'W',25:'F',29:'K',35:'N',36:'F',37:'I',38:'A',39:'G',40:'A',43:'I2',44:'A',46:'A',47:'F',49:'N',50:'F',51:'F',52:'F',53:'F',54:'F',55:'J',56:'F',59:'F',58:'B'}
 GHAT = {12,13,14,15}; SQUARE = {16,17,18,19,20,21,23,24}
 CAMFIX = {
  10: [('Quiet zone: the dark wall left.', 'Quiet zone: the wall behind them.')],
@@ -43,6 +45,11 @@ CAMFIX = {
  29: [('behind him the dark lane', 'the dark lane lies behind the camera'), ('Quiet zone: the dark lane behind.', 'Quiet zone: the dark above the doorway.')],
  43: [('from INSIDE the courtyard, low camera', 'low camera')],
 }
+SIDE = ("SIDE RULE for Sakshi (check before drawing): decide which way she faces. If she faces frame-RIGHT we see her RIGHT side: the near ear is her upright RIGHT ear, her near front foot is plain brown, and her folded LEFT ear and pale LEFT foot are on the far side (hidden or barely seen); never draw a folded ear or a pale foot on the near side. "
+        "If she faces frame-LEFT we see her LEFT side: the near ear is the folded flap and the near front foot is the pale one. If she faces us or away, the folded ear must still be on HER left. Make whichever marks are visible large enough to read, even in shadow; only the one left front foot is pale.")
+TEXT_AREA = "TEXT AREA: leave one calm, low-detail area (sky, wall, dark mass, still water or ground) where a caption box or speech bubble can sit without covering a face or the key action; choose the area that suits this composition."
+PANEL_JOB = "PANEL JOB: the reader must feel {emo}. Show it through posture, hands and where the eyes look, never through a grin or frown label. The one thing that must read at a glance: {glance}."
+CROWDWORDS = ('crowd','market','assembly','rows','ring of','heads','pupils','elders','men ')
 PEOPLE_REF = {'hari': 'ref-hari', 'bhima': 'ref-bhima', 'radha': 'ref-bhima', 'teacher': 'ref-teacher', 'wanderer': 'ref-wanderer'}
 
 # ---- extra sheets -------------------------------------------------------------------------------------
@@ -53,7 +60,7 @@ B.SHEETS = [s for s in B.SHEETS if s[0] in ('town2', 'wanderer')] + [
   "Three views of the SAME place on a plain ground: (top) the whole ghat from the water's edge looking up the steps; (bottom left) the steps seen from the top looking down to the river at golden hour; (bottom right) the lowest steps with wet mud and reeds at the water. No people, no animals.",
   [ST['GH']], 'The ghat is in 4 pictures (Hari, the wanderer and Sakshi at the river); it keeps the steps and the river side fixed.'),
  ('square', 'Reference sheet: the market square and the town gate', ['style-s1'],
-  "Three views of the SAME place on a plain ground: (top) the square seen from its near edge with the awnings and the central stone step; (bottom left) the central worn stone step close, bare dust round it; (bottom right) the town's wooden gate seen from inside the square with the road beyond. No people, no animals.",
+  "Three views of the SAME place on a plain ground: (top) the square seen from its near edge with the awnings and the central stone step; (bottom left) the single-tier round stone step close, bare dust round it, in daylight; (bottom right) the town's wooden gate seen from inside the square with the road beyond. No people, no animals.",
   [ST['SQ']], 'The square is in 8 pictures (the market, the crowd, the expulsion at the town gate); it keeps the step and the gate fixed.'),
 ]
 
@@ -83,14 +90,23 @@ def build_panel(p):
     head, att_txt = B.attach_text(att)
     parts = [L.CORE, L.MANNER['s1'], L.CANVAS, 'Camera: ' + cam]
     if st: parts.append(ST[st])
-    if st and n >= 51: parts.append('AFTER-STATE (overrides any open hole named above): from now on the hole is SEALED. At exactly that spot, at ground level beside the neem root on the gate side, one glossy dark-red lac-coated brick is set in the wall; there is NO open hole anywhere. A round wooden stick stands upright on the grave under the neem.')
+    if st and n >= 51: parts.append('AFTER-STATE (overrides any open hole named above): from now on the hole is SEALED. At exactly that spot, at ground level beside the neem root on the gate side, one glossy dark-red lac-coated brick is set in the wall; there is NO open hole anywhere (from inside the courtyard the same low spot shows the brick, with no daylight through it). A round wooden stick stands upright on the grave under the neem.')
+    if n == 7: parts.append('CART ONLY: the clay-and-wood cart is a small background object on a shelf, copied from the attached sheet; do NOT draw the old woman, any person, or any bead necklace from that sheet, and no red beads.')
     if n in GHAT: parts.append(ST['GH'])
     if n in SQUARE: parts.append(ST['SQ'])
+    glance = scene.split(';')[0].rstrip('.')
+    parts.append(PANEL_JOB.format(emo=emo, glance=glance[0].lower() + glance[1:]))
     parts.append('Scene: ' + scene)
+    sl = scene.lower() + ' ' + cam.lower()
+    if cast and not any(w in sl for w in CROWDWORDS):
+        names = [B.CH[k].split(' (')[0].split(':')[0].split(' at about')[0].split(',')[0] for k in cast]
+        who = ', '.join(names + (['Sakshi' + (' and her four pups' if 'pup' in sl else '')] if dog else []))
+        parts.append('EXTRAS RULE: show only the living figures named in the Scene and in "Who is in it" (' + who + '); no other person, child, dog or animal anywhere, not even small in the background. Count them before you finish.')
+    parts.append(TEXT_AREA)
     if st: parts.append(MAP)
     if cast: parts.append('Who is in it (match the attached sheets): ' + '; '.join(B.CH[k] for k in cast) + '.')
     parts.append(O.CLOTH)
-    if dog: parts += [L.SAKSHI, B.DOG[dog]]
+    if dog: parts += [L.SAKSHI, B.DOG[dog], SIDE]
     parts.append((O.NEG + L.NEG_DOG + O.NEGX if dog else O.NEG + O.NEGX) + '.')
     return att, att_txt, head + '\n\n'.join(parts), dropped
 

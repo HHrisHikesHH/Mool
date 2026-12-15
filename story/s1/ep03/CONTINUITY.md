@@ -1,0 +1,33 @@
+# Ep 3 continuity ledger (standing rule, 2026-12-15)
+
+Check every picture against this before ingesting. Sources: `PLAN-v4.md` §4-6, `style/prompt-pack/ep03/` sheets, `tools/build-ep03v4-pack.py` (CH, DOG, MAP).
+
+## People (ages, cloth, marks)
+| Who | Age and look | Cloth | Never |
+|---|---|---|---|
+| Hari (p01-p50) | 11, wiry, child head, wood shavings in his hair, one tuft | short undyed wrap, undyed waist-cord | looks 12+, red cord |
+| Hari's son / grandson / granddaughter (p51-p56) | son about 25; grandson about 20; granddaughter 7 (Ep 4's girl) | undyed patched cloth | red |
+| Old Hari (p56) | about 70, thin, white hair | undyed patched cloth | |
+| Bhima | strong carpenter, headband, beard | patched undyed wrap | red |
+| Radha | Hari's mother | patched undyed wrap and short sleeve | red |
+| Vasudatta | about 55, topknot, grey stubble, kind face; old man of 80 in p55 | clean white cotton | sacred thread, forehead marks |
+| The pupil (p08, p10, p11) | 12, round-cheeked child, shaved head with topknot (sheet shows backs only, so the face is in the prompt text) | white cotton | older than 12 |
+| Senior pupils (square) | 15, shaved heads with topknots | white cotton | |
+| Hair-blanket man | about 55, grey beard, matted hair, bare feet, staff | dark hair-blanket on one shoulder, cream wrap | called Charvaka |
+| Sakshi (p03-p49) | young mother, full teats, FOUR pups, smallest has folded LEFT ear | LEFT ear folded, RIGHT up, pale LEFT front foot, kinked tail tip | side rule: see the SIDE RULE in every dog prompt; dead only in p49, peaceful, no wounds |
+| Last dog (p51-p60) | grown dog of her line, same marks | | |
+
+## Places (fixed)
+Wall on the RIGHT from the lane mouth; ONE neem at the wall foot; ONE hole at ground level touching the root on the gate side; gate about four paces on; workshop on the LEFT. Inside: bare earth, mats, platform and altar, sticks, logs; the same hole low in the foot of the gate wall about four paces LEFT of the gate. From p51 the hole is a glossy lac-red brick and a round stick stands on the grave. Square: single-tier round stone step, plank gate in a mud wall, daylight, no red. Ghat: steps down from the bank on the LEFT, river, low sun on the RIGHT.
+
+## Time and light per act
+| Act | Panels | Time and light |
+|---|---|---|
+| 1 Remnants | 01-14 | dawn, dusk gold, river golden hour |
+| 2 The square | 15-25 | hard late morning, then late afternoon gold |
+| 3 Night of lac | 26-36 | night: brazier, one lamp, moonlight |
+| 4 The test | 37-49 | cold white dawn, altar fire, moon at the river |
+| 5 Generations | 50-60 | same lane frame in changing light, blue dusk at p59 |
+
+## Red
+Only the lac (pot, ladle, coated wood) and, from p50, the red brick. Every cloth, cord and awning is undyed cream, grey or earth-brown.

@@ -37,7 +37,7 @@ CH['hari'] = ("HARI at about eleven: a wiry boy, brown skin, a short undyed wrap
               "(the same boy as the attached sheet's nine-year-old, two years older and a little taller)")
 CH['wanderer'] = ("THE HAIR-BLANKET MAN, about fifty-five: lean and weathered, a heavy dark coarse hair-blanket draped over one shoulder even in the heat, a plain wrap, a grey-streaked beard, "
                   "matted hair, deep laugh lines, bare feet, a long wandering staff; amused, fearless eyes, the bearing of a man at home everywhere")
-CH['pupil1'] = ("A PUPIL of about twelve: a clean white cotton wrap, shaved head with a top-knot, a rigid proud posture; a child repeating what he was taught")
+CH['pupil1'] = ("A PUPIL of about twelve (the sheet shows pupils only from behind, so the FACE is described here): a round-cheeked child's face, brown skin like Hari's, clear unmarked forehead, a clean white cotton wrap, shaved head with a top-knot, a rigid proud posture, chin up, a child repeating what he was taught")
 CH['pupils15'] = ("senior PUPILS of about fifteen: clean white cotton wraps, shaved heads with top-knots, set jaws")
 CH['elder'] = ("an ELDER of the assembly, about sixty: white cotton wrap, white beard, shaved head with a top-knot, a stern tired face")
 CH['teacher-old'] = ("VASUDATTA as an old man of about eighty: thin and bent, a white beard, a clean white cotton wrap, the same calm kind face now very tired")
@@ -57,7 +57,7 @@ TOWN2 = ("The town (identical in every picture): a small town on a low river ban
 
 COURT = ("Inside the teacher's courtyard (identical in every picture): a large bare packed-earth yard enclosed by the same tall plain plastered wall; rows of plain reed mats for pupils; "
          "a low earthen platform with a small fire altar; a few round wooden sticks (each about a foot and a half long) stacked beside the platform; the heavy wooden gate on the right wall; "
-         "the neem's dark crown hanging over the wall top; and low in the wall, behind the platform, on the left, a small fist-sized slit of daylight where the hole is.")
+         "the neem's dark crown hanging over the wall top; and low in the foot of the gate wall, about four paces to the LEFT of the gate, just left of and behind the platform, the single fist-sized hole, a dark opening with a pale spot of daylight in it.")
 
 PUPS = ("Her litter: four small brown pups of about four weeks; the smallest has its LEFT ear folded over like a flap, the other three have both ears up; none has her pale paw.")
 DOG = dict(O.DOG)
