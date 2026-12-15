@@ -85,6 +85,31 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p21": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p23": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p24": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p25": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p27": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }

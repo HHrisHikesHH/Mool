@@ -79,3 +79,13 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | s1e03-p20 | Fix (not ingested) | A woman in a red sari at the right and a red cloth at the top right (red is lac only). Sakshi's marks are correct | Edit: "Edit this image. Keep everything exactly. Change only the red sari and any other red cloth in the crowd: make them undyed dull brown or grey cloth. Change nothing else." |
 | s1e03-p09 (edited) | Fix (not ingested) | The neem stands LEFT of the gate (it must be right of the gate), and the boy, dog and pups stand beyond the gate on open wall instead of at the neem's root and hole | Re-roll from the updated s1e03-p09.md prompt |
 | s1e03-p14, p16, p18 | Missing | Not in the folder yet | Generate |
+
+### Ep 3 v4, batch 4 (p21-p29)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p21](/art/s1e03/p21.webp) | Optional (ingested) | Two extra pupils (not named) stand behind the youth; the youth reads about 17; the wanderer's smile is full, not fading | Edit: "Remove the two extra boys behind the left youth, make him about 15, make the smile on the right man thin and fading." |
+| [s1e03-p23](/art/s1e03/p23.webp) | Optional (ingested) | Sakshi and four pups stand near the wanderer; the scene wants one dog far back barking. Marks and side are right | Edit: "Move the dog far back and small, remove the four pups." |
+| [s1e03-p24](/art/s1e03/p24.webp) | Accepted (ingested) | none noted | |
+| [s1e03-p25](/art/s1e03/p25.webp) | Optional (ingested) | The scene asks for a young dog following; Sakshi with four pups appears (marks and side correct, hole at the neem root, gate left of the neem, lac pot ok) | Leave as is |
+| [s1e03-p27](/art/s1e03/p27.webp) | Optional (ingested) | The brazier flame reads red-orange; in Ep 3 red is for lac only | Edit: "Recolour the flame to amber gold, no red." |
+| s1e03-p29 | FAIL (not ingested) | Sakshi faces frame-right but her NEAR front foot is pale cream and the folded ear reads near (mirrored side rule); the lamp stands on the bench instead of in Vasudatta's hands (he must hold the small oil lamp); four pups are not named in the scene; the carpenter is lit, he should be a silhouette | Re-roll or edit: "Redraw: Sakshi faces frame-right so we see her RIGHT side: near ear upright, near front foot plain brown, folded ear and pale cream foot only on the far side. Vasudatta holds a small clay oil lamp in one hand, other hand empty, tall white cloth. Remove the four puppies. The carpenter inside is only a dark silhouette. No red except the lac pot." |
