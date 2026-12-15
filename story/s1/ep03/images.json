@@ -145,6 +145,21 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p08": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p16": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p18": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }
