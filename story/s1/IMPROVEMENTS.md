@@ -117,3 +117,10 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | Id | Status | Problem | Fix |
 |---|---|---|---|
 | [s1e03-p29](/art/s1e03/p29.webp) | Accepted by the user's call (ingested, from p29-new) | Minor: Sakshi faces right but her near front foot is pale | Optional: "Make the near (frame-right, closer) front foot plain brown and the far front foot (further from the viewer) pale cream. Keep everything else: lamp in Vasudatta's hand, no puppies, carpenter silhouette." |
+
+### Ep 3 v4, batch 6
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p04](/art/s1e03/p04.webp) | PASS (ingested, from p04-edits; replaces the kept v2 picture) | none: hole present, red smear gone | |
+| [s1e03-p15](/art/s1e03/p15.webp) | PASS (ingested, from p15-new-edits) | none: puppies removed | |
+| [s1e03-p19](/art/s1e03/p19.webp) | PASS (ingested, from p19-new-edits) | none: puppies removed, overhead view, one dog | |

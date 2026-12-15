@@ -135,6 +135,16 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p15": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p19": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }
