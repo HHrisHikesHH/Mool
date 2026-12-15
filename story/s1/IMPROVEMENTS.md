@@ -60,8 +60,22 @@ The v2 notes that stood here (p01-p46 reviews) are void; the v2 pictures are arc
 | [s1e03-p03](/art/s1e03/p03.webp) | Optional (ingested) | Hari reads about 12-13, not 11 | Edit prompt: "Edit this image. Keep the lane, the wall, the hole, the neem, Sakshi, her four pups and the light exactly. Change only the boy: make him a smaller, more child-like eleven-year-old with a rounder head, thinner arms and shorter legs. Change nothing else." |
 | [s1e03-p06](/art/s1e03/p06.webp) | Optional (ingested) | The back door is full height with heavy plank bands, so it reads as a second gate; the prompt asked for a small plain back door | Edit prompt: "Edit this image. Keep Radha, the basket, the mat, the sandals, the wall and the light exactly. Change only the door: make it a small, plain, low wooden back door about as tall as her shoulders, with no iron bands. Change nothing else." |
 | [s1e03-p10](/art/s1e03/p10.webp) | Optional (ingested) | The pupil reads 15-16, not 12, and Hari about 13 | Edit prompt: "Edit this image. Keep the wall, gate, neem, hole, stick, poses and light exactly. Change only the two boys' ages: the standing pupil becomes a twelve-year-old child (shorter, rounder face, thinner limbs), and Hari an eleven-year-old, a little smaller than the pupil. Change nothing else." |
-| s1e03-p05 | HELD, Fix (re-roll) | No gate at the frame's left edge (station H), and the neem crown grows from the far wall instead of hanging over the near wall above the camera | Re-roll from the updated s1e03-p05.md prompt |
+| s1e03-p05 | Accepted by the user (ingested); the gate at the left edge and the neem crown over the near wall are still off | No gate at the frame's left edge (station H), and the neem crown grows from the far wall instead of hanging over the near wall above the camera | Re-roll from the updated s1e03-p05.md prompt |
 | s1e03-p09 | HELD, Fix (re-roll) | The boy stands mid-lane in a throwing pose and is large, not tiny at the wall's foot; the pupil throws the stick in the story | Re-roll from the updated s1e03-p09.md prompt |
 | s1e03-p08 | Missing | Not in the folder yet | Generate |
 
 Duplicates of p01 and p07 were in the folder; the versions already in the app stay.
+
+### Ep 3 v4, batch 3 (p05 p09 p11-p20, checked 2026-12-16)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p11](/art/s1e03/p11.webp) | Optional (ingested) | The pupil reads 15-16, not 12 | Edit: "Edit this image. Keep everything exactly. Change only the white-clad pupil: make him a twelve-year-old child (shorter, rounder face, thinner limbs). Change nothing else." |
+| [s1e03-p13](/art/s1e03/p13.webp) | Accepted (ingested) | none | |
+| [s1e03-p05](/art/s1e03/p05.webp) | Accepted by the user (ingested) | see above | |
+| s1e03-p12 | Fix (not ingested) | A red cloth lies on the steps at lower left (red is lac only); Sakshi faces right but her NEAR front foot is pale (the pale foot must be the far left foot); four pups appear although the scene names only Hari and Sakshi | Edit: "Edit this image. Keep the ghat, the boy, the sun, the river and the light exactly. (1) Turn the red cloth on the steps at lower left into an undyed dull brown-grey cloth. (2) Sakshi faces right so we see her right side: make her near front foot plain brown; the pale cream sock belongs on her far left front foot, hidden. (3) Remove the pups, leave empty steps. Change nothing else." |
+| s1e03-p15 | Fix (not ingested) | Sakshi faces right in both visible vignettes but her near front foot is pale; the picture is a 3:1 strip, not 3:2, so it will not fit the 19.5:9 crop; pups in every vignette | Re-roll from the updated s1e03-p15.md prompt |
+| s1e03-p17 | Fix (not ingested) | A red shawl at the right edge (red is lac only); the three pupils read 18-20, not 15; two people wear wrapped head cloths | Re-roll from the updated s1e03-p17.md prompt, or edit the red shawl to undyed brown |
+| s1e03-p19 | Fix (not ingested) | Not an overhead shot: horizon, sky and the town gate are visible (a high 3/4 view); three extra puppies | Re-roll from the updated s1e03-p19.md prompt |
+| s1e03-p20 | Fix (not ingested) | A woman in a red sari at the right and a red cloth at the top right (red is lac only). Sakshi's marks are correct | Edit: "Edit this image. Keep everything exactly. Change only the red sari and any other red cloth in the crowd: make them undyed dull brown or grey cloth. Change nothing else." |
+| s1e03-p09 (edited) | Fix (not ingested) | The neem stands LEFT of the gate (it must be right of the gate), and the boy, dog and pups stand beyond the gate on open wall instead of at the neem's root and hole | Re-roll from the updated s1e03-p09.md prompt |
+| s1e03-p14, p16, p18 | Missing | Not in the folder yet | Generate |
