@@ -121,15 +121,15 @@ What this means in practice:
 |---|---|---|
 | 1 | ईंटों की गली / The Lane of Bricks | v2 done, approved, all panels in. Priya's life. The user's favourite. |
 | 2 | आग का किनारा / The Edge of the Fire | v2 + revision ("secret between children"), 48 pages, all panels in. Small image fixes listed in IMPROVEMENTS. |
-| 3 | कान पर ताला (v2, live with 46 panels) | **v2 rejected** (boring, meaningless death). **Plan v3 "Ear, Tongue, Body" awaiting the user's approval:** `story/s1/ep03/PLAN-v3.md` on branch `claude/project-thread-61fv5g` (not on main). Gautama 12.4-6 lac law, a lokāyata wanderer, Sakshi's howl breaks the test (Gautama 16.8), she swims back and dies by her pups. After approval: Sonnet writes the Hindi from the plan, then the image pack is rebuilt. Image generation for Ep 3 is paused. |
+| 3 | बची हुई आवाज़ / The Leftover Sound (v4) | **Rewritten 2026-12-15** from plan v4 (`story/s1/ep03/PLAN-v4.md`, approved by the user): 60 panels of Hindi in `pages.json` (fact gate passes), new sources (Āpastamba, DN 2, Phule/Patil, Mahābhārata Śānti), `THINKING.md`. 9 of the v2 pictures are kept (renamed), 51 are new: prompt pack `style/prompt-pack/ep03/` (README links every prompt; `EDITS.md` has the two optional edit prompts). The v2 pictures are archived in `art-archive/s1e03-v2/`. **Awaiting the user's read in the app and their images.** Make `ref-town2` and `ref-wanderer` first. Do not rerun `tools/build-ep03v4-pack.py` after the text is hand-edited. |
 | 4 | उनका धन / Their Wealth | v2 text written without images; S1 climax. **May be rewritten to the vision after Ep 3.** |
 | 5 | दो तीर / Two Arrows | v2 text written without images; S1 finale. **May be rewritten to the vision after Ep 3.** |
 | 6-25 | | Not written. Episode map in [`spine/SPINE.md`](spine/SPINE.md); S2-S4 are outlines only (`seasons/s2..s4/season.md`). "Step 8" (restructure S2-S4 with the S1 template) not done. |
 
 ### Open items
-1. Approve Ep 3 plan v3 (then write, then images).
+1. Ep 3 v4: the user reads the text in the app, then generates the 2 sheets and 51 panels.
 2. Rewrite Ep 4 and Ep 5 to the vision (Opus plan first).
-3. [`research/ambedkar/S1-PLAN.md`](research/ambedkar/S1-PLAN.md): source fixes F1-F6 and Babasaheb additions for S1 were proposed; approval not recorded. Known fix still owed: `story/sources.json` cites Gautama at p. 239; in the user's Bühler copy XII.4-7 is **p. 236**.
+3. [`research/ambedkar/S1-PLAN.md`](research/ambedkar/S1-PLAN.md): source fixes F1-F6 and Babasaheb additions for S1 were proposed; approval not recorded. Done 2026-12-15: the Gautama locator now gives both paginations (Oxford 1879 first edition p. 236; the sacred-texts.com reprint p. 239).
 4. S4 Sakshi death: Kilvenmani (ep 23) is provisional, user has not picked vs Sankar (ep 24).
 5. Spine ep 8 note and `style/sakshi-deaths.md` row 8 still say "no Brahmin plot"; update when Ep 8 is planned (see 2.1).
 6. Sakshi bible open questions (ep 10 ear notch, ep 13 rope gall, a clean final dog in ep 25).
