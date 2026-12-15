@@ -22,3 +22,15 @@ Links go to the preview site: https://claude-project-thread-cygvfa-mool.gather-f
 
 ## Not kept (archived in `art-archive/s1e03-v2/`, not shipped)
 The other 37 v2 pictures show a different story (the roti, the winter death, the grain gift) or draw the wall and the hole in positions that do not match the fixed map in the pack README. The old Fix items for v2 p05 and p08 (dog's foot mirrored) are void because those pictures are retired.
+
+## Round 2 (first 10 panels checked, 2026-12-15)
+
+Ingested as fine: p01, p03, p07, p08, p09, p10 (see notes in story/s1/IMPROVEMENTS.md). Held for the user's edit:
+
+### p05 (major: geography)
+Problem: the carpenter's workshop (bench, plane, planks, red lac pot) appears INSIDE the courtyard; it must stand outside, across the lane. Edit prompt:
+> Edit this image. Remove the carpenter's workbench, the hand-plane, the leaning planks and the black pot of red lac from the courtyard. Replace that area with bare packed earth, a small square fire-altar of bricks and a neat stack of firewood logs. Keep the hole-shaped dark frame, the seated boys, the teacher, the light and the gate exactly as they are. No red anywhere.
+
+### p06 (hole on the wrong side)
+Problem: the hole at the neem's root is on the side AWAY from the gate; it must be on the gate side. The lane is also mirrored (wall on the left); acceptable, but then keep the hole toward the gate. Edit prompt:
+> Edit this image. In the root of the neem tree, close up the dark hole on the left side of the trunk (fill with roots and earth). Add one fist-sized dark hole in the wall at ground level on the RIGHT side of the trunk, between the trunk and the gate. Change nothing else. (Optional: the red patch on Radha's wrap may be made dull brown-grey.)
