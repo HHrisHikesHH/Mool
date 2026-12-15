@@ -57,6 +57,10 @@ JOB = {  # hand-written "one thing at a glance" lines for the signature panels
  38: "rows of seated white-clad heads seen from straight above and ONE boy standing, a single vertical in a grid of everyone sitting",
  43: "a fist-sized hole in a dark wall blazing with white daylight, a dog's head thrown back howling inside it, and every seated man's silhouette turned toward it: the Veda stopped by a dog's voice",
 }
+REROLL = {  # corrections after strict image checks (2026-12-16); appended to the prompt
+ 5: "RE-ROLL CORRECTION: the camera is the hole in the NEAR wall, at the neem's root. The courtyard's heavy gate is in that SAME near wall, close at the LEFT edge of the frame, its inside face seen almost edge-on (a strip of plank doors and a post at the left edge). The neem is outside that near wall: its crown hangs over the near wall top above and behind the camera, so only a few leaf tips may enter the top edge of the frame; the FAR wall opposite is plain with no tree growing from it.",
+ 9: "RE-ROLL CORRECTION: NOBODY throws the stick in this picture: no person is in a throwing pose and no arm reaches up. The boy lies on his belly at the foot of the wall beside the neem's root with his ear to the hole, small in the frame; Sakshi lies beside him; both are tiny under the spinning stick, which belongs to nobody in frame. Keep the camera low and looking up, the gate left of the neem and the single hole at the trunk's LEFT foot.",
+}
 CROWDWORDS = ('crowd','market','assembly','rows','ring of','heads','pupils','elders','men ')
 PEOPLE_REF = {'hari': 'ref-hari', 'bhima': 'ref-bhima', 'radha': 'ref-bhima', 'teacher': 'ref-teacher', 'wanderer': 'ref-wanderer'}
 
@@ -105,6 +109,7 @@ def build_panel(p):
     glance = JOB.get(n) or scene.split(';')[0].rstrip('.')
     parts.append(PANEL_JOB.format(emo=emo, glance=glance if n in JOB else glance[0].lower() + glance[1:]))
     parts.append('Scene: ' + scene)
+    if n in REROLL: parts.append(REROLL[n])
     sl = scene.lower() + ' ' + cam.lower()
     if cast and not any(w in sl for w in CROWDWORDS):
         names = [B.CH[k].split(' (')[0].split(':')[0].split(' at about')[0].split(',')[0] for k in cast]
