@@ -1,0 +1,177 @@
+# MOOL handoff: read this first (for any new Claude, any account)
+
+Written 2026-12-15 so the project can move to a different Claude account with **zero inconsistency**. A new account has none of the old project memory, threads, Claude Docs or artifacts. Everything that matters is either in this file or in the repo files it points to. If something here conflicts with an older repo file, **this file wins** (section 7 lists the files that are known to be out of date).
+
+Owner: Hrishikesh (GitHub `HHrisHikesHH`). Repo: `HHrisHikesHH/Mool` (private).
+
+---
+
+## 0. Paste-ready project instructions (put this in the new account's project settings)
+
+```
+MOOL (मूल, "Root. Origin.") is a Hindi graphic-novel series (reading app) on 5,000 years of Indian civilisation and how caste was built and kept. Slogan: "Propaganda against propaganda." Owner: Hrishikesh.
+
+BEFORE ANY WORK: read HANDOFF.md at the root of the GitHub repo HHrisHikesHH/Mool. It holds the vision, every standing rule, the current state and a file map. If an older repo file disagrees with HANDOFF.md, HANDOFF.md wins. Never make me repeat a rule that is in it.
+
+Non-negotiables (details in HANDOFF.md):
+1. Vision: tell Bahujan readers their hidden and rewritten history and the exploitation done to them, as Phule and Babasaheb exposed it. Masterpiece storytelling as an experience: readers feel what people then felt (no gore). Fiction carries it, every key detail is from history. Dig deep, never box-ticking. Readers leave able to sense the propaganda of those who gain from keeping common people poor, helpless and illiterate, and carry what Babasaheb, Phule, Kabir, Buddha and other thinkers wanted people to hear, see, feel and be. Never mediocre.
+2. Sources: never cite Wikipedia; never cite Dhananjay Keer; never ship "unverified/original not read" notes; every reference has book, edition, page and verse/paragraph (plus exact link where one exists). Babasaheb is the most credible source: quote him directly, still cross-check. My books are on my Mac in ~/Downloads/mool-sources.
+3. Voice: one unnamed teller (speaks to तुम only at openings and endings, never मैं) plus characters' dialogue. No spoon-feeding, no AI slop, adult readers. Raw spoken Hindi.
+4. Sakshi: ordinary dog lineage and a fighter; fixed marks; deaths only when they pass the 7-point test; pups survive when people rise; the girl named Sakshi is revealed only at the very end.
+5. Each episode is a full story with its own feeling, and sets up the next. Violence implied plus aftermath. Epic camera, story and dialogue.
+6. Planning, research and audit on Opus. Sonnet only writes from precise instructions. Free tools only (images: my ChatGPT).
+7. I review on the live preview URL, not in PRs. You merge, deploy and verify. Never remove an app feature without asking.
+8. Keep a THINKING.md for every episode and season. Ask me when unsure; give a recommendation, not a survey.
+```
+
+---
+
+## 1. The vision (the user's own words, 2026-12-15, firm; applies to every episode)
+
+> "this is to let readers from bahujan know, what thier history is, what exploitation has been done to them in past, how we are livign previously, as bahujans history is rewrttein, hidden to spread prapoganda, highlighted by phule and babasaheb and other thinkers, so this is prapoganda against propoganda, this is to let everythign hidden understand the soil, resurface and resurface like sun from the cloud, readers just connot take thier eyes of that or even ignore, thats how powerfull i want the stories to be, i have done all the reserach for it, and all the materail you asked i have given, you dont dare to give me mediocre story, this is project is important, i can change peoples lives if someone reads it, it can bring out generations scarifces their struggles to life, though we are using fictions here to show some detials but every details must from history, the key details from that time, we need to dig deep, we dont wanna just check boxes, to tell this and this and this happended, we want give them a masterpiece story with master piece story telling, it must a experience, readers must feel how the people at that time must have felt, we dont wanna show gore here, but we must make them feel in other ways, but people must get invested with such a appealing stories, that they indrectly got a history lesson and now is history informed people who can sense the prapoganda spreaded by peoples (who babasaheb and phule and other thinkers calls out) who benifits us the common people by staying poor, help less, illietrate, i want this story to convey what babasaheb, what to tell people to be, and hear, what phule, kabir, buddha, and other thinker what user to hear, look ,feel and be after the series end"
+>
+> "i dont wanna repeat this fro every episode, the camera angles then story the dailogs everyhting must feel liek a part of epic which it is, and history must be retold by it, (though i know there not much eveidence of that time, but i think we have enough to create and image story of what must have happened there)"
+
+What this means in practice:
+- **Who it is for:** Bahujan readers first; everyone welcome. Tone, not labels, decides the audience.
+- **Why:** propaganda against propaganda. The history was hidden and rewritten; MOOL brings it back up "like sun from the cloud".
+- **What the reader gets:** an experience so gripping they cannot look away, and, without a lecture, a history education that lets them recognise the propaganda of those who benefit from common people staying poor, helpless and illiterate.
+- **What they leave with:** what Babasaheb Ambedkar, Jotirao Phule, Kabir, the Buddha and other thinkers wanted people to hear, see, feel and be (our short reading: educate yourself, think for yourself, refuse graded inequality, live with dignity and compassion).
+- **How:** fiction carries it; every key detail is from history. Where evidence is thin (Indus, Vedic eras), build an imagined but defensible picture from what we do have. Never "this happened, then this happened". Camera, story and dialogue all epic. **Never mediocre.**
+- **Stance:** openly "our propaganda, for humanity" (the user cites Orwell), honouring Babasaheb, Phule, Kabir, Buddha. Show real atrocities from sources without stirring revenge, and never blame a whole caste.
+
+---
+
+## 2. Standing rules and decisions (all from the user; newest wins)
+
+### 2.1 Sources (firm, 2026-12-12 and 2026-12-13)
+- Never cite Wikipedia or any encyclopedia/blog/AI summary, not even "via". Use it only to find the real source.
+- **Never cite Dhananjay Keer** (user: "he is fraud"). Never use BAWS vol 17's editors' narrative (it leans on Keer and police reports); Ambedkar's own words in it are fine.
+- Never ship "unverified", "original not read", "to be checked" in any reader-facing note. If it can't be checked, cut or soften the claim.
+- Every reference: book, edition, page, and paragraph/verse/section; exact online link where one exists. In `pages.json` a source is `{ "id", "loc", "url"? }`. Full rules: [`style/source-rules.md`](style/source-rules.md). Enforced by [`tools/fact-gate.mjs`](tools/fact-gate.mjs) (the build fails if it fails).
+- **Babasaheb is the most credible source: quote him directly**, still cross-check. Cite as "BAWS vol N (Govt of Maharashtra 1979), printed page". His arguments (not his records) are labelled **"Babasaheb's reading"**. His Manu verse numbers can be wrong: cite Bühler/Olivelle for verse numbers. Map of what's in BAWS: [`research/ambedkar/BAWS-MAP.md`](research/ambedkar/BAWS-MAP.md), [`research/ambedkar/STORY-IDEAS.md`](research/ambedkar/STORY-IDEAS.md).
+- If Brahmin actions are **recorded and source-backed** (e.g. Pushyamitra), show them; unbacked claims are labelled "Babasaheb's reading" (2026-12-13, replaces the old blanket "no Brahmin plot" rule).
+- Tags on every scene and note: `documented-text` (what a text says), `documented (observed)`, `documented (prescribed)`, `inferred`, `invented`, `tradition` (epics, Puranas, hagiographies).
+- Add a source or a figure only if it carries real story impact, never as a mention.
+- Translation of record for the Rigveda: Jamison & Brereton 2014 (Griffith only as a second).
+- **Where the books are:** the user's Mac, `~/Downloads/mool-sources` (Bühler Manu + Gautama, Olivelle, Sharma 1958, Shinde 2019, Chakravarti, Müller Upanishads, Legge Fa-Hien, **all BAWS volumes**, and more). Read them with `pdftotext -layout` on the device; page numbers from the printed running heads. BAWS vols 14 and 16 are scans: stage the PDFs to the cloud container and OCR there (`apt-get install tesseract-ocr`). The cloud sandbox cannot reach archive.org or Commons; the user's built-in browser can. Still missing from the user's library: Basham 1989, Ratnagar 2001.
+
+### 2.2 Writing voice and craft
+- **One narrator + characters' dialogue** (like 300). The narrator is an **unnamed teller who speaks to the reader as तुम only at the opening and the close, and never says मैं** (gendered Hindi verbs could hint at the ep 25 girl). Narration-led; spoken bubbles only where the words are the event. (Decided 2026-12-11; supersedes the older "four voices" and "never हम/तुम" rules in `style/craft-bible.md`.)
+- Epic narration model: Zack Snyder's *300* (Dilios) above all; also *Watchmen*, *Man of Steel*, *BvS*. Three registers प्रसाद/माधुर्य/ओज, ओज only at peaks. Epithets for common people. Facts never exaggerated.
+- **No spoon-feeding:** never explain the name "Sakshi", never explain symbols. Mature, adult readers. **No AI slop** (banned patterns: [`style/craft-bible.md`](style/craft-bible.md) section 5b).
+- Hindi: spoken, raw. Story base docs in English; reader text Hindi first, English later. App admin UI in English.
+- Sakshi never speaks; she barks when threatened. She plays the people: every emotion, no filter.
+- **Each episode is a full story of its own with its OWN feeling** (repeat a feeling only if it fits, decided at approval), and it must **connect to and set up the next episode**, as Ep 1 did for Ep 2. Story is driven by characters and human connection, not topic boxes.
+- **No gore.** Violence implied, then the aftermath; make readers feel it other ways. People first, the system shown (who ordered, who looked away), never a whole caste. Invent nothing about named recent victims; real victims' faces never shown without family consent.
+- Panel count is free (even 100) if the story is superb and never stretched.
+- Every episode and season gets a creator's **THINKING.md** (what it conveys, inspirations, craft choices, Recorded vs Reconstruction, shared-universe seeds table). Template: [`story/THINKING-TEMPLATE.md`](story/THINKING-TEMPLATE.md).
+- Ep 1 epithets stay. Ep 2's singer-priest stays a kind giver (some were kind yet stuck in the system; a possible second face is not revealed for now).
+
+### 2.3 Sakshi (the dog lineage)
+- An ordinary, non-magical brown dog family, mother to daughter, across 5,000 years. **A fighter**, not a passive witness (like Dalits in Phule's and Ambedkar's telling: innocent, they resisted, often lost). She stands, guards, takes back. [`style/sakshi-fights.md`](style/sakshi-fights.md)
+- Permanent marks: **left ear always folded and still** (the right ear carries all expression), lean long-legged narrow-muzzle silhouette, **pale left forepaw**, **kinked tail tip**. Temporary wounds tied to documented events, shown via aftermath. [`style/sakshi-bible.md`](style/sakshi-bible.md)
+- **Deaths:** no death "for its own sake". Every death must pass the **7-point justification test** and stand for a fundamental human loss (can be symbolic). Plan v3: ep 3 knowledge, ep 8 compassion as law, ep 13 touch even by shadow, ep 20 a voice of one's own, one S4 death (**Kilvenmani ep 23, PROVISIONAL**; Sankar ep 24 is the alternative). Keep deaths spread across seasons. Body shown only in 3, 8 and the S4 one. Her **pups survive and appear when people rise again**. [`style/sakshi-deaths.md`](style/sakshi-deaths.md)
+- **The ending:** a modern girl, also named Sakshi, finds the last dog and says "Hello. I'm Sakshi" (without naming the dog); the reader realises they are the next witness. **Never show or hint the girl early.**
+- Prompts with Sakshi in a scene must attach `ref-sakshi` plus her description paragraph (lint: [`tools/check-prompt-refs.py`](tools/check-prompt-refs.py)).
+
+### 2.4 Art and images
+- Look v4 (approved 2026-12-11): core = the S1 painted epic look (300 / BvS / Justice League energy but **painted, not photoreal**): one hard light, flat black masses, silhouettes, one accent colour, visible brushwork. S1 bronze-sepia + brick red; S2 Ajanta manner + lapis; S3 three acts; S4 painterly realism to portrait. Heroes never alone at a low angle (no saviours). [`style/season-looks.md`](style/season-looks.md), [`style/cinematography.md`](style/cinematography.md), style plate [`style/test-v3/r2-t1-city.png`](style/test-v3/r2-t1-city.png).
+- App decoration comes only from **common people's / Bahujan / Adivasi / folk art**, never oppressors' court art. [`style/art-direction.md`](style/art-direction.md)
+- Images are generated by the user in **their ChatGPT** (Go plan). ChatGPT takes max 4 attachments. New chat per image works best. **No text in images**; captions and bubbles are live text.
+- Every prompt index/README links each prompt file (click-through).
+- **Workflow per episode:** plan (`story/s1/epNN/PLAN-*.md`) → prompt pack generated by `tools/build-epNN-pack.py` into `style/prompt-pack/epNN/` → user generates → files dropped in their Mac folder (e.g. `/Users/kshitijkalekinge/Downloads/s01e01`, `.../s02e02`) → match by eye (first batches are often out of order) → rename to `art-inbox/s1eNN/s1eNN-pNN.png` → [`tools/ingest-art.py`](tools/ingest-art.py) → `app/public/art/s1eNN/pNN.webp`. **Do not rerun a build-epNN-pack.py after panels are ingested or text was hand-edited** (it overwrites them).
+- **Every image must have its blur preview (LQIP)** as soon as it reaches main ([`tools/make-lq.py`](tools/make-lq.py); build gate [`tools/check-lq.mjs`](tools/check-lq.mjs)).
+- **Improvement sheet:** one row per flagged image (id as a direct link to `/art/s1eNN/pNN.webp` on the preview site, problem, fix, paste-ready ChatGPT edit prompt, priority). Repo copy [`story/s1/IMPROVEMENTS.md`](story/s1/IMPROVEMENTS.md) is the one to keep; update it after every batch. Minor errors are fixed later; major (story-changing) at once.
+
+### 2.5 The app
+- Graphic-novel reader, **landscape only** (portrait shows a "rotate / witness it widescreen" gate, no upright escape), 19.5:9 paintings with quiet zones for text. Narration = caption box over the image; dialogue = speech bubbles. Each season its own full theme (painting style, UI, colours, type) like a film. Home = palimpsest wall of four season bands.
+- **No sound, ever.** Saving on the reader's device only. Subtle photo credits. Phone first.
+- **Admin editor** at `/#/admin`: in-place text editing, bubble position, left/right tail, press-and-hold hides text; icon-only compact menu (user rejected text labels); page-level Commit/Reset. Saves go to the fixed branch **`text-edits`** using the user's fine-grained GitHub token (Mool only, Contents read/write); **the user raises that PR himself**. Flags go to `issues/<episode>.json`.
+- **Never remove an existing feature without asking.**
+- Stack: Vite + React + TS static SPA in [`app/`](app/README.md). Hosting: Cloudflare Workers Builds, same Cloudflare account as the user's Betal app; [`app/HOSTING.md`](app/HOSTING.md), root [`wrangler.jsonc`](wrangler.jsonc).
+
+### 2.6 How we work
+- **Models:** planning, research and audits on **Opus** (Sonnet gave mediocre results). Sonnet only writes Hindi text from a precise Opus plan. Prefer fresh short threads; read only the files needed.
+- **Free tools only** (ChatGPT images are the one paid tool the user already has). NotebookLM's paid tools were dropped.
+- **Review:** the user reviews on the **live preview URL**, not in PRs. Verify a deliverable renders exactly as the user will open it before posting (embed images, don't hotlink).
+- **Merging and deploy:** the user trusts Claude to merge to `main` and handles nothing in Cloudflare. After every merge, verify the live site actually changed (use the user's built-in browser; the cloud sandbox gets 403 from workers.dev).
+- Plans and story decisions go to the user for approval before text is written. Ask when unsure, with a recommendation. Don't make the user repeat rules: if a new one appears, add it to this file.
+- Preview branch rule: push preview work only to `claude/project-thread-cygvfa` (pushing the same sha to two branches broke its build). Fetch first; other sessions push there too. Every other branch's Cloudflare build shows "failure"; that is expected.
+
+---
+
+## 3. Where things are live
+
+| What | URL / place |
+|---|---|
+| Live site (from `main`) | https://mool.gather-family.workers.dev/ (reader: `/#/s1/1` ... `/#/s1/5`; admin: `/#/admin`) |
+| Preview (branch `claude/project-thread-cygvfa`; needs `"previews": {}` in wrangler.jsonc) | https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/ |
+| Admin edits branch | `text-edits` |
+| User's books | Mac: `~/Downloads/mool-sources` |
+| User's image drops | Mac: `~/Downloads/s01e01`, `~/Downloads/s02e02`, `~/Downloads/s01ep02-new-edits`; reference images `~/Downloads/Mool/Images/Ref/s-1` |
+
+---
+
+## 4. Current state (2026-12-15)
+
+`main` = `312e057` (preview branch merged in PR 62). The app loads every `story/s*/ep*/` folder, so Ep 1-5 are all readable live.
+
+| Ep | Title | State |
+|---|---|---|
+| 1 | ईंटों की गली / The Lane of Bricks | v2 done, approved, all panels in. Priya's life. The user's favourite. |
+| 2 | आग का किनारा / The Edge of the Fire | v2 + revision ("secret between children"), 48 pages, all panels in. Small image fixes listed in IMPROVEMENTS. |
+| 3 | कान पर ताला (v2, live with 46 panels) | **v2 rejected** (boring, meaningless death). **Plan v3 "Ear, Tongue, Body" awaiting the user's approval:** `story/s1/ep03/PLAN-v3.md` on branch `claude/project-thread-61fv5g` (not on main). Gautama 12.4-6 lac law, a lokāyata wanderer, Sakshi's howl breaks the test (Gautama 16.8), she swims back and dies by her pups. After approval: Sonnet writes the Hindi from the plan, then the image pack is rebuilt. Image generation for Ep 3 is paused. |
+| 4 | उनका धन / Their Wealth | v2 text written without images; S1 climax. **May be rewritten to the vision after Ep 3.** |
+| 5 | दो तीर / Two Arrows | v2 text written without images; S1 finale. **May be rewritten to the vision after Ep 3.** |
+| 6-25 | | Not written. Episode map in [`spine/SPINE.md`](spine/SPINE.md); S2-S4 are outlines only (`seasons/s2..s4/season.md`). "Step 8" (restructure S2-S4 with the S1 template) not done. |
+
+### Open items
+1. Approve Ep 3 plan v3 (then write, then images).
+2. Rewrite Ep 4 and Ep 5 to the vision (Opus plan first).
+3. [`research/ambedkar/S1-PLAN.md`](research/ambedkar/S1-PLAN.md): source fixes F1-F6 and Babasaheb additions for S1 were proposed; approval not recorded. Known fix still owed: `story/sources.json` cites Gautama at p. 239; in the user's Bühler copy XII.4-7 is **p. 236**.
+4. S4 Sakshi death: Kilvenmani (ep 23) is provisional, user has not picked vs Sankar (ep 24).
+5. Spine ep 8 note and `style/sakshi-deaths.md` row 8 still say "no Brahmin plot"; update when Ep 8 is planned (see 2.1).
+6. Sakshi bible open questions (ep 10 ear notch, ep 13 rope gall, a clean final dog in ep 25).
+7. Season theme tokens (`design/season-themes.json`) predate looks v4; may need updating before S2.
+8. A 2026-12-07 research finding: the Ep 10 Devadasi story conflicts with Orr (Chola temple women had status and property): resolve when Ep 10 is planned.
+9. Spin-offs: shared universe log (section 6).
+
+---
+
+## 5. File map
+
+| Need | File |
+|---|---|
+| This handoff | `HANDOFF.md` |
+| Decision log | [`decisions/DECISIONS.md`](decisions/DECISIONS.md), canon D1-D12 [`decisions/step-2-canon-proposals.md`](decisions/step-2-canon-proposals.md) |
+| 25-episode map | [`spine/SPINE.md`](spine/SPINE.md) |
+| Season 1 beats, threads between eps | [`seasons/s1/season.md`](seasons/s1/season.md), [`seasons/s1/threads.md`](seasons/s1/threads.md), [`seasons/s1/THINKING.md`](seasons/s1/THINKING.md) |
+| Episode files (text, images, sources) | `story/s1/epNN/pages.json`, `episode.json`, `images.json`, `PLAN-v2.md`, `THINKING.md` |
+| Ep 2 revision reasoning | [`story/s1/ep02/ANALYSIS-AND-PROPOSAL.md`](story/s1/ep02/ANALYSIS-AND-PROPOSAL.md) |
+| Source registry | [`story/sources.json`](story/sources.json); rules [`style/source-rules.md`](style/source-rules.md) |
+| Babasaheb research | [`research/ambedkar/`](research/ambedkar/BAWS-MAP.md) |
+| Older audits | [`research/S1-AUDIT.md`](research/S1-AUDIT.md), [`research/S1-PRIMARY-CHECKS.md`](research/S1-PRIMARY-CHECKS.md), [`research/VERIFICATION.md`](research/VERIFICATION.md) |
+| Craft rules | [`style/craft-bible.md`](style/craft-bible.md) (read with section 2.2 above), [`style/tone-guide.md`](style/tone-guide.md) |
+| Sakshi | [`style/sakshi-bible.md`](style/sakshi-bible.md), [`style/sakshi-deaths.md`](style/sakshi-deaths.md), [`style/sakshi-fights.md`](style/sakshi-fights.md) |
+| Art | [`style/season-looks.md`](style/season-looks.md), [`style/cinematography.md`](style/cinematography.md), [`style/art-direction.md`](style/art-direction.md), [`style/season-themes.md`](style/season-themes.md) |
+| Prompt packs | `style/prompt-pack/epNN/README.md`, start guide [`style/prompt-pack/START.md`](style/prompt-pack/START.md), Sakshi sheets [`style/prompt-pack/SAKSHI-START.md`](style/prompt-pack/SAKSHI-START.md), looks [`style/prompt-pack/looks-v4/README.md`](style/prompt-pack/looks-v4/README.md) |
+| Image fixes | [`story/s1/IMPROVEMENTS.md`](story/s1/IMPROVEMENTS.md) |
+| Tools | `tools/build-epNN-pack.py`, [`tools/ingest-art.py`](tools/ingest-art.py), [`tools/fact-gate.mjs`](tools/fact-gate.mjs), [`tools/check-prompt-refs.py`](tools/check-prompt-refs.py), [`tools/make-lq.py`](tools/make-lq.py) |
+| App | [`app/README.md`](app/README.md), [`app/HOSTING.md`](app/HOSTING.md), [`design/APP-DESIGN.md`](design/APP-DESIGN.md), admin `app/src/Admin.tsx` |
+| First drafts (frozen) | [`originals/`](originals/README.md) |
+| Plain-language notes for the user | [`series-notes/`](series-notes/00-start-here.md) |
+
+---
+
+## 6. Shared universe and spin-offs (later)
+Spin-off series for individual figures come later, as a **shared universe** with MOOL (recurring characters, easter eggs, hidden details), released in **timeline order**: Buddha → Basavanna → Chokhamela → Kabir, Ravidas → Tukaram → Jotirao and Savitribai Phule with Fatima Sheikh → Narayana Guru, Ayyankali, Birsa Munda → Periyar → Babasaheb Ambedkar (more welcome). Same source rules; honour, not hagiography; no saviours. Log seeds in each episode's THINKING.md (a table: ep, panel, detail, links to). The log is empty so far.
+
+---
+
+## 7. Known out-of-date files (don't follow them over this file)
+- `README.md` "Ground rules" and `PLAN.md` describe the early rebuild steps; the steps are long past.
+- `style/craft-bible.md` sections 2 and 7: the "four voices" and the old Ep 1-5 beat map are superseded by section 2.2 here and by each episode's PLAN.
+- `series-notes/00-start-here.md` "Where we are" says Step 0.
+- `originals/` cite Dhananjay Keer: never carry those citations forward.
+- Old Claude Docs/artifact links in repo files belong to the old account and may not open from a new one; the repo copies are the source of truth.
