@@ -5,8 +5,8 @@
    "scene": "1.1",
    "kind": "scene",
    "text": [
-    "तुम आज जो चाहो, सुन सकते हो।",
-    "यह एक दीवार की कथा है, जिसके पार का सुनना एक क़ानून की किताब में जुर्म लिखा गया था।"
+    "तुम्हारे कानों पर आज कोई पहरा नहीं। जो चाहो सुनो, जिससे चाहो सीखो।",
+    "यह लाख है। लकड़ी पर चढ़ा दो, तो बारिश भीतर नहीं जाती।"
    ],
    "voices": [
     "narrator",
@@ -16,27 +16,21 @@
     "",
     ""
    ],
-   "image": "p01",
+   "brief": "ECU, macro 100mm, eye level: A wooden ladle dripping molten deep-red lac onto a pale wooden door frame in a carpenter's workshop; the red is the only strong colour in the picture.",
+   "image": "none",
    "tags": [
-    "documented-prescribed",
     "invented"
    ],
-   "sources": [
-    {
-     "id": "gautama-buhler1879",
-     "loc": "अध्याय 12, सूत्र 4–6, पृ. 239–40",
-     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
-    }
-   ],
-   "note": "गौतम धर्मसूत्र 12.4: शूद्र यदि वेद जानबूझकर सुने तो उसके कानों में पिघला रांगा (टिन) या लाख भरी जाए (ब्यूलर, 1879)। यह एक विधान है; कथा का क़स्बा, दीवार और पात्र हमारी रचना हैं।"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p02",
    "scene": "1.2",
    "kind": "scene",
    "text": [
-    "आग वाली उस शाम को बहुत सदियाँ बीत चुकी थीं। ऋचाएँ अब भी लिखी नहीं जाती थीं, सिखाई जाती थीं: गुरु के आँगन में, कान से कान।",
-    "इस क़स्बे का कोई साल नहीं मिलता। नदी थी, कच्ची ईंटों के घर थे, और एक आँगन की ऊँची दीवार।"
+    "उन दिनों वेद लिखे नहीं जाते थे। गुरु बोलता, चेले रटते, कान से कान।",
+    "नदी किनारे के उस क़स्बे में सबसे पहले गुरु का आँगन जागता था।"
    ],
    "voices": [
     "narrator",
@@ -48,25 +42,24 @@
    ],
    "image": "p02",
    "tags": [
-    "documented-text",
+    "inferred",
     "invented"
    ],
    "sources": [
     {
-     "id": "rigveda-jb2014",
-     "loc": "भूमिका §II.A, पृ. 13–14: ‘composed entirely orally and transmitted entirely orally for a very long time’",
-     "url": "https://archive.org/details/the-rigveda-1"
+     "id": "olivelle2005",
+     "loc": "भूमिका, पृ. 21, पाद-टिप्पणी 32: ओलिवेल पहले गौतम को तीसरी सदी ई.पू. के मध्य के आसपास रखते थे, अब ‘somewhat later’"
     }
    ],
-   "note": "ऋचाएँ बहुत लंबे समय मौखिक रूप से ही सँभाली गईं। क़स्बा, उसका साल और आँगन हमारी रचना हैं; ‘लगभग 250 ई.पू.’ केवल चित्र की सुविधा के लिए है, किसी स्रोत का दावा नहीं।"
+   "note": "गौतम की तारीख़ केवल अनुमान है: ओलिवेल (2005) पहले इसे तीसरी सदी ई.पू. के मध्य के आसपास रखते थे और अब ‘somewhat later’। क़स्बा और उसका आँगन हमारी रचना हैं।"
   },
   {
    "id": "p03",
    "scene": "1.3",
    "kind": "scene",
    "text": [
-    "दीवार के सामने बढ़ई भीमा का घर था। उसकी पत्नी राधा हर सुबह पहली रोटी चौखट पर रखती थी।",
-    "क्यों, यह उसे भी नहीं पता था। उसकी सास भी रखती थी।"
+    "हरि। बढ़ई भीमा का इकलौता बेटा, ग्यारह बरस का।",
+    "दीवार के उस पार रोज़ भोर में एक ही पद दोहराया जाता था। इस पार, नीम की जड़ में, उसे रोज़ कोई सुनता था।"
    ],
    "voices": [
     "narrator",
@@ -76,7 +69,8 @@
     "",
     ""
    ],
-   "image": "p03",
+   "brief": "THE FIXED CAMERA: WS, eye level, 35mm, standing at the lane's mouth looking straight down it: Dawn in the lane: a boy lies on his belly with his ear to a hole at the foot of a tall wall beside a neem tree; beside him a young dog with her four pups.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -88,15 +82,12 @@
    "scene": "1.4",
    "kind": "scene",
    "text": [
-    "भीमा की बनाई चौखटों में दीमक नहीं लगती, ऐसा क़स्बा कहता था।",
-    "कोने की अंगीठी पर लाख हर समय पिघलती रहती: चौखटों पर चढ़ाने के लिए।"
+    "भीतर पंद्रह लड़के थे। बाहर एक।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
    "image": "p04",
@@ -111,18 +102,16 @@
    "scene": "1.5",
    "kind": "scene",
    "text": [
-    "हरि, भीमा का इकलौता बेटा, नौ बरस का। बाप की छेनी अभी उसके हाथ में बड़ी पड़ती थी।",
-    "कान उसके बाप से भी तेज़ निकले थे।"
+    "वह सिर्फ़ सुनता नहीं था, गिनता था। उसे पहले से पता होता, आवाज़ कहाँ चढ़ेगी और कहाँ उतरेगी।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
-   "image": "p05",
+   "brief": "Insert CU through an opening, 85mm, eye level: Looking through a fist-sized hole in a mud-brick wall into a courtyard: rows of white-clad boys seated on mats, seen from behind, a teacher's raised hand far off; the hole's dark rough edge frames the whole pictur",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -134,8 +123,8 @@
    "scene": "1.6",
    "kind": "scene",
    "text": [
-    "दीवार के पाँव में एक ईंट खिसकी हुई थी। मुट्ठी भर जगह।",
-    "अंदर पंद्रह लड़के हर सुबह एक ही पंक्ति दोहराते थे। बाहर, उस मुट्ठी भर जगह पर, एक कान था।"
+    "उस आँगन से जो कुछ इस पार आता, सब उनका था: फटी चटाइयाँ, घिसी चप्पलें, पत्तलों पर बचा भात।",
+    "और दीवार के एक छेद से, बची हुई आवाज़।"
    ],
    "voices": [
     "narrator",
@@ -145,53 +134,57 @@
     "",
     ""
    ],
-   "image": "p06",
+   "brief": "WS, eye level, 35mm: At the small back door of a courtyard wall at dusk a poor woman bends to take what has been left out: a basket of leftover rice on leaf plates, a worn rolled mat, a pair of worn sandals.",
+   "image": "none",
    "tags": [
+    "documented-prescribed",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 10, सूत्र 56–61: ‘serve the higher (castes)… cast-off shoes, umbrellas, garments, and mats… eat the remnants of their food’, पृ. 230 (ऑक्सफ़र्ड 1879)",
+     "url": "https://sacred-texts.com/book/the-sacred-laws-of-the-aryas/chapter-x"
+    }
+   ],
+   "note": "गौतम धर्मसूत्र 10.56–61 में शूद्र के लिए लिखा है कि वह ऊँची जातियों की सेवा करे, उनकी उतरन (जूते, छाते, वस्त्र, चटाई) पहने और उनकी जूठन खाए (ब्यूलर, 1879, पृ. 230)। उस दृश्य का बाक़ी ब्योरा हमारी रचना है।"
   },
   {
    "id": "p07",
    "scene": "1.7",
    "kind": "scene",
    "text": [
-    "ताक पर मिट्टी की एक गाड़ी रखी थी, जिसका एक पहिया कभी जोड़ा गया था। किसने जोड़ा, घर में कोई नहीं जानता था।",
-    "हरि के दादा एक लय गुनगुनाते थे, इतना धीमे कि बाहर न जाए। शब्द उन्हें नहीं आते थे। एक सुबह हरि ने वही लय दीवार के उस पार से सुनी, और उसके शब्द भी।"
+    "भीमा के हाथ उस आँगन में जा सकते थे। वेदी नापने की शम्या उसी की छेनी गढ़ती थी।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
-   "image": "p07",
+   "brief": "Insert CU, eye level, 85mm: A carpenter's hands carve a round wooden stick, pale curls falling; on the shelf behind, out of focus among chisels, a small mended clay toy cart.",
+   "image": "none",
    "tags": [
+    "documented-text",
     "invented"
    ],
-   "sources": [],
-   "note": "गाड़ी और ‘दादा की लय’ एपिसोड 1–2 से आई कथा की डोर हैं। उस लय का इस पंक्ति से जुड़ना हमारी रचना है; कोई ऐतिहासिक दावा नहीं।"
+   "sources": [
+    {
+     "id": "apastamba-buhler1879",
+     "loc": "I, 3, 9, 6–9: वेद-पाठ श्मशान के पास ‘within the throw of a Śamya’ वर्जित; ‘A Śūdra and an outcast are (included by the term) burial-ground’; पृ. 34; सूत्र 6 की पाद-टिप्पणी में शम्या: ‘a round stick, about a foot and a half in length, which is used for the preparation of the Vedi’"
+    }
+   ],
+   "note": "शम्या एक गोल लकड़ी है, लगभग डेढ़ फ़ुट, वेदी तैयार करने के काम की (ब्यूलर की पाद-टिप्पणी, आपस्तंब I.3.9.6)। भीमा का उसे गढ़ना हमारी रचना है।"
   },
   {
    "id": "p08",
    "scene": "1.8",
-   "kind": "scene",
-   "text": [
-    "साक्षी बूढ़ी हो चली थी। दीवार के पाँव में वह उसी जगह लेटती, जहाँ आवाज़ सबसे साफ़ आती थी।",
-    "इस चौखट पर भी वही नाम पुकारा जाता था।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "image": "p08",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "MS, low camera at Hari's height, 35mm: A white-clad boy of twelve steps out of a courtyard gate holding a round wooden stick and sees a poor boy lying with his ear to a hole at the foot of the wall, by a neem tree.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -201,26 +194,12 @@
   {
    "id": "p09",
    "scene": "1.9",
-   "kind": "scene",
-   "text": [
-    "राधा को ऋचाओं से कुछ लेना नहीं था। उसे बस इतना पता था कि दीवार के उस पार वालों के पास इस पार वालों का कम जाना भला है।",
-    "फिर दीवार से चिपका था?",
-    "साक्षी वहाँ लेटती है, अम्मा।",
-    "साक्षी को कोई नहीं पूछता। पानी ला।"
-   ],
-   "voices": [
-    "narrator",
-    "people",
-    "people",
-    "people"
-   ],
-   "who": [
-    "",
-    "राधा",
-    "हरि",
-    "राधा"
-   ],
-   "image": "p09",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "Signature shot: speed-ramp frozen frame, low camera, 24mm, slight Dutch tilt: A short round wooden stick frozen in mid-air, spinning high over a lane; far below at the foot of a wall, a tiny boy and a dog.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -232,7 +211,34 @@
    "scene": "1.10",
    "kind": "scene",
    "text": [
-    "उस आँगन के गुरु वासुदत्त थे। क़स्बे में उनसे ज़्यादा अन्न कोई नहीं बाँटता था: हर पूर्णिमा नदी-पार की बस्ती के लिए अनाज की गाड़ी निकलती।"
+    "शम्या भर दूर रह। किताब कहती है, तू मसान है।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "शिष्य"
+   ],
+   "brief": "CU two-shot, low camera at Hari's eye level, 50mm: A round stick stuck upright in the dust at a poor boy's knees; he looks up from the ground; above him a white-clad boy of twelve points at him with a rigid arm.",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "apastamba-buhler1879",
+     "loc": "I, 3, 9, 6–9: वेद-पाठ श्मशान के पास ‘within the throw of a Śamya’ वर्जित; ‘A Śūdra and an outcast are (included by the term) burial-ground’; पृ. 34; सूत्र 6 की पाद-टिप्पणी में शम्या: ‘a round stick, about a foot and a half in length, which is used for the preparation of the Vedi’"
+    }
+   ],
+   "note": "आपस्तंब धर्मसूत्र I.3.9.6–9: श्मशान के पास, ‘शम्या की फेंक के भीतर’, वेद-पाठ वर्जित है; और ‘शूद्र और बहिष्कृत’ को इसी ‘श्मशान’ शब्द में गिना जाता है (ब्यूलर, 1879, पृ. 34)। यह विधान है; इसे किसी बच्चे को कहे जाने का प्रसंग हमारी रचना है।"
+  },
+  {
+   "id": "p11",
+   "scene": "1.11",
+   "kind": "scene",
+   "text": [
+    "लकड़ी पर बाप की छेनी के निशान थे।"
    ],
    "voices": [
     "narrator"
@@ -240,30 +246,8 @@
    "who": [
     ""
    ],
-   "image": "p10",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p11",
-   "scene": "1.11",
-   "kind": "scene",
-   "text": [
-    "उस सुबह हरि घड़ा लिए फाटक के पास से गुज़रा, और जो लय उसके भीतर बैठ गई थी, वह उसके होंठों से निकल पड़ी।",
-    "तीसरे पद पर तेरा सुर उतर जाता है।"
-   ],
-   "voices": [
-    "narrator",
-    "people"
-   ],
-   "who": [
-    "",
-    "वासुदत्त"
-   ],
-   "image": "p11",
+   "brief": "MS, dog height, 35mm: A young dog stands bristling over a wooden stick, teeth bared at a white-clad boy backing away; behind her a poor boy sits up and reaches for the stick.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -275,18 +259,16 @@
    "scene": "1.12",
    "kind": "scene",
    "text": [
-    "कह देने के बाद उन्हें याद आया कि वे क्या कह गए।",
-    "सुर की चूक पकड़ लेना ही वह चीज़ थी, जो उन्होंने जीवन भर सबसे अच्छी तरह सिखाई थी।"
+    "उस दिन पहली बार वह लय दीवार से नहीं, उसके अपने सीने से उठी।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
-   "image": "p12",
+   "brief": "EWS, golden hour, low camera, 24mm: A boy stands alone on the lowest stone step of a river ghat at golden hour, his head back, reciting aloud to the water; a young dog sits on the steps behind him.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -295,112 +277,152 @@
   },
   {
    "id": "p13",
-   "scene": "2.1",
+   "scene": "1.13",
    "kind": "scene",
    "text": [
-    "उस रात वासुदत्त देर तक जागे। धर्म के सूत्र उन्होंने भी बचपन में रटे थे, कान से कान।",
-    "एक सूत्र बार-बार लौटा, और उसमें एक शब्द: जानबूझकर। वे उस शब्द को देर तक पकड़े रहे। फिर सो गए, या सोने का बहाना किया।"
+    "किसका है यह?",
+    "उनका।",
+    "जिसके कान में पड़ गया, उसका। मतलब क्या है इसका?",
+    "पता नहीं। बस आवाज़ है।",
+    "तो छिलका तेरे पास है, गिरी उनके पास।"
    ],
    "voices": [
-    "narrator",
+    "people",
+    "people",
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "कम्बल वाला",
+    "हरि",
+    "कम्बल वाला",
+    "हरि",
+    "कम्बल वाला"
+   ],
+   "brief": "MS, eye level, 35mm: On the river steps a weathered man in a dark hair-blanket sits laughing, his staff beside him; a boy stands in front of him with his hands behind his back.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p14",
+   "scene": "1.14",
+   "kind": "scene",
+   "text": [
+    "यह मिट्टी, यह पानी, यह धूप, यह साँस। बस इतना है आदमी: पंडित भी, तू भी। मरेगा तो सब यहीं लौटेगा, समझदार का भी, मूरख का भी।",
+    "जो तेरी आँख देखे, तेरा कान सुने, वही ज्ञान। बाक़ी सब किसी का कहा।",
+    "और जब कोई कहे “लिखा है”, तो पूछना: किसने लिखा?",
+    "क़स्बा ऐसों को एक नाम देता था: लोकायत।"
+   ],
+   "voices": [
+    "people",
+    "people",
+    "people",
     "narrator"
    ],
    "who": [
-    "",
+    "कम्बल वाला",
+    "कम्बल वाला",
+    "कम्बल वाला",
     ""
    ],
-   "image": "p13",
+   "brief": "CU two-shot, low camera at the water's edge, 50mm: A weathered man presses a boy's small hand flat into wet river mud, their faces close and intent; a young dog lies between them.",
+   "image": "none",
    "tags": [
-    "documented-prescribed",
+    "documented-text",
+    "inferred",
     "invented"
    ],
    "sources": [
     {
-     "id": "gautama-buhler1879",
-     "loc": "अध्याय 12, सूत्र 4–6, पृ. 239–40",
-     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+     "id": "dn2-sujato",
+     "loc": "दीघ निकाय 2 (सामञ्ञफल सुत्त), §23: अजित केसकम्बल का मत: मनुष्य चार महाभूतों से बना है और उनमें लौट जाता है; ‘Both the foolish and the astute are annihilated’",
+     "url": "https://suttacentral.net/dn2/en/sujato#23.2"
+    },
+    {
+     "id": "cowell1882",
+     "loc": "अध्याय I (चार्वाक दर्शन), पृ. 2–3: लोकायत; ‘perception is the only source of knowledge’",
+     "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
+    },
+    {
+     "id": "sharma1958",
+     "loc": "पृ. 144: लोकायत दर्शन ‘perhaps pre-Buddhistic, and definitely pre-Mauryan’, प्रारंभिक बौद्ध ग्रंथों में उल्लिखित"
     }
    ],
-   "note": "गौतम धर्मसूत्र 12.4 में शर्त है ‘जानबूझकर’ (intentionally) सुनना: ब्यूलर, 1879। उस शब्द पर वासुदत्त का उलझना हमारी रचना है।"
-  },
-  {
-   "id": "p14",
-   "scene": "2.2",
-   "kind": "scene",
-   "text": [
-    "सुबह वे ख़ाली हाथ नहीं गए। वे कभी ख़ाली हाथ नहीं जाते थे: कंधे पर अनाज की बोरी थी।"
-   ],
-   "voices": [
-    "narrator"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "p14",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "note": "कम्बल वाला हमारी रचना है; उसके विचार उसके मत के दर्ज शब्दों से हैं: चार महाभूत और ‘पंडित और मूर्ख दोनों नष्ट होते हैं’ (दीघ निकाय 2, §23), और ‘प्रत्यक्ष ही ज्ञान का एकमात्र स्रोत’ (माधव, कॉवेल और गफ़, पृ. 2–3)। लोकायत विचार बुद्ध के समय से पुराना और मौर्य काल से निश्चित रूप से पहले का है (शर्मा, 1958, पृ. 144), इसलिए गौतम के युग में ऐसे घुमंतू वक्ता का होना संभव है। यह अनुमान है। ‘किसने लिखा?’ उसका सवाल हमारी रचना है।"
   },
   {
    "id": "p15",
-   "scene": "2.3",
+   "scene": "2.1",
    "kind": "scene",
    "text": [
-    "गुरुजी को चौखट पर देख भीमा उठ खड़ा हुआ, हाथ कपड़े से पोंछता हुआ। इस घर में ऐसा पहले कभी नहीं हुआ था।",
-    "गुरुजी! आप मेरे द्वार पर?",
-    "एक चौखट बनवानी है। और एक बात कहनी है।"
+    "हर साँझ घाट पर हरि पद लाता, और कम्बल वाला सवाल लौटाता।",
+    "यज्ञ में कटा बकरा सीधा स्वर्ग जाता है? तो यजमान अपने बाप को क्यों नहीं चढ़ा देता?"
    ],
    "voices": [
     "narrator",
-    "people",
     "people"
    ],
    "who": [
     "",
-    "भीमा",
-    "वासुदत्त"
+    "कम्बल वाला"
    ],
-   "image": "p15",
+   "brief": "EWS frieze, eye level, 35mm: A frieze of five evenings on the same river steps, left to right: a man and a boy talking, laughing, the boy reciting with a raised arm, the man drawing in the mud, then both sitting silent; a young dog in each.",
+   "image": "none",
    "tags": [
+    "documented-text",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "sources": [
+    {
+     "id": "cowell1882",
+     "loc": "अध्याय I, पृ. 10: बृहस्पति के नाम से: ‘If a beast slain in the Jyotishtoma rite will itself go to heaven, Why then does not the sacrificer forthwith offer his own father?’; ‘Hence it is only as a means of livelihood that Brahmans have established here all these ceremonies’; ‘While life remains let a man live happily’",
+     "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
+    }
+   ],
+   "note": "बृहस्पति के नाम से दर्ज पंक्ति: ‘यदि यज्ञ में मारा पशु स्वर्ग जाता है, तो यजमान अपने पिता को ही क्यों नहीं चढ़ा देता?’ (माधव, कॉवेल और गफ़, 1882, पृ. 10)। बृहस्पति नाम परंपरा का है।"
   },
   {
    "id": "p16",
-   "scene": "2.4",
+   "scene": "2.2",
    "kind": "scene",
    "text": [
-    "कल सुबह तुम्हारे लड़के ने तीसरे पद पर सुर गिरा दिया।",
-    "कौन-से पद पर?",
-    "यही तो मैं कह रहा हूँ।"
+    "हाट का दिन था।",
+    "ये रस्में किसी की रोज़ी-रोटी हैं, भाइयो। बस।"
    ],
    "voices": [
-    "people",
-    "people",
+    "narrator",
     "people"
    ],
    "who": [
-    "वासुदत्त",
-    "भीमा",
-    "वासुदत्त"
+    "",
+    "कम्बल वाला"
    ],
-   "image": "p16",
+   "brief": "EWS, high eye level, 24mm: A crowded market square on market day, baskets and cloth awnings; at its centre a man in a dark hair-blanket stands on a stone step speaking with one open hand, the crowd turned toward him.",
+   "image": "none",
    "tags": [
+    "documented-text",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "sources": [
+    {
+     "id": "cowell1882",
+     "loc": "अध्याय I, पृ. 10: बृहस्पति के नाम से: ‘If a beast slain in the Jyotishtoma rite will itself go to heaven, Why then does not the sacrificer forthwith offer his own father?’; ‘Hence it is only as a means of livelihood that Brahmans have established here all these ceremonies’; ‘While life remains let a man live happily’",
+     "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
+    }
+   ],
+   "note": "माधव में चार्वाक मत की पंक्ति: कर्मकांड ‘केवल आजीविका का साधन’ हैं (कॉवेल और गफ़, 1882, पृ. 10)। बाज़ार का दृश्य हमारी रचना है।"
   },
   {
    "id": "p17",
-   "scene": "2.5",
+   "scene": "2.3",
    "kind": "scene",
    "text": [
-    "भीमा ने कभी कोई सूत्र नहीं सुना था। उसे सूत्र की ज़रूरत भी नहीं पड़ी: उसने गुरुजी का चेहरा देख लिया।"
+    "आँगन के शिष्य जवाब देने आए।"
    ],
    "voices": [
     "narrator"
@@ -408,7 +430,8 @@
    "who": [
     ""
    ],
-   "image": "p17",
+   "brief": "MS, low camera, 35mm: Three white-clad youths of fifteen push through a market crowd with set faces; behind them a man in a dark hair-blanket is still speaking.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -417,56 +440,40 @@
   },
   {
    "id": "p18",
-   "scene": "2.6",
+   "scene": "2.4",
    "kind": "scene",
    "text": [
-    "जो कहा गया, वह वासुदत्त का अपना नहीं था। वह एक सूत्र था, जो उन्होंने बचपन में रटा था।",
-    "सुने तो कानों में पिघला रांगा या लाख। बोले तो जीभ कटे। याद रखे तो शरीर दो फाँक। ऐसा लिखा है, भीमा। मैंने नहीं लिखा।"
+    "जिसे एक पद बोलना न आए, वही हँसता है।",
+    "बोलना? तोता भी बोलता है।",
+    "है कोई? कोई भी?"
    ],
    "voices": [
-    "narrator",
+    "people",
+    "people",
     "people"
    ],
    "who": [
-    "",
-    "वासुदत्त"
+    "शिष्य",
+    "कम्बल वाला",
+    "कम्बल वाला"
    ],
-   "image": "p18",
+   "brief": "MS two-shot, eye level, 50mm: In a market square a white-clad youth points a stiff finger at a man in a dark hair-blanket, who answers with an open, amused hand; a ring of crowd behind.",
+   "image": "none",
    "tags": [
-    "documented-prescribed",
     "invented"
    ],
-   "sources": [
-    {
-     "id": "gautama-buhler1879",
-     "loc": "अध्याय 12, सूत्र 4–6, पृ. 239–40",
-     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
-    },
-    {
-     "id": "baws7",
-     "loc": "The Shudras: Brahmanic Status of the Shudras, पृ. 49 (गौतम धर्मसूत्र का उद्धरण), पृ. 63 (‘Can anything be more barbarous than preventing a man to grow out of his disability?’)"
-    },
-    {
-     "id": "baws3",
-     "loc": "Philosophy of Hinduism, पृ. 43–44: गौतम XII.4 का उद्धरण; ‘Manu is the only devine law giver who has denied the common man the right to knowledge’; पठन-लेखन का वेद-अध्ययन से जुड़ना, ‘illeteracy has become the destiny of the low class many’"
-    }
-   ],
-   "note": "गौतम धर्मसूत्र 12.4–6: सुनने पर कानों में पिघला रांगा या लाख, पाठ करने पर जीभ काटी जाए, याद रखने पर शरीर दो फाँक किया जाए (ब्यूलर, 1879)। हिंदी भावानुवाद हमारा है। अध्याय 12 की शुरुआत उन अपराधों से होती है जो शूद्र द्विजों के विरुद्ध करे (सूत्र 1–3)। यह विधान है; इसे किसी पर लागू किए जाने का उल्लेख हमें नहीं मिलता। आंबेडकर ने इसी सूत्र को उद्धृत कर इसे ‘बर्बर’ कहा (Writings and Speeches खंड 7, पृ. 49, 63; खंड 3, पृ. 43)।"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p19",
-   "scene": "2.7",
-   "kind": "scene",
-   "text": [
-    "कोने की अंगीठी पर लाख उबल रही थी, लाल। भीमा ने सारी बातचीत में उसकी ओर एक बार नहीं देखा।"
-   ],
-   "voices": [
-    "narrator"
-   ],
-   "who": [
-    ""
-   ],
-   "image": "p19",
+   "scene": "2.5",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "Signature shot: OVERHEAD, straight down, 24mm: A market crowd seen straight down from above: a ring of dark heads around a bare circle of dust with one man in it; at the ring's edge a small boy and a dog tugging at his wrap.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -475,47 +482,44 @@
   },
   {
    "id": "p20",
-   "scene": "2.8",
+   "scene": "2.6",
    "kind": "scene",
    "text": [
-    "कौन करता है यह? राजा? गाँव?",
-    "मैंने नहीं सुना कि किसी ने किया हो।",
-    "तो?",
-    "तो इसीलिए मैं ख़ुद आया।"
+    "‘जो अकेला खाता है, उसके पास केवल पाप बचता है।’",
+    "एक बढ़ई के बेटे ने ऋचा बोली।"
    ],
    "voices": [
-    "people",
-    "people",
-    "people",
-    "people"
-   ],
-   "who": [
-    "भीमा",
-    "वासुदत्त",
-    "भीमा",
-    "वासुदत्त"
-   ],
-   "image": "p20",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p21",
-   "scene": "2.9",
-   "kind": "scene",
-   "text": [
-    "हरि ने सब सुना, तख़्तों के ढेर के पीछे से, कान लकड़ी से लगाए। इस बार दीवार के इस ओर, अपने ही घर में।"
-   ],
-   "voices": [
+    "chant",
     "narrator"
    ],
    "who": [
+    "हरि",
     ""
    ],
-   "image": "p21",
+   "brief": "Splash, low camera at Hari's feet, 24mm: A carpenter's son steps into a bare circle of dust before a market crowd, chest out, reciting, hands open, a shaft of sun on him; the crowd's faces all turned to him; behind him a man in a hair-blanket smiling.",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "rigveda-jb2014",
+     "loc": "खंड 3, पृ. 1586–87 (X.117, उनकी संख्या 943), छंद 6: ‘Who eats alone has only evil’",
+     "url": "https://archive.org/details/the-rigveda-1"
+    }
+   ],
+   "note": "ऋग्वेद 10.117.6: ‘जो अकेला खाता है, उसके पास केवल पाप बचता है’ (जैमिसन-ब्रेरटन 2014)। यह सूक्त उदारता की प्रशंसा है; एपिसोड 2 में पुरोहित यही सुनाता है। हरि का इसे बाज़ार में बोलना हमारी रचना है।"
+  },
+  {
+   "id": "p21",
+   "scene": "2.7",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "Triptych inside one painting, three tall faces side by side with dark dividers, ECU, 85mm: Three faces side by side: a white-clad youth shocked, a carpenter at the market's edge with a door frame on his shoulder, frozen, and a man in a hair-blanket whose smile",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -524,63 +528,117 @@
   },
   {
    "id": "p22",
-   "scene": "2.10",
+   "scene": "2.8",
    "kind": "scene",
    "text": [
-    "लौटते हुए गुरुजी के सामने हरि निकल आया। वह डरा हुआ भी था, और सुन भी चुका था।",
-    "गुरुजी, हम दीवार के इस तरफ़ क्यों हैं?",
-    "जैसा आचरण, वैसा जन्म, बेटा। उपनिषद यही कहते हैं।",
-    "मैं नौ बरस का हूँ। मेरा कौन-सा आचरण?",
-    "गुरुजी ने उत्तर नहीं दिया। जो पंक्ति उन्हें याद थी, उसमें अच्छे जन्मों की गिनती में उसके लिए जगह नहीं थी।"
+    "वासुदत्त उस आवाज़ को पहचानते थे। बरसों से हर भोर दीवार के पार एक गूँज उठती थी। उन्होंने उसे नीम की सरसराहट समझा था।"
    ],
    "voices": [
-    "narrator",
-    "people",
-    "people",
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "image": "p22",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p23",
+   "scene": "2.9",
+   "kind": "scene",
+   "text": [
+    "हुं!",
+    "उन्होंने उससे बहस नहीं की। उसे डुबो दिया।"
+   ],
+   "voices": [
     "people",
     "narrator"
    ],
    "who": [
-    "",
-    "हरि",
-    "वासुदत्त",
-    "हरि",
+    "भीड़",
     ""
    ],
-   "image": "p22",
+   "brief": "Signature shot: low angle, Dutch tilt, 24mm: A crowd of open shouting mouths and raised arms in a market, a low tilted shot; in the middle a man in a dark hair-blanket small and still, his mouth open, unheard; far back a dog barking.",
+   "image": "none",
+   "tags": [
+    "tradition",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "mbh-ganguli-santi",
+     "loc": "शांतिपर्व (राजधर्मानुशासन), अध्याय/खंड XXXIX, पृ. 82: ब्राह्मण ‘uttered the sound Hun’ और राक्षस चार्वाक को ‘slew him there (with that very sound)’ (गंगुली); संस्कृत पाठ 12.39.22–36",
+     "url": "https://sacred-texts.com/book/the-mahabharata-book-12-santi-parva/section-xxxix"
+    }
+   ],
+   "note": "महाभारत के शांतिपर्व (XXXIX) में चार्वाक नाम का एक ‘राक्षस’ राजा के सामने ब्राह्मणों की ओर से बोलने का ढोंग करता है; ब्राह्मण ‘हुं’ की ध्वनि करते हैं और वह वहीं गिरकर मर जाता है (गंगुली, पृ. 82)। यह परंपरा है, इतिहास नहीं। बाज़ार की हुंकार और उस भीड़ का दृश्य हमारी रचना हैं; चार्वाक नाम कथा में कहीं नहीं आता।"
+  },
+  {
+   "id": "p24",
+   "scene": "2.10",
+   "kind": "scene",
+   "text": [
+    "जी ले, लड़के। पहले जी ले।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "कम्बल वाला"
+   ],
+   "brief": "WS, eye level, 35mm: At a town's wooden gate a man in a dark hair-blanket stands on the road outside with his staff, turning to look back; at the edge of the frame a small boy watches.",
+   "image": "none",
    "tags": [
     "documented-text",
     "invented"
    ],
    "sources": [
     {
-     "id": "chandogya-muller1879",
-     "loc": "V, 10, 7, पृ. 82",
-     "url": "https://sacred-texts.com/hin/sbe01/sbe01104.htm"
+     "id": "cowell1882",
+     "loc": "अध्याय I, पृ. 10: बृहस्पति के नाम से: ‘If a beast slain in the Jyotishtoma rite will itself go to heaven, Why then does not the sacrificer forthwith offer his own father?’; ‘Hence it is only as a means of livelihood that Brahmans have established here all these ceremonies’; ‘While life remains let a man live happily’",
+     "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
     }
    ],
-   "note": "छांदोग्य 5.10.7 (मैक्स मूलर, 1879): अच्छे आचरण वाले ‘ब्राह्मण, क्षत्रिय या वैश्य’ का जन्म पाते हैं; बुरे आचरण वाले ‘कुत्ते, सूअर या चांडाल’ का। अच्छे जन्मों की गिनती में शूद्र का नाम नहीं है। बालक और गुरु का संवाद हमारी रचना है।"
+   "note": "पंक्ति माधव में बृहस्पति के नाम से: ‘जब तक जीवन है, सुख से जियो’ (कॉवेल और गफ़, 1882, पृ. 10)। निकाले जाने का दृश्य हमारी रचना है।"
   },
   {
-   "id": "p23",
+   "id": "p25",
    "scene": "2.11",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
-   "image": "p23",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p24",
-   "scene": "2.12",
    "kind": "scene",
    "text": [
-    "उस दोपहर राधा ने फिर पहली रोटी चौखट पर रखी। साक्षी ने उसे उठाया नहीं। उसका मुँह दीवार की ओर था।"
+    "सुना। बोला। अब देखना है, याद रखा कि नहीं। भोर में सभा बैठेगी।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "बुज़ुर्ग"
+   ],
+   "brief": "THE FIXED CAMERA: WS, eye level, 35mm, down the lane: Dusk in the lane: a carpenter drags his boy by the wrist toward the workshop; two white-clad men wait in its doorway; a young dog follows behind.",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 12, सूत्र 4–6, पृ. 236 (ऑक्सफ़र्ड 1879, पहला संस्करण; sacred-texts.com के संस्करण में पृ. 239)",
+     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+    }
+   ],
+   "note": "गौतम 12.4–6 में तीन क्रियाएँ हैं: सुनना, पाठ करना, याद रखना (ब्यूलर, 1879)। सभा और बुज़ुर्गों का संवाद हमारी रचना है।"
+  },
+  {
+   "id": "p26",
+   "scene": "3.1",
+   "kind": "scene",
+   "text": [
+    "उस रात भीमा ने अंगीठी बुझने नहीं दी। हाँडी की ओर उसने एक बार नहीं देखा।"
    ],
    "voices": [
     "narrator"
@@ -588,49 +646,6 @@
    "who": [
     ""
    ],
-   "image": "p24",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p25",
-   "scene": "3.1",
-   "kind": "scene",
-   "text": [
-    "उस रात भीमा ने अंगीठी बुझने नहीं दी।",
-    "सच में कोई करता है यह?",
-    "गुरुजी ने कहा, उन्होंने नहीं सुना कि किसी ने किया हो।",
-    "तो डर किसका?"
-   ],
-   "voices": [
-    "narrator",
-    "people",
-    "people",
-    "people"
-   ],
-   "who": [
-    "",
-    "राधा",
-    "भीमा",
-    "राधा"
-   ],
-   "image": "p25",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p26",
-   "scene": "3.2",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
    "image": "p26",
    "tags": [
     "invented"
@@ -640,21 +655,19 @@
   },
   {
    "id": "p27",
-   "scene": "3.3",
+   "scene": "3.2",
    "kind": "scene",
    "text": [
-    "पौ फटने से पहले भीमा ने हरि को जगाया और अंगीठी के सामने बिठा लिया।",
-    "देख।"
+    "मैंने कहा था न। जो उनका है, वह उनका है। लिखा है।"
    ],
    "voices": [
-    "narrator",
     "people"
    ],
    "who": [
-    "",
-    "भीमा"
+    "राधा"
    ],
-   "image": "p27",
+   "brief": "CU two-shot, eye level, 85mm: Night by a glowing brazier: a mother holds her son against her too hard, her face over his head, eyes wide with fear.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -663,25 +676,19 @@
   },
   {
    "id": "p28",
-   "scene": "3.4",
+   "scene": "3.3",
    "kind": "scene",
    "text": [
-    "उसने कलछी से लाख उठाई और ज़मीन पर एक बूँद गिरने दी।",
-    "ठंडी होने में कितनी देर?",
-    "थोड़ी।",
-    "कान में जमे तो फिर निकलती नहीं।"
+    "एक बार सुना।",
+    "भीमा ने पहली बार सुना कि उसका बेटा क्या कर सकता है। सुंदर था। डर इसी का था।"
    ],
    "voices": [
-    "narrator",
     "people",
-    "people",
-    "people"
+    "narrator"
    ],
    "who": [
-    "",
     "भीमा",
-    "हरि",
-    "भीमा"
+    ""
    ],
    "image": "p28",
    "tags": [
@@ -692,27 +699,13 @@
   },
   {
    "id": "p29",
-   "scene": "3.5",
-   "kind": "scene",
-   "text": [
-    "गुरुजी ने कहा, किसी ने किया नहीं।",
-    "कहा।",
-    "तो फिर आप...",
-    "इसीलिए।"
-   ],
-   "voices": [
-    "people",
-    "people",
-    "people",
-    "people"
-   ],
-   "who": [
-    "हरि",
-    "भीमा",
-    "हरि",
-    "भीमा"
-   ],
-   "image": "p29",
+   "scene": "3.4",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "WS, eye level, 35mm: Night at a workshop door: a tall white-clad man alone with a small oil lamp and empty hands; a dog stands bristling between him and the threshold; a carpenter's silhouette inside.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -721,67 +714,82 @@
   },
   {
    "id": "p30",
-   "scene": "3.6",
+   "scene": "3.5",
    "kind": "scene",
    "text": [
-    "फिर उसने वह सिखाया, जो उसके अपने बाप ने उसे बिना बताए सिखाया था: बहरा बनना।",
-    "जब उस तरफ़ आवाज़ उठे, घड़ा उठा और नदी चला जा। जितनी देर लगे, लगा।",
-    "और जो सुन चुका?",
-    "भूल जा।"
+    "अब यदि वह जानबूझकर वेद सुने, तो उसके कान पिघले रांगे या लाख से भर दिए जाएँ।",
+    "यदि वह पाठ करे, तो उसकी जीभ काट दी जाए।",
+    "यदि वह याद रखे, तो उसकी देह चीर दी जाए।"
    ],
    "voices": [
-    "narrator",
     "people",
     "people",
     "people"
    ],
    "who": [
-    "",
-    "भीमा",
-    "हरि",
-    "भीमा"
+    "वासुदत्त",
+    "वासुदत्त",
+    "वासुदत्त"
    ],
    "image": "p30",
    "tags": [
+    "documented-prescribed",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 12, सूत्र 4–6, पृ. 236 (ऑक्सफ़र्ड 1879, पहला संस्करण; sacred-texts.com के संस्करण में पृ. 239)",
+     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+    },
+    {
+     "id": "baws7",
+     "loc": "The Shudras: Brahmanic Status of the Shudras, पृ. 63: ‘Can anything be more barbarous than preventing a man to grow out of his disability?’; पृ. 49: गौतम का उद्धरण"
+    }
+   ],
+   "note": "गौतम धर्मसूत्र 12.4–6: यदि शूद्र जानबूझकर वेद का पाठ सुने तो उसके कान पिघले रांगे या लाख से भर दिए जाएँ; पाठ करे तो जीभ काटी जाए; याद रखे तो शरीर दो फाँक किया जाए (ब्यूलर, 1879)। हिंदी भावानुवाद हमारा है। अध्याय 12 की शुरुआत उन अपराधों से होती है जो शूद्र द्विजों के विरुद्ध करे (सूत्र 1–3)। यह विधान है; इसे किसी पर लागू किए जाने का उल्लेख हमें नहीं मिलता। आंबेडकर ने इसी सूत्र को उद्धृत कर इसे ‘बर्बर’ कहा (Writings and Speeches खंड 7, पृ. 49, 63)।"
   },
   {
    "id": "p31",
-   "scene": "3.7",
+   "scene": "3.6",
    "kind": "scene",
    "text": [
-    "हरि रोज़ नदी गया। साक्षी रोज़ दीवार के पास रही।"
+    "बच्चा भूल गया, यह कोई कैसे जाँचेगा?",
+    "मैं पाठ करूँगा, और तीसरे पद पर सुर गिरा दूँगा, जैसे शिष्यों को परखते हैं। जो सुधार दे, उसे याद है।"
    ],
    "voices": [
-    "narrator"
+    "people",
+    "people"
    ],
    "who": [
-    ""
+    "भीमा",
+    "वासुदत्त"
    ],
    "image": "p31",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "note": "परीक्षा का यह तरीक़ा हमारी रचना है। गौतम 12.4–6 में केवल तीन दंड हैं; ‘जानबूझकर’ (intentionally) शब्द सुनने के लिए है।"
   },
   {
    "id": "p32",
-   "scene": "3.8",
+   "scene": "3.7",
    "kind": "scene",
    "text": [
-    "रात को, जब घर सो जाता, हरि उसके कान में वही लय गुनगुनाता: दादा वाली, धीमे। अब तीसरे पद पर उसका सुर नहीं उतरता था।"
+    "कल तुम्हें कुछ नहीं आता।",
+    "और अगर मुँह अपने आप सुधार दे?"
    ],
    "voices": [
-    "narrator"
+    "people",
+    "people"
    ],
    "who": [
-    ""
+    "वासुदत्त",
+    "हरि"
    ],
-   "image": "p32",
+   "brief": "CU, eye level, 85mm: In a workshop at night a tall white-clad man crouches to a boy's height and holds out a kind hand without touching him; the boy's face is hard; a pot of red lac glows behind them.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -790,41 +798,53 @@
   },
   {
    "id": "p33",
-   "scene": "3.9",
+   "scene": "3.8",
    "kind": "scene",
    "text": [
-    "साक्षी का बायाँ कान मुड़ा हुआ था। वह एक ही कान से सुनती थी। एक काफ़ी था।"
+    "हम दीवार के इस तरफ़ क्यों हैं?",
+    "पिछले जन्मों के पुण्य का बचा हुआ फल, बेटा। जितना बचा, उतना मिला।",
+    "हरि ने मिट्टी, पानी, धूप और साँस के बारे में सोचा, और कुछ नहीं कहा।"
    ],
    "voices": [
+    "people",
+    "people",
     "narrator"
    ],
    "who": [
+    "हरि",
+    "वासुदत्त",
     ""
    ],
-   "image": "p33",
+   "brief": "CU, low camera, 85mm: A boy on a doorstep letting a palmful of dust fall slowly through his fingers; at the edge of frame the hem and hand of a white-clad man.",
+   "image": "none",
    "tags": [
+    "documented-prescribed",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 11, सूत्र 29–30: ‘by virtue of a remnant of their (merit) they are born again in excellent countries, castes, and families’, पृ. 235 (ऑक्सफ़र्ड 1879)",
+     "url": "https://sacred-texts.com/book/the-sacred-laws-of-the-aryas/chapter-xi"
+    }
+   ],
+   "note": "गौतम 11.29–30: जो अपने कर्तव्य पर चलते हैं वे ‘अपने (पुण्य के) बचे हुए अंश से’ उत्तम देश, जाति और कुल में जन्म पाते हैं (ब्यूलर, 1879, पृ. 235)। जन्म को पिछले कर्मों का ‘बचा हुआ फल’ कहना इसी सिद्धांत का सार है; वासुदत्त और हरि का संवाद हमारी रचना है।"
   },
   {
    "id": "p34",
-   "scene": "3.10",
+   "scene": "3.9",
    "kind": "scene",
    "text": [
-    "जाड़ा आया। साक्षी ने खाना कम कर दिया।",
-    "राधा की रखी रोटी सुबह तक चौखट पर वैसी ही पड़ी रही।"
+    "जब आए, इसे भींच लेना।"
    ],
    "voices": [
-    "narrator",
-    "narrator"
+    "people"
    ],
    "who": [
-    "",
-    ""
+    "भीमा"
    ],
-   "image": "p34",
+   "brief": "Insert CU, eye level, 100mm: A carpenter's thick fingers close a child's small hand around a small cold lump of dark red lac.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -833,18 +853,19 @@
   },
   {
    "id": "p35",
-   "scene": "3.11",
+   "scene": "3.10",
    "kind": "scene",
    "text": [
-    "उस रात हरि ने पूरी लय गुनगुनाई, पहली बार बिना रुके, तीसरे पद के सही सुर के साथ। उसकी साँस भाप बनकर बूढ़ी कुतिया के कान पर बैठती रही।"
+    "तू रख ले।"
    ],
    "voices": [
-    "narrator"
+    "people"
    ],
    "who": [
-    ""
+    "हरि"
    ],
-   "image": "p35",
+   "brief": "CU, dog height, 85mm: Night under a neem tree: a boy lies whispering into a young dog's ear while she lies facing him; the smallest pup sleeps on his foot.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -853,12 +874,13 @@
   },
   {
    "id": "p36",
-   "scene": "3.12",
+   "scene": "3.11",
    "kind": "silence",
    "text": [],
    "voices": [],
    "who": [],
-   "image": "p36",
+   "brief": "EWS silence, 24mm, eye level: A moonlit lane: a tall wall, a neem tree black against the sky, and in its hollow at the wall's foot a boy and a dog curled together, tiny.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -867,10 +889,10 @@
   },
   {
    "id": "p37",
-   "scene": "3.13",
+   "scene": "4.1",
    "kind": "scene",
    "text": [
-    "सुबह साक्षी चौखट पर लेटी मिली, जैसे सुन रही हो।"
+    "जिस आँगन को वह सिर्फ़ आवाज़ से जानता था, उसमें वह पहली बार दाख़िल हुआ, मुजरिम बनकर।"
    ],
    "voices": [
     "narrator"
@@ -878,7 +900,8 @@
    "who": [
     ""
    ],
-   "image": "p37",
+   "brief": "WS, eye level, 35mm, INSIDE the courtyard: A poor boy, small, steps through a heavy gate into a large bare courtyard at dawn: rows of white mats, a low platform with a small fire altar, a few round sticks stacked beside it, and low in the far wall a small slit",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -887,47 +910,41 @@
   },
   {
    "id": "p38",
-   "scene": "3.14",
+   "scene": "4.2",
    "kind": "scene",
    "text": [
-    "भीमा ने गड्ढा दीवार के पाँव में खोदा, उस खिसकी हुई ईंट के ठीक नीचे।",
-    "यहीं सबसे साफ़ सुनाई देता था।",
-    "भीमा ने कुछ नहीं कहा। उसने गड्ढा और गहरा किया।"
+    "सब बैठे थे। वह खड़ा रहा।"
    ],
    "voices": [
-    "narrator",
-    "people",
     "narrator"
    ],
    "who": [
-    "",
-    "हरि",
     ""
    ],
-   "image": "p38",
+   "brief": "Signature shot: GOD'S-EYE, straight down, 24mm: A courtyard seen straight down: neat rows of seated white-clad men and boys on mats, pale shapes; in the centre aisle one small dark standing figure.",
+   "image": "none",
    "tags": [
+    "documented-prescribed",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 12, सूत्र 7: ‘If he assumes a position equal (to that of twice-born men) in sitting… he shall undergo (corporal) punishment’, पृ. 236 (ऑक्सफ़र्ड 1879; sacred-texts.com में पृ. 239)",
+     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+    }
+   ],
+   "note": "गौतम 12.7: जो शूद्र बैठने, लेटने, बातचीत करने या रास्ते में द्विजों के बराबर की जगह ले, उसे दैहिक दंड मिलेगा (ब्यूलर, 1879)। सभा में सबका बैठना और हरि का खड़ा रहना हमारी रचना है।"
   },
   {
    "id": "p39",
-   "scene": "4.1",
-   "kind": "scene",
-   "text": [
-    "हरि बढ़ई बना, बाप की तरह। अंगीठी उसकी हो गई, लाख उसकी।",
-    "सुबह जब दीवार के उस पार आवाज़ उठती, वह घड़ा उठाकर नदी चला जाता। तीस बरस।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "image": "p39",
+   "scene": "4.3",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "MS, eye level, 50mm: A carpenter held back at a gate's threshold by two men's arms, his face straining toward the dark yard; behind him his wife with both hands at her mouth.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -936,18 +953,41 @@
   },
   {
    "id": "p40",
-   "scene": "4.2",
+   "scene": "4.4",
    "kind": "scene",
    "text": [
-    "खिसकी हुई ईंट किसी ने सीधी कर दी थी। उसके नीचे की मिट्टी पर घास उग आई थी।"
+    "‘जो अकेला खाता है, उसके पास केवल पाप बचता है।’"
    ],
    "voices": [
-    "narrator"
+    "chant"
    ],
    "who": [
-    ""
+    "वासुदत्त"
    ],
-   "image": "p40",
+   "brief": "MS, low camera, 50mm: A white-clad teacher seated before a small fire altar chants with his eyes closed and a hand raised; in the foreground a boy's white-knuckled fist closed round a small dark red lump.",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "rigveda-jb2014",
+     "loc": "खंड 3, पृ. 1586–87 (X.117, उनकी संख्या 943), छंद 6: ‘Who eats alone has only evil’",
+     "url": "https://archive.org/details/the-rigveda-1"
+    }
+   ],
+   "note": "ऋग्वेद 10.117.6 (जैमिसन-ब्रेरटन 2014)। तीसरे पद पर सुर गिराने का परीक्षण हमारी रचना है।"
+  },
+  {
+   "id": "p41",
+   "scene": "4.5",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "ECU, speed-ramp, macro 100mm: Extreme close-up of a teacher's mouth and chin lit from below by a fire, mid-chant, a bead of sweat at the lip.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -955,101 +995,32 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p41",
-   "scene": "4.3",
-   "kind": "scene",
-   "text": [
-    "यह सूत्र गौतम के धर्मसूत्र का है। इसका पक्का साल कोई नहीं बताता; विद्वान इसे ऋग्वेद से लगभग हज़ार बरस बाद, और ईसा से कुछ सदियाँ पहले के आसपास रखते हैं।",
-    "सूत्र नियम है, फ़ैसला नहीं: उसमें लिखा है कि क्या किया जाए, यह नहीं कि किसी ने किया।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "image": "p41",
-   "tags": [
-    "documented-prescribed",
-    "inferred"
-   ],
-   "sources": [
-    {
-     "id": "gautama-buhler1879",
-     "loc": "अध्याय 12, सूत्र 4–6, पृ. 239–40",
-     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
-    },
-    {
-     "id": "olivelle1999",
-     "loc": "भूमिका, पृ. xxxii–xxxiii"
-    }
-   ],
-   "note": "ओलिवेल (1999) के अनुसार गौतम की तारीख़ केवल अनुमान है (केन के ‘600–400 ई.पू.’ को वे ‘शिक्षित अटकल’ कहते हैं), और ‘यवन’ का उल्लेख इसे तीसरी सदी ई.पू. के मध्य के आसपास बाँधता है। ऋग्वेद से ‘लगभग हज़ार बरस’ हमारी गिनती है। सूत्र विधान है; लागू होने का प्रमाण हमें नहीं मिलता।"
-  },
-  {
    "id": "p42",
-   "scene": "4.4",
+   "scene": "4.6",
    "kind": "scene",
    "text": [
-    "इसी ज़मीन पर एक उलटा स्वर भी उठा था, जो हमें आज विरोधी की किताब से मिलता है।",
-    "माधव ने उसे काटने के लिए दोहराया: ‘वेदों के तीनों रचयिता भाँड, धूर्त और निशाचर थे।’"
+    "जो सीखा जा चुका, वह इजाज़त नहीं माँगता।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
-   "image": "p42",
-   "tags": [
-    "tradition",
-    "documented-text"
-   ],
-   "sources": [
-    {
-     "id": "cowell1882",
-     "loc": "अध्याय I (चार्वाक दर्शन), पृ. 10",
-     "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
-    }
-   ],
-   "note": "माधव (14वीं सदी) की ‘सर्वदर्शनसंग्रह’ चार्वाक मत को विरोधी की ओर से दोहराती है; बृहस्पति के नाम की पंक्ति ‘The three authors of the Vedas were buffoons, knaves, and demons’ (कॉवेल और गफ़, 1882, पृ. 10)। बृहस्पति नाम परंपरा का है; उनकी अपनी कोई रचना हमारे सामने नहीं।"
-  },
-  {
-   "id": "p43",
-   "scene": "4.5",
-   "kind": "scene",
-   "text": [
-    "हरि बूढ़ा हुआ। उसके चौखट पर सात बरस की एक पोती थी, जो हर बात में ‘क्यों’ पूछती।",
-    "बाबा, रात को आप क्या गुनगुनाते हैं?",
-    "कान इधर ला। होंठ बंद रखना।"
-   ],
-   "voices": [
-    "narrator",
-    "people",
-    "people"
-   ],
-   "who": [
-    "",
-    "पोती",
-    "हरि"
-   ],
-   "image": "p43",
+   "brief": "ECU, eye level, 100mm: Extreme close-up of a boy's lips parting and his jaw trembling, his fist white at the frame's edge.",
+   "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "हरि का होंठ बंद रखने को कहना हमारी रचना है: बेटे को चुप कराने वाला बाप, पोती को सुनना सिखाने वाला दादा।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p44",
-   "scene": "4.6",
+   "id": "p43",
+   "scene": "4.7",
    "kind": "scene",
    "text": [
-    "उसने जो कुछ दिया, कान में दिया, ज़ुबान पर कभी नहीं।"
+    "और दीवार के पाँव से एक हूक उठी।"
    ],
    "voices": [
     "narrator"
@@ -1057,7 +1028,43 @@
    "who": [
     ""
    ],
-   "image": "p44",
+   "brief": "Signature shot: splash, 24mm, from INSIDE the courtyard, low camera: From inside a courtyard, a low fist-sized hole in a wall blazing with daylight, and in it the silhouette of a dog's head thrown back, howling; rows of seated men's heads turned toward it in s",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 16, सूत्र 8: ‘Nor if the barking of many dogs and jackals, or the braying of many donkeys (is heard)’ (वेद-पाठ नहीं होगा), पृ. 257 (ऑक्सफ़र्ड 1879)",
+     "url": "https://sacred-texts.com/book/the-sacred-laws-of-the-aryas/chapter-xvi"
+    },
+    {
+     "id": "apastamba-buhler1879",
+     "loc": "I, 3, 10, 17: कुत्तों का भौंकना वेद-पाठ रोकने का कारण, पृ. 38"
+    }
+   ],
+   "note": "गौतम 16.8 और आपस्तंब I.3.10.17: कुत्तों के भौंकने पर वेद-पाठ रोक दिया जाता है (ब्यूलर, 1879, क्रमशः पृ. 257 और 38)। साक्षी की हूक और पाठ का टूटना हमारी रचना है।"
+  },
+  {
+   "id": "p44",
+   "scene": "4.8",
+   "kind": "scene",
+   "text": [
+    "लड़का चुप था। इसे कुछ नहीं आता। बाज़ार में जो बोला, वह तोते की बोली थी।",
+    "होंठ सिर्फ़ उन्होंने देखे थे।"
+   ],
+   "voices": [
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "वासुदत्त",
+    ""
+   ],
+   "brief": "MS, low camera, 35mm: A white-clad teacher stands over a boy, his eyes on the boy's face, one hand half raised; the boy's lips together, his fist white; elders blurred behind.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -1066,21 +1073,13 @@
   },
   {
    "id": "p45",
-   "scene": "4.7",
-   "kind": "scene",
-   "text": [
-    "चौखट पर पहला टुकड़ा रखा गया।",
-    "तुम्हें आज कोई नहीं रोकता। उन्हें रोका गया था, लिखकर।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "image": "p45",
+   "scene": "4.9",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "CU two-shot, eye level, 85mm: Two faces close, a teacher's and a boy's, eyes locked; the man's eyes wet, the boy's steady.",
+   "image": "none",
    "tags": [
     "invented"
    ],
@@ -1089,11 +1088,111 @@
   },
   {
    "id": "p46",
-   "scene": "4.8",
+   "scene": "4.10",
    "kind": "scene",
    "text": [
-    "गली के मोड़ पर एक दुबली भूरी कुतिया रुकी। उसका बायाँ कान मुड़ा हुआ था।",
-    "उसे किसी ने नाम से नहीं पुकारा। वह उस ओर चली, जहाँ धुआँ दीवारों के बाहर उठता था।"
+    "लड़का घर जाए, और इस दीवार के पास फिर न दिखे। और जिस कुतिया ने पाठ तोड़ा, उसे नदी के पार।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "बुज़ुर्ग"
+   ],
+   "brief": "MS, eye level, 35mm: An old white-bearded elder rises with one hand lifted toward the gate; a teacher looks at the floor; a small boy stands at the centre.",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 16, सूत्र 8: ‘Nor if the barking of many dogs and jackals, or the braying of many donkeys (is heard)’ (वेद-पाठ नहीं होगा), पृ. 257 (ऑक्सफ़र्ड 1879)",
+     "url": "https://sacred-texts.com/book/the-sacred-laws-of-the-aryas/chapter-xvi"
+    }
+   ],
+   "note": "कुत्ते का भौंकना पाठ रोकता है (गौतम 16.8); कुतिया को नदी पार भेजने का फ़ैसला हमारी रचना है।"
+  },
+  {
+   "id": "p47",
+   "scene": "4.11",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "THE FIXED CAMERA: WS, low camera, 35mm, down the lane: A lane at noon: men in white with raised sticks drive a young dog down it toward the river; she runs low, looking back at a neem tree where a pup waits; at a workshop a carpenter holds his son from behind.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p48",
+   "scene": "4.12",
+   "kind": "scene",
+   "text": [
+    "रात को नदी ठंडी थी। किसी ने उसे लौटते नहीं देखा।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "EWS, high camera, 24mm: A wide dark river under a full moon; a small dog's head swimming strongly back toward the town bank.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p49",
+   "scene": "4.13",
+   "kind": "scene",
+   "text": [
+    "भोर में वह नीम की जड़ में मिली, पिल्लों के चारों ओर लिपटी हुई। पिल्ले गरम थे।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "MS, dog height, static, 35mm: Dawn mist under a neem tree: a young dog lies dead, curled around four living pups in the hollow beside a hole in a wall; no wounds.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p50",
+   "scene": "5.1",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "THE FIXED CAMERA: WS, eye level, 35mm, down the lane: A carpenter kneels at a wall pouring molten red lac into a dark hole at its foot; his son plants a round stick upright on a fresh grave under a neem, a pup in his arm; two children carry other pups away.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p51",
+   "scene": "5.2",
+   "kind": "scene",
+   "text": [
+    "उस दिन के बाद हरि ने कोई पद नहीं बोला।",
+    "विद्या न रही, तो मति गई।"
    ],
    "voices": [
     "narrator",
@@ -1103,12 +1202,265 @@
     "",
     ""
    ],
-   "image": "p46",
+   "brief": "THE FIXED CAMERA: WS, eye level, 35mm, down the lane, about twenty-five years later: The same lane, years later: a bearded carpenter at his brazier with his back to us; under the neem a round stick stands upright on a grave and a grown dog lies by it; beside t",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "phule-patil1991",
+     "loc": "Introduction to ‘The Cultivator’s Whip-Cord’ (6 अप्रैल 1883), पृ. 94: ‘For want of education, intellect was lost; for want of intellect, morality was lost; for want of morality, dynamism was lost; for want of dynamism, wealth was lost; for want of wealth the Shudras were degraded’",
+     "url": "https://archive.org/details/PARI.collected-works-of-mahatma-jotirao-phule/page/93"
+    }
+   ],
+   "note": "फुले के 1883 के शब्द: ‘शिक्षा के अभाव में बुद्धि गई; बुद्धि के अभाव में नीति गई; नीति के अभाव में गति गई; गति के अभाव में धन गया; धन के अभाव में शूद्र दीन हुए।’ (Collected Works of Mahatma Jotirao Phule, खंड II, पृ. 94)। यह फुले का विश्लेषण है; हरि की पीढ़ियाँ हमारी रचना हैं।"
+  },
+  {
+   "id": "p52",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "मति न रही, तो नीति गई। नीति न रही, तो गति गई।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "THE FIXED CAMERA: the same lane frame, about twenty-five years later again: The same lane, a generation later: a young carpenter sits on his threshold turning a palm-leaf in his hands, unable to read it; under the neem a stick and a red brick in the wall.",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "phule-patil1991",
+     "loc": "Introduction to ‘The Cultivator’s Whip-Cord’ (6 अप्रैल 1883), पृ. 94: ‘For want of education, intellect was lost; for want of intellect, morality was lost; for want of morality, dynamism was lost; for want of dynamism, wealth was lost; for want of wealth the Shudras were degraded’",
+     "url": "https://archive.org/details/PARI.collected-works-of-mahatma-jotirao-phule/page/93"
+    },
+    {
+     "id": "baws3",
+     "loc": "Philosophy of Hinduism, पृ. 43: ‘reading and writing has become the right of the high class few and illeteracy has become the destiny of the low class many’"
+    }
+   ],
+   "note": "फुले (1883) की कड़ी का अगला हिस्सा; आंबेडकर ने भी लिखा कि निरक्षरता ‘निम्न वर्ग के बहुतों की नियति’ बन गई (Philosophy of Hinduism, पृ. 43)। यह उनका विश्लेषण है, किसी अभिलेख का प्रमाण नहीं।"
+  },
+  {
+   "id": "p53",
+   "scene": "5.4",
+   "kind": "scene",
+   "text": [
+    "गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "THE FIXED CAMERA: the same lane frame, a generation later again: The same lane, a generation later: a young man stands with his eyes lowered before a well-fed creditor whose finger rests on one line of a palm-leaf; behind them a stick under a neem and a red br",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "phule-patil1991",
+     "loc": "Introduction to ‘The Cultivator’s Whip-Cord’ (6 अप्रैल 1883), पृ. 94: ‘For want of education, intellect was lost; for want of intellect, morality was lost; for want of morality, dynamism was lost; for want of dynamism, wealth was lost; for want of wealth the Shudras were degraded’",
+     "url": "https://archive.org/details/PARI.collected-works-of-mahatma-jotirao-phule/page/93"
+    }
+   ],
+   "note": "फुले की कड़ी (1883, पृ. 94)। साहूकार का पोथी पर उँगली रखना हमारी रचना है; यह फुले के ‘शेतकऱ्याचा असूड’ में वर्णित कर्ज़ और अनपढ़ किसान के विचार से मेल खाता है।"
+  },
+  {
+   "id": "p54",
+   "scene": "5.5",
+   "kind": "scene",
+   "text": [
+    "इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "THE FIXED CAMERA: the same lane frame, long after: The same lane, long after, with no people: a smaller patched workshop, a neem tree, an upright stick, a glossy red brick in the wall, a dog asleep by the stick.",
+   "image": "none",
+   "tags": [
+    "documented-text"
+   ],
+   "sources": [
+    {
+     "id": "phule-patil1991",
+     "loc": "Introduction to ‘The Cultivator’s Whip-Cord’ (6 अप्रैल 1883), पृ. 94: ‘For want of education, intellect was lost; for want of intellect, morality was lost; for want of morality, dynamism was lost; for want of dynamism, wealth was lost; for want of wealth the Shudras were degraded’",
+     "url": "https://archive.org/details/PARI.collected-works-of-mahatma-jotirao-phule/page/93"
+    }
+   ],
+   "note": "फुले (1883): ‘शिक्षा के अभाव ने ये सारे अनर्थ किए’ (Collected Works, खंड II, पृ. 94)।"
+  },
+  {
+   "id": "p55",
+   "scene": "5.6",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "MS, eye level, 50mm, INSIDE the courtyard: An old, thin, bent white-bearded man alone in an empty courtyard at dusk, touching a glossy dark-red brick low in the wall with his fingertips.",
+   "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p56",
+   "scene": "5.7",
+   "kind": "scene",
+   "text": [
+    "बाबा, उधर क्यों नहीं जाते? लिखा है क्या?",
+    "पूछ, किसने लिखा।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "पोती",
+    "हरि"
+   ],
+   "brief": "MS, low camera at the child's height, 35mm: Dusk: an old man sits on a doorstep while his seven-year-old granddaughter stands looking across the lane at a tall wall with a neem tree, an upright stick and a red brick; a dog lies by the stick.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p57",
+   "scene": "5.8",
+   "kind": "scene",
+   "text": [
+    "यह सूत्र गौतम का है। विद्वान इसे सवा दो हज़ार बरस पुराना मानते हैं, शायद कुछ कम।",
+    "कम्बल वाले जैसों की अपनी किताबें नहीं बचीं। जो बचा, उनके विरोधियों के हाथ से बचा।",
+    "एक महाकाव्य में चार्वाक नाम का एक राक्षस है, जिसे ब्राह्मणों ने एक हुंकार से मार गिराया। और माधव ने उसकी पंक्तियाँ उतारीं, उन्हें काटने के लिए: ‘वेदों के तीनों रचयिता भाँड, धूर्त और निशाचर थे।’"
+   ],
+   "voices": [
+    "narrator",
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    "",
+    ""
+   ],
+   "image": "p57",
+   "tags": [
+    "documented-text",
+    "tradition",
+    "inferred"
+   ],
+   "sources": [
+    {
+     "id": "olivelle2005",
+     "loc": "भूमिका, पृ. 21, पाद-टिप्पणी 32: ओलिवेल पहले गौतम को तीसरी सदी ई.पू. के मध्य के आसपास रखते थे, अब ‘somewhat later’"
+    },
+    {
+     "id": "cowell1882",
+     "loc": "अध्याय I, पृ. 10: ‘The three authors of the Vedas were buffoons, knaves, and demons’ (बृहस्पति के नाम से, विरोधी की ओर से उद्धृत)",
+     "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
+    },
+    {
+     "id": "mbh-ganguli-santi",
+     "loc": "शांतिपर्व (राजधर्मानुशासन), अध्याय/खंड XXXIX, पृ. 82: ब्राह्मण ‘uttered the sound Hun’ और राक्षस चार्वाक को ‘slew him there (with that very sound)’ (गंगुली); संस्कृत पाठ 12.39.22–36",
+     "url": "https://sacred-texts.com/book/the-mahabharata-book-12-santi-parva/section-xxxix"
+    }
+   ],
+   "note": "गौतम की तारीख़ केवल अनुमान है (ओलिवेल 2005, पृ. 21, टिप्पणी 32)। ‘सवा दो हज़ार बरस’ हमारी गिनती है। चार्वाक/लोकायत की अपनी रचनाएँ हमारे सामने नहीं; उनका मत विरोधियों के ग्रंथों में मिलता है: महाभारत (शांतिपर्व XXXIX) में एक ‘राक्षस चार्वाक’ और माधव की ‘सर्वदर्शनसंग्रह’ में, विरोधी की ओर से दोहराई पंक्ति: ‘वेदों के तीनों रचयिता भाँड, धूर्त और निशाचर थे’ (कॉवेल और गफ़, 1882, पृ. 10)। बृहस्पति का नाम परंपरा का है।"
+  },
+  {
+   "id": "p58",
+   "scene": "5.9",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "ECU silence, 100mm, eye level: A glossy dark-red brick set in a plastered mud-brick wall, grass blades at its foot, a neem root at the frame's edge.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p59",
+   "scene": "5.10",
+   "kind": "scene",
+   "text": [
+    "लाख किसी के कान में डाली गई, इसका कोई लेखा नहीं मिलता। डालनी पड़ी ही नहीं।",
+    "बाबासाहेब ने पूछा था: किसी आदमी को उसकी अक्षमता से बाहर बढ़ने से ही रोक देना, क्या इससे बड़ी बर्बरता कुछ हो सकती है?",
+    "तुम्हारे कानों पर आज कोई लाख नहीं। फिर भी, जब कोई कहे “लिखा है”, पूछना: किसने लिखा।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    "",
+    ""
+   ],
+   "brief": "THE FIXED CAMERA: WS, eye level, 35mm, down the lane: The same lane at blue dusk, empty of people: a wall, a neem, a small red brick, an upright stick with a dog lying beside it, a faint lamp in the workshop.",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "documented-prescribed"
+   ],
+   "sources": [
+    {
+     "id": "baws7",
+     "loc": "The Shudras: Brahmanic Status of the Shudras, पृ. 63: ‘Can anything be more barbarous than preventing a man to grow out of his disability?’; पृ. 49: गौतम का उद्धरण"
+    },
+    {
+     "id": "gautama-buhler1879",
+     "loc": "अध्याय 12, सूत्र 4–6, पृ. 236 (ऑक्सफ़र्ड 1879, पहला संस्करण; sacred-texts.com के संस्करण में पृ. 239)",
+     "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
+    }
+   ],
+   "note": "आंबेडकर: ‘Can anything be more barbarous than preventing a man to grow out of his disability?’ (Writings and Speeches खंड 7, पृ. 63)। गौतम 12.4–6 एक विधान है; इसके कभी लागू किए जाने का कोई उल्लेख हमें नहीं मिलता, और कथा में भी यह कहीं लागू नहीं होता।"
+  },
+  {
+   "id": "p60",
+   "scene": "5.11",
+   "kind": "scene",
+   "text": [
+    "गली के मोड़ पर एक दुबली कुतिया रुकी। उसका बायाँ कान मुड़ा हुआ था।",
+    "वह उस ओर चली, जहाँ धुआँ उठ रहा था।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "image": "p60",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "अंतिम चित्र की दुबली कुतिया एपिसोड 4 की ओर जाती कथा की डोर है; उसका कोई ऐतिहासिक दावा नहीं।"
   }
  ]
 }

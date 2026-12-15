@@ -4,32 +4,25 @@
   "style-s1",
   "sakshi-s1-turn",
   "ref-sakshi",
-  "ref-cart"
+  "ref-cart",
+  "ref-hari",
+  "ref-bhima",
+  "ref-teacher"
  ],
  "order": [
   {
-   "id": "ref-hari",
-   "title": "Reference sheet: Hari at nine, thirty-five and seventy, and his granddaughter",
+   "id": "ref-town2",
+   "title": "Reference sheet: the lane with the neem and the hole, the courtyard inside, and the workshop",
    "refs": [
     "style-s1"
    ],
    "tier": 1,
-   "dependents": 18,
+   "dependents": 27,
    "role": "ref"
   },
   {
-   "id": "ref-bhima",
-   "title": "Reference sheet: Bhima the carpenter and Radha",
-   "refs": [
-    "style-s1"
-   ],
-   "tier": 1,
-   "dependents": 17,
-   "role": "ref"
-  },
-  {
-   "id": "ref-teacher",
-   "title": "Reference sheet: Vasudatta the teacher and his pupils",
+   "id": "ref-wanderer",
+   "title": "Reference sheet: the hair-blanket man",
    "refs": [
     "style-s1"
    ],
@@ -38,29 +31,8 @@
    "role": "ref"
   },
   {
-   "id": "ref-town",
-   "title": "Reference sheet: the town, the wall and the carpenter's workshop",
-   "refs": [
-    "style-s1"
-   ],
-   "tier": 1,
-   "dependents": 10,
-   "role": "ref"
-  },
-  {
    "id": "s1e03-p01",
-   "title": "Ep 3, panel 01 (Behind the wall, dread)",
-   "refs": [
-    "style-s1",
-    "ref-hari"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p02",
-   "title": "Ep 3, panel 02 (Behind the wall, wonder)",
+   "title": "Ep 3 v4, panel 01 (Remnants, dread)",
    "refs": [
     "style-s1"
    ],
@@ -70,33 +42,11 @@
   },
   {
    "id": "s1e03-p03",
-   "title": "Ep 3, panel 03 (Behind the wall, calm)",
-   "refs": [
-    "style-s1",
-    "ref-bhima",
-    "ref-town"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p04",
-   "title": "Ep 3, panel 04 (Behind the wall, calm)",
-   "refs": [
-    "style-s1",
-    "ref-bhima"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p05",
-   "title": "Ep 3, panel 05 (Behind the wall, wonder)",
+   "title": "Ep 3 v4, panel 03 (Remnants, wonder)",
    "refs": [
     "style-s1",
     "ref-sakshi",
+    "ref-town2",
     "ref-hari"
    ],
    "tier": 2,
@@ -104,11 +54,24 @@
    "role": "leaf"
   },
   {
-   "id": "s1e03-p06",
-   "title": "Ep 3, panel 06 (Behind the wall, wonder)",
+   "id": "s1e03-p05",
+   "title": "Ep 3 v4, panel 05 (Remnants, wonder)",
    "refs": [
     "style-s1",
-    "ref-town"
+    "ref-town2",
+    "ref-teacher"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p06",
+   "title": "Ep 3 v4, panel 06 (Remnants, calm)",
+   "refs": [
+    "style-s1",
+    "ref-town2",
+    "ref-bhima"
    ],
    "tier": 2,
    "dependents": 0,
@@ -116,7 +79,7 @@
   },
   {
    "id": "s1e03-p07",
-   "title": "Ep 3, panel 07 (Behind the wall, love)",
+   "title": "Ep 3 v4, panel 07 (Remnants, love)",
    "refs": [
     "style-s1",
     "ref-cart"
@@ -127,11 +90,12 @@
   },
   {
    "id": "s1e03-p08",
-   "title": "Ep 3, panel 08 (Behind the wall, calm)",
+   "title": "Ep 3 v4, panel 08 (Remnants, dread)",
    "refs": [
     "style-s1",
-    "ref-sakshi",
-    "ref-town"
+    "ref-town2",
+    "ref-hari",
+    "ref-teacher"
    ],
    "tier": 2,
    "dependents": 0,
@@ -139,21 +103,20 @@
   },
   {
    "id": "s1e03-p09",
-   "title": "Ep 3, panel 09 (Behind the wall, calm)",
+   "title": "Ep 3 v4, panel 09 (Remnants, dread)",
    "refs": [
-    "style-s1",
-    "ref-bhima",
-    "ref-hari"
+    "style-s1"
    ],
-   "tier": 2,
+   "tier": 1,
    "dependents": 0,
    "role": "leaf"
   },
   {
    "id": "s1e03-p10",
-   "title": "Ep 3, panel 10 (Behind the wall, calm)",
+   "title": "Ep 3 v4, panel 10 (Remnants, dread)",
    "refs": [
     "style-s1",
+    "ref-town2",
     "ref-hari",
     "ref-teacher"
    ],
@@ -163,11 +126,12 @@
   },
   {
    "id": "s1e03-p11",
-   "title": "Ep 3, panel 11 (Behind the wall, dread)",
+   "title": "Ep 3 v4, panel 11 (Remnants, anger)",
    "refs": [
-    "style-s1",
-    "ref-teacher",
-    "ref-hari"
+    "ref-sakshi",
+    "ref-town2",
+    "ref-hari",
+    "ref-teacher"
    ],
    "tier": 2,
    "dependents": 0,
@@ -175,21 +139,23 @@
   },
   {
    "id": "s1e03-p12",
-   "title": "Ep 3, panel 12 (Behind the wall, dread)",
+   "title": "Ep 3 v4, panel 12 (Remnants, wonder)",
    "refs": [
     "style-s1",
-    "ref-teacher"
+    "ref-sakshi",
+    "ref-hari"
    ],
-   "tier": 2,
+   "tier": 1,
    "dependents": 0,
    "role": "leaf"
   },
   {
    "id": "s1e03-p13",
-   "title": "Ep 3, panel 13 (The teacher comes, dread)",
+   "title": "Ep 3 v4, panel 13 (Remnants, wonder)",
    "refs": [
     "style-s1",
-    "ref-teacher"
+    "ref-wanderer",
+    "ref-hari"
    ],
    "tier": 2,
    "dependents": 0,
@@ -197,10 +163,12 @@
   },
   {
    "id": "s1e03-p14",
-   "title": "Ep 3, panel 14 (The teacher comes, calm)",
+   "title": "Ep 3 v4, panel 14 (Remnants, wonder)",
    "refs": [
     "style-s1",
-    "ref-teacher"
+    "ref-sakshi",
+    "ref-wanderer",
+    "ref-hari"
    ],
    "tier": 2,
    "dependents": 0,
@@ -208,11 +176,12 @@
   },
   {
    "id": "s1e03-p15",
-   "title": "Ep 3, panel 15 (The teacher comes, dread)",
+   "title": "Ep 3 v4, panel 15 (The square, love)",
    "refs": [
     "style-s1",
-    "ref-bhima",
-    "ref-teacher"
+    "ref-sakshi",
+    "ref-wanderer",
+    "ref-hari"
    ],
    "tier": 2,
    "dependents": 0,
@@ -220,11 +189,10 @@
   },
   {
    "id": "s1e03-p16",
-   "title": "Ep 3, panel 16 (The teacher comes, dread)",
+   "title": "Ep 3 v4, panel 16 (The square, thrill)",
    "refs": [
     "style-s1",
-    "ref-teacher",
-    "ref-bhima"
+    "ref-wanderer"
    ],
    "tier": 2,
    "dependents": 0,
@@ -232,10 +200,11 @@
   },
   {
    "id": "s1e03-p17",
-   "title": "Ep 3, panel 17 (The teacher comes, dread)",
+   "title": "Ep 3 v4, panel 17 (The square, dread)",
    "refs": [
     "style-s1",
-    "ref-bhima"
+    "ref-teacher",
+    "ref-wanderer"
    ],
    "tier": 2,
    "dependents": 0,
@@ -243,11 +212,11 @@
   },
   {
    "id": "s1e03-p18",
-   "title": "Ep 3, panel 18 (The teacher comes, dread)",
+   "title": "Ep 3 v4, panel 18 (The square, thrill)",
    "refs": [
     "style-s1",
     "ref-teacher",
-    "ref-bhima"
+    "ref-wanderer"
    ],
    "tier": 2,
    "dependents": 0,
@@ -255,21 +224,25 @@
   },
   {
    "id": "s1e03-p19",
-   "title": "Ep 3, panel 19 (The teacher comes, dread)",
+   "title": "Ep 3 v4, panel 19 (The square, dread)",
    "refs": [
-    "style-s1"
+    "style-s1",
+    "ref-sakshi",
+    "ref-wanderer",
+    "ref-hari"
    ],
-   "tier": 1,
+   "tier": 2,
    "dependents": 0,
    "role": "leaf"
   },
   {
    "id": "s1e03-p20",
-   "title": "Ep 3, panel 20 (The teacher comes, dread)",
+   "title": "Ep 3 v4, panel 20 (The square, pride)",
    "refs": [
     "style-s1",
-    "ref-bhima",
-    "ref-teacher"
+    "ref-sakshi",
+    "ref-hari",
+    "ref-wanderer"
    ],
    "tier": 2,
    "dependents": 0,
@@ -277,23 +250,12 @@
   },
   {
    "id": "s1e03-p21",
-   "title": "Ep 3, panel 21 (The teacher comes, dread)",
-   "refs": [
-    "style-s1",
-    "ref-sakshi",
-    "ref-hari"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p22",
-   "title": "Ep 3, panel 22 (The teacher comes, grief)",
+   "title": "Ep 3 v4, panel 21 (The square, dread)",
    "refs": [
     "style-s1",
     "ref-teacher",
-    "ref-hari"
+    "ref-bhima",
+    "ref-wanderer"
    ],
    "tier": 2,
    "dependents": 0,
@@ -301,9 +263,11 @@
   },
   {
    "id": "s1e03-p23",
-   "title": "Ep 3, panel 23 (The teacher comes, grief)",
+   "title": "Ep 3 v4, panel 23 (The square, thrill)",
    "refs": [
     "style-s1",
+    "ref-sakshi",
+    "ref-wanderer",
     "ref-teacher"
    ],
    "tier": 2,
@@ -312,11 +276,11 @@
   },
   {
    "id": "s1e03-p24",
-   "title": "Ep 3, panel 24 (The teacher comes, love)",
+   "title": "Ep 3 v4, panel 24 (The square, grief)",
    "refs": [
     "style-s1",
-    "ref-sakshi",
-    "ref-bhima"
+    "ref-wanderer",
+    "ref-hari"
    ],
    "tier": 2,
    "dependents": 0,
@@ -324,21 +288,12 @@
   },
   {
    "id": "s1e03-p25",
-   "title": "Ep 3, panel 25 (The father's night, dread)",
+   "title": "Ep 3 v4, panel 25 (The square, dread)",
    "refs": [
-    "style-s1",
-    "ref-bhima"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p26",
-   "title": "Ep 3, panel 26 (The father's night, dread)",
-   "refs": [
-    "style-s1",
-    "ref-bhima"
+    "ref-sakshi",
+    "ref-town2",
+    "ref-bhima",
+    "ref-hari"
    ],
    "tier": 2,
    "dependents": 0,
@@ -346,59 +301,24 @@
   },
   {
    "id": "s1e03-p27",
-   "title": "Ep 3, panel 27 (The father's night, dread)",
+   "title": "Ep 3 v4, panel 27 (The night of lac, grief)",
    "refs": [
     "style-s1",
     "ref-bhima",
     "ref-hari"
    ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p28",
-   "title": "Ep 3, panel 28 (The father's night, dread)",
-   "refs": [
-    "style-s1",
-    "ref-bhima"
-   ],
-   "tier": 2,
+   "tier": 1,
    "dependents": 0,
    "role": "leaf"
   },
   {
    "id": "s1e03-p29",
-   "title": "Ep 3, panel 29 (The father's night, grief)",
+   "title": "Ep 3 v4, panel 29 (The night of lac, dread)",
    "refs": [
-    "style-s1",
-    "ref-hari",
-    "ref-bhima"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p30",
-   "title": "Ep 3, panel 30 (The father's night, grief)",
-   "refs": [
-    "style-s1",
-    "ref-bhima",
-    "ref-hari"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p31",
-   "title": "Ep 3, panel 31 (The father's night, grief)",
-   "refs": [
-    "style-s1",
     "ref-sakshi",
-    "ref-hari",
-    "ref-town"
+    "ref-town2",
+    "ref-teacher",
+    "ref-bhima"
    ],
    "tier": 2,
    "dependents": 0,
@@ -406,22 +326,23 @@
   },
   {
    "id": "s1e03-p32",
-   "title": "Ep 3, panel 32 (The father's night, love)",
+   "title": "Ep 3 v4, panel 32 (The night of lac, grief)",
    "refs": [
     "style-s1",
-    "ref-sakshi",
+    "ref-teacher",
     "ref-hari"
    ],
-   "tier": 2,
+   "tier": 1,
    "dependents": 0,
    "role": "leaf"
   },
   {
    "id": "s1e03-p33",
-   "title": "Ep 3, panel 33 (The father's night, love)",
+   "title": "Ep 3 v4, panel 33 (The night of lac, wonder)",
    "refs": [
     "style-s1",
-    "ref-sakshi"
+    "ref-hari",
+    "ref-teacher"
    ],
    "tier": 1,
    "dependents": 0,
@@ -429,22 +350,21 @@
   },
   {
    "id": "s1e03-p34",
-   "title": "Ep 3, panel 34 (The father's night, grief)",
+   "title": "Ep 3 v4, panel 34 (The night of lac, dread)",
    "refs": [
-    "style-s1",
-    "ref-sakshi",
-    "ref-town"
+    "style-s1"
    ],
-   "tier": 2,
+   "tier": 1,
    "dependents": 0,
    "role": "leaf"
   },
   {
    "id": "s1e03-p35",
-   "title": "Ep 3, panel 35 (The father's night, grief)",
+   "title": "Ep 3 v4, panel 35 (The night of lac, love)",
    "refs": [
     "style-s1",
     "ref-sakshi",
+    "ref-town2",
     "ref-hari"
    ],
    "tier": 2,
@@ -453,35 +373,11 @@
   },
   {
    "id": "s1e03-p36",
-   "title": "Ep 3, panel 36 (The father's night, grief)",
-   "refs": [
-    "style-s1",
-    "ref-sakshi"
-   ],
-   "tier": 1,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p37",
-   "title": "Ep 3, panel 37 (The father's night, grief)",
-   "refs": [
-    "ref-sakshi",
-    "ref-hari",
-    "ref-bhima",
-    "ref-town"
-   ],
-   "tier": 2,
-   "dependents": 0,
-   "role": "leaf"
-  },
-  {
-   "id": "s1e03-p38",
-   "title": "Ep 3, panel 38 (The father's night, grief)",
+   "title": "Ep 3 v4, panel 36 (The night of lac, grief)",
    "refs": [
     "style-s1",
     "ref-sakshi",
-    "ref-bhima",
+    "ref-town2",
     "ref-hari"
    ],
    "tier": 2,
@@ -489,12 +385,37 @@
    "role": "leaf"
   },
   {
-   "id": "s1e03-p39",
-   "title": "Ep 3, panel 39 (The long quiet, grief)",
+   "id": "s1e03-p37",
+   "title": "Ep 3 v4, panel 37 (The test, dread)",
    "refs": [
     "style-s1",
+    "ref-town2",
+    "ref-hari"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p38",
+   "title": "Ep 3 v4, panel 38 (The test, dread)",
+   "refs": [
+    "style-s1",
+    "ref-town2",
     "ref-hari",
-    "ref-town"
+    "ref-teacher"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p39",
+   "title": "Ep 3 v4, panel 39 (The test, grief)",
+   "refs": [
+    "style-s1",
+    "ref-town2",
+    "ref-bhima"
    ],
    "tier": 2,
    "dependents": 0,
@@ -502,10 +423,12 @@
   },
   {
    "id": "s1e03-p40",
-   "title": "Ep 3, panel 40 (The long quiet, grief)",
+   "title": "Ep 3 v4, panel 40 (The test, dread)",
    "refs": [
     "style-s1",
-    "ref-town"
+    "ref-town2",
+    "ref-teacher",
+    "ref-hari"
    ],
    "tier": 2,
    "dependents": 0,
@@ -513,9 +436,10 @@
   },
   {
    "id": "s1e03-p41",
-   "title": "Ep 3, panel 41 (The long quiet, calm)",
+   "title": "Ep 3 v4, panel 41 (The test, dread)",
    "refs": [
-    "style-s1"
+    "style-s1",
+    "ref-teacher"
    ],
    "tier": 1,
    "dependents": 0,
@@ -523,9 +447,10 @@
   },
   {
    "id": "s1e03-p42",
-   "title": "Ep 3, panel 42 (The long quiet, dread)",
+   "title": "Ep 3 v4, panel 42 (The test, dread)",
    "refs": [
-    "style-s1"
+    "style-s1",
+    "ref-hari"
    ],
    "tier": 1,
    "dependents": 0,
@@ -533,11 +458,11 @@
   },
   {
    "id": "s1e03-p43",
-   "title": "Ep 3, panel 43 (The long quiet, love)",
+   "title": "Ep 3 v4, panel 43 (The test, anger)",
    "refs": [
     "style-s1",
-    "ref-hari",
-    "ref-town"
+    "ref-sakshi",
+    "ref-town2"
    ],
    "tier": 2,
    "dependents": 0,
@@ -545,9 +470,11 @@
   },
   {
    "id": "s1e03-p44",
-   "title": "Ep 3, panel 44 (The long quiet, love)",
+   "title": "Ep 3 v4, panel 44 (The test, grief)",
    "refs": [
     "style-s1",
+    "ref-town2",
+    "ref-teacher",
     "ref-hari"
    ],
    "tier": 2,
@@ -556,23 +483,173 @@
   },
   {
    "id": "s1e03-p45",
-   "title": "Ep 3, panel 45 (The long quiet, love)",
+   "title": "Ep 3 v4, panel 45 (The test, grief)",
    "refs": [
     "style-s1",
-    "ref-town"
+    "ref-teacher",
+    "ref-hari"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p46",
+   "title": "Ep 3 v4, panel 46 (The test, dread)",
+   "refs": [
+    "style-s1",
+    "ref-town2",
+    "ref-teacher",
+    "ref-hari"
    ],
    "tier": 2,
    "dependents": 0,
    "role": "leaf"
   },
   {
-   "id": "s1e03-p46",
-   "title": "Ep 3, panel 46 (The long quiet, dread)",
+   "id": "s1e03-p47",
+   "title": "Ep 3 v4, panel 47 (The test, grief)",
+   "refs": [
+    "ref-sakshi",
+    "ref-town2",
+    "ref-bhima",
+    "ref-hari"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p48",
+   "title": "Ep 3 v4, panel 48 (The test, grief)",
    "refs": [
     "style-s1",
     "ref-sakshi"
    ],
    "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p49",
+   "title": "Ep 3 v4, panel 49 (The test, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-town2"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p50",
+   "title": "Ep 3 v4, panel 50 (What one theft cost, grief)",
+   "refs": [
+    "ref-sakshi",
+    "ref-town2",
+    "ref-bhima",
+    "ref-hari"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p51",
+   "title": "Ep 3 v4, panel 51 (What one theft cost, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-town2",
+    "ref-hari"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p52",
+   "title": "Ep 3 v4, panel 52 (What one theft cost, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-town2",
+    "ref-hari"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p53",
+   "title": "Ep 3 v4, panel 53 (What one theft cost, grief)",
+   "refs": [
+    "ref-sakshi",
+    "ref-town2",
+    "ref-hari",
+    "ref-bhima"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p54",
+   "title": "Ep 3 v4, panel 54 (What one theft cost, grief)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-town2"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p55",
+   "title": "Ep 3 v4, panel 55 (What one theft cost, grief)",
+   "refs": [
+    "style-s1",
+    "ref-town2",
+    "ref-teacher"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p56",
+   "title": "Ep 3 v4, panel 56 (What one theft cost, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-town2",
+    "ref-hari"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p58",
+   "title": "Ep 3 v4, panel 58 (What one theft cost, grief)",
+   "refs": [
+    "style-s1"
+   ],
+   "tier": 1,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p59",
+   "title": "Ep 3 v4, panel 59 (What one theft cost, love)",
+   "refs": [
+    "style-s1",
+    "ref-sakshi",
+    "ref-town2"
+   ],
+   "tier": 2,
    "dependents": 0,
    "role": "leaf"
   }
