@@ -70,6 +70,21 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p05": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p11": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p13": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }
