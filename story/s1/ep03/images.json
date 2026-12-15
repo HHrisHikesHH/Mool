@@ -1,60 +1,75 @@
 {
-  "_readme": "Image plan. Panels are generated from style/prompt-pack/ep03 and ingested by tools/ingest-art.py, which adds each entry here. Panels kept from v2 are renamed by tools/build-ep03v4-pack.py --rename.",
-  "images": {
-    "p02": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p04": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p22": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p26": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p28": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p30": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p31": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p57": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p60": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p01": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    },
-    "p07": {
-      "kind": "ai",
-      "status": "ready",
-      "alt": ""
-    }
+ "_readme": "Image plan. Panels are generated from style/prompt-pack/ep03 and ingested by tools/ingest-art.py, which adds each entry here. Panels kept from v2 are renamed by tools/build-ep03v4-pack.py --rename.",
+ "images": {
+  "p02": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p04": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p22": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p26": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p28": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p30": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p31": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p57": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p60": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p01": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p07": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p03": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p06": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p10": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
+ }
 }

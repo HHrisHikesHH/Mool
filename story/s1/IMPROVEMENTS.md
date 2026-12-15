@@ -53,3 +53,15 @@ The v2 notes that stood here (p01-p46 reviews) are void; the v2 pictures are arc
 | [s1e03-p08](/art/s1e03/p08.webp) | Optional | Hari looks 13-14; courtyard is a roofed hall | leave |
 | [s1e03-p09](/art/s1e03/p09.webp) | Optional | Lane is mirrored (wall on the left); hole is correct | leave or flip |
 | [s1e03-p10](/art/s1e03/p10.webp) | Optional | Red cord on Hari's waist (red is for lac only); a second gate-like frame at right | Recolour cord undyed |
+
+### Ep 3 v4, batch 2 (p03 p05 p06 p09 p10, checked 2026-12-16)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p03](/art/s1e03/p03.webp) | Optional (ingested) | Hari reads about 12-13, not 11 | Edit prompt: "Edit this image. Keep the lane, the wall, the hole, the neem, Sakshi, her four pups and the light exactly. Change only the boy: make him a smaller, more child-like eleven-year-old with a rounder head, thinner arms and shorter legs. Change nothing else." |
+| [s1e03-p06](/art/s1e03/p06.webp) | Optional (ingested) | The back door is full height with heavy plank bands, so it reads as a second gate; the prompt asked for a small plain back door | Edit prompt: "Edit this image. Keep Radha, the basket, the mat, the sandals, the wall and the light exactly. Change only the door: make it a small, plain, low wooden back door about as tall as her shoulders, with no iron bands. Change nothing else." |
+| [s1e03-p10](/art/s1e03/p10.webp) | Optional (ingested) | The pupil reads 15-16, not 12, and Hari about 13 | Edit prompt: "Edit this image. Keep the wall, gate, neem, hole, stick, poses and light exactly. Change only the two boys' ages: the standing pupil becomes a twelve-year-old child (shorter, rounder face, thinner limbs), and Hari an eleven-year-old, a little smaller than the pupil. Change nothing else." |
+| s1e03-p05 | HELD, Fix (re-roll) | No gate at the frame's left edge (station H), and the neem crown grows from the far wall instead of hanging over the near wall above the camera | Re-roll from the updated s1e03-p05.md prompt |
+| s1e03-p09 | HELD, Fix (re-roll) | The boy stands mid-lane in a throwing pose and is large, not tiny at the wall's foot; the pupil throws the stick in the story | Re-roll from the updated s1e03-p09.md prompt |
+| s1e03-p08 | Missing | Not in the folder yet | Generate |
+
+Duplicates of p01 and p07 were in the folder; the versions already in the app stay.
