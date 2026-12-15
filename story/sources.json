@@ -48,13 +48,13 @@
   "status": "read-cited-pages"
  },
  "gautama-buhler1879": {
-  "citation": "G. Bühler (tr.), The Sacred Laws of the Āryas, Part I: Gautama (Sacred Books of the East 2, Oxford 1879), Gautama Dharmasutra 12.1–7, p. 239",
+  "citation": "G. Bühler (tr.), The Sacred Laws of the Āryas, Part I: Āpastamba and Gautama (Sacred Books of the East 2, Oxford: Clarendon Press 1879, first edition), Gautama Dharmasūtra 10.56–61 (p. 230), 11.29–30 (p. 235), 12.1–7 (p. 236), 16.8 (p. 257). The online reprint at sacred-texts.com paginates differently (ch. XII begins p. 239).",
   "kind": "primary-translation",
   "status": "read-cited-pages",
   "url": "https://sacred-texts.com/hin/sbe02/sbe0276.htm"
  },
  "cowell1882": {
-  "citation": "E. B. Cowell and A. E. Gough (tr.), The Sarva-Darsana-Samgraha of Madhava Acarya (Trübner, London 1882), chapter I (the Charvaka system), p. 10",
+  "citation": "E. B. Cowell and A. E. Gough (tr.), The Sarva-Darsana-Samgraha of Madhava Acarya (Trübner, London 1882), chapter I (the Charvaka system), pp. 2–3 and 10",
   "kind": "primary-translation",
   "status": "read-cited-pages",
   "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
@@ -142,7 +142,7 @@
   "status": "read-cited-pages"
  },
  "olivelle2005": {
-  "citation": "Patrick Olivelle, Manu's Code of Law: A Critical Edition and Translation of the Mānava-Dharmaśāstra (New York: Oxford University Press, 2005): Introduction p. 25 (date, 2nd–3rd century CE); 8.272 p. 182; 10.51–52 p. 210",
+  "citation": "Patrick Olivelle, Manu's Code of Law: A Critical Edition and Translation of the Mānava-Dharmaśāstra (New York: Oxford University Press, 2005): Introduction p. 25 (date, 2nd–3rd century CE); 8.272 p. 182; 10.51–52 p. 210; Introduction p. 21, n. 32 (date of Gautama); Introduction p. 21, n. 32 (date of Gautama); Introduction p. 21, n. 32 (date of Gautama)",
   "kind": "primary-translation",
   "status": "read-cited-pages"
  },
@@ -156,6 +156,29 @@
   "citation": "The Mahābhārata, for the first time critically edited, vol. 2: The Sabhāparvan, ed. Franklin Edgerton (Poona: Bhandarkar Oriental Research Institute, 1944): 2.60.7, 2.60.22, 2.60.40; 2.61.12-26; 2.63.1. Read in the Devanagari text of the critical edition distributed by sanskritdocuments.org (mbh-02.pdf), cited by chapter and verse",
   "kind": "primary-text",
   "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html",
+  "status": "read-cited-pages"
+ },
+ "apastamba-buhler1879": {
+  "citation": "G. Bühler (tr.), The Sacred Laws of the Āryas, Part I (SBE 2, Oxford 1879, first edition), Āpastamba Dharmasūtra 1.3.9.6–9 (p. 34) and 1.3.10.17 (p. 38)",
+  "kind": "primary-translation",
+  "status": "read-cited-pages"
+ },
+ "dn2-sujato": {
+  "citation": "Bhikkhu Sujato (tr.), Sāmaññaphala Sutta (Dīgha Nikāya 2), SuttaCentral, §23 (the doctrine of Ajita of the hair blanket)",
+  "kind": "primary-translation",
+  "url": "https://suttacentral.net/dn2/en/sujato#23.2",
+  "status": "read-cited-pages"
+ },
+ "phule-patil1991": {
+  "citation": "Collected Works of Mahatma Jotirao Phule, Vol. II: Selections, tr. P. G. Patil (Bombay: Education Department, Government of Maharashtra, 1991), Introduction to 'The Cultivator's Whip-Cord' (6 April 1883), p. 94",
+  "kind": "scholarly-primary-author",
+  "url": "https://archive.org/details/PARI.collected-works-of-mahatma-jotirao-phule/page/93",
+  "status": "read-cited-pages"
+ },
+ "mbh-ganguli-santi": {
+  "citation": "Kisari Mohan Ganguli (tr.), The Mahabharata of Krishna-Dwaipayana Vyasa, Book 12: Santi Parva (Rajadharmanusasana Parva), Section XXXIX, p. 82 (Calcutta: Bharata Press 1883-1896); Sanskrit 12.39.22-36; translation of the vulgate text",
+  "kind": "primary-translation",
+  "url": "https://sacred-texts.com/book/the-mahabharata-book-12-santi-parva/section-xxxix",
   "status": "read-cited-pages"
  }
 }

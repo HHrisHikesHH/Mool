@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""Ep 3 v4: strict prompt rebuild (prompts + manifest + README only; never touches pages.json/images.json).
+Adds per-panel CAMERA STATION + fixed-map block, auto-attaches ref-sakshi / location sheets / character sheets, two new
+location sheets (ref-ghat, ref-square). Run: python3 tools/ep03-prompts.py && python3 tools/check-prompt-refs.py style/prompt-pack/ep03"""
+import importlib.util, sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'tools'))
+spec = importlib.util.spec_from_file_location('b4', ROOT / 'tools/build-ep03v4-pack.py')
+B = importlib.util.module_from_spec(spec); spec.loader.exec_module(B)
+O, L = B.O, B.L
+
+# ---- location text -------------------------------------------------------------------------------
+MAP = ("FIXED MAP (obey exactly; the attached location sheet shows it). The lane is a packed-earth street. A tall, plain, windowless mud-brick COURTYARD WALL, about three men high, runs along ONE side of it. "
+       "ONE old NEEM tree grows against the wall's foot on the lane side, its heavy trunk and thick roots pressed to the wall, its crown spreading over the wall top. "
+       "Exactly ONE hole: fist-sized, at GROUND level in the wall, directly beside the neem's roots on the GATE side of the trunk (between trunk and gate), with a thin crack above it; never two holes, never high in the wall. "
+       "The courtyard GATE (two heavy plank doors, iron studs, a plain lintel) is in the SAME wall about four paces beyond the neem; there is no other gate. "
+       "Opposite the wall, on the other side of the lane, stands the carpenter's open WORKSHOP (low tiled roof on posts, plank bench with a hand-plane, leaning planks, wood shavings, a squat black pot of deep-red lac on a clay stand). "
+       "INSIDE the courtyard there is only bare packed earth, rows of reed mats, a low earthen platform with a small brick fire-altar, a stack of logs and the stacked round sticks: NO workshop, bench or lac pot inside. "
+       "Red appears ONLY on the lac (pot, ladle, lac-coated wood, the later red brick); every cloth, cord and wrap is undyed cream, grey or earth-brown. "
+       "Hari is a small wiry boy of eleven (child head, thin limbs), never a teenager. Sakshi's litter is exactly FOUR pups when pups are shown.")
+ST = {
+ 'F': "CAMERA STATION F (the fixed camera): the camera stands in the middle of the lane at its mouth, looking straight down it. In frame: the wall runs along the RIGHT edge; the neem stands in the right foreground against the wall; the hole is at ground level at the trunk's LEFT base, between trunk and gate; the gate is further down the wall on the right, about four paces beyond the neem; the workshop is on the LEFT across the lane; at the lane's far end low roofs, two palms and a pale river line.",
+ 'W': "CAMERA STATION W: the camera stands on the workshop side of the lane, facing the wall straight on. The wall fills the right two-thirds of the frame. The GATE is at the LEFT of the frame; the neem trunk stands to the RIGHT of the gate; the single hole is at ground level at the LEFT foot of the trunk, between gate and trunk. The workshop is BEHIND the camera and is not in frame.",
+ 'D': "CAMERA STATION D: the camera stands in the lane just beyond the gate, looking along the wall away from it, the wall on the RIGHT. The small plain back door is in the wall a few paces ahead. The neem, the hole and the gate are BEHIND the camera and NOT in frame; the workshop is not in frame.",
+ 'K': "CAMERA STATION K: the camera stands in the lane facing the workshop's doorway straight on. The wall, the neem, the hole and the gate are BEHIND the camera and NOT in frame.",
+ 'G': "CAMERA STATION G: the camera stands in the lane facing the gate straight on, gate at frame centre. The neem trunk is at the RIGHT edge of the frame and the single hole at ground level between the gate and the trunk (right of the gate). The workshop is behind the camera.",
+ 'N': "CAMERA STATION N: the camera is at ground level close to the neem's root, facing the wall. The trunk fills the RIGHT of the frame, the wall face behind it, the single fist-sized hole at the LEFT foot of the trunk (gate side), and the scraped dog-hollow under the root touching the hole. The gate is just out of frame at the LEFT.",
+ 'H': "CAMERA STATION H (through the hole): the camera IS the hole, lying at ground level in the wall about four paces from the gate, so the view is very low (a seated boy's knee height) along the INSIDE face of that wall; the gate is in that same wall, close at the frame's LEFT edge, its inside face seen almost edge-on, never facing us across the courtyard. The carpenter's workshop is OUTSIDE across the lane and must not appear.",
+ 'I': "CAMERA STATION I: inside the courtyard, facing the gate wall. The heavy gate is in the wall; the hole is low in the SAME wall about four paces to the LEFT of the gate; the neem's crown hangs over the wall top; behind the camera are the platform and altar.",
+ 'A': "CAMERA STATION A: inside the courtyard, facing the platform and fire-altar. The gate and the hole are BEHIND the camera and NOT in frame; the walls are plain.",
+ 'J': "CAMERA STATION J: inside the courtyard, facing the wall where the hole was: the glossy red brick sits low in that wall; the gate is at the RIGHT edge of the frame.",
+ 'U': "CAMERA STATION U: low on the ground in the lane near the workshop, looking up and across at the wall. The gate is at the LEFT of the frame, clearly visible about four paces from the neem; the neem trunk is right of the gate; the single hole at the LEFT foot of the trunk. The wall runs on the RIGHT side of the lane.",
+ 'B': "CAMERA STATION B: an extreme close view of the wall's face at the neem's root, the neem's root at the frame edge; the gate is out of frame.",
+ 'GH': "THE GHAT (identical in every picture): a broad flight of about ten wide rough stone steps descends from the town bank at the LEFT of the frame to a wide slow river; at the top a low mud wall and the first houses; across the river on the far bank a line of palms; low sun over the water to the RIGHT. No temples, no towers, no boats.",
+ 'SQ': "THE SQUARE (identical in every picture): a wide packed-earth town square ringed by low plastered mud-brick houses; cloth awnings on poles over baskets of grain and cloth on the near side; at the centre one worn round stone step; the town's wooden gate (two plank doors under a plain lintel, in a mud-brick wall) at the far end, the road beyond. No temples, no towers.",
+}
+STATION = {3:'F',5:'H',6:'D',8:'W',9:'U',10:'W',11:'W',25:'F',29:'K',35:'N',36:'F',37:'I',38:'A',39:'G',40:'A',43:'H',44:'A',46:'A',47:'F',49:'N',50:'F',51:'F',52:'F',53:'F',54:'F',55:'J',56:'F',59:'F',58:'B'}
+GHAT = {12,13,14,15}; SQUARE = {16,17,18,19,20,21,23,24}
+CAMFIX = {
+ 10: [('Quiet zone: the dark wall left.', 'Quiet zone: the wall behind them.')],
+ 6: [('Quiet zone: the plain wall at left.', 'Quiet zone: the plain wall at right.')],
+ 29: [('behind him the dark lane', 'the dark lane lies behind the camera'), ('Quiet zone: the dark lane behind.', 'Quiet zone: the dark above the doorway.')],
+ 43: [('from INSIDE the courtyard, low camera', 'low camera')],
+}
+PEOPLE_REF = {'hari': 'ref-hari', 'bhima': 'ref-bhima', 'radha': 'ref-bhima', 'teacher': 'ref-teacher', 'wanderer': 'ref-wanderer'}
+
+# ---- extra sheets -------------------------------------------------------------------------------------
+B.REF_DESC['ghat'] = B.REF_DESC['ref-ghat'] = "location sheet: copy the river ghat, its stone steps, the bank and the far palms; ignore its layout and viewpoint"
+B.REF_DESC['square'] = B.REF_DESC['ref-square'] = "location sheet: copy the market square, its awnings, the central stone step and the town gate; ignore its layout and viewpoint"
+B.SHEETS = [s for s in B.SHEETS if s[0] in ('town2', 'wanderer')] + [
+ ('ghat', 'Reference sheet: the river ghat', ['style-s1'],
+  "Three views of the SAME place on a plain ground: (top) the whole ghat from the water's edge looking up the steps; (bottom left) the steps seen from the top looking down to the river at golden hour; (bottom right) the lowest steps with wet mud and reeds at the water. No people, no animals.",
+  [ST['GH']], 'The ghat is in 4 pictures (Hari, the wanderer and Sakshi at the river); it keeps the steps and the river side fixed.'),
+ ('square', 'Reference sheet: the market square and the town gate', ['style-s1'],
+  "Three views of the SAME place on a plain ground: (top) the square seen from its near edge with the awnings and the central stone step; (bottom left) the central worn stone step close, bare dust round it; (bottom right) the town's wooden gate seen from inside the square with the road beyond. No people, no animals.",
+  [ST['SQ']], 'The square is in 8 pictures (the market, the crowd, the expulsion at the town gate); it keeps the step and the gate fixed.'),
+]
+
+def need_dog(p):
+    import re
+    return bool(p[2] or re.search(r'\b(dog|sakshi|pups?)\b', (p[4] + ' ' + p[5]).lower()))
+
+def build_panel(p):
+    n, cast, dog, emo, cam, scene, words = p
+    if n == 9:
+        cast, dog = ['hari'], 'mother'
+    for a, b in CAMFIX.get(n, []):
+        cam = cam.replace(a, b)
+    dog = dog or ('mother' if need_dog(p) else None)
+    st = STATION.get(n)
+    pri = []
+    if dog: pri.append('ref-sakshi')
+    if st: pri.append('ref-town2')
+    if n in GHAT: pri.append('ref-ghat')
+    if n in SQUARE: pri.append('ref-square')
+    if n == 7: pri.append('ref-cart')
+    pri += list(dict.fromkeys(PEOPLE_REF.get(B.KEYREF.get(k, '').replace('ref-', ''), 'ref-' + B.KEYREF[k]) if k in B.KEYREF else None for k in cast))
+    pri = [a for a in dict.fromkeys(pri) if a]
+    full = pri + ['style-s1']
+    att = full[:4]
+    dropped = [a for a in full[4:]]
+    head, att_txt = B.attach_text(att)
+    parts = [L.CORE, L.MANNER['s1'], L.CANVAS, 'Camera: ' + cam]
+    if st: parts.append(ST[st])
+    if st and n >= 51: parts.append('AFTER-STATE (overrides any open hole named above): from now on the hole is SEALED. At exactly that spot, at ground level beside the neem root on the gate side, one glossy dark-red lac-coated brick is set in the wall; there is NO open hole anywhere. A round wooden stick stands upright on the grave under the neem.')
+    if n in GHAT: parts.append(ST['GH'])
+    if n in SQUARE: parts.append(ST['SQ'])
+    parts.append('Scene: ' + scene)
+    if st: parts.append(MAP)
+    if cast: parts.append('Who is in it (match the attached sheets): ' + '; '.join(B.CH[k] for k in cast) + '.')
+    parts.append(O.CLOTH)
+    if dog: parts += [L.SAKSHI, B.DOG[dog]]
+    parts.append((O.NEG + L.NEG_DOG + O.NEGX if dog else O.NEG + O.NEGX) + '.')
+    return att, att_txt, head + '\n\n'.join(parts), dropped
+
+def build_prompts():
+    OUT = B.OUT
+    for f in OUT.glob('*.md'):
+        if f.name != 'README.md' and f.name != 'EDITS.md': f.unlink()
+    items = []; counts = {}
+    for p in B.PANELS:
+        for a in build_panel(p)[0]: counts[a] = counts.get(a, 0) + 1
+    for sid, title, att0, spec, descs, why in B.SHEETS:
+        why = why.format(n=counts.get('ref-' + sid, 0))
+        head, att_txt = B.attach_text(list(att0))
+        place = sid in ('town2', 'ghat', 'square')
+        parts = [L.CORE, L.MANNER['s1'], O.SHEET_CANVAS, 'Reference sheet: ' + spec,
+                 ('The place: ' + ' '.join(descs)) if place else 'The subjects: ' + ' '.join(d + '.' for d in descs) + ' Fictional people, painted as real faces, never idealised.',
+                 '' if place else O.CLOTH,
+                 O.NEG + (', people, any dog or animal, temples, palaces, towers, weapons, modern objects.' if place else ', any dog or animal, scenery, props other than described, gold, weapons, modern objects.')]
+        body = head + '\n\n'.join(x for x in parts if x)
+        name = 'ref-' + sid
+        (OUT / f'{name}.md').write_text(f'# {title}\n\nSave as `{name}.png` (rename exactly; later prompts attach it).\n\nNew ChatGPT chat, outside any Project. Attach the images below, then copy the whole block (copy button) and paste it.\n\n**Attach:** {att_txt}\n\n**Why this image:** {why}\n\n## Prompt\n```text\n{body}\n```\n')
+        items.append((name, list(att0), title))
+    for p in B.PANELS:
+        n = p[0]; att, att_txt, body, dropped = build_panel(p); name = B.pid(n)
+        nd = f"\n\n**Not attached (ChatGPT takes 4; described in the prompt text instead):** {', '.join(d + '.png' for d in dropped)}" if dropped else ''
+        (OUT / f'{name}.md').write_text(f"# Ep 3 v4, panel {n:02d}: {B.ACTS[B.act_of(n)]} ({p[3]})\n\nSave as `{name}.png` (keep ChatGPT's file name; the ingest script renames by generation time).\n\nNew ChatGPT chat, outside any Project. Attach the images below, then copy the whole block (copy button) and paste it.\n\n**Attach:** {att_txt}{nd}\n\n**Planned words (context, not part of the prompt):** {p[6]}\n\n## Prompt\n```text\n{body}\n```\n")
+        items.append((name, att, f'Ep 3 v4, panel {n:02d} ({B.ACTS[B.act_of(n)]}, {p[3]})'))
+    order = B.plan(items, B.EXISTING)
+    order = [d for d in order if d['role'] == 'ref'] + sorted((d for d in order if d['role'] == 'leaf'), key=lambda d: d['id'])
+    B.write_manifest(OUT / 'manifest.json', 'art-inbox/s1e03', order, B.EXISTING)
+    return order
+
+B.build_panel = build_panel
+if __name__ == '__main__':
+    order = build_prompts()
+    B.write_readme(order)
+    r = B.OUT / 'README.md'; t = r.read_text()
+    t = t.replace("**Make these two reference sheets first and rename them exactly:** `ref-town2.png`", "**Make these FOUR reference sheets first and rename them exactly:** `ref-ghat.png` (the river steps), `ref-square.png` (the market square and the town gate), `ref-town2.png`")
+    t = t.replace("and `ref-wanderer.png`.", "and `ref-wanderer.png`.\n\n**Every lane or courtyard prompt now carries a CAMERA STATION line (F, W, D, K, G, N, H, I, A, J, U) plus the FIXED MAP block; the station says exactly where the camera stands and what sits left and right. Do not change those lines. If a prompt says 'Not attached', ChatGPT's 4-image limit was hit and that character is described in the text instead.**", 1)
+    r.write_text(t)
+    print(len(order), 'items; refs:', [d['id'] for d in order if d['role'] == 'ref'])

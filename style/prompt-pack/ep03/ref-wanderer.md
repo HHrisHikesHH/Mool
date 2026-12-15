@@ -1,12 +1,12 @@
-# Reference sheet: Hari at nine, thirty-five and seventy, and his granddaughter
+# Reference sheet: the hair-blanket man
 
-Save as `ref-hari.png` (rename exactly; later prompts attach it).
+Save as `ref-wanderer.png` (rename exactly; later prompts attach it).
 
 New ChatGPT chat, outside any Project. Attach the images below, then copy the whole block (copy button) and paste it.
 
 **Attach:** style-s1.png
 
-**Why this image:** Hari or his granddaughter is in 18 of the 46 pictures: the boy who listens, the man who walks away, the old man who whispers.
+**Why this image:** The wanderer is in 11 pictures: the man at the river, the market and the town gate.
 
 ## Prompt
 ```text
@@ -19,9 +19,9 @@ Season manner (c. 3300 BCE to 200 CE): bronze and sepia oil-wash over bold black
 
 Canvas: a 3:2 landscape image (1536 x 1024 pixels). A reference sheet, not a scene: plain dark charcoal-grey ground, evenly lit by one soft light (the core hard-light rule is relaxed for sheets), no text, no labels, no frames.
 
-Reference sheet: A group of four standing figures in a row, front view, same scale (the children smaller), on a plain ground: (left) HARI at nine, (second) HARI at about thirty-five, (third) HARI at about seventy, (right) his GRANDDAUGHTER at seven; above them, a head-and-shoulders close-up of Hari at nine and at seventy.
+Reference sheet: One standing figure at the centre, front view, with a side view and a head-and-shoulders close-up above, on a plain ground; his long staff at his side.
 
-The subjects: HARI at nine: a wiry boy, brown skin, a short undyed wrap held by a waist-cord, hair cropped with one tuft, wood-shavings in his hair, bare feet, big listening eyes. HARI at about thirty-five: lean, strong forearms, a short beard, the same big listening eyes, a plain carpenter's wrap, an old chisel scar across the back of one hand. HARI at about seventy: thin, white hair and a short white beard, a deeply lined face, a slightly bent back, a plain undyed wrap, the same big listening eyes. HARI's granddaughter, about seven: thin, bright watchful eyes, hair in two plaits, a short plain wrap, bare feet. Fictional people, painted as real faces, never idealised.
+The subjects: THE HAIR-BLANKET MAN, about fifty-five: lean and weathered, a heavy dark coarse hair-blanket draped over one shoulder even in the heat, a plain wrap, a grey-streaked beard, matted hair, deep laugh lines, bare feet, a long wandering staff; amused, fearless eyes, the bearing of a man at home everywhere. Fictional people, painted as real faces, never idealised.
 
 Everyone is fully clothed in opaque plain cotton wraps in earth colours (the carpenter's family in undyed, patched cloth; the teacher and his pupils in clean white cotton); bare feet; no gold, no armour, no weapons, no turbans, no sacred thread, no forehead marks. ALL people have the same range of South Asian brown skin tones in every group: do not make any group lighter or darker than another, and no ethnic caricature. Adults look clearly adult, children look like children.
 

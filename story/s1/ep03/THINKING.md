@@ -1,52 +1,55 @@
-# Ep 3, *कान पर ताला* (The Lock on the Ear): the thinking
+# Ep 3, *बची हुई आवाज़* (The Leftover Sound): the thinking
 
-Labels: **[Recorded]** = written down in the repo or in a user message (file named); **[Reconstruction]** = our best reading of why, not written down at the time. See [`story/THINKING-TEMPLATE.md`](../../THINKING-TEMPLATE.md). Plan: [`PLAN-v2.md`](PLAN-v2.md). Text: [`pages.json`](pages.json).
+Labels: **[Recorded]** = written down in the repo or in a user message (file named); **[Reconstruction]** = our best reading of why, not written down at the time. See [`story/THINKING-TEMPLATE.md`](../../THINKING-TEMPLATE.md). Plan: [`PLAN-v4.md`](PLAN-v4.md) (v2 and v3 are superseded). Text: [`pages.json`](pages.json).
 
 ## In one line
-The law of knowledge needed no executioner: it worked by teaching a kind father to close his own son's ear, and a kind teacher to tell him how.
+The law did not only forbid the Veda: it gave the Shudra everything second-hand and punished the one leftover that grows, knowledge, at every step of learning (hear, recite, remember); and the lie that saved a boy's body could not save what he knew.
 
 ## What it sets out to convey
-- **Feeling:** a held breath, then a tender horror, small and close (one lane, one wall, one hole), different from Ep 1's wide ring and Ep 2's cold dread. [Recorded: plan approved by the user on 2026-12-13, who asked that each episode carry its own feeling "if two episodes have the same feeling we keep it", not for its own sake; the feeling table is in `PLAN-v2.md`]
-- **The idea:** the ban on hearing the Veda (Gautama Dharmasutra 12.4–6) is a rule, and we know of no record of it being carried out. In the story it is never carried out. It is only ever *said aloud*, and a drop of lac falls on a floor. The cruelty is what the people who love the boy do with it. [Recorded: `PLAN-v2.md`, decision 1 and 3; `episode.json` note 2]
-- **The one plain fact:** sutra 12.4 says "intentionally". The story lets the teacher cling to that word, and lets the boy's ear against the hole be exactly that. [Recorded: Bühler 1879, sacred-texts.com/hin/sbe02/sbe0276.htm]
+- **Feeling:** hunger to know, then the hunt: joy at the river, humiliation (the stick), thrill (the square), dread (the night of lac), a held breath (the test), grief (dawn under the neem), a cold slow understanding (the generations), a spark (the question). [Recorded: `PLAN-v4.md` §3]
+- **Why this story exists:** the user's vision, 2026-12-15: Bahujan readers should live their hidden history, feel what people then felt (no gore), and leave able to sense the propaganda of those who gain from common people staying poor, helpless and illiterate; "this is not generic story this is going to be something great". [Recorded: user message 2026-12-15, quoted in `HANDOFF.md` §1]
+- **The idea:** the punishments are the three steps of learning, so each time Hari grows, the danger grows. Babasaheb's question, "Can anything be more barbarous than preventing a man to grow out of his disability?" (BAWS vol. 7, p. 63), is the plot, and the teller's last line. [Recorded: user message 2026-12-15 pointing at the live sources panel; `PLAN-v4.md` §0]
+- **The one plain fact:** it is a prescription; no record we know of shows the lac was ever poured. The story never pours it on a person; it is poured into the wall. [Recorded: `pages.json` p59 and sources note 2]
 
 ## Emotional design
-| Act | Panels | Feeling | What happens |
-|---|---|---|---|
-| Behind the wall | 1–12 | wonder to a held breath | the hole; the tune of Hari's grandfather has words; the teacher corrects Hari's third pada by reflex |
-| The teacher comes | 13–24 | dread | the sleepless night; the visit with grain; "which pada?"; the law spoken; "I came myself"; the karma exchange |
-| The father's night | 25–38 | tender horror, then grief | the brazier all night; one drop of lac; "go to the river"; the hum into Sakshi's ear; winter; her body; the grave under the hole |
-| The long quiet | 39–46 | the ring | thirty years in two panels; the honest panel; the whisper; the dog leaving |
-- **Peaks:** panel 28 (one drop of lac on a floor) and panel 37 (her body). **Silences:** 23 (the empty-handed walk), 26 (a man's eyes in lac light), 36 (the last breath). [Recorded: `PLAN-v2.md`]
-- **The single red** in the whole episode is the lac (panels 4, 19, 26, 28), so the reader comes to read red as the thing waiting in the room. [Reconstruction: the plan fixes the lac as the accent; the "reads as waiting" is our reading]
-- **The ring:** the first picture is a boy's ear against a wall, the last-but-one is an old man's lips at a girl's ear; ear to wall, ear to ear. [Reconstruction]
+| Act | Panels | What happens |
+|---|---|---|
+| 1 Remnants | 1-14 | Hari lives on what comes over the wall: mats, sandals, leftover rice, and through the hole the leftover sound; a boy throws a stick and says "you are a cremation ground"; the hair-blanket man at the river |
+| 2 The square | 15-25 | market day; Hari steps in and recites; the wanderer is shouted down with one sound and put out of the gate |
+| 3 The night of lac | 26-36 | Radha's fear, Bhima's terror, the teacher reads the law and sets the test; the cold lump of lac; the whisper into Sakshi's ear |
+| 4 The test | 37-49 | the courtyard, the held breath, Sakshi's howl, the teacher's lie, the verdict, the river, her death |
+| 5 What one theft cost | 50-60 | the lac in the wall; Phule's chain across Hari's descendants in one fixed frame; the honest panels; the question |
+- **Peaks:** 20 (Hari recites), 43 (the howl), 59 (the close). **Silences:** 8, 9, 19, 21, 29, 36, 39, 41, 45, 47, 50, 55, 58. [Recorded: `PLAN-v4.md` §8]
+- **The red:** the lac is the one red; after p50 a lac-red brick sits where the hole was. [Recorded: `PLAN-v4.md` §5]
+- **The fixed lane:** the same camera at the lane's mouth through the generations, so time passes only in people; the user's complaint that the hole moved between pictures is answered by one map with the neem as the anchor. [Recorded: user message 2026-12-14; `PLAN-v4.md` §6]
 
 ## Characters: why they are built this way
-All invented, all tagged so on the sources page. [Recorded: `episode.json` note 1]
+All invented, tagged so on the sources page. [Recorded: `episode.json` note 1]
 | Who | Why they exist |
 |---|---|
-| **Hari** | the child who wants to hear; carries Ep 2's hum forward ("Konda's line"). [Recorded: `seasons/s1/threads.md` thread 10, proposed 2026-12-08] |
-| **Bhima** | the carpenter with lac already on the brazier, so the threat is an object in his own house; he is not cruel, he is afraid. [Reconstruction: lac is a carpenter's varnish; the link to Gautama's "lac" is our idea] |
-| **Vasudatta** | the teacher, a giver of grain, of Vasu's line (Ep 2's generous priest), who warns the family quietly rather than report it. The user liked "kind givers who are also stuck in their own system" in Ep 2 and asked that we not reveal a two-faced side yet. [Recorded: user message 2026-12-13] |
-| **Radha** | the first-roti thread and the mother who says "ask nothing, bring water"; fear without doctrine. [Reconstruction] |
-| **Sakshi** | the only listener who never needs to be told to stop; dies after the boy has learned silence. Her death is the planned *knowledge* death. [Recorded: `style/sakshi-deaths.md`, v3, approved 2026-12-08] |
+| **Hari** | a mind that wants to grow; proud, not a saint, so his pride in the square is what exposes him. [Reconstruction] |
+| **Bhima** | his hands are welcome in the courtyard (he carves its stick), his son's ears are not; fear as love. [Reconstruction] |
+| **Radha** | carries the doctrine as protection ("it is written"); her fear is love, not belief only. [Reconstruction] |
+| **Vasudatta** | kind, generous with leftovers, sincere about karma; his lie saves a body, not the knowledge; not a saviour. The user wanted Ep 2's giver kept as "kind yet stuck in the system". [Recorded: user message 2026-12-13] |
+| **The hair-blanket man** | the only adult who says a Shudra boy's ear is as good as anyone's; his ideas are only those recorded for his school (DN 2 §23; Mādhava). The user liked "Charvaka's entry" and asked to use him more if the dates allow. [Recorded: user message 2026-12-15; `PLAN-v4.md` §7] |
+| **Sakshi** | the lookout at the hole; her howl is what breaks the test, by the book's own rule about dogs and recitation (Gautama 16.8). The user rejected a dog's-ear death as needless cruelty and approved a surviving pup. [Recorded: user message 2026-12-15; `style/sakshi-deaths.md`] |
 
 ## Where it came from
-- **Story:** the planned Ep 3 map (`seasons/s1/ep03.md`) had three pillars (knowledge, karma, middleman); we kept knowledge as the whole story, folded karma into one exchange (Chandogya 5.10.7), and dropped the fees and the Ashvamedha so it would not read as a list. [Recorded: `PLAN-v2.md`; the user's earlier rejection of topic-box-ticking is in the project notes, 2026-12-08]
-- **Craft:** the Ep 1 v2 / Ep 2 v2 method (teller voice, one crisis window, silences, no villain in the room). [Recorded: `story/s1/ep01/PLAN-v2.md`, `story/s1/ep02/THINKING.md`]
-- **Real sources:** Ambedkar, *Writings and Speeches* vol. 3 pp. 43–44, 311 and vol. 7 pp. 49, 63 (quotes Gautama, calls the ban "barbarous", argues reading and writing were tied to Veda study; added 2026-12-13 on the user's suggestion to use Babasaheb as a source, checked against Bühler's text); Gautama 12.4–6 (Bühler 1879, p. 239–40); Chandogya V.10.7 (Müller 1879, p. 82); Olivelle 1999 on Gautama's date (pp. xxxii–xxxiii); Madhava's Charvaka verses (Cowell & Gough 1882, p. 10).
+- **Sources (all read in the user's books or online on 2026-12-15, pages in `sources.json`):** Gautama 10.56-61 (the leftovers), 11.29-30 (the "remnant" of merit), 12.4-7, 16.8; Āpastamba 1.3.9.6-9 (a Shudra is "burial-ground", no Veda within a *śamyā*'s throw) and 1.3.10.17 (Bühler 1879); Olivelle 2005 intro p. 21 n. 32 (date); Sharma 1958 p. 144 (lokāyata is pre-Mauryan); DN 2 §23; Cowell & Gough pp. 2-3, 10; Mahābhārata 12.39 (Ganguli p. 82); Phule 1883 (Patil 1991, p. 94); BAWS vol. 7 p. 63 and vol. 3 p. 43. [Recorded]
+- **The date, honestly:** Olivelle places Gautama around the middle of the 3rd century BCE or somewhat later, so "about 2,200 years". The name "Charvaka" comes from later texts, so in the story nobody says it; the teller names it only in the honest panel (p57). [Recorded: `PLAN-v4.md` §5]
+- **Craft:** the Ep 1 v2 voice (unnamed teller, तुम only at open and close), Dilios-style economy, five signature shots (stick in mid-air, overhead ring, the roar from below, God's-eye assembly, the howl from inside the wall). [Recorded: `PLAN-v4.md` §5; `style/craft-bible.md`]
+- **Sourcing a correction:** the earlier locator "p. 239-40" is the sacred-texts.com reprint's pagination; the Oxford 1879 first edition prints it on p. 236. Both are now given. [Recorded: `sources.json`]
 
 ## Key craft choices
-- **No punishment is ever carried out.** The honest teller panels (41, 42) say a rule is not a verdict. [Recorded: sources note 2]
-- **Cut:** the middleman fees, the Ashvamedha, the "dog and Brahmin boy" scene. The "tutor tells the father" scene from Ep 4's map is now Ep 3 panels 15–20. [Recorded: `PLAN-v2.md` decisions]
-- **The Charvaka line (panel 42)** is the one place we leave the family: a voice we have only through its enemy's book. It is optional and can be cut if the ending feels crowded. [Recorded: `PLAN-v2.md` decision 6]
-- **No date for the town.** The panel-2 caption says there is none. The "about 250 BCE" in the picture prompt is a drawing convenience, not a claim. [Recorded: `episode.json` note, panel 2 note]
+- The roti on the threshold is gone (the user found it repetitive); the clay cart is a background object in one picture, never named. [Recorded: user message 2026-12-14]
+- Nobody is struck on the page. The roar drowns the wanderer; the sticks never land on Sakshi; the lac goes into a wall. [Recorded: `HANDOFF.md` §2.2 no gore]
+- Phule's chain is shown, not quoted at length: four captions over four frames of the same lane. [Reconstruction]
+- The questions the user wants readers to leave with ("किसने लिखा?") is set up at the river (p14), used in reverse by the mother ("लिखा है", p27) and handed on at p56. [Reconstruction]
 
 ## What it hands to the next episode
-- A thin young dog of the line leaving the town for the smoke outside it (panel 46), and the whisper, "ear to ear", of a girl who will stand at a wall in Ep 4. [Recorded: `PLAN-v2.md`; Ep 4's wall scene is not changed yet]
+The thin young dog with the folded ear, and the granddaughter who carries the question. Ep 4 (*उनका धन*) already opens on that dog; its old "time frieze" and Tulsi's "first roti" now repeat Ep 3 and need changing; Ep 5's "listening through an inner wall" repeats Ep 3's device. [Recorded: `PLAN-v4.md` §11]
 
 ## Open doubts
-- Whether the young dog in panel 46 is acceptable under the "pups only when people rise" rule (asked of the user 2026-12-13, not yet answered).
-- Whether Ep 4's map should now drop its "tutor tells the father" scene (asked, not answered).
-- The exact page of Gautama 12.4–6 (we read the page marker p. 239 before sutra 2 and none after, so we cite 239–40).
-- Whether the "ऋग्वेद से लगभग हज़ार बरस बाद" in panel 41 should stay: it is our subtraction, not Olivelle's claim.
+- Hari at eleven is drawn from a sheet of him at nine; the kept pictures show a boy of about eleven, the new ones may drift.
+- p57's honest panel carries three captions; it may need trimming once the picture is in.
+- The riddle-like exchange in p14 may read as too neat; to be tested by reading it in the app.
