@@ -110,6 +110,11 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p09": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }
