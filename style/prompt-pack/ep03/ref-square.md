@@ -1,12 +1,12 @@
-# Reference sheet: Bhima the carpenter and Radha
+# Reference sheet: the market square and the town gate
 
-Save as `ref-bhima.png` (rename exactly; later prompts attach it).
+Save as `ref-square.png` (rename exactly; later prompts attach it).
 
 New ChatGPT chat, outside any Project. Attach the images below, then copy the whole block (copy button) and paste it.
 
 **Attach:** style-s1.png
 
-**Why this image:** Bhima and Radha are in 17 pictures: Hari's father and mother.
+**Why this image:** The square is in 8 pictures (the market, the crowd, the expulsion at the town gate); it keeps the step and the gate fixed.
 
 ## Prompt
 ```text
@@ -19,11 +19,9 @@ Season manner (c. 3300 BCE to 200 CE): bronze and sepia oil-wash over bold black
 
 Canvas: a 3:2 landscape image (1536 x 1024 pixels). A reference sheet, not a scene: plain dark charcoal-grey ground, evenly lit by one soft light (the core hard-light rule is relaxed for sheets), no text, no labels, no frames.
 
-Reference sheet: Two standing figures side by side, front view, same scale, on a plain ground: (left) BHIMA, (right) RADHA; above them, a head-and-shoulders close-up of Bhima.
+Reference sheet: Three views of the SAME place on a plain ground: (top) the square seen from its near edge with the awnings and the central stone step; (bottom left) the central worn stone step close, bare dust round it; (bottom right) the town's wooden gate seen from inside the square with the road beyond. No people, no animals.
 
-The subjects: BHIMA, Hari's father, about thirty-eight: short and broad, thick arms, a cloth tied round his head against sawdust, a plain patched wrap, calloused square hands, tired worried eyes. RADHA, Hari's mother, about thirty-three: slim, her hair in a knot, a plain wrap pulled over one shoulder, strong thin hands, a quiet face. Fictional people, painted as real faces, never idealised.
+The place: THE SQUARE (identical in every picture): a wide packed-earth town square ringed by low plastered mud-brick houses; cloth awnings on poles over baskets of grain and cloth on the near side; at the centre one worn round stone step; the town's wooden gate (two plank doors under a plain lintel, in a mud-brick wall) at the far end, the road beyond. No temples, no towers.
 
-Everyone is fully clothed in opaque plain cotton wraps in earth colours (the carpenter's family in undyed, patched cloth; the teacher and his pupils in clean white cotton); bare feet; no gold, no armour, no weapons, no turbans, no sacred thread, no forehead marks. ALL people have the same range of South Asian brown skin tones in every group: do not make any group lighter or darker than another, and no ethnic caricature. Adults look clearly adult, children look like children.
-
-Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, open wounds, gore, any dog or animal, scenery, props other than described, gold, weapons, modern objects.
+Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, open wounds, gore, people, any dog or animal, temples, palaces, towers, weapons, modern objects.
 ```

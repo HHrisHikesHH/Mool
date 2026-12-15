@@ -1,12 +1,12 @@
-# Reference sheet: Vasudatta the teacher and his pupils
+# Reference sheet: the river ghat
 
-Save as `ref-teacher.png` (rename exactly; later prompts attach it).
+Save as `ref-ghat.png` (rename exactly; later prompts attach it).
 
 New ChatGPT chat, outside any Project. Attach the images below, then copy the whole block (copy button) and paste it.
 
 **Attach:** style-s1.png
 
-**Why this image:** The teacher and his pupils are in 11 pictures.
+**Why this image:** The ghat is in 4 pictures (Hari, the wanderer and Sakshi at the river); it keeps the steps and the river side fixed.
 
 ## Prompt
 ```text
@@ -19,11 +19,9 @@ Season manner (c. 3300 BCE to 200 CE): bronze and sepia oil-wash over bold black
 
 Canvas: a 3:2 landscape image (1536 x 1024 pixels). A reference sheet, not a scene: plain dark charcoal-grey ground, evenly lit by one soft light (the core hard-light rule is relaxed for sheets), no text, no labels, no frames.
 
-Reference sheet: One standing figure at the left, VASUDATTA, front view; to the right, a row of about six PUPILS standing in a line, seen from behind, same scale; above them, a head-and-shoulders close-up of Vasudatta.
+Reference sheet: Three views of the SAME place on a plain ground: (top) the whole ghat from the water's edge looking up the steps; (bottom left) the steps seen from the top looking down to the river at golden hour; (bottom right) the lowest steps with wet mud and reeds at the water. No people, no animals.
 
-The subjects: VASUDATTA, the teacher, about fifty: tall and lean, a shaved head with a top-knot, a clean white cotton wrap, a calm generous face with kind tired eyes, the bearing of a man used to being listened to. about fifteen PUPILS, boys of ten to fourteen, in clean white cotton wraps, shaved heads with top-knots. Fictional people, painted as real faces, never idealised.
+The place: THE GHAT (identical in every picture): a broad flight of about ten wide rough stone steps descends from the town bank at the LEFT of the frame to a wide slow river; at the top a low mud wall and the first houses; across the river on the far bank a line of palms; low sun over the water to the RIGHT. No temples, no towers, no boats.
 
-Everyone is fully clothed in opaque plain cotton wraps in earth colours (the carpenter's family in undyed, patched cloth; the teacher and his pupils in clean white cotton); bare feet; no gold, no armour, no weapons, no turbans, no sacred thread, no forehead marks. ALL people have the same range of South Asian brown skin tones in every group: do not make any group lighter or darker than another, and no ethnic caricature. Adults look clearly adult, children look like children.
-
-Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, open wounds, gore, any dog or animal, scenery, props other than described, gold, weapons, modern objects.
+Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, open wounds, gore, people, any dog or animal, temples, palaces, towers, weapons, modern objects.
 ```

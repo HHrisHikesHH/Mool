@@ -45,3 +45,26 @@ Problem: Hari's ear is pressed on plain wall; the story is an ear at THE HOLE. E
 ### p09 (signature stick-throw): gate far, lane mirrored
 Problems: the gate is shown very far away (it stands only about four paces beyond the neem); the wall runs on the LEFT (everywhere else it is on the right). Hole side is correct. Edit prompt, or re-roll:
 > Edit this image. Mirror it left to right so the tall wall and the neem tree are on the RIGHT and the houses on the LEFT. Then move the courtyard gate (two plank doors with a lintel) much nearer: it should stand in the wall only about four paces beyond the neem's roots, clearly visible just behind the boy and the dog. Keep the hole at the neem's root on the gate side, the spinning stick, the sun and the low angle.
+
+## Round 4: STRICT review of every picture you sent (2026-12-15) — supersedes rounds 2 and 3
+Reference: ref-town2 (wall RIGHT from the lane mouth; neem at the wall foot; ONE hole at ground level at the trunk's gate-side base; gate ~4 paces on; workshop LEFT opposite; courtyard inside = bare earth, mats, altar, logs). Camera stations are defined in every prompt (tools/ep03-prompts.py).
+
+| Panel | Verdict | Exact problem | Fix |
+|---|---|---|---|
+| p01 lac drop | PASS | none (close-up, blurred workshop left) | in app |
+| p07 carving hands | PASS | cart is close to ref-cart (patched wheel joint soft, blurred) | in app |
+| p03 dawn at the hole | FAIL (removed from app) | THREE pups not four (the folded-ear pup must be one of four); Hari reads 12-13 | re-roll from new p03 prompt, or edit: "Add a fourth small brown pup beside the others; the smallest pup keeps its LEFT ear folded. Make the boy a little smaller and more child-like (eleven). Change nothing else." |
+| p04 ear on wall (kept) | FAIL (still in app until you edit) | no hole at all; red smear | edit below (Round 3) |
+| p05 through the hole | FAIL (not added) | workshop inside the courtyard; camera not the hole | edit below (Round 2/3) or re-roll from new prompt (station H) |
+| p06 Radha at back door | FAIL (not added) | lane mirrored; hole on the wrong side of the neem; neem and back door both in frame | re-roll from new prompt (station D: no neem, no gate in frame) |
+| p08 pupil sees Hari | FAIL (removed) | courtyard inside is a roofed pillared hall (ref = open yard); Hari reads 13-14 | re-roll from new prompt (station W: workshop and courtyard not in frame) |
+| p09 spinning stick | FAIL (removed) | gate far away; wall mirrored; the prompt had NO location ref and no Sakshi ref (my error) | re-roll from new prompt (station U, attaches ref-sakshi, ref-town2, ref-hari) |
+| p10 the accusation | FAIL (removed) | a second gate-like frame on the right; red waist-cord on Hari | re-roll from new prompt (station W); undyed cord |
+| p02, p22, p26, p28, p30 | PASS | no lane geography; p30/p31 red cloth already noted | in app |
+| p31 | FIX | red cloth on teacher's seat (red = lac only) | earlier EDITS entry |
+| p57 | PASS | hands on palm-leaf | in app |
+| p60 final dog | VERIFY | lane without neem or wall; dog's left ear not visible | check it matches the intended last frame |
+
+My earlier misses: I passed p03, p08, p09 and p10 on the wrong test (wall side only), and p09's prompt had no location or dog reference at all.
+
+New in the pack: ref-ghat and ref-square sheets (the river steps and the market/town gate: 12 panels had no location reference); every lane panel has a CAMERA STATION line; every panel with a dog attaches ref-sakshi (lint checks this).
