@@ -132,3 +132,8 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | [s1e03-p16](/art/s1e03/p16.webp) | PASS (ingested) | none | |
 | [s1e03-p18](/art/s1e03/p18.webp) | PASS minor (ingested) | The three youths read about 17; the scene says 15 | Optional edit: "Make the three white-clad youths about fifteen: rounder faces, thinner arms." |
 | s1e03-p14 | FAIL (not ingested; "Riverside Lessons at Sunset.png") | Sakshi's near front paw is pale (she faces frame-right); four nursing puppies; a red strand in the man's hair | Edit: "Sakshi lies facing frame-right so we see her RIGHT side: the near front paw must be plain brown, only the far front paw pale cream. Remove the four nursing puppies. Remove the red strand in the man's hair. Keep everything else." |
+
+### Ep 3 v4, batch 8
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p14](/art/s1e03/p14.webp) | PASS (ingested, from p14-edits) | none: puppies removed, near paw brown and far paw pale, red strand now faint | |
