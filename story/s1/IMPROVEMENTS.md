@@ -43,3 +43,13 @@ Accepted as they are: p04, p16, p21-p26, p28, p30-p46 (dog marks checked at full
 | (Ep 3 v2 pictures p05, p08, p12 and the rest) | Retired 2026-12-15 | Ep 3 was rewritten (plan v4); 37 of the 46 v2 pictures no longer fit and are archived in `art-archive/s1e03-v2/`. The v2 Fix items for p05 and p08 (dog's foot mirrored) are void. | Nothing. | (none) |
 
 The v2 notes that stood here (p01-p46 reviews) are void; the v2 pictures are archived. Ep 3 v4 edits for the kept pictures are above and in `style/prompt-pack/ep03/EDITS.md`.
+
+### Ep 3 v4, batch 1 (p01 03 05 06 07 08 09 10), checked 2026-12-15
+| Id | Status | Problem | Fix (paste-ready edit prompt in style/prompt-pack/ep03/EDITS.md) |
+|---|---|---|---|
+| [s1e03-p05](/art/s1e03/p05.webp) | HELD, Fix | Workshop with red lac pot is inside the courtyard | Remove, replace with altar and logs |
+| s1e03-p06 | HELD, Fix | Hole sits on the side of the neem away from the gate | Move hole to the gate side |
+| [s1e03-p03](/art/s1e03/p03.webp) | Optional | Three pups instead of four; Hari looks about 13 | Re-roll or leave |
+| [s1e03-p08](/art/s1e03/p08.webp) | Optional | Hari looks 13-14; courtyard is a roofed hall | leave |
+| [s1e03-p09](/art/s1e03/p09.webp) | Optional | Lane is mirrored (wall on the left); hole is correct | leave or flip |
+| [s1e03-p10](/art/s1e03/p10.webp) | Optional | Red cord on Hari's waist (red is for lac only); a second gate-like frame at right | Recolour cord undyed |
