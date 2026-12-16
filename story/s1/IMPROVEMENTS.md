@@ -89,3 +89,134 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | [s1e03-p25](/art/s1e03/p25.webp) | Optional (ingested) | The scene asks for a young dog following; Sakshi with four pups appears (marks and side correct, hole at the neem root, gate left of the neem, lac pot ok) | Leave as is |
 | [s1e03-p27](/art/s1e03/p27.webp) | Optional (ingested) | The brazier flame reads red-orange; in Ep 3 red is for lac only | Edit: "Recolour the flame to amber gold, no red." |
 | s1e03-p29 | FAIL (not ingested) | Sakshi faces frame-right but her NEAR front foot is pale cream and the folded ear reads near (mirrored side rule); the lamp stands on the bench instead of in Vasudatta's hands (he must hold the small oil lamp); four pups are not named in the scene; the carpenter is lit, he should be a silhouette | Re-roll or edit: "Redraw: Sakshi faces frame-right so we see her RIGHT side: near ear upright, near front foot plain brown, folded ear and pale cream foot only on the far side. Vasudatta holds a small clay oil lamp in one hand, other hand empty, tall white cloth. Remove the four puppies. The carpenter inside is only a dark silhouette. No red except the lac pot." |
+
+### Ep 3 v4, kept v2 pictures re-check
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p02](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p02.webp) | FAIL (kept v2 picture stays on the preview) | Small red cloth on the middle house (red is lac only) | Edit: "Recolour the hanging cloth on the middle house to pale cream. No red anywhere in the picture. Change nothing else." |
+| [s1e03-p04](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p04.webp) | FAIL (kept v2 picture stays on the preview) | Red smear on the wall, and no hole | Edit: "Replace the red smear on the wall with a small dark ground-level hole at the wall foot, touching nothing red. Keep the boy's face, hair and the wall texture. No red anywhere." |
+| [s1e03-p31](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p31.webp) | FAIL (kept v2 picture stays on the preview) | Large red cloth at lower right | Edit: "Recolour the red cloth at lower right to undyed cream cotton. No red anywhere. Change nothing else." |
+| [s1e03-p60](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p60.webp) | FAIL (kept v2 picture stays on the preview) | Pale foot on the wrong leg | Edit: "Seen from behind, the dog's right front foot (frame-right) must be plain brown and her LEFT front foot (frame-left) pale cream. Right ear up, left ear folded. Keep everything else." |
+| [s1e03-p26](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p26.webp) | Optional | Minor: brazier flame hue reads red-orange (red is lac only) | Edit: "Make the brazier glow amber gold, no red." |
+| [s1e03-p28](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p28.webp) | Optional | Minor: brazier flame hue reads red-orange (red is lac only) | Edit: "Make the brazier glow amber gold, no red." |
+| [s1e03-p30](https://github.com/HHrisHikesHH/Mool/blob/ep3-batch1-ingest/app/public/art/s1e03/p30.webp) | Optional | Minor: brazier flame hue reads red-orange (red is lac only) | Edit: "Make the brazier glow amber gold, no red." |
+| s1e03-p09 (file s1e03-p09-edit.png) | Accepted as is by the user's call | none | |
+
+### Ep 3 v4, batch 5 (edits and re-rolls)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p09](/art/s1e03/p09.webp) | PASS (ingested; replaces the p09 from p09-edit) | Minor: the hole itself is hidden behind the boy's head | Optional |
+| [s1e03-p12](/art/s1e03/p12.webp) | PASS (ingested, from p12-edit) | none: red cloth gone, near foot brown, no pups | |
+| [s1e03-p17](/art/s1e03/p17.webp) | PASS minor (ingested, from p17-new) | The pupils read about 16-17; headcloths are on the crowd only. The p17-edits file was rejected (pupils read 18-20, muscular) | Optional |
+| [s1e03-p20](/art/s1e03/p20.webp) | PASS (ingested, from p20-edits) | none: red gone, Sakshi's marks right, 4 pups | |
+| s1e03-p15 (p15-new) | FAIL (not ingested) | Three puppies in the bottom-left vignette (the scene says no pups) | Edit: "In the bottom-left vignette remove the three nursing puppies; the mother dog stands alone, facing the same way. Change nothing else." |
+| s1e03-p19 (p19-new) | FAIL (not ingested) | Three puppies at the left (the scene says one dog, no puppies) | Edit: "Remove the three puppies at the left edge. Keep the one dog tugging the boy's cloth, the overhead view and everything else." |
+| s1e03-p29 (p29-new) | FAIL (not ingested) | Only the foot is wrong: Sakshi faces frame-right but her NEAR front foot is pale cream | Edit: "Make the near (frame-right, closer) front foot plain brown and the far front foot (further from the viewer) pale cream. Keep everything else: lamp in Vasudatta's hand, no puppies, carpenter silhouette." |
+
+### Ep 3 v4, p29 accepted by the user's call
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p29](/art/s1e03/p29.webp) | Accepted by the user's call (ingested, from p29-new) | Minor: Sakshi faces right but her near front foot is pale | Optional: "Make the near (frame-right, closer) front foot plain brown and the far front foot (further from the viewer) pale cream. Keep everything else: lamp in Vasudatta's hand, no puppies, carpenter silhouette." |
+
+### Ep 3 v4, batch 6
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p04](/art/s1e03/p04.webp) | PASS (ingested, from p04-edits; replaces the kept v2 picture) | none: hole present, red smear gone | |
+| [s1e03-p15](/art/s1e03/p15.webp) | PASS (ingested, from p15-new-edits) | none: puppies removed | |
+| [s1e03-p19](/art/s1e03/p19.webp) | PASS (ingested, from p19-new-edits) | none: puppies removed, overhead view, one dog | |
+
+### Ep 3 v4, batch 7
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p08](/art/s1e03/p08.webp) | PASS (ingested) | none | |
+| [s1e03-p16](/art/s1e03/p16.webp) | PASS (ingested) | none | |
+| [s1e03-p18](/art/s1e03/p18.webp) | PASS minor (ingested) | The three youths read about 17; the scene says 15 | Optional edit: "Make the three white-clad youths about fifteen: rounder faces, thinner arms." |
+| s1e03-p14 | FAIL (not ingested; "Riverside Lessons at Sunset.png") | Sakshi's near front paw is pale (she faces frame-right); four nursing puppies; a red strand in the man's hair | Edit: "Sakshi lies facing frame-right so we see her RIGHT side: the near front paw must be plain brown, only the far front paw pale cream. Remove the four nursing puppies. Remove the red strand in the man's hair. Keep everything else." |
+
+### Ep 3 v4, batch 8
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p14](/art/s1e03/p14.webp) | PASS (ingested, from p14-edits) | none: puppies removed, near paw brown and far paw pale, red strand now faint | |
+
+### Ep 3 v4, batch 9 (p32-p40)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p32](/art/s1e03/p32.webp) | PASS (ingested) | none | |
+| [s1e03-p33](/art/s1e03/p33.webp) | PASS (ingested) | none | |
+| [s1e03-p34](/art/s1e03/p34.webp) | PASS (ingested) | none | |
+| [s1e03-p36](/art/s1e03/p36.webp) | PASS (ingested) | none | |
+| [s1e03-p37](/art/s1e03/p37.webp) | PASS (ingested) | none | |
+| [s1e03-p39](/art/s1e03/p39.webp) | PASS (ingested; version 3, "Struggle at the Earthen Gate-3") | Three versions checked and version 3 chosen: Bhima leans toward the open gate with the wife behind, two men hold him, workshop left, gate then neem and hole, no red. Version 2 ("Bhima Restrained at the Dark Gate-2") also passes (two men and wife, clear identities, but Bhima faces away from the yard) and is kept as an alternative; version 1 is not used. Minor on v3: the two men wear headbands like Bhima | Optional |
+| [s1e03-p40](/art/s1e03/p40.webp) | PASS minor (ingested) | The altar flame is orange, no red | Optional |
+| s1e03-p35 | FAIL (not ingested; "Moonlit Whisper Beneath the Neem Tree.png") | Six puppies (five at her belly plus one on his foot); the scene has four | Edit: "Reduce to four puppies in total: three nursing at her belly and the smallest asleep on the boy's foot. Remove the other two. Change nothing else." |
+| s1e03-p38 | FAIL (not ingested; "The Teacher’s Courtyard Lesson.png") | The camera is a high oblique, not straight down (wall, gate and faces visible); the boy is pale, not a small dark figure | Re-roll, add to the p38 prompt: "CAMERA: straight overhead, 90 degrees down, no wall, no gate, no horizon; only mats and pale seated figures from above, the teacher and altar at the top; one small dark standing figure in the centre aisle, in a dark brown cloth, seen from above." Keep the rest of the p38 prompt. |
+
+### Ep 3 v4, batch 10 (p41-p50)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p41](/art/s1e03/p41.webp) | PASS (ingested) | none | |
+| [s1e03-p42](/art/s1e03/p42.webp) | PASS minor (ingested) | A face close-up rather than the extreme lips close-up; the fist is not white-knuckled | Optional edit: "Crop tighter to the lips and jaw, make the fist at the frame edge white-knuckled" |
+| [s1e03-p43](/art/s1e03/p43.webp) | PASS minor (ingested) | The seated heads read as backs, not silhouettes; the hole is larger than fist-sized | Optional |
+| [s1e03-p44](/art/s1e03/p44.webp) | PASS (ingested) | none | |
+| [s1e03-p45](/art/s1e03/p45.webp) | PASS (ingested) | none | |
+| [s1e03-p46](/art/s1e03/p46.webp) | PASS minor (ingested) | Wide 2.16:1 frame; the boy's cloth looks cleaner than his rags in p37 | Optional |
+| [s1e03-p47](/art/s1e03/p47.webp) | PASS minor (ingested) | Four pups at the neem where the scene says a pup; wide 2.16:1 frame; Sakshi's side and marks are correct | Optional |
+| s1e03-p48 | Missing | Not received yet | Generate |
+| [s1e03-p49](/art/s1e03/p49.webp) | PASS minor (ingested) | She reads as asleep, not clearly dead; the near ear side is ambiguous | Optional edit: "Make her body limp and still, head lying slack, eyes closed, no breathing posture" |
+| [s1e03-p50](/art/s1e03/p50.webp) | PASS (ingested) | none | |
+| s1e03-p35, s1e03-p38 | Still waiting | Edit / re-roll prompts are in the batch 9 table | |
+| ("Stray Mother and Nursing Puppies.png") | Not ingested | Panel unknown, and it fails the Sakshi side rule | Left in the folder |
+
+### Ep 3 v4, batch 11 (p35, p38)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p35](/art/s1e03/p35.webp) | PASS (ingested) | none: four pups (three nursing, one asleep on the foot); the near pale foot is correct | |
+| [s1e03-p38](/art/s1e03/p38.webp) | PASS minor (ingested) | True overhead, no wall or gate, teacher and altar at the top; the boy is small and standing but reads brown rather than the darkest figure | Optional edit: "Make the standing boy's cloth and hair darker so he is the darkest thing in the picture" |
+| s1e03-p48 | Missing | Still not received | Generate |
+| (v4 folder originals of p35 and p38) | Superseded | "Moonlit Whisper Beneath the Neem Tree.png" and "The Teacher’s Courtyard Lesson.png" are replaced by the batch 11 versions | Left in the folder |
+| ("Lac-Sealing Ritual Beneath the Neem Tree.png") | Already ingested | This is p50 from batch 10, not p48 | |
+
+### Ep 3 v4, batch 12 (p48-p59)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p48](/art/s1e03/p48.webp) | PASS (ingested) | none: moon, wide dark river, the dog's head swimming right toward the town bank; near ear up, folded ear on the far side | |
+| s1e03-p51 | FAIL (not ingested) | The red brick sits on the far right of the neem roots, away from the gate; it must be at the trunk's LEFT base, between the trunk and the gate. The dog has a long fluffy golden coat (breed-like) | Edit: "Move the glossy red brick to the wall at the LEFT base of the neem trunk, between the trunk and the gate; remove it from the right side of the roots. Redraw the dog with a short plain rough coat like a village pariah dog, keep the grey muzzle, left ear folded, right ear up, pale left front foot. Change nothing else." File: "Lac Smoke Beneath the Neem Tree.png" |
+| [s1e03-p52](/art/s1e03/p52.webp) | PASS minor (ingested) | Young carpenter reading a palm-leaf on the threshold; stick, brick on the gate side; the dog reads as a different dog (bigger, grey muzzle), but the coat is long and fluffy, breed-like | Optional edit: "Give the dog a short plain rough coat like a village pariah dog, keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
+| s1e03-p53 | FAIL (not ingested) | A slim young dog stands between the two men; the scene has no dog | Edit: "Remove the dog standing between the two men. Change nothing else." File: "Bronze Shadows on the Village Lane.png" |
+| s1e03-p54, s1e03-p55 | Missing | Not received yet | Generate |
+| [s1e03-p56](/art/s1e03/p56.webp) | PASS minor (ingested) | Old man, braided granddaughter about seven, stick and red brick; the dog is slimmer and lighter than the heavy last dog, and the near front paw looks pale although she faces right | Optional edit: "Make the dog heavier and older with a grey muzzle; make the near front paw brown, pale foot only on the far side" |
+| s1e03-p57 | Kept from v2 | Nothing to generate | |
+| [s1e03-p58](/art/s1e03/p58.webp) | PASS minor (ingested) | Close-up of the glossy red brick, grass, root; a leaning stick is also present; no dog | Optional |
+| [s1e03-p59](/art/s1e03/p59.webp) | PASS (ingested) | none: blue dusk, empty lane, faint lamp in the workshop, stick, small red brick, a heavy grey-muzzled old dog lying; clearly not Sakshi | |
+| s1e03-p60 | Kept from v2 | Nothing to generate | |
+
+### Ep 3 v4, batch 13 (p51, p53)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p51](/art/s1e03/p51.webp) | PASS minor (ingested; replaces the batch 12 fail) | The brick is now at the trunk's left base between trunk and gate and the coat is short; the dog is slimmer and redder than the heavy grey-muzzled last dog, and the near ear reads upright where the left side shows | Optional edit: "Make the dog heavier and older with a grey-white muzzle and grey eyebrows; the near ear on the side we see must be the folded flap" |
+| [s1e03-p53](/art/s1e03/p53.webp) | PASS (ingested; replaces the batch 12 fail) | none: the dog is removed | |
+
+### Ep 3 v4, remaining changes (recommended)
+| Id | Problem | Edit prompt |
+|---|---|---|
+| s1e03-p49 | Sakshi may read as asleep, not clearly dead | Kept as is by the user's call (the optional edit prompt is not needed) |
+| s1e03-p52 (DONE, accepted in batch 14) | The last dog's coat is long and fluffy, breed-like | "Give the dog a short plain rough coat like a village pariah dog; keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
+| s1e03-p56 (DONE, accepted in batch 14) | The dog is slimmer and lighter than the heavy last dog; the near front paw looks pale although she faces right | "Make the dog heavier and older with a grey muzzle; make the near front paw brown, pale foot only on the far side" |
+| s1e03-p47 (DONE, accepted in batch 14) | Four pups at the neem where the scene says one; all four pups are alive and appear again in p49, so none is removed | "Keep only ONE pup visible at the neem root, the smallest with the folded left ear, at the hollow's opening looking toward the running dog. Move the other three pups back into the dark hollow under the root so they are hidden in shadow, only a faint shape if anything. Change nothing else." |
+| s1e03-p51 (DONE, accepted in batch 14) | The dog is still slim, not heavy | Optional edit: "Make the dog heavier and older with a grey-white muzzle and grey eyebrows; the near ear on the side we see must be the folded flap" |
+| s1e03-p18 | The three white-clad youths look too old | "Make the three white-clad youths about fifteen: rounder faces, thinner arms" |
+| s1e03-p21 | Two extra boys; the youth too old; the right man's smile too broad | "Remove the two extra boys behind the left youth; make the youth about 15; make the right man's smile thin and fading" |
+| s1e03-p23 | The dog is too prominent and pups are shown | "Move the dog far back and small; remove the four pups" |
+| s1e03-p38 | The standing boy reads brown, not the darkest figure | "Make the standing boy's cloth and hair darker so he is the darkest thing in the picture" |
+| s1e03-p26, p27, p28, p30 | Brazier flame reads red; red is for lac only | "Make the brazier glow amber gold, no red" |
+| s1e03-p54, s1e03-p55 | Missing | Generate |
+
+### Ep 3 v4, batch 14 (p47, p51, p52, p56; each replaces its panel)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p47](/art/s1e03/p47.webp) | PASS minor (ingested) | One pup at the root and the others hidden, correct; but Sakshi runs facing right and her NEAR front foot is pale where it should be brown | Optional edit: "Make Sakshi's near front foot plain brown; only the far front foot is pale cream; change nothing else" |
+| [s1e03-p51](/art/s1e03/p51.webp) | PASS minor (ingested, the 12:05:56 version) | The brick is at the trunk's left base, the grave mound and stick are visible; the dog is still slim, not heavy | Optional |
+| [s1e03-p52](/art/s1e03/p52.webp) | PASS minor (ingested) | Grey muzzle, near folded ear and near pale foot are correct for the left-facing dog; the coat is still mid-long | Optional |
+| [s1e03-p56](/art/s1e03/p56.webp) | PASS minor (ingested) | Heavier, grey muzzle, near ear up; the near front paw still looks pale although she faces right | Optional edit: "Make the near front paw plain brown" |
+| s1e03-p18, p21, p23, p38, p26-p30 flame | Open | Edits still to come | see "remaining changes" |
+| s1e03-p54, s1e03-p55 | Missing | Not received yet | Generate |

@@ -110,6 +110,186 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p09": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p12": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p17": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p20": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p29": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p15": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p19": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p08": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p16": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p18": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p14": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p32": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p33": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p34": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p36": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p37": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p39": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p40": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p41": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p42": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p43": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p44": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p45": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p46": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p47": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p49": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p50": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p35": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p38": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p48": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p52": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p56": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p58": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p59": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p51": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p53": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }
