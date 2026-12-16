@@ -15,7 +15,7 @@ Check every picture against this before ingesting. Sources: `PLAN-v4.md` §4-6, 
 | Senior pupils (square) | 15, shaved heads with topknots | white cotton | |
 | Hair-blanket man | about 55, grey beard, matted hair, bare feet, staff | dark hair-blanket on one shoulder, cream wrap | called Charvaka |
 | Sakshi (p03-p49) | young mother, full teats, FOUR pups, smallest has folded LEFT ear | LEFT ear folded, RIGHT up, pale LEFT front foot, kinked tail tip | side rule: see the SIDE RULE in every dog prompt; dead only in p49, peaceful, no wounds |
-| Last dog (p51-p60) | grown dog of her line, same marks | | |
+| Last dog (p51, p52, p54, p56, p59; p53, p55, p58 have no dog) | a DIFFERENT, older, heavier male dog of her line, grey muzzle, same three marks (left ear folded, right ear up, pale left front foot, kinked tail tip) | | not Sakshi; never drawn from the Sakshi face or build; no teats, no pups |
 
 ## Places (fixed)
 Wall on the RIGHT from the lane mouth; ONE neem at the wall foot; ONE hole at ground level touching the root on the gate side; gate about four paces on; workshop on the LEFT. Inside: bare earth, mats, platform and altar, sticks, logs; the same hole low in the foot of the gate wall about four paces LEFT of the gate. From p51 the hole is a glossy lac-red brick and a round stick stands on the grave. Square: single-tier round stone step, plank gate in a mud wall, daylight, no red. Ghat: steps down from the bank on the LEFT, river, low sun on the RIGHT.

@@ -2,7 +2,7 @@
 """Ep 3 v4: strict prompt rebuild (prompts + manifest + README only; never touches pages.json/images.json).
 Adds per-panel CAMERA STATION + fixed-map block, auto-attaches ref-sakshi / location sheets / character sheets, two new
 location sheets (ref-ghat, ref-square). Run: python3 tools/ep03-prompts.py && python3 tools/check-prompt-refs.py style/prompt-pack/ep03"""
-import importlib.util, sys
+import importlib.util, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -47,6 +47,15 @@ CAMFIX = {
 }
 SIDE = ("SIDE RULE for Sakshi (check before drawing): decide which way she faces. If she faces frame-RIGHT we see her RIGHT side: the near ear is her upright RIGHT ear, her near front foot is plain brown, and her folded LEFT ear and pale LEFT foot are on the far side (hidden or barely seen); never draw a folded ear or a pale foot on the near side. "
         "If she faces frame-LEFT we see her LEFT side: the near ear is the folded flap and the near front foot is the pale one. If she faces us or away, the folded ear must still be on HER left. Make whichever marks are visible large enough to read, even in shadow; only the one left front foot is pale.")
+LASTDOG = ("THE LAST DOG (NOT Sakshi): a different dog, a great-great-descendant of Sakshi, many years later. A big, heavy, fully grown MALE village dog (pariah type) of about eight years: broad chest, thick neck, heavy square head, wide muzzle with a grey-white muzzle and grey eyebrows, a thick rough double coat in a darker, redder brown with a pale cream chest patch, thick strong legs, scarred ear edge, slow stiff movement. "
+        "He is clearly bigger, heavier and older than the slim young female Sakshi: never slim, never young, no teats, no pups. No genitals visible. "
+        "Fixed marks he keeps from the sheet and that must ALWAYS be correct: (1) LEFT ear folded and hanging, RIGHT ear upright; (2) LEFT FRONT FOOT pale cream like a sock, the other three feet brown; (3) tail tip kinked. "
+        "He is a dog, never humanised: no human smile, no tears, no eyebrows as a person has, never on hind legs, not cute, not a breed.")
+LASTDOG_SIDE = (SIDE.replace('SIDE RULE for Sakshi', 'SIDE RULE for the last dog').replace('decide which way she faces', 'decide which way he faces')
+                .replace('If she faces', 'If he faces').replace('we see her', 'we see his').replace('is her upright', 'is his upright')
+                .replace('her near front foot', 'his near front foot').replace('her folded', 'his folded').replace('HER left', 'HIS left'))
+LASTDOG_IMG1 = ("Image 1: ref-sakshi.png, a DIFFERENT dog's ancestor: use this sheet ONLY to copy three marks (LEFT ear folded, RIGHT ear upright, pale cream LEFT front foot like a sock, kinked tail tip). "
+                "Do NOT copy her face, age, build, coat, teats or pups, and do not draw her; ignore its layout.")
 TEXT_AREA = "TEXT AREA: leave one calm, low-detail area (sky, wall, dark mass, still water or ground) where a caption box or speech bubble can sit without covering a face or the key action; choose the area that suits this composition."
 PANEL_JOB = "PANEL JOB: the reader must feel {emo}. Show it through posture, hands and where the eyes look, never through a grin or frown label. The one thing that must read at a glance: {glance}."
 JOB = {  # hand-written "one thing at a glance" lines for the signature panels
@@ -92,6 +101,11 @@ def build_panel(p):
     for a, b in CAMFIX.get(n, []):
         cam = cam.replace(a, b)
     dog = dog or ('mother' if need_dog(p) else None)
+    last = False
+    if n >= 51 and dog == 'adult':
+        # the grown dog of Sakshi's line is a DIFFERENT dog (THE LAST DOG); only when the scene shows a dog
+        if re.search(r'\bdog\b', (scene + ' ' + cam).lower()): last = True
+        else: dog = None
     st = STATION.get(n)
     pri = []
     if dog: pri.append('ref-sakshi')
@@ -105,6 +119,7 @@ def build_panel(p):
     att = full[:4]
     dropped = [a for a in full[4:]]
     head, att_txt = B.attach_text(att)
+    if last: head = re.sub(r'^Image 1: ref-sakshi\.png, .*$', lambda m: LASTDOG_IMG1, head, count=1, flags=re.M)
     parts = [L.CORE, L.MANNER['s1'], L.CANVAS, 'Camera: ' + cam]
     if st: parts.append(ST[st])
     if st and n >= 51: parts.append('AFTER-STATE (overrides any open hole named above): from now on the hole is SEALED. At exactly that spot, at ground level beside the neem root on the gate side, one glossy dark-red lac-coated brick is set in the wall; there is NO open hole anywhere (from inside the courtyard the same low spot shows the brick, with no daylight through it). A round wooden stick stands upright on the grave under the neem.')
@@ -118,13 +133,14 @@ def build_panel(p):
     sl = scene.lower() + ' ' + cam.lower()
     if cast and not any(w in sl for w in CROWDWORDS):
         names = [B.CH[k].split(' (')[0].split(':')[0].split(' at about')[0].split(',')[0] for k in cast]
-        who = ', '.join(names + (['Sakshi' + (' and her four pups' if 'pup' in sl else '')] if dog else []))
+        who = ', '.join(names + (['THE LAST DOG' if last else 'Sakshi' + (' and her four pups' if 'pup' in sl else '')] if dog else []))
         parts.append('EXTRAS RULE: show only the living figures named in the Scene and in "Who is in it" (' + who + '); no other person, child, dog or animal anywhere, not even small in the background. Count them before you finish.')
     parts.append(TEXT_AREA)
-    if st: parts.append(MAP)
-    if cast: parts.append('Who is in it (match the attached sheets): ' + '; '.join(B.CH[k] for k in cast) + '.')
+    if st: parts.append(MAP.replace(" Sakshi's litter is exactly FOUR pups when pups are shown.", ' No pups appear in this picture.') if last else MAP)
+    if cast: parts.append('Who is in it (match the attached sheets): ' + '; '.join(B.CH[k] for k in cast) + ('; THE LAST DOG (a grown male dog, described below)' if last else '') + '.')
     parts.append(O.CLOTH)
-    if dog: parts += [L.SAKSHI, B.DOG[dog], SIDE]
+    if last: parts += [LASTDOG, LASTDOG_SIDE]
+    elif dog: parts += [L.SAKSHI, B.DOG[dog], SIDE]
     parts.append((O.NEG + L.NEG_DOG + O.NEGX if dog else O.NEG + O.NEGX) + '.')
     return att, att_txt, head + '\n\n'.join(parts), dropped
 
