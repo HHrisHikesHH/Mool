@@ -150,3 +150,19 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | [s1e03-p40](/art/s1e03/p40.webp) | PASS minor (ingested) | The altar flame is orange, no red | Optional |
 | s1e03-p35 | FAIL (not ingested; "Moonlit Whisper Beneath the Neem Tree.png") | Six puppies (five at her belly plus one on his foot); the scene has four | Edit: "Reduce to four puppies in total: three nursing at her belly and the smallest asleep on the boy's foot. Remove the other two. Change nothing else." |
 | s1e03-p38 | FAIL (not ingested; "The Teacher’s Courtyard Lesson.png") | The camera is a high oblique, not straight down (wall, gate and faces visible); the boy is pale, not a small dark figure | Re-roll, add to the p38 prompt: "CAMERA: straight overhead, 90 degrees down, no wall, no gate, no horizon; only mats and pale seated figures from above, the teacher and altar at the top; one small dark standing figure in the centre aisle, in a dark brown cloth, seen from above." Keep the rest of the p38 prompt. |
+
+### Ep 3 v4, batch 10 (p41-p50)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p41](/art/s1e03/p41.webp) | PASS (ingested) | none | |
+| [s1e03-p42](/art/s1e03/p42.webp) | PASS minor (ingested) | A face close-up rather than the extreme lips close-up; the fist is not white-knuckled | Optional edit: "Crop tighter to the lips and jaw, make the fist at the frame edge white-knuckled" |
+| [s1e03-p43](/art/s1e03/p43.webp) | PASS minor (ingested) | The seated heads read as backs, not silhouettes; the hole is larger than fist-sized | Optional |
+| [s1e03-p44](/art/s1e03/p44.webp) | PASS (ingested) | none | |
+| [s1e03-p45](/art/s1e03/p45.webp) | PASS (ingested) | none | |
+| [s1e03-p46](/art/s1e03/p46.webp) | PASS minor (ingested) | Wide 2.16:1 frame; the boy's cloth looks cleaner than his rags in p37 | Optional |
+| [s1e03-p47](/art/s1e03/p47.webp) | PASS minor (ingested) | Four pups at the neem where the scene says a pup; wide 2.16:1 frame; Sakshi's side and marks are correct | Optional |
+| s1e03-p48 | Missing | Not received yet | Generate |
+| [s1e03-p49](/art/s1e03/p49.webp) | PASS minor (ingested) | She reads as asleep, not clearly dead; the near ear side is ambiguous | Optional edit: "Make her body limp and still, head lying slack, eyes closed, no breathing posture" |
+| [s1e03-p50](/art/s1e03/p50.webp) | PASS (ingested) | none | |
+| s1e03-p35, s1e03-p38 | Still waiting | Edit / re-roll prompts are in the batch 9 table | |
+| ("Stray Mother and Nursing Puppies.png") | Not ingested | Panel unknown, and it fails the Sakshi side rule | Left in the folder |
