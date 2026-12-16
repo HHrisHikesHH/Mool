@@ -166,3 +166,12 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | [s1e03-p50](/art/s1e03/p50.webp) | PASS (ingested) | none | |
 | s1e03-p35, s1e03-p38 | Still waiting | Edit / re-roll prompts are in the batch 9 table | |
 | ("Stray Mother and Nursing Puppies.png") | Not ingested | Panel unknown, and it fails the Sakshi side rule | Left in the folder |
+
+### Ep 3 v4, batch 11 (p35, p38)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p35](/art/s1e03/p35.webp) | PASS (ingested) | none: four pups (three nursing, one asleep on the foot); the near pale foot is correct | |
+| [s1e03-p38](/art/s1e03/p38.webp) | PASS minor (ingested) | True overhead, no wall or gate, teacher and altar at the top; the boy is small and standing but reads brown rather than the darkest figure | Optional edit: "Make the standing boy's cloth and hair darker so he is the darkest thing in the picture" |
+| s1e03-p48 | Missing | Still not received | Generate |
+| (v4 folder originals of p35 and p38) | Superseded | "Moonlit Whisper Beneath the Neem Tree.png" and "The Teacher’s Courtyard Lesson.png" are replaced by the batch 11 versions | Left in the folder |
+| ("Lac-Sealing Ritual Beneath the Neem Tree.png") | Already ingested | This is p50 from batch 10, not p48 | |

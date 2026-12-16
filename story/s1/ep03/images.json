@@ -245,6 +245,16 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p35": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p38": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }
