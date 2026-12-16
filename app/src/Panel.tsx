@@ -6,6 +6,10 @@ import { T } from './ui';
 // Until it exists, a season-styled stand-in is drawn (deterministic per page). Text is never baked into art.
 export const panelId = (p: Page) => (p.image && p.image !== 'none' ? p.image : p.id);
 export const isSilent = (p: Page) => p.kind === 'silence' || (p.brief ?? '').toUpperCase().startsWith('SILENCE');
+/** The page's picture is in the repo and marked ready in images.json. */
+export const hasArt = (p: Page, meta?: ImageMeta) => !!p.image && p.image !== 'none' && meta?.status === 'ready';
+/** A silent page with no picture: the black screen. A silent page WITH a picture shows it, wordless. */
+export const isBlackSilence = (p: Page, meta?: ImageMeta) => isSilent(p) && !hasArt(p, meta);
 
 const EXT = ['webp', 'jpg', 'png'];
 const BASE = import.meta.env.BASE_URL;
@@ -83,17 +87,17 @@ function pump() {
   }
 }
 const lqSeen = new Set<string>();
-export function usePanelWindow(dir: string, pages: Page[], idx: number, off?: boolean) {
+export function usePanelWindow(dir: string, pages: Page[], images: Record<string, ImageMeta>, idx: number, off?: boolean) {
   useEffect(() => {
     if (off) return;
     const want: [string, number][] = [];
     for (let k = Math.max(0, idx - BACK); k <= Math.min(pages.length - 1, idx + FWD); k++) {
-      const p = pages[k]; if (!p || isSilent(p)) continue;
+      const p = pages[k]; if (!p || isBlackSilence(p, images[p.image])) continue;
       want.push([`${BASE}art/${dir}/${panelId(p)}.webp`, k >= idx ? k - idx : 1000 + idx - k]);
     }
     // tiny previews for a wider window, all at once (they are ~1 KB)
     for (let k = Math.max(0, idx - 3); k <= Math.min(pages.length - 1, idx + 12); k++) {
-      const p = pages[k]; if (!p || isSilent(p)) continue;
+      const p = pages[k]; if (!p || isBlackSilence(p, images[p.image])) continue;
       const u = lqOf(`${BASE}art/${dir}/${panelId(p)}.webp`);
       if (!lqSeen.has(u)) { lqSeen.add(u); new Image().src = u; }
     }
@@ -101,7 +105,7 @@ export function usePanelWindow(dir: string, pages: Page[], idx: number, off?: bo
     want.sort((a, b) => a[1] - b[1]);
     queue = want.map(([u]) => u).filter((u) => !blobs.has(u) && !inflight.has(u));
     pump();
-  }, [dir, pages, idx, off]);
+  }, [dir, pages, images, idx, off]);
 }
 
 // `showcase`: in the theme preview, try these files in art/showcase/ first (uploaded ChatGPT pictures), then the stand-in.

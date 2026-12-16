@@ -9,7 +9,7 @@ export interface Episode {
   sourcesPage?: { heading: string; notes: string[]; refs?: SourceRef[] };
 }
 export interface ImageMeta {
-  kind: 'ai' | 'real'; why?: string; credit?: string; sourceUrl?: string; findAt?: string; target?: string; licence?: string;
+  kind: 'ai' | 'real'; status?: string; why?: string; credit?: string; sourceUrl?: string; findAt?: string; target?: string; licence?: string;
 }
 export interface SourceRec { citation: string; kind: string; status: string; url?: string }
 export interface SourceRef { id: string; loc?: string; url?: string }
