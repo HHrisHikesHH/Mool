@@ -175,3 +175,17 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | s1e03-p48 | Missing | Still not received | Generate |
 | (v4 folder originals of p35 and p38) | Superseded | "Moonlit Whisper Beneath the Neem Tree.png" and "The Teacher’s Courtyard Lesson.png" are replaced by the batch 11 versions | Left in the folder |
 | ("Lac-Sealing Ritual Beneath the Neem Tree.png") | Already ingested | This is p50 from batch 10, not p48 | |
+
+### Ep 3 v4, batch 12 (p48-p59)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p48](/art/s1e03/p48.webp) | PASS (ingested) | none: moon, wide dark river, the dog's head swimming right toward the town bank; near ear up, folded ear on the far side | |
+| s1e03-p51 | FAIL (not ingested) | The red brick sits on the far right of the neem roots, away from the gate; it must be at the trunk's LEFT base, between the trunk and the gate. The dog has a long fluffy golden coat (breed-like) | Edit: "Move the glossy red brick to the wall at the LEFT base of the neem trunk, between the trunk and the gate; remove it from the right side of the roots. Redraw the dog with a short plain rough coat like a village pariah dog, keep the grey muzzle, left ear folded, right ear up, pale left front foot. Change nothing else." File: "Lac Smoke Beneath the Neem Tree.png" |
+| [s1e03-p52](/art/s1e03/p52.webp) | PASS minor (ingested) | Young carpenter reading a palm-leaf on the threshold; stick, brick on the gate side; the dog reads as a different dog (bigger, grey muzzle), but the coat is long and fluffy, breed-like | Optional edit: "Give the dog a short plain rough coat like a village pariah dog, keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
+| s1e03-p53 | FAIL (not ingested) | A slim young dog stands between the two men; the scene has no dog | Edit: "Remove the dog standing between the two men. Change nothing else." File: "Bronze Shadows on the Village Lane.png" |
+| s1e03-p54, s1e03-p55 | Missing | Not received yet | Generate |
+| [s1e03-p56](/art/s1e03/p56.webp) | PASS minor (ingested) | Old man, braided granddaughter about seven, stick and red brick; the dog is slimmer and lighter than the heavy last dog, and the near front paw looks pale although she faces right | Optional edit: "Make the dog heavier and older with a grey muzzle; make the near front paw brown, pale foot only on the far side" |
+| s1e03-p57 | Kept from v2 | Nothing to generate | |
+| [s1e03-p58](/art/s1e03/p58.webp) | PASS minor (ingested) | Close-up of the glossy red brick, grass, root; a leaning stick is also present; no dog | Optional |
+| [s1e03-p59](/art/s1e03/p59.webp) | PASS (ingested) | none: blue dusk, empty lane, faint lamp in the workshop, stick, small red brick, a heavy grey-muzzled old dog lying; clearly not Sakshi | |
+| s1e03-p60 | Kept from v2 | Nothing to generate | |
