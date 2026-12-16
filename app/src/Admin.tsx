@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { EPISODES, type Page } from './content';
-import { Panel } from './Panel';
+import { Panel, isBlackSilence } from './Panel';
 import { Overlay } from './Overlay';
 
 // Admin: edit captions, dialogue, bubble position and tail side. Saves go to ONE fixed branch via the GitHub API,
@@ -244,7 +244,7 @@ export default function Admin() {
         <div className="stage" key={page.id}>
           <div className="panel-clip"><Panel dir={ep.artDir} page={page} meta={ep.images[page.image]} season={ep.season} /></div>
           <i className="vig" /><i className="frame" />
-          {page.kind === 'silence' ? <div className="silent"><p>{page.text.join(' ')}</p></div> :
+          {isBlackSilence(page, ep.images[page.image]) ? <div className="silent"><p>{page.text.join(' ')}</p></div> :
             <Overlay page={page} edit={{ sel, rev, pending, onSel: setSel, onMove, onText, onTail, onVoice, onWho, onResetPos, onAdd, onDel }} />}
         </div>
       )}
