@@ -199,10 +199,10 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 ### Ep 3 v4, remaining changes (recommended)
 | Id | Problem | Edit prompt |
 |---|---|---|
-| s1e03-p49 | Sakshi must read clearly DEAD, not asleep | "Make her body limp and still, head lying slack, eyes closed, no breathing posture, pups curled against her, no wounds" |
+| s1e03-p49 | Sakshi may read as asleep, not clearly dead | Kept as is by the user's call (the optional edit prompt is not needed) |
 | s1e03-p52 | The last dog's coat is long and fluffy, breed-like | "Give the dog a short plain rough coat like a village pariah dog; keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
 | s1e03-p56 | The dog is slimmer and lighter than the heavy last dog; the near front paw looks pale although she faces right | "Make the dog heavier and older with a grey muzzle; make the near front paw brown, pale foot only on the far side" |
-| s1e03-p47 | Four pups at the neem where the scene says one | "Show only ONE pup waiting at the neem root; remove the other three" |
+| s1e03-p47 | Four pups at the neem where the scene says one; all four pups are alive and appear again in p49, so none is removed | "Keep only ONE pup visible at the neem root, the smallest with the folded left ear, at the hollow's opening looking toward the running dog. Move the other three pups back into the dark hollow under the root so they are hidden in shadow, only a faint shape if anything. Change nothing else." |
 | s1e03-p18 | The three white-clad youths look too old | "Make the three white-clad youths about fifteen: rounder faces, thinner arms" |
 | s1e03-p21 | Two extra boys; the youth too old; the right man's smile too broad | "Remove the two extra boys behind the left youth; make the youth about 15; make the right man's smile thin and fading" |
 | s1e03-p23 | The dog is too prominent and pups are shown | "Move the dog far back and small; remove the four pups" |
