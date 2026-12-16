@@ -189,3 +189,23 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | [s1e03-p58](/art/s1e03/p58.webp) | PASS minor (ingested) | Close-up of the glossy red brick, grass, root; a leaning stick is also present; no dog | Optional |
 | [s1e03-p59](/art/s1e03/p59.webp) | PASS (ingested) | none: blue dusk, empty lane, faint lamp in the workshop, stick, small red brick, a heavy grey-muzzled old dog lying; clearly not Sakshi | |
 | s1e03-p60 | Kept from v2 | Nothing to generate | |
+
+### Ep 3 v4, batch 13 (p51, p53)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p51](/art/s1e03/p51.webp) | PASS minor (ingested; replaces the batch 12 fail) | The brick is now at the trunk's left base between trunk and gate and the coat is short; the dog is slimmer and redder than the heavy grey-muzzled last dog, and the near ear reads upright where the left side shows | Optional edit: "Make the dog heavier and older with a grey-white muzzle and grey eyebrows; the near ear on the side we see must be the folded flap" |
+| [s1e03-p53](/art/s1e03/p53.webp) | PASS (ingested; replaces the batch 12 fail) | none: the dog is removed | |
+
+### Ep 3 v4, remaining changes (recommended)
+| Id | Problem | Edit prompt |
+|---|---|---|
+| s1e03-p49 | Sakshi must read clearly DEAD, not asleep | "Make her body limp and still, head lying slack, eyes closed, no breathing posture, pups curled against her, no wounds" |
+| s1e03-p52 | The last dog's coat is long and fluffy, breed-like | "Give the dog a short plain rough coat like a village pariah dog; keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
+| s1e03-p56 | The dog is slimmer and lighter than the heavy last dog; the near front paw looks pale although she faces right | "Make the dog heavier and older with a grey muzzle; make the near front paw brown, pale foot only on the far side" |
+| s1e03-p47 | Four pups at the neem where the scene says one | "Show only ONE pup waiting at the neem root; remove the other three" |
+| s1e03-p18 | The three white-clad youths look too old | "Make the three white-clad youths about fifteen: rounder faces, thinner arms" |
+| s1e03-p21 | Two extra boys; the youth too old; the right man's smile too broad | "Remove the two extra boys behind the left youth; make the youth about 15; make the right man's smile thin and fading" |
+| s1e03-p23 | The dog is too prominent and pups are shown | "Move the dog far back and small; remove the four pups" |
+| s1e03-p38 | The standing boy reads brown, not the darkest figure | "Make the standing boy's cloth and hair darker so he is the darkest thing in the picture" |
+| s1e03-p26, p27, p28, p30 | Brazier flame reads red; red is for lac only | "Make the brazier glow amber gold, no red" |
+| s1e03-p54, s1e03-p55 | Missing | Generate |

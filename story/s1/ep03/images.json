@@ -280,6 +280,16 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p51": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p53": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }
