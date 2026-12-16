@@ -137,3 +137,16 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | Id | Status | Problem | Fix |
 |---|---|---|---|
 | [s1e03-p14](/art/s1e03/p14.webp) | PASS (ingested, from p14-edits) | none: puppies removed, near paw brown and far paw pale, red strand now faint | |
+
+### Ep 3 v4, batch 9 (p32-p40)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p32](/art/s1e03/p32.webp) | PASS (ingested) | none | |
+| [s1e03-p33](/art/s1e03/p33.webp) | PASS (ingested) | none | |
+| [s1e03-p34](/art/s1e03/p34.webp) | PASS (ingested) | none | |
+| [s1e03-p36](/art/s1e03/p36.webp) | PASS (ingested) | none | |
+| [s1e03-p37](/art/s1e03/p37.webp) | PASS (ingested) | none | |
+| [s1e03-p39](/art/s1e03/p39.webp) | PASS (ingested; version 3, "Struggle at the Earthen Gate-3") | Three versions checked and version 3 chosen: Bhima leans toward the open gate with the wife behind, two men hold him, workshop left, gate then neem and hole, no red. Version 2 ("Bhima Restrained at the Dark Gate-2") also passes (two men and wife, clear identities, but Bhima faces away from the yard) and is kept as an alternative; version 1 is not used. Minor on v3: the two men wear headbands like Bhima | Optional |
+| [s1e03-p40](/art/s1e03/p40.webp) | PASS minor (ingested) | The altar flame is orange, no red | Optional |
+| s1e03-p35 | FAIL (not ingested; "Moonlit Whisper Beneath the Neem Tree.png") | Six puppies (five at her belly plus one on his foot); the scene has four | Edit: "Reduce to four puppies in total: three nursing at her belly and the smallest asleep on the boy's foot. Remove the other two. Change nothing else." |
+| s1e03-p38 | FAIL (not ingested; "The Teacher’s Courtyard Lesson.png") | The camera is a high oblique, not straight down (wall, gate and faces visible); the boy is pale, not a small dark figure | Re-roll, add to the p38 prompt: "CAMERA: straight overhead, 90 degrees down, no wall, no gate, no horizon; only mats and pale seated figures from above, the teacher and altar at the top; one small dark standing figure in the centre aisle, in a dark brown cloth, seen from above." Keep the rest of the p38 prompt. |
