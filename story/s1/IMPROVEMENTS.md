@@ -200,12 +200,23 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | Id | Problem | Edit prompt |
 |---|---|---|
 | s1e03-p49 | Sakshi may read as asleep, not clearly dead | Kept as is by the user's call (the optional edit prompt is not needed) |
-| s1e03-p52 | The last dog's coat is long and fluffy, breed-like | "Give the dog a short plain rough coat like a village pariah dog; keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
-| s1e03-p56 | The dog is slimmer and lighter than the heavy last dog; the near front paw looks pale although she faces right | "Make the dog heavier and older with a grey muzzle; make the near front paw brown, pale foot only on the far side" |
-| s1e03-p47 | Four pups at the neem where the scene says one; all four pups are alive and appear again in p49, so none is removed | "Keep only ONE pup visible at the neem root, the smallest with the folded left ear, at the hollow's opening looking toward the running dog. Move the other three pups back into the dark hollow under the root so they are hidden in shadow, only a faint shape if anything. Change nothing else." |
+| s1e03-p52 (DONE, accepted in batch 14) | The last dog's coat is long and fluffy, breed-like | "Give the dog a short plain rough coat like a village pariah dog; keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
+| s1e03-p56 (DONE, accepted in batch 14) | The dog is slimmer and lighter than the heavy last dog; the near front paw looks pale although she faces right | "Make the dog heavier and older with a grey muzzle; make the near front paw brown, pale foot only on the far side" |
+| s1e03-p47 (DONE, accepted in batch 14) | Four pups at the neem where the scene says one; all four pups are alive and appear again in p49, so none is removed | "Keep only ONE pup visible at the neem root, the smallest with the folded left ear, at the hollow's opening looking toward the running dog. Move the other three pups back into the dark hollow under the root so they are hidden in shadow, only a faint shape if anything. Change nothing else." |
+| s1e03-p51 (DONE, accepted in batch 14) | The dog is still slim, not heavy | Optional edit: "Make the dog heavier and older with a grey-white muzzle and grey eyebrows; the near ear on the side we see must be the folded flap" |
 | s1e03-p18 | The three white-clad youths look too old | "Make the three white-clad youths about fifteen: rounder faces, thinner arms" |
 | s1e03-p21 | Two extra boys; the youth too old; the right man's smile too broad | "Remove the two extra boys behind the left youth; make the youth about 15; make the right man's smile thin and fading" |
 | s1e03-p23 | The dog is too prominent and pups are shown | "Move the dog far back and small; remove the four pups" |
 | s1e03-p38 | The standing boy reads brown, not the darkest figure | "Make the standing boy's cloth and hair darker so he is the darkest thing in the picture" |
 | s1e03-p26, p27, p28, p30 | Brazier flame reads red; red is for lac only | "Make the brazier glow amber gold, no red" |
 | s1e03-p54, s1e03-p55 | Missing | Generate |
+
+### Ep 3 v4, batch 14 (p47, p51, p52, p56; each replaces its panel)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p47](/art/s1e03/p47.webp) | PASS minor (ingested) | One pup at the root and the others hidden, correct; but Sakshi runs facing right and her NEAR front foot is pale where it should be brown | Optional edit: "Make Sakshi's near front foot plain brown; only the far front foot is pale cream; change nothing else" |
+| [s1e03-p51](/art/s1e03/p51.webp) | PASS minor (ingested, the 12:05:56 version) | The brick is at the trunk's left base, the grave mound and stick are visible; the dog is still slim, not heavy | Optional |
+| [s1e03-p52](/art/s1e03/p52.webp) | PASS minor (ingested) | Grey muzzle, near folded ear and near pale foot are correct for the left-facing dog; the coat is still mid-long | Optional |
+| [s1e03-p56](/art/s1e03/p56.webp) | PASS minor (ingested) | Heavier, grey muzzle, near ear up; the near front paw still looks pale although she faces right | Optional edit: "Make the near front paw plain brown" |
+| s1e03-p18, p21, p23, p38, p26-p30 flame | Open | Edits still to come | see "remaining changes" |
+| s1e03-p54, s1e03-p55 | Missing | Not received yet | Generate |
