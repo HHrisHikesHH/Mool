@@ -12,7 +12,7 @@ for d in dirs:
         if 'Attach:**' not in t or f.name.startswith('ref-sakshi'): continue
         att = re.search(r'\*\*Attach:\*\*(.*)', t).group(1)
         has_ref = 'ref-sakshi' in att
-        has_desc = 'Sakshi: an ordinary Indian village dog' in t or 'In this picture Sakshi' in t
+        has_desc = 'Sakshi: an ordinary Indian village dog' in t or 'In this picture Sakshi' in t or 'THE LAST DOG (NOT Sakshi)' in t
         if has_ref != has_desc:
             bad += 1; print(f'{f.relative_to(root)}: ref-sakshi attached={has_ref}, Sakshi description={has_desc}')
 # --- strict Ep 3 checks (dog words, place words, character sheets, camera station)
@@ -36,5 +36,15 @@ if ep3 in dirs or any('ep03' in str(d) for d in dirs):
             if tag not in body: bad += 1; print(f'{f.name}: missing {tag}')
         if 'Sakshi: an ordinary Indian village dog' in body and 'SIDE RULE for Sakshi' not in body: bad += 1; print(f'{f.name}: dog prompt without SIDE RULE')
         if 'CAMERA STATION' in body and 'THE HOLE, outside and inside' not in body and 'ref-square' not in att: bad += 1; print(f'{f.name}: lane prompt without the HOLE description')
+    for f in sorted(ep3.glob('s1e03-p*.md')):
+        m = re.match(r's1e03-p(\d+)\.md', f.name); n = int(m.group(1)) if m else 0
+        t = f.read_text(); body = t.split('## Prompt', 1)[1] if '## Prompt' in t else ''
+        att = re.search(r'\*\*Attach:\*\*(.*)', t).group(1) if 'Attach:**' in t else ''
+        if n in (51, 52, 54, 56, 59):
+            if 'THE LAST DOG (NOT Sakshi)' not in body: bad += 1; print(f'{f.name}: last-dog panel without THE LAST DOG block')
+            if 'SIDE RULE for the last dog' not in body: bad += 1; print(f'{f.name}: last-dog panel without the last-dog SIDE RULE')
+            if "Sakshi's line continues" in body or 'FEMALE' in body or 'Sakshi: an ordinary' in body: bad += 1; print(f'{f.name}: last-dog panel still carries the Sakshi block')
+            if 'a DIFFERENT dog' not in body: bad += 1; print(f'{f.name}: last-dog panel without the different-dog Image 1 line')
+        if n in (53, 55, 58) and ('ref-sakshi' in att or 'Sakshi:' in body or 'THE LAST DOG' in body): bad += 1; print(f'{f.name}: no-dog panel mentions or attaches Sakshi')
 print('OK: Sakshi refs consistent' if not bad else f'{bad} problem(s)')
 sys.exit(1 if bad else 0)
