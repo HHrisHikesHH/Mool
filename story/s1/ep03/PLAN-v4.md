@@ -101,8 +101,8 @@ Key: **L** = LOCKED Hindi (use exactly). **I** = intent (Sonnet writes, max 2 sh
 | 01 | ECU, macro | Molten lac drips from a ladle onto a door frame in Bhima's workshop | **L** T: तुम्हारे कानों पर आज कोई पहरा नहीं। जो चाहो सुनो, जिससे चाहो सीखो। / यह लाख है। लकड़ी पर चढ़ा दो, तो बारिश भीतर नहीं जाती। |
 | 02 | EWS splash, low | River town at dawn; the teacher's courtyard; the neem over the wall | I T: an age when the chant lived only in ears, and new rules were being learned by heart the same way. No year |
 | 03 | Fixed lane view | Hari on his belly at the hole; pups tumbling out of the den | I T: Hari, Bhima's only son, eleven. Sakshi in the den, right ear toward the chant |
-| 04 | ECU hole | Through it: rows of boys, a teacher's raised hand marking the rise of a note | I T: inside, fifteen boys; outside, one |
-| 05 | Insert, long lens | Hari's fingers tapping beats in the dust, lips moving | I T: he didn't just hear; he counted; he knew where the voice would climb. Something in him was growing |
+| 04 | ECU hole | Hari's eye an inch from the one hole (peeping) | I T: he didn't just hear; he counted; he knew where the voice would climb. Something in him was growing |
+| 05 | Insert through the hole | Through it: the boys' backs, the teacher's raised hand marking the rise of a note | I T: inside, fifteen boys; outside, one |
 | 06 | WS, back gate of the courtyard at dusk | Radha takes a leaf-basket of leftover rice, an old mat, worn sandals left by the back gate | **L** T: उस आँगन से जो कुछ इस पार आता, सब उनका था: फटी चटाइयाँ, घिसी चप्पलें, पत्तलों पर बचा भात। / और दीवार के एक छेद से, बची हुई आवाज़। |
 | 07 | Insert, hands | Bhima carving a round stick, arm-length; cart on the shelf behind (no caption) | **L** T: भीमा के हाथ उस आँगन में जा सकते थे। वेदी नापने की शम्या उसी की छेनी गढ़ती थी। |
 | 08 | MS, side-on, child height | A pupil, 12, steps out of the OPEN gate (left) with the śamyā and sees Hari (11) peeping at the hole by the neem (right) | (silence) |
