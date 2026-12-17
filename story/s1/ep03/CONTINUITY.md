@@ -24,7 +24,7 @@ Wall on the RIGHT from the lane mouth; ONE neem at the wall foot; ONE hole at gr
 
 **Stick beat p08-p10 (user review 2026-12-17):** one side-on view in all three: gate OPEN at the left, neem and the hole at the right. The pupil (12) always comes from the gate side, left of Hari (11, clearly the smaller; neither a teenager or a toddler). He throws the samya as a measure (Apastamba 1.3.9.6-9), not to hit: it lands a hand-width before Hari's knees. No human strikes him (T6).
 
-**Cast presence p03-p12:** Sakshi and her four pups are at the neem root in p03, p09, p10, p11 (and wherever the scene says so); she never enters a panel that has not shown her nearby. Hari is always AT the wall foot beside the hole in p03-p11, never mid-lane. The stick: carried p08, flying p09, lying flat at Hari's feet p10, still there p11 (the pupil leaves it; Hari turns it over).
+**Cast presence p03-p12:** Sakshi and her four pups are at the neem root in p03, p08, p09, p10, p11 (and wherever the scene says so); she never enters a panel that has not shown her nearby. Hari is always AT the wall foot beside the hole in p03-p11, never mid-lane. The stick: carried p08, flying p09, lying flat at Hari's feet p10, still there p11 (the pupil leaves it; Hari turns it over).
 
 ## Time and light per act
 | Act | Panels | Time and light |
