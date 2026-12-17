@@ -59,6 +59,7 @@ LASTDOG_IMG1 = ("Image 1: ref-sakshi.png, a DIFFERENT dog's ancestor: use this s
 TEXT_AREA = "TEXT AREA: leave one calm, low-detail area (sky, wall, dark mass, still water or ground) where a caption box or speech bubble can sit without covering a face or the key action; choose the area that suits this composition."
 PANEL_JOB = "PANEL JOB: the reader must feel {emo}. Show it through posture, hands and where the eyes look, never through a grin or frown label. The one thing that must read at a glance: {glance}."
 JOB = {  # hand-written "one thing at a glance" lines for the signature panels
+ 4: "one eye at a dark hole in a wall",
  9: "the measuring stick Bhima carved, frozen in mid-air above the lane like a verdict, with Hari and Sakshi small beneath it and the neem, the hole and the gate readable below",
  19: "one boy stepping out of a closed ring of dark heads into the bare circle of dust, small and alone in the middle, the dog tugging at his wrap",
  20: "Hari reciting in a shaft of sun, chest out and hands open, every face in the crowd turned to him: the same light that lifts him also marks him",
@@ -67,7 +68,9 @@ JOB = {  # hand-written "one thing at a glance" lines for the signature panels
  43: "a fist-sized hole in a dark wall blazing with white daylight, a dog's head thrown back howling inside it, and every seated man's silhouette turned toward it: the Veda stopped by a dog's voice",
 }
 REROLL = {  # corrections after strict image checks (2026-12-16); appended to the prompt
- 5: "RE-ROLL CORRECTION: the camera is the hole in the NEAR wall, at the neem's root. The courtyard's heavy gate is in that SAME near wall, close at the LEFT edge of the frame, its inside face seen almost edge-on (a strip of plank doors and a post at the left edge). The neem is outside that near wall: its crown hangs over the near wall top above and behind the camera, so only a few leaf tips may enter the top edge of the frame; the FAR wall opposite is plain with no tree growing from it.",
+ 3: "RE-ROLL CORRECTION (user review 2026-12-17): Hari's face must be AT the hole. The single hole is the small dark fist-sized opening at the foot of the wall, touching the neem's LEFT root, between the neem and the gate. Hari lies on his belly in the lane along the wall with his head right at that opening: his eye an inch from it, looking in, one hand flat in the dust beside it. Never have his face pressed to bare wall beside or away from the hole. Sakshi lies in the hollow under the neem on the RIGHT with her four pups. Only ONE hole.",
+ 4: "RE-ROLL CORRECTION: this is the PEEPING close-up, the same hole as p03, NOT an ear-to-the-wall picture. Extreme close-up from the lane side: the boy's face in three-quarter profile pressed close to a plastered MUD-BRICK wall (flat dry plaster, small cracks, never bark or stone), his NEARER EYE wide open, an inch from ONE small dark ragged fist-sized hole low in the plaster, a thin crack above it; a sliver of pale daylight shows inside the hole; the neem's grey root runs along the very bottom right edge of the frame to tie it to p03. His hand is flat on the wall beside the hole. Eleven years old, round child's face, wood-shavings in his hair. No second hole. No red.",
+ 5: "RE-ROLL CORRECTION (user review 2026-12-17): redraw as the boy's eye-view THROUGH ONE SMALL HOLE. The camera IS the hole at ground level, so the view is very low, at seated-boy knee height: mat edges, folded white knees and the BACKS of seated boys at waist height, never seen from above. EXACTLY FIFTEEN boys in white cotton with shaved heads and topknots, three neat rows of five, all facing the teacher; the nearest row is large in the frame. The teacher sits small and far on the low earthen platform at the right beside the small brick fire-altar and a stack of logs, one hand raised marking a rising note. The courtyard's GATE is in the SAME wall as the camera: it appears close at the frame's LEFT edge, its inside face (heavy planks, iron studs) seen almost edge-on, never facing us. The far wall is plain mud-brick. No neem tree anywhere in the courtyard, no workshop, no lac pot, no red. The hole's ragged dark plaster edge frames the picture on all sides, thick at the bottom with a clod of earth, and the opening is small, not a cave.",
  9: "RE-ROLL CORRECTION: NOBODY throws the stick in this picture: no person is in a throwing pose and no arm reaches up. The boy lies on his belly at the foot of the wall with his ear to the hole, small in the frame; Sakshi lies beside him; both are tiny under the spinning stick. ORDER ALONG THE WALL from LEFT to RIGHT: first the heavy GATE, then, only about four paces on, the NEEM trunk with its roots; the boy, the dog and her four pups are at the neem's root on the RIGHT of the gate, the single hole at the trunk's LEFT foot between gate and trunk. The neem must NEVER stand to the left of the gate, and nothing stands between the gate and the neem except bare wall.",
  15: "RE-ROLL CORRECTION: use a 3:2 canvas, not a panoramic strip; arrange the five evenings in two rows on the same steps so everything stays inside a 19.5:9 crop. Each time Sakshi faces right her near front foot is plain brown (the pale cream sock is on her far left foot, hidden); when she faces left the near front foot is the pale one. Only Sakshi, no pups.",
  17: "RE-ROLL CORRECTION: the three pupils are fifteen-year-old BOYS, not young men: slim, narrow shoulders, boyish faces, no adult muscle. NO red or coloured cloth anywhere (every cloth undyed cream, grey or earth-brown); no headcloths or turbans on anyone.",
@@ -89,6 +92,13 @@ B.SHEETS = [s for s in B.SHEETS if s[0] in ('town2', 'wanderer')] + [
   "Three views of the SAME place on a plain ground: (top) the square seen from its near edge with the awnings and the central stone step; (bottom left) the single-tier round stone step close, bare dust round it, in daylight; (bottom right) the town's wooden gate seen from inside the square with the road beyond. No people, no animals.",
   [ST['SQ']], 'The square is in 8 pictures (the market, the crowd, the expulsion at the town gate); it keeps the step and the gate fixed.'),
 ]
+
+# p04 was "kept from v2" (an ear-to-the-wall picture); the user's review (2026-12-17) replaces it with a new peeping close-up
+B.KEEP.pop(4, None)
+B.PANELS.append((4, ['hari'], None, 'wonder', "ECU, eye level at the wall, 85mm. Light: low dawn from frame left.",
+                 "Extreme close-up of a boy's eye an inch from a small dark fist-sized hole in a mud-brick wall, pale daylight inside the hole.",
+                 'भीतर पंद्रह लड़के थे। बाहर एक।'))
+B.PANELS.sort(key=lambda p: p[0])
 
 def need_dog(p):
     import re
@@ -114,6 +124,7 @@ def build_panel(p):
     if n in SQUARE: pri.append('ref-square')
     if n == 7: pri.append('ref-cart')
     pri += list(dict.fromkeys(PEOPLE_REF.get(B.KEYREF.get(k, '').replace('ref-', ''), 'ref-' + B.KEYREF[k]) if k in B.KEYREF else None for k in cast))
+    if n == 4: pri = ['ref-hari', 'ref-town2']  # close-up: no camera station, but the same wall and hole
     pri = [a for a in dict.fromkeys(pri) if a]
     full = pri + ['style-s1']
     att = full[:4]
@@ -136,7 +147,7 @@ def build_panel(p):
         who = ', '.join(names + (['THE LAST DOG' if last else 'Sakshi' + (' and her four pups' if 'pup' in sl else '')] if dog else []))
         parts.append('EXTRAS RULE: show only the living figures named in the Scene and in "Who is in it" (' + who + '); no other person, child, dog or animal anywhere, not even small in the background. Count them before you finish.')
     parts.append(TEXT_AREA)
-    if st: parts.append(MAP.replace(" Sakshi's litter is exactly FOUR pups when pups are shown.", ' No pups appear in this picture.') if last else MAP)
+    if st or n == 4: parts.append(MAP.replace(" Sakshi's litter is exactly FOUR pups when pups are shown.", ' No pups appear in this picture.') if last else MAP)
     if cast: parts.append('Who is in it (match the attached sheets): ' + '; '.join(B.CH[k] for k in cast) + ('; THE LAST DOG (a grown male dog, described below)' if last else '') + '.')
     parts.append(O.CLOTH)
     if last: parts += [LASTDOG, LASTDOG_SIDE]
@@ -180,5 +191,6 @@ if __name__ == '__main__':
     r = B.OUT / 'README.md'; t = r.read_text()
     t = t.replace("**Make these two reference sheets first and rename them exactly:** `ref-town2.png`", "**Make these FOUR reference sheets first and rename them exactly:** `ref-ghat.png` (the river steps), `ref-square.png` (the market square and the town gate), `ref-town2.png`")
     t = t.replace("and `ref-wanderer.png`.", "and `ref-wanderer.png`.\n\n**Every lane or courtyard prompt now carries a CAMERA STATION line (F, W, D, K, G, N, H, I, A, J, U) plus the FIXED MAP block; the station says exactly where the camera stands and what sits left and right. Do not change those lines. If a prompt says 'Not attached', ChatGPT's 4-image limit was hit and that character is described in the text instead.**", 1)
+    t = t.replace('so 9 are **kept**', 'so 8 are **kept**').replace('**51 are new**', '**52 are new**')
     r.write_text(t)
     print(len(order), 'items; refs:', [d['id'] for d in order if d['role'] == 'ref'])

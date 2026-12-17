@@ -6,7 +6,7 @@ New ChatGPT chat, outside any Project. Attach the images below, then copy the wh
 
 **Attach:** style-s1.png
 
-**Why this image:** The place is in 29 of the 60 pictures; the fixed places of the neem, the hole and the gate depend on it. This replaces the old ref-town sheet, which had no neem.
+**Why this image:** The place is in 30 of the 60 pictures; the fixed places of the neem, the hole and the gate depend on it. This replaces the old ref-town sheet, which had no neem.
 
 ## Prompt
 ```text
