@@ -105,9 +105,9 @@ Key: **L** = LOCKED Hindi (use exactly). **I** = intent (Sonnet writes, max 2 sh
 | 05 | Insert, long lens | Hari's fingers tapping beats in the dust, lips moving | I T: he didn't just hear; he counted; he knew where the voice would climb. Something in him was growing |
 | 06 | WS, back gate of the courtyard at dusk | Radha takes a leaf-basket of leftover rice, an old mat, worn sandals left by the back gate | **L** T: उस आँगन से जो कुछ इस पार आता, सब उनका था: फटी चटाइयाँ, घिसी चप्पलें, पत्तलों पर बचा भात। / और दीवार के एक छेद से, बची हुई आवाज़। |
 | 07 | Insert, hands | Bhima carving a round stick, arm-length; cart on the shelf behind (no caption) | **L** T: भीमा के हाथ उस आँगन में जा सकते थे। वेदी नापने की शम्या उसी की छेनी गढ़ती थी। |
-| 08 | MS, child height | A pupil, 12, comes out of the gate with the śamyā and sees Hari at the hole | (silence) |
-| 09 | **Signature (a)**: speed-ramp | The śamyā spinning over the lane, frozen mid-air | (silence) |
-| 10 | CU two-shot | It lands at Hari's knees; the pupil points | **L** B (pupil): शम्या भर दूर रह। किताब कहती है, तू मसान है। |
+| 08 | MS, side-on, child height | A pupil, 12, steps out of the OPEN gate (left) with the śamyā and sees Hari (11) peeping at the hole by the neem (right) | (silence) |
+| 09 | **Signature (a)**: speed-ramp, same side view | The pupil in the open gate has just thrown it: empty arm forward, the śamyā frozen mid-air between gate and neem; a measuring throw, not aimed to hit | (silence) |
+| 10 | Two-shot, same side view | It lands in the dust a hand-width before Hari's knees; Hari is not touched; the pupil (left, by the open gate) points | **L** B (pupil): शम्या भर दूर रह। किताब कहती है, तू मसान है। |
 | 11 | MS, dog height | Sakshi lunges, takes the stick before the pupil can, drops it at Hari's feet; the pupil backs off. Hari turns it over | **L** T: लकड़ी पर बाप की छेनी के निशान थे। |
 | 12 | EWS, golden, low | River ghat: Hari says the line aloud to the water for the first time | **L** T: उस दिन पहली बार वह लय दीवार से नहीं, उसके अपने सीने से उठी। |
 | 13 | MS | A man in a hair blanket in the heat, laughing on the steps | **L** B: W: किसका है यह? / H: उनका। / W: जिसके कान में पड़ गया, उसका। मतलब क्या है इसका? / H: पता नहीं। बस आवाज़ है। / W: तो छिलका तेरे पास है, गिरी उनके पास। |

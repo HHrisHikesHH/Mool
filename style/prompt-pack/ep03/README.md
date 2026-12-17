@@ -6,7 +6,7 @@ Plan: [`story/s1/ep03/PLAN-v4.md`](../../../story/s1/ep03/PLAN-v4.md). Prompts a
 
 **Make these FOUR reference sheets first and rename them exactly:** `ref-ghat.png` (the river steps), `ref-square.png` (the market square and the town gate), `ref-town2.png` (the lane with the neem and the hole, the courtyard inside, the workshop; **this replaces the old `ref-town.png`, which has no neem, so do not attach the old one**) and `ref-wanderer.png`.
 
-**Every lane or courtyard prompt now carries a CAMERA STATION line (F, W, D, K, G, N, H, I, A, J, U) plus the FIXED MAP block; the station says exactly where the camera stands and what sits left and right. Do not change those lines. If a prompt says 'Not attached', ChatGPT's 4-image limit was hit and that character is described in the text instead.**
+**Every lane or courtyard prompt now carries a CAMERA STATION line (F, S, W, D, K, G, N, H, I, A, J, U) plus the FIXED MAP block; the station says exactly where the camera stands and what sits left and right. Do not change those lines. If a prompt says 'Not attached', ChatGPT's 4-image limit was hit and that character is described in the text instead.**
 
 **Already made, reused:** `style-s1.png`, `sakshi-s1-turn.png`, `ref-sakshi.png`, `ref-cart.png`, and Ep 3's `ref-hari.png`, `ref-bhima.png`, `ref-teacher.png` (Hari is now about eleven, the same boy two years older).
 
