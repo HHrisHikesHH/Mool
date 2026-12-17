@@ -97,6 +97,7 @@ What this means in practice:
   10. **Storytelling checks on every picture:** shot size matches the emotion (`style/cinematography.md` section 8), who stands higher, screen direction against the previous panel, the lit side is the side of hope.
   11. **Red** in Ep 3 only on the lac and the red brick (Ep 1 and 2 accepted small red cloths as accents; Ep 3 is stricter).
   The lint `tools/check-prompt-refs.py style/prompt-pack/ep03` enforces text area, panel job, side rule and hole description.
+- **Edits (user, 2026-12-17):** Edits lower image quality: prefer a fresh re-roll from the updated prompt; allow at most ONE edit pass per image, and only for small fixes (colour, one object, a foot).
 - **Panel count is free** (even 100) as long as the story is superb and never stretched; add a source or figure only if it carries real story impact.
 - **Improvement sheet:** one row per flagged image (id as a direct link to `/art/s1eNN/pNN.webp` on the preview site, problem, fix, paste-ready ChatGPT edit prompt, priority). Repo copy [`story/s1/IMPROVEMENTS.md`](story/s1/IMPROVEMENTS.md) is the one to keep; update it after every batch. Minor errors are fixed later; major (story-changing) at once.
 
