@@ -103,7 +103,7 @@ B.SHEETS = [s for s in B.SHEETS if s[0] in ('town2', 'wanderer')] + [
 B.KEEP.pop(4, None)
 B.PANELS.append((4, ['hari'], None, 'wonder', "ECU, eye level at the wall, 85mm. Light: low dawn from frame left.",
                  "Extreme close-up of a boy's eye an inch from a small dark fist-sized hole in a mud-brick wall, pale daylight inside the hole.",
-                 'भीतर पंद्रह लड़के थे। बाहर एक।'))
+                 'वह सिर्फ़ सुनता नहीं था, गिनता था। उसे पहले से पता होता, आवाज़ कहाँ चढ़ेगी और कहाँ उतरेगी।'))
 B.PANELS.sort(key=lambda p: p[0])
 
 # p08-p10 are one beat (user review 2026-12-17): one side-on view, gate open at the left, neem at the right; a throw that lands short, no hit
