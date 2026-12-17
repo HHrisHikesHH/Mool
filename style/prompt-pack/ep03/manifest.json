@@ -150,9 +150,9 @@
    "id": "s1e03-p10",
    "title": "Ep 3 v4, panel 10 (Remnants, dread)",
    "refs": [
+    "ref-sakshi",
     "ref-town2",
     "ref-hari",
-    "ref-teacher",
     "style-s1"
    ],
    "tier": 2,
@@ -166,7 +166,7 @@
     "ref-sakshi",
     "ref-town2",
     "ref-hari",
-    "ref-teacher"
+    "style-s1"
    ],
    "tier": 2,
    "dependents": 0,
