@@ -36,6 +36,21 @@ Accepted as they are: p02, p18, p20, p27, p37, p41.
 Accepted as they are: p04, p16, p21-p26, p28, p30-p46 (dog marks checked at full size in p24, p25, p33, p35, p36; p41 Konda in the doorway looks taller than ten, harmless).
 
 ## Episode 3 (v4: 60 panels, 9 pictures kept)
+
+### Ep 3 v4: RUNNING FIX LIST (regenerate all at the end)
+New points are appended here as the user reports them; the user regenerates everything in one go at the end.
+
+| # | Panel | What the user saw | What is wrong | Fix | Status |
+|---|---|---|---|---|---|
+| 1 | p03 | Hari peeps where the hole is not | His face is on bare wall, not at the hole | [prompt](https://github.com/HHrisHikesHH/Mool/blob/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p03.md), or edit: "Edit this image. Keep the lane, the wall, the gate, the neem, the workshop, Sakshi with her four pups and the dawn light exactly. Change only Hari: he lies on his belly with his head right at the single small dark fist-sized hole at the foot of the wall, touching the neem's left root, between the neem and the gate; one eye an inch from the opening, looking in, one hand flat in the dust beside it. His face must be AT the hole, not on bare wall beside it. Do not add a second hole. Change nothing else." | open |
+| 2 | p04 | A hearing picture between two peeping ones | Ear to the wall on a bark-like surface with a perfectly round knothole | Re-roll: [prompt](https://github.com/HHrisHikesHH/Mool/blob/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p04.md) | open |
+| 3 | p05 | The view into the school is messed up | Cave-like opening, wrong eye level, no gate at the left edge, fewer than fifteen boys, neem leaves inside | Re-roll: [prompt](https://github.com/HHrisHikesHH/Mool/blob/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p05.md) | open |
+| 4 | p08 | Story does not read (the pupil coming out itself is fine) | Minor: Hari reads about 14 and the hole is hidden under his face | Re-roll: [prompt](https://github.com/HHrisHikesHH/Mool/blob/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p08.md) | open |
+| 5 | p09 | Door closed, stick flies from nowhere, who threw it?; Hari looks 5 | Closed gate, no thrower, Hari reads 5 | Re-roll: [prompt](https://github.com/HHrisHikesHH/Mool/blob/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p09.md) | open |
+| 6 | p10 | Hari looks 14-15, the pupil is on his right, the door is closed on his left | Hari reads 14-15, pupil on the wrong side, gate closed | Re-roll: [prompt](https://github.com/HHrisHikesHH/Mool/blob/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p10.md) | open |
+
+**Story beats p08-p10:** the gate is open in all three and the view is the same. p08: a pupil (12) steps out and sees Hari (11) peeping. p09: he throws the measuring stick (samya) from the gate. p10: it lands a hand-width before Hari's knees and he says to stay a stick's length away, because by the book Hari is a burial ground (Apastamba 1.3.9.6-9). It is a measure, not a blow: Hari is not hit.
+
 | Image | Priority | What is wrong | Fix needed | Edit prompt (attach the image, paste this) |
 |---|---|---|---|---|
 | [s1e03-p04](https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/art/s1e03/p04.webp) | Optional | (v4; was v2 p01) A small red smear on the wall left of the boy's cheek; in Ep 3 the only red is the lac. | Make that patch plain plaster. | Edit this image. Keep the boy, his face, his ear against the wall, the light and the painting style exactly. Change only the small red mark on the wall to the left of his cheek: make that patch plain plaster like the rest of the wall. Change nothing else. |

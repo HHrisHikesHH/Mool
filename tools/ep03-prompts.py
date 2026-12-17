@@ -22,6 +22,7 @@ MAP = ("FIXED MAP (obey exactly; the attached location sheet shows it). The lane
        "Hari is a small wiry boy of eleven (child head, thin limbs), never a teenager. Sakshi's litter is exactly FOUR pups when pups are shown.")
 ST = {
  'F': "CAMERA STATION F (the fixed camera): the camera stands in the middle of the lane at its mouth, looking straight down it. In frame: the wall runs along the RIGHT edge; the neem stands in the right foreground against the wall; the hole is at ground level at the trunk's LEFT base, between trunk and gate; the gate is further down the wall on the right, about four paces beyond the neem; the workshop is on the LEFT across the lane; at the lane's far end low roofs, two palms and a pale river line.",
+ 'S': "CAMERA STATION S (side-on, the same view in p08, p09 and p10): the camera stands in the lane at a child's height facing the wall squarely. LEFT to RIGHT: the courtyard GATE standing OPEN at the left edge, bare wall, then the NEEM trunk at the right edge with the single hole at ground level at its LEFT base. The workshop is BEHIND the camera and is not in frame.",
  'W': "CAMERA STATION W: the camera stands on the workshop side of the lane, facing the wall straight on. The wall fills the right two-thirds of the frame. The GATE is at the LEFT of the frame; the neem trunk stands to the RIGHT of the gate; the single hole is at ground level at the LEFT foot of the trunk, between gate and trunk. The workshop is BEHIND the camera and is not in frame.",
  'D': "CAMERA STATION D: the camera stands in the lane just beyond the gate, looking along the wall away from it, the wall on the RIGHT. The small plain back door is in the wall a few paces ahead. The neem, the hole and the gate are BEHIND the camera and NOT in frame; the workshop is not in frame.",
  'K': "CAMERA STATION K: the camera stands in the lane facing the workshop's doorway straight on. The wall, the neem, the hole and the gate are BEHIND the camera and NOT in frame.",
@@ -37,7 +38,7 @@ ST = {
  'GH': "THE GHAT (identical in every picture): a broad flight of about ten wide rough stone steps descends from the town bank at the LEFT of the frame to a wide slow river; at the top a low mud wall and the first houses; across the river on the far bank a line of palms; low sun over the water to the RIGHT. No temples, no towers, no boats.",
  'SQ': "THE SQUARE (identical in every picture): a wide packed-earth town square ringed by low plastered mud-brick houses; cloth awnings on poles over baskets of grain and cloth on the near side, ALL cloth undyed bleached cotton in cream, grey and earth-brown (NO red, no saffron, no coloured cloth anywhere); under a bleached ivory DAYLIGHT sky (never night, never a black sky); at the centre ONE single-tier worn round stone step, low and flat-topped; the town's wooden gate (two plank doors under a plain lintel, in a mud-brick wall) at the far end, the road beyond. This overrides the accent rule above: NO red or accent colour at all in this place. No temples, no towers.",
 }
-STATION = {3:'F',5:'H',6:'D',8:'W',9:'U',10:'W',11:'W',25:'F',29:'K',35:'N',36:'F',37:'I',38:'A',39:'G',40:'A',43:'I2',44:'A',46:'A',47:'F',49:'N',50:'F',51:'F',52:'F',53:'F',54:'F',55:'J',56:'F',59:'F',58:'B'}
+STATION = {3:'F',5:'H',6:'D',8:'S',9:'S',10:'S',11:'W',25:'F',29:'K',35:'N',36:'F',37:'I',38:'A',39:'G',40:'A',43:'I2',44:'A',46:'A',47:'F',49:'N',50:'F',51:'F',52:'F',53:'F',54:'F',55:'J',56:'F',59:'F',58:'B'}
 GHAT = {12,13,14,15}; SQUARE = {16,17,18,19,20,21,23,24}
 CAMFIX = {
  10: [('Quiet zone: the dark wall left.', 'Quiet zone: the wall behind them.')],
@@ -60,7 +61,7 @@ TEXT_AREA = "TEXT AREA: leave one calm, low-detail area (sky, wall, dark mass, s
 PANEL_JOB = "PANEL JOB: the reader must feel {emo}. Show it through posture, hands and where the eyes look, never through a grin or frown label. The one thing that must read at a glance: {glance}."
 JOB = {  # hand-written "one thing at a glance" lines for the signature panels
  4: "one eye at a dark hole in a wall",
- 9: "the measuring stick Bhima carved, frozen in mid-air above the lane like a verdict, with Hari and Sakshi small beneath it and the neem, the hole and the gate readable below",
+ 9: "the short stick frozen in mid-air, the boy in the open gate whose empty arm has just thrown it, and Hari at the hole below",
  19: "one boy stepping out of a closed ring of dark heads into the bare circle of dust, small and alone in the middle, the dog tugging at his wrap",
  20: "Hari reciting in a shaft of sun, chest out and hands open, every face in the crowd turned to him: the same light that lifts him also marks him",
  23: "a wall of open shouting mouths seen from below, and in the middle the wanderer small, still and unheard: an argument answered with noise",
@@ -71,7 +72,9 @@ REROLL = {  # corrections after strict image checks (2026-12-16); appended to th
  3: "RE-ROLL CORRECTION (user review 2026-12-17): Hari's face must be AT the hole. The single hole is the small dark fist-sized opening at the foot of the wall, touching the neem's LEFT root, between the neem and the gate. Hari lies on his belly in the lane along the wall with his head right at that opening: his eye an inch from it, looking in, one hand flat in the dust beside it. Never have his face pressed to bare wall beside or away from the hole. Sakshi lies in the hollow under the neem on the RIGHT with her four pups. Only ONE hole.",
  4: "RE-ROLL CORRECTION: this is the PEEPING close-up, the same hole as p03, NOT an ear-to-the-wall picture. Extreme close-up from the lane side: the boy's face in three-quarter profile pressed close to a plastered MUD-BRICK wall (flat dry plaster, small cracks, never bark or stone), his NEARER EYE wide open, an inch from ONE small dark ragged fist-sized hole low in the plaster, a thin crack above it; a sliver of pale daylight shows inside the hole; the neem's grey root runs along the very bottom right edge of the frame to tie it to p03. His hand is flat on the wall beside the hole. Eleven years old, round child's face, wood-shavings in his hair. No second hole. No red.",
  5: "RE-ROLL CORRECTION (user review 2026-12-17): redraw as the boy's eye-view THROUGH ONE SMALL HOLE. The camera IS the hole at ground level, so the view is very low, at seated-boy knee height: mat edges, folded white knees and the BACKS of seated boys at waist height, never seen from above. EXACTLY FIFTEEN boys in white cotton with shaved heads and topknots, three neat rows of five, all facing the teacher; the nearest row is large in the frame. The teacher sits small and far on the low earthen platform at the right beside the small brick fire-altar and a stack of logs, one hand raised marking a rising note. The courtyard's GATE is in the SAME wall as the camera: it appears close at the frame's LEFT edge, its inside face (heavy planks, iron studs) seen almost edge-on, never facing us. The far wall is plain mud-brick. No neem tree anywhere in the courtyard, no workshop, no lac pot, no red. The hole's ragged dark plaster edge frames the picture on all sides, thick at the bottom with a clod of earth, and the opening is small, not a cave.",
- 9: "RE-ROLL CORRECTION: NOBODY throws the stick in this picture: no person is in a throwing pose and no arm reaches up. The boy lies on his belly at the foot of the wall with his ear to the hole, small in the frame; Sakshi lies beside him; both are tiny under the spinning stick. ORDER ALONG THE WALL from LEFT to RIGHT: first the heavy GATE, then, only about four paces on, the NEEM trunk with its roots; the boy, the dog and her four pups are at the neem's root on the RIGHT of the gate, the single hole at the trunk's LEFT foot between gate and trunk. The neem must NEVER stand to the left of the gate, and nothing stands between the gate and the neem except bare wall.",
+ 8: "RE-ROLL CORRECTION (user review 2026-12-17), beat 1 of 3 (p08 the pupil comes out, p09 he throws, p10 the stick lands). FRONTAL side view of the wall, camera in the lane at child height facing the wall squarely. ORDER LEFT to RIGHT: the courtyard GATE standing OPEN at the left edge, bare wall, then the NEEM at the right edge with the single hole at its left base. The pupil, a twelve-year-old with shaved head and topknot in clean white cotton, has just stepped out of the open gate onto the lane, a short round stick about a foot and a half long held low in one hand, glaring to the right. Hari is clearly the smaller boy: eleven, thin, child proportions, lying on his belly at the neem's root with his face AT the hole (the hole visible beside his face), unaware. Neither reads as a teenager. No dog.",
+ 9: "RE-ROLL CORRECTION (user review 2026-12-17), beat 2 of 3: THE THROW. Same frontal side view and same geography as p08: the gate OPEN at the left, bare wall, the neem at the right with the hole at its left base; camera low in the lane. The pupil (twelve) stands in the open gateway at the left, small, in the follow-through of a throw: arm extended forward and EMPTY, weight on the front foot, so the reader sees WHO threw it. The short round stick (about a foot and a half) spins in the air above the lane between gate and neem, frozen mid-flight, curving toward the neem, with faint motion arcs; nothing else flies. Hari (eleven, thin child proportions, never a toddler and never a teenager) lies on his belly at the neem's root with his face at the hole, small in the frame, head turning up toward the stick; Sakshi lies in the hollow beside him with her four pups. The stick is not aimed to hit him, it arcs to land near him.",
+ 10: "RE-ROLL CORRECTION (user review 2026-12-17), beat 3 of 3: same frontal side view and geography as p08 and p09: the gate stands OPEN at the left edge, the neem at the right with the hole at its left base. The pupil (twelve) stands on the LEFT, a few paces out from the open gate, nearer the gate than Hari, his empty hand pointing RIGHT at Hari. Hari (eleven, clearly the smaller boy, thin, child proportions) sits back in the dust at the neem's root on the RIGHT, one hand raised in front of his face, flinching but unhurt. The round stick (a foot and a half) lies in the dust a hand-width in front of Hari's knees with a short scuff mark behind it where it landed. No blood, no mark on Hari, he is not hit. Neither boy reads as a teenager. No dog.",
  15: "RE-ROLL CORRECTION: use a 3:2 canvas, not a panoramic strip; arrange the five evenings in two rows on the same steps so everything stays inside a 19.5:9 crop. Each time Sakshi faces right her near front foot is plain brown (the pale cream sock is on her far left foot, hidden); when she faces left the near front foot is the pale one. Only Sakshi, no pups.",
  17: "RE-ROLL CORRECTION: the three pupils are fifteen-year-old BOYS, not young men: slim, narrow shoulders, boyish faces, no adult muscle. NO red or coloured cloth anywhere (every cloth undyed cream, grey or earth-brown); no headcloths or turbans on anyone.",
  19: "RE-ROLL CORRECTION: the camera hangs directly above the circle looking STRAIGHT DOWN at 90 degrees: NO horizon, NO sky, NO gate and NO buildings in the picture, only the tops of heads, shoulders, shadows and bare dust. Only ONE dog and NO puppies.",
@@ -100,6 +103,17 @@ B.PANELS.append((4, ['hari'], None, 'wonder', "ECU, eye level at the wall, 85mm.
                  'भीतर पंद्रह लड़के थे। बाहर एक।'))
 B.PANELS.sort(key=lambda p: p[0])
 
+# p08-p10 are one beat (user review 2026-12-17): one side-on view, gate open at the left, neem at the right; a throw that lands short, no hit
+BEAT = {
+ 8: ("FRONTAL side view, MS, camera at child height, 35mm. Light: morning sun from frame left. Blocking: the open gate at the left with the pupil just stepped out, the short stick held low; Hari lying on his belly at the neem's root on the right, his face at the hole. Quiet zone: the bare wall between them.",
+     "A white-clad boy of twelve steps out of the open courtyard gate at the left holding a short round wooden stick and sees a poor boy of eleven at the right, beside the neem, peeping into a hole at the foot of the wall."),
+ 9: ("FRONTAL side view, the same view as p08, frozen frame, camera low, 35mm. Light: hard morning sun. Blocking: the pupil in the open gateway at the left in the follow-through of his throw, arm forward and empty; the stick spinning in mid-air between gate and neem; Hari at the neem's root on the right turning his head up. Quiet zone: the bare wall.",
+     "A short round wooden stick frozen in mid-air over the lane, just thrown by a boy in white who stands in the open gate at the left; at the right, at the foot of the wall by the neem, a poor boy and a dog with her pups look up at it."),
+ 10: ("FRONTAL side view, the same view as p08 and p09, camera low at Hari's eye level, 50mm. Light: hard morning sun. Blocking: the pupil on the left, a few paces out from the open gate, his empty hand pointing right; Hari sitting back in the dust at the neem's root on the right; the stick lying in the dust just before his knees. Quiet zone: the bare wall.",
+      "A short round wooden stick lies in the dust a hand-width in front of a poor boy's knees, a scuff mark behind it; he sits back, one hand raised, unhurt, while a white-clad boy of twelve on the left points at him."),
+}
+B.PANELS = [(p[0], p[1], p[2], p[3], BEAT[p[0]][0], BEAT[p[0]][1], p[6]) if p[0] in BEAT else p for p in B.PANELS]
+
 def need_dog(p):
     import re
     return bool(p[2] or re.search(r'\b(dog|sakshi|pups?)\b', (p[4] + ' ' + p[5]).lower()))
@@ -107,7 +121,7 @@ def need_dog(p):
 def build_panel(p):
     n, cast, dog, emo, cam, scene, words = p
     if n == 9:
-        cast, dog = ['hari'], 'mother'
+        cast, dog = ['hari', 'pupil1'], 'mother'
     for a, b in CAMFIX.get(n, []):
         cam = cam.replace(a, b)
     dog = dog or ('mother' if need_dog(p) else None)
@@ -126,9 +140,10 @@ def build_panel(p):
     pri += list(dict.fromkeys(PEOPLE_REF.get(B.KEYREF.get(k, '').replace('ref-', ''), 'ref-' + B.KEYREF[k]) if k in B.KEYREF else None for k in cast))
     if n == 4: pri = ['ref-hari', 'ref-town2']  # close-up: no camera station, but the same wall and hole
     pri = [a for a in dict.fromkeys(pri) if a]
-    full = pri + ['style-s1']
+    over = ['ref-teacher'] if n == 9 and 'ref-teacher' in pri else []  # keep the style sheet; the pupil is described in the text
+    full = [a for a in pri if a not in over] + ['style-s1']
     att = full[:4]
-    dropped = [a for a in full[4:]]
+    dropped = over + full[4:]
     head, att_txt = B.attach_text(att)
     if last: head = re.sub(r'^Image 1: ref-sakshi\.png, .*$', lambda m: LASTDOG_IMG1, head, count=1, flags=re.M)
     parts = [L.CORE, L.MANNER['s1'], L.CANVAS, 'Camera: ' + cam]
@@ -190,7 +205,7 @@ if __name__ == '__main__':
     B.write_readme(order)
     r = B.OUT / 'README.md'; t = r.read_text()
     t = t.replace("**Make these two reference sheets first and rename them exactly:** `ref-town2.png`", "**Make these FOUR reference sheets first and rename them exactly:** `ref-ghat.png` (the river steps), `ref-square.png` (the market square and the town gate), `ref-town2.png`")
-    t = t.replace("and `ref-wanderer.png`.", "and `ref-wanderer.png`.\n\n**Every lane or courtyard prompt now carries a CAMERA STATION line (F, W, D, K, G, N, H, I, A, J, U) plus the FIXED MAP block; the station says exactly where the camera stands and what sits left and right. Do not change those lines. If a prompt says 'Not attached', ChatGPT's 4-image limit was hit and that character is described in the text instead.**", 1)
+    t = t.replace("and `ref-wanderer.png`.", "and `ref-wanderer.png`.\n\n**Every lane or courtyard prompt now carries a CAMERA STATION line (F, S, W, D, K, G, N, H, I, A, J, U) plus the FIXED MAP block; the station says exactly where the camera stands and what sits left and right. Do not change those lines. If a prompt says 'Not attached', ChatGPT's 4-image limit was hit and that character is described in the text instead.**", 1)
     t = t.replace('so 9 are **kept**', 'so 8 are **kept**').replace('**51 are new**', '**52 are new**')
     r.write_text(t)
     print(len(order), 'items; refs:', [d['id'] for d in order if d['role'] == 'ref'])

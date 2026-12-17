@@ -22,6 +22,8 @@ Wall on the RIGHT from the lane mouth; ONE neem at the wall foot; ONE hole at gr
 
 **Hole sequence p03-p05 (user review 2026-12-17):** p03 and p04 are PEEPING (his eye at the one hole), not hearing; p05 is his view through that hole.
 
+**Stick beat p08-p10 (user review 2026-12-17):** one side-on view in all three: gate OPEN at the left, neem and the hole at the right. The pupil (12) always comes from the gate side, left of Hari (11, clearly the smaller; neither a teenager or a toddler). He throws the samya as a measure (Apastamba 1.3.9.6-9), not to hit: it lands a hand-width before Hari's knees. No human strikes him (T6).
+
 ## Time and light per act
 | Act | Panels | Time and light |
 |---|---|---|
