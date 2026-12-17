@@ -45,8 +45,8 @@ Plan: [`story/s1/ep03/PLAN-v4.md`](../../../story/s1/ep03/PLAN-v4.md). Prompts a
 | 10 | [`s1e03-p07.md`](s1e03-p07.md) | Ep 3 v4, panel 07 (Remnants, love) | ref-cart, style-s1 | no, keep ChatGPT name |
 | 11 | [`s1e03-p08.md`](s1e03-p08.md) | Ep 3 v4, panel 08 (Remnants, dread) | ref-town2, ref-hari, ref-teacher, style-s1 | no, keep ChatGPT name |
 | 12 | [`s1e03-p09.md`](s1e03-p09.md) | Ep 3 v4, panel 09 (Remnants, dread) | ref-sakshi, ref-town2, ref-hari, style-s1 | no, keep ChatGPT name |
-| 13 | [`s1e03-p10.md`](s1e03-p10.md) | Ep 3 v4, panel 10 (Remnants, dread) | ref-town2, ref-hari, ref-teacher, style-s1 | no, keep ChatGPT name |
-| 14 | [`s1e03-p11.md`](s1e03-p11.md) | Ep 3 v4, panel 11 (Remnants, anger) | ref-sakshi, ref-town2, ref-hari, ref-teacher | no, keep ChatGPT name |
+| 13 | [`s1e03-p10.md`](s1e03-p10.md) | Ep 3 v4, panel 10 (Remnants, dread) | ref-sakshi, ref-town2, ref-hari, style-s1 | no, keep ChatGPT name |
+| 14 | [`s1e03-p11.md`](s1e03-p11.md) | Ep 3 v4, panel 11 (Remnants, anger) | ref-sakshi, ref-town2, ref-hari, style-s1 | no, keep ChatGPT name |
 | 15 | [`s1e03-p12.md`](s1e03-p12.md) | Ep 3 v4, panel 12 (Remnants, wonder) | ref-sakshi, ref-ghat, ref-hari, style-s1 | no, keep ChatGPT name |
 | 16 | [`s1e03-p13.md`](s1e03-p13.md) | Ep 3 v4, panel 13 (Remnants, wonder) | ref-ghat, ref-wanderer, ref-hari, style-s1 | no, keep ChatGPT name |
 | 17 | [`s1e03-p14.md`](s1e03-p14.md) | Ep 3 v4, panel 14 (Remnants, wonder) | ref-sakshi, ref-ghat, ref-wanderer, ref-hari | no, keep ChatGPT name |
