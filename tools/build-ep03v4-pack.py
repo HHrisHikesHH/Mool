@@ -56,8 +56,8 @@ TOWN2 = ("The town (identical in every picture): a small town on a low river ban
          "The wall, the neem, the hole and the gate keep exactly these places in every picture.")
 
 COURT = ("Inside the teacher's courtyard (identical in every picture): a large bare packed-earth yard enclosed by the same tall plain plastered wall; rows of plain reed mats for pupils; "
-         "a low earthen platform with a small fire altar; a few round wooden sticks (each about a foot and a half long) stacked beside the platform; the heavy wooden gate on the right wall; "
-         "the neem's dark crown hanging over the wall top; and low in the foot of the gate wall, about four paces to the LEFT of the gate, just left of and behind the platform, the single fist-sized hole, a dark opening with a pale spot of daylight in it.")
+         "a low earthen platform with a small fire altar; a few round wooden sticks (each about a foot and a half long) stacked beside the platform; the heavy wooden gate in one wall (call it the gate wall); the platform, altar and sticks stand against the FAR wall opposite it, facing it, and the mats lie between with the pupils' backs to the gate wall; "
+         "the neem's dark crown hanging over the wall top; and low in the foot of the gate wall, about four paces to the LEFT of the gate as you face that wall, behind the pupils' backs, the single fist-sized hole, a dark opening with a pale spot of daylight in it.")
 
 PUPS = ("Her litter: four small brown pups of about four weeks; the smallest has its LEFT ear folded over like a flap, the other three have both ears up; none has her pale paw.")
 DOG = dict(O.DOG)
@@ -81,8 +81,8 @@ REF_DESC['ref-sakshi'] = REF_DESC['sakshi']
 SHEETS = [
  ('town2', "Reference sheet: the lane with the neem and the hole, the courtyard inside, and the workshop", ['style-s1'],
   "Three views of the SAME place on a plain ground: (top) the lane seen from its mouth: the tall plain wall along the right with the large neem at its foot, the dark fist-sized hole beside the neem's root on the gate side, "
-  "the heavy wooden gate four paces on, and the carpenter's open workshop on the left opposite the hole; (bottom left) the teacher's courtyard seen from inside the gate: bare packed earth, rows of reed mats, a low platform with a small fire altar, "
-  "a few round wooden sticks stacked beside it, and low in the far wall a fist-sized slit of daylight; (bottom right) the hole at the foot of the wall, close, with the neem's root and the scraped hollow beside it. No people, no animals.",
+  "the heavy wooden gate four paces on, and the carpenter's open workshop on the left opposite the hole; (bottom left) the teacher's courtyard seen from the platform side looking back at the GATE WALL: in the near foreground the low platform with a small fire altar, "
+  "a few round wooden sticks stacked beside it, beyond them bare packed earth and rows of reed mats, the heavy gate at the RIGHT of the far wall, the neem's crown over that wall, and low in it about four paces LEFT of the gate a fist-sized slit of daylight; (bottom right) the hole at the foot of the wall, close, with the neem's root and the scraped hollow beside it. No people, no animals.",
   [TOWN2, COURT], 'The place is in {n} of the 60 pictures; the fixed places of the neem, the hole and the gate depend on it. This replaces the old ref-town sheet, which had no neem.'),
  ('wanderer', "Reference sheet: the hair-blanket man", ['style-s1'],
   "One standing figure at the centre, front view, with a side view and a head-and-shoulders close-up above, on a plain ground; his long staff at his side.",
