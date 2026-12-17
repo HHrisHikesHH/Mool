@@ -10,12 +10,12 @@ Check every picture against this before ingesting. Sources: `PLAN-v4.md` §4-6, 
 | Old Hari (p56) | about 70, thin, white hair | undyed patched cloth | |
 | Bhima | strong carpenter, headband, beard | patched undyed wrap | red |
 | Radha | Hari's mother | patched undyed wrap and short sleeve | red |
-| Vasudatta | about 55, topknot, grey stubble, kind face; old man of 80 in p55 | clean white cotton | sacred thread, forehead marks |
+| Vasudatta | about 55, topknot, grey stubble, kind face; old man of 80 in p52 | clean white cotton | sacred thread, forehead marks |
 | The pupil (p08, p10, p11) | 12, round-cheeked child, shaved head with topknot (sheet shows backs only, so the face is in the prompt text) | white cotton | older than 12 |
 | Senior pupils (square) | 15, shaved heads with topknots | white cotton | |
 | Hair-blanket man | about 55, grey beard, matted hair, bare feet, staff | dark hair-blanket on one shoulder, cream wrap | called Charvaka |
 | Sakshi (p03-p49) | young mother, full teats, FOUR pups, smallest has folded LEFT ear | LEFT ear folded, RIGHT up, pale LEFT front foot, kinked tail tip | side rule: see the SIDE RULE in every dog prompt; dead only in p49, peaceful, no wounds |
-| Last dog (p51, p52, p54, p56, p59; p53, p55, p58 have no dog) | a DIFFERENT, older, heavier male dog of her line, grey muzzle, same three marks (left ear folded, right ear up, pale left front foot, kinked tail tip) | | not Sakshi; never drawn from the Sakshi face or build; no teats, no pups |
+| Last dog (p51, p53, p55, p56, p59; p52, p54, p58 have no dog) | a DIFFERENT, older, heavier male dog of her line, grey muzzle, same three marks (left ear folded, right ear up, pale left front foot, kinked tail tip) | | not Sakshi; never drawn from the Sakshi face or build; no teats, no pups |
 
 ## Places (fixed)
 Wall on the RIGHT from the lane mouth; ONE neem at the wall foot; ONE hole at ground level touching the root on the gate side; gate about four paces on; workshop on the LEFT. Inside: bare earth, mats, platform and altar, sticks, logs; the same hole low in the foot of the gate wall about four paces LEFT of the gate. From p51 the hole is a glossy lac-red brick and a round stick stands on the grave. Square: single-tier round stone step, plank gate in a mud wall, daylight, no red. Ghat: steps down from the bank on the LEFT, river, low sun on the RIGHT.
@@ -64,3 +64,14 @@ Top-down, inside the courtyard. Coordinates in paces: x from the WEST wall (0) t
 - From the LANE, facing the same wall (north): the gate is on your LEFT, the neem and hole on your RIGHT.
 - Every pupil sits facing the teacher with his back to the gate wall and the hole. The teacher never looks at the hole.
 - Camera by panel: p05 through the hole, looking north (backs, then the teacher); p37 high at the east wall looking west-south-west (gate and hole left, platform right); p38 straight overhead, north at the top; p40 among the mats facing north (hole not in frame); p43 beside the platform looking south (hole blazing left of centre, gate right); p44-p46 looking west (platform right, gate wall left); the old teacher at the brick: facing south (gate at right edge).
+
+## Years after p50 (user chose the recommended timeline, 2026-12-17)
+
+| Panel | Years | Who and age |
+|---|---|---|
+| p51 | +25 | Hari 35, at the brazier |
+| p52 | about the same years as p51 | Vasudatta about 80, alone in the courtyard at dusk, touches the brick (was p55) |
+| p53 | +45 | Hari 55, his son 25 |
+| p54 | +60 | Hari 70, grandson 20 (same year as p56) |
+| p55 | +60, dusk, long after that day | no people |
+| p56 | +60 | Hari 70, granddaughter 7 |

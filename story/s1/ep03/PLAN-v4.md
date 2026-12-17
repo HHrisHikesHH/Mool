@@ -58,7 +58,7 @@ Then the same frame of the lane, generation after generation: Phule's chain, lin
 | 2 The square | Wide and loud: crane and overhead shots, crowds as dark masses, one face lit |
 | 3 Night of lac | One light source (the brazier); faces half black; the lac in focus behind heads |
 | 4 The test | Cold dawn white; geometry: rows, the boy a single vertical; speed-ramped ECUs; then the howl splash from inside, toward the hole |
-| 5 Generations | The **same fixed lane frame** repeated (p51-54), time passing only in people, the red brick constant |
+| 5 Generations | The **same fixed lane frame** repeated (p51-55), time passing only in people, the red brick constant |
 
 **Signature shots:** (a) p09 the śamyā spinning over the lane, frozen mid-air, speed-ramp; (b) p19 overhead: a ring of crowd, Hari stepping into the empty centre; (c) p23 the roar: low angle on open mouths, Dutch tilt, the wanderer small and silent; (d) p38 God's-eye view of the assembly: rows of seated white heads, one standing boy; (e) p43 from inside the courtyard, the low hole as a blaze of light, every head turned to it.
 
@@ -87,7 +87,7 @@ Then the same frame of the lane, generation after generation: Phule's chain, lin
 | S12 | Lokāyata "definitely pre-Mauryan" | R. S. Sharma, *Śūdras in Ancient India* (Motilal Banarsidass 1958), p. 144 | dating (THINKING) |
 | S13 | The epic's Charvaka: a "Rakshasa" in a mendicant's guise reviles the king; the Brahmins "uttered the sound Hun" and "slew him there (with that very sound)" | *Mahābhārata* 12.39.22-36 (critical text, user's `mbh-12.pdf` pp. 145-147); Ganguli tr., Śānti Parva sect. XXXIX, p. 82, sacred-texts.com/book/the-mahabharata-book-12-santi-parva/section-xxxix | p23 (echo, no caption), p57 |
 | S14 | Babasaheb: "Can anything be more barbarous than preventing a man to grow out of his disability?" | BAWS vol. 7, *Who Were the Shudras?*, p. 63 | p59 |
-| S15 | Babasaheb: "reading and writing has become the right of the high class few and illeteracy has become the destiny of the low class many" | BAWS vol. 3, *Philosophy of Hinduism*, p. 43 | p51-54 (sources panel only) |
+| S15 | Babasaheb: "reading and writing has become the right of the high class few and illeteracy has become the destiny of the low class many" | BAWS vol. 3, *Philosophy of Hinduism*, p. 43 | p51-55 (sources panel only) |
 | S16 | Phule: "For want of education, intellect was lost; for want of intellect, morality was lost; for want of morality, dynamism was lost; for want of dynamism, wealth was lost; for want of wealth the Shudras were degraded... want of education... has caused all these disasters!" (Introduction to *The Cultivator's Whip-Cord*, 6 April 1883) | *Collected Works of Mahatma Jotirao Phule*, Vol. II, Selections, tr. P. G. Patil (Education Dept, Govt of Maharashtra 1991), p. 94; archive.org/details/PARI.collected-works-of-mahatma-jotirao-phule/page/93 | p51-p54 |
 
 Tags: law lines `documented (prescribed)`; the wanderer's ideas `documented-text` (his school), the man `invented`; the market roar `invented` (echo of S13, `tradition`); everything else `invented`; Phule montage = **Phule's reading** shown through invented people. Do **not** quote the Marathi original (not verified); translate Patil's English.
@@ -165,10 +165,10 @@ Key: **L** = LOCKED Hindi (use exactly). **I** = intent (Sonnet writes, max 2 sh
 |---|---|---|---|
 | 50 | Fixed lane view | Bhima pours molten lac into the hole round a brick; Hari plants the śamyā upright on the fresh grave, the folded-ear pup in his arm; lane children carry the other pups away | (silence) |
 | 51 | Same frame, years later | Hari, about 35, at the brazier; never recites; a grown folded-ear dog by the śamyā | **L** T: उस दिन के बाद हरि ने कोई पद नहीं बोला। / विद्या न रही, तो मति गई। |
-| 52 | Same frame | Hari's son, grown, unlettered, signs nothing he can read; the sealed red brick | **L** T: मति न रही, तो नीति गई। नीति न रही, तो गति गई। |
-| 53 | Same frame | A grandson before a creditor's palm-leaf he can't read, the creditor's finger on a line | **L** T: गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए। |
-| 54 | Same frame, the workshop smaller | The red brick, the śamyā, a dog with a folded ear | **L** T: इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था। |
-| 55 | Inside view | Old Vasudatta at dusk touches the sealed red brick from the inside | (silence) |
+| 52 | Inside view | Old Vasudatta at dusk touches the sealed red brick from the inside | (silence) |
+| 53 | Same frame | Hari's son, grown, unlettered, signs nothing he can read; the sealed red brick | **L** T: मति न रही, तो नीति गई। नीति न रही, तो गति गई। |
+| 54 | Same frame | A grandson before a creditor's palm-leaf he can't read, the creditor's finger on a line | **L** T: गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए। |
+| 55 | Same frame, the workshop smaller | The red brick, the śamyā, a dog with a folded ear | **L** T: इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था। |
 | 56 | MS, child height | Old Hari on his step; granddaughter (7) | **L** B: पोती: बाबा, उधर क्यों नहीं जाते? लिखा है क्या? / हरि: पूछ, किसने लिखा। |
 | 57 | Insert, scribe's hand copying palm-leaf | Honest teller | I T (2-3 lines): the rule is Gautama's, about 2,200 years old, maybe less; it was copied and taught as law for two thousand years. The wanderer's own books are lost; an epic remembered a "Charvaka" as a demon the Brahmins killed with one sound; a 14th-century scholar quoted his school only to refute it ("buffoons, knaves, demons") |
 | 58 | ECU silence | The lac-red brick, grass at its foot | (silence) |

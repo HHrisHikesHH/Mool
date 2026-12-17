@@ -19,7 +19,7 @@ The law did not only forbid the Veda: it gave the Shudra everything second-hand 
 | 3 The night of lac | 26-36 | Radha's fear, Bhima's terror, the teacher reads the law and sets the test; the cold lump of lac; the whisper into Sakshi's ear |
 | 4 The test | 37-49 | the courtyard, the held breath, Sakshi's howl, the teacher's lie, the verdict, the river, her death |
 | 5 What one theft cost | 50-60 | the lac in the wall; Phule's chain across Hari's descendants in one fixed frame; the honest panels; the question |
-- **Peaks:** 20 (Hari recites), 43 (the howl), 59 (the close). **Silences:** 8, 9, 19, 21, 29, 36, 39, 41, 45, 47, 50, 55, 58. [Recorded: `PLAN-v4.md` §8]
+- **Peaks:** 20 (Hari recites), 43 (the howl), 59 (the close). **Silences:** 8, 9, 19, 21, 29, 36, 39, 41, 45, 47, 50, 52, 58. [Recorded: `PLAN-v4.md` §8]
 - **The red:** the lac is the one red; after p50 a lac-red brick sits where the hole was. [Recorded: `PLAN-v4.md` §5]
 - **The fixed lane:** the same camera at the lane's mouth through the generations, so time passes only in people; the user's complaint that the hole moved between pictures is answered by one map with the neem as the anchor. [Recorded: user message 2026-12-14; `PLAN-v4.md` §6]
 

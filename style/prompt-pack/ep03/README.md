@@ -82,10 +82,10 @@ Plan: [`story/s1/ep03/PLAN-v4.md`](../../../story/s1/ep03/PLAN-v4.md). Prompts a
 | 47 | [`s1e03-p49.md`](s1e03-p49.md) | Ep 3 v4, panel 49 (The test, grief) | ref-sakshi, ref-town2, style-s1 | no, keep ChatGPT name |
 | 48 | [`s1e03-p50.md`](s1e03-p50.md) | Ep 3 v4, panel 50 (What one theft cost, grief) | ref-sakshi, ref-town2, ref-bhima, ref-hari | no, keep ChatGPT name |
 | 49 | [`s1e03-p51.md`](s1e03-p51.md) | Ep 3 v4, panel 51 (What one theft cost, grief) | ref-sakshi, ref-town2, ref-hari, style-s1 | no, keep ChatGPT name |
-| 50 | [`s1e03-p52.md`](s1e03-p52.md) | Ep 3 v4, panel 52 (What one theft cost, grief) | ref-sakshi, ref-town2, ref-hari, style-s1 | no, keep ChatGPT name |
-| 51 | [`s1e03-p53.md`](s1e03-p53.md) | Ep 3 v4, panel 53 (What one theft cost, grief) | ref-town2, ref-hari, ref-bhima, style-s1 | no, keep ChatGPT name |
-| 52 | [`s1e03-p54.md`](s1e03-p54.md) | Ep 3 v4, panel 54 (What one theft cost, grief) | ref-sakshi, ref-town2, style-s1 | no, keep ChatGPT name |
-| 53 | [`s1e03-p55.md`](s1e03-p55.md) | Ep 3 v4, panel 55 (What one theft cost, grief) | ref-town2, ref-teacher, style-s1 | no, keep ChatGPT name |
+| 50 | [`s1e03-p52.md`](s1e03-p52.md) | Ep 3 v4, panel 52 (What one theft cost, grief) | ref-town2, ref-teacher, style-s1 | no, keep ChatGPT name |
+| 51 | [`s1e03-p53.md`](s1e03-p53.md) | Ep 3 v4, panel 53 (What one theft cost, grief) | ref-sakshi, ref-town2, ref-hari, style-s1 | no, keep ChatGPT name |
+| 52 | [`s1e03-p54.md`](s1e03-p54.md) | Ep 3 v4, panel 54 (What one theft cost, grief) | ref-town2, ref-hari, ref-bhima, style-s1 | no, keep ChatGPT name |
+| 53 | [`s1e03-p55.md`](s1e03-p55.md) | Ep 3 v4, panel 55 (What one theft cost, grief) | ref-sakshi, ref-town2, style-s1 | no, keep ChatGPT name |
 | 54 | [`s1e03-p56.md`](s1e03-p56.md) | Ep 3 v4, panel 56 (What one theft cost, love) | ref-sakshi, ref-town2, ref-hari, style-s1 | no, keep ChatGPT name |
 | 55 | [`s1e03-p58.md`](s1e03-p58.md) | Ep 3 v4, panel 58 (What one theft cost, grief) | ref-town2, style-s1 | no, keep ChatGPT name |
 | 56 | [`s1e03-p59.md`](s1e03-p59.md) | Ep 3 v4, panel 59 (What one theft cost, love) | ref-sakshi, ref-town2, style-s1 | no, keep ChatGPT name |

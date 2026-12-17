@@ -40,7 +40,7 @@ ST = {
  'GH': "THE GHAT (identical in every picture): a broad flight of about ten wide rough stone steps descends from the town bank at the LEFT of the frame to a wide slow river; at the top a low mud wall and the first houses; across the river on the far bank a line of palms; low sun over the water to the RIGHT. No temples, no towers, no boats.",
  'SQ': "THE SQUARE (identical in every picture): a wide packed-earth town square ringed by low plastered mud-brick houses; cloth awnings on poles over baskets of grain and cloth on the near side, ALL cloth undyed bleached cotton in cream, grey and earth-brown (NO red, no saffron, no coloured cloth anywhere); under a bleached ivory DAYLIGHT sky (never night, never a black sky); at the centre ONE single-tier worn round stone step, low and flat-topped; the town's wooden gate (two plank doors under a plain lintel, in a mud-brick wall) at the far end, the road beyond. This overrides the accent rule above: NO red or accent colour at all in this place. No temples, no towers.",
 }
-STATION = {3:'F',5:'H',6:'D',8:'S',9:'S',10:'S',11:'S',25:'F',29:'K',35:'N',36:'F',37:'I',38:'P',39:'G',40:'A',43:'I2',44:'V',45:'V',46:'V',47:'F',49:'N',50:'F',51:'F',52:'F',53:'F',54:'F',55:'J',56:'F',59:'F',58:'B'}
+STATION = {3:'F',5:'H',6:'D',8:'S',9:'S',10:'S',11:'S',25:'F',29:'K',35:'N',36:'F',37:'I',38:'P',39:'G',40:'A',43:'I2',44:'V',45:'V',46:'V',47:'F',49:'N',50:'F',51:'F',52:'J',53:'F',54:'F',55:'F',56:'F',59:'F',58:'B'}
 GHAT = {12,13,14,15}; SQUARE = {16,17,18,19,20,21,23,24}
 CAMFIX = {
  10: [('Quiet zone: the dark wall left.', 'Quiet zone: the wall behind them.')],
@@ -132,7 +132,7 @@ COURT_BEAT = {
  44: ("MS, low camera, 35mm. Light: cold dawn. Blocking: the teacher has come from the platform at the right and stands over Hari, his eyes on the boy's face, one hand half out; Hari standing, lips together, fist white; elders blurred behind. Quiet zone: the dark upper left.", None),
  45: ("CU two-shot, eye level, 85mm. Light: hard side-light from frame left. Blocking: Hari on the left, the teacher on the right, faces close, eyes locked; the teacher's eyes wet, the boy's steady. Quiet zone: the black above.", None),
  46: ("MS, eye level, 35mm. Light: cold dawn. Blocking: the eldest elder rises with one hand lifted toward the gate at the far LEFT; the teacher looks at the floor; Hari small at the centre; the rows blurred behind. Quiet zone: the dark yard.", None),
- 55: ("MS, eye level, 50mm, INSIDE the courtyard. Light: last dusk light. Blocking: old Vasudatta, thin and bent, alone in the empty courtyard, stoops at the gate wall and touches with his fingertips a glossy dark-red brick set low in it. Quiet zone: the dark yard.", None),
+ 52: ("MS, eye level, 50mm, INSIDE the courtyard. Light: last dusk light. Blocking: old Vasudatta, thin and bent, alone in the empty courtyard, stoops at the gate wall and touches with his fingertips a glossy dark-red brick set low in it. Quiet zone: the dark yard.", None),
 }
 B.PANELS = [p[:4] + (COURT_BEAT[p[0]][0], COURT_BEAT[p[0]][1] or p[5], p[6]) if p[0] in COURT_BEAT else p for p in B.PANELS]
 B.PANELS = [p[:1] + (['teacher', 'hari'],) + p[2:] if p[0] == 43 else p for p in B.PANELS]
