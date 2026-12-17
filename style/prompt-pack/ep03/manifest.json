@@ -17,7 +17,7 @@
     "style-s1"
    ],
    "tier": 1,
-   "dependents": 29,
+   "dependents": 30,
    "role": "ref"
   },
   {
@@ -67,6 +67,18 @@
     "ref-sakshi",
     "ref-town2",
     "ref-hari",
+    "style-s1"
+   ],
+   "tier": 2,
+   "dependents": 0,
+   "role": "leaf"
+  },
+  {
+   "id": "s1e03-p04",
+   "title": "Ep 3 v4, panel 04 (Remnants, wonder)",
+   "refs": [
+    "ref-hari",
+    "ref-town2",
     "style-s1"
    ],
    "tier": 2,

@@ -220,3 +220,10 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | [s1e03-p56](/art/s1e03/p56.webp) | PASS minor (ingested) | Heavier, grey muzzle, near ear up; the near front paw still looks pale although she faces right | Optional edit: "Make the near front paw plain brown" |
 | s1e03-p18, p21, p23, p38, p26-p30 flame | Open | Edits still to come | see "remaining changes" |
 | s1e03-p54, s1e03-p55 | Missing | Not received yet | Generate |
+
+### Ep 3 v4, hole sequence review (user, 2026-12-17)
+| Id | Status | Problem | Fix |
+|---|---|---|---|
+| [s1e03-p03](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/app/public/art/s1e03/p03.webp) ([prompt](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p03.md)) | EDIT | Hari peeps where the hole is not | Edit: "Edit this image. Keep the lane, the wall, the gate, the neem, the workshop, Sakshi with her four pups and the dawn light exactly. Change only Hari: he lies on his belly with his head right at the single small dark fist-sized hole at the foot of the wall, touching the neem's left root, between the neem and the gate; one eye an inch from the opening, looking in, one hand flat in the dust beside it. His face must be AT the hole, not on bare wall beside it. Do not add a second hole. Change nothing else." |
+| [s1e03-p04](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/app/public/art/s1e03/p04.webp) ([prompt](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p04.md)) | REPLACE | The current picture is an ear-to-wall hearing picture on a bark-like surface with a perfectly round knothole; inconsistent with p03's peeping | Re-roll from the new s1e03-p04.md |
+| [s1e03-p05](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/app/public/art/s1e03/p05.webp) ([prompt](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p05.md)) | FAIL (user review) | Cave-like opening, eye-level view looking at the far wall, no gate at the left edge, fewer than fifteen boys, neem foliage inside | Re-roll from the updated s1e03-p05.md |

@@ -20,6 +20,8 @@ Check every picture against this before ingesting. Sources: `PLAN-v4.md` §4-6, 
 ## Places (fixed)
 Wall on the RIGHT from the lane mouth; ONE neem at the wall foot; ONE hole at ground level touching the root on the gate side; gate about four paces on; workshop on the LEFT. Inside: bare earth, mats, platform and altar, sticks, logs; the same hole low in the foot of the gate wall about four paces LEFT of the gate. From p51 the hole is a glossy lac-red brick and a round stick stands on the grave. Square: single-tier round stone step, plank gate in a mud wall, daylight, no red. Ghat: steps down from the bank on the LEFT, river, low sun on the RIGHT.
 
+**Hole sequence p03-p05 (user review 2026-12-17):** p03 and p04 are PEEPING (his eye at the one hole), not hearing; p05 is his view through that hole.
+
 ## Time and light per act
 | Act | Panels | Time and light |
 |---|---|---|
