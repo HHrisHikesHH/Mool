@@ -40,6 +40,8 @@ Accepted as they are: p04, p16, p21-p26, p28, p30-p46 (dog marks checked at full
 ### Ep 3 v4: RUNNING FIX LIST (regenerate all at the end)
 New points are appended here as the user reports them; the user regenerates everything in one go at the end.
 
+**Ids shifted 2026-12-17** (the old teacher at the brick now follows p51): old p52->p53, old p53->p54, old p54->p55, old p55->p52. Every id and link in the Episode 3 sections below uses the new ids.
+
 | # | Panel | What the user saw | What is wrong | Fix | Status |
 |---|---|---|---|---|---|
 | 1 | p03 | Hari peeps where the hole is not | His face is on bare wall, not at the hole | [prompt](https://github.com/HHrisHikesHH/Mool/blob/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p03.md), or edit: "Edit this image. Keep the lane, the wall, the gate, the neem, the workshop, Sakshi with her four pups and the dawn light exactly. Change only Hari: he lies on his belly with his head right at the single small dark fist-sized hole at the foot of the wall, touching the neem's left root, between the neem and the gate; one eye an inch from the opening, looking in, one hand flat in the dust beside it. His face must be AT the hole, not on bare wall beside it. Do not add a second hole. Change nothing else." | open |
@@ -55,7 +57,7 @@ New points are appended here as the user reports them; the user regenerates ever
 **Story beats p08-p10:** the gate is open in all three and the view is the same. p08: a pupil (12) steps out and sees Hari (11) peeping. p09: he throws the measuring stick (samya) from the gate. p10: it lands a hand-width before Hari's knees and he says to stay a stick's length away, because by the book Hari is a burial ground (Apastamba 1.3.9.6-9). It is a measure, not a blow: Hari is not hit.
 
 #### Full Ep 3 scan (Opus, 2026-12-17): rows 10 onward
-Every panel in the app (58 pictures; p54 and p55 have none), its prompt, its caption in `pages.json`, the sheets in the repo (`style/prompt-pack/sheets/ep03/`), `CONTINUITY.md` and `PLAN-v4.md`, read in order so each picture was checked against the one before and after. Findings only: nothing was regenerated. Rows 1-9 above are not repeated (p08-p11 are covered there). **Major** = a reader loses the story, the geography or a character; **Minor** = a careful reader notices.
+Every panel in the app (58 pictures; p55 and p52 have none), its prompt, its caption in `pages.json`, the sheets in the repo (`style/prompt-pack/sheets/ep03/`), `CONTINUITY.md` and `PLAN-v4.md`, read in order so each picture was checked against the one before and after. Findings only: nothing was regenerated. Rows 1-9 above are not repeated (p08-p11 are covered there). **Major** = a reader loses the story, the geography or a character; **Minor** = a careful reader notices.
 
 **A. Shared references (fix these first: every later picture copies them)**
 
@@ -67,9 +69,9 @@ Every panel in the app (58 pictures; p54 and p55 have none), its prompt, its cap
 | 13 | ref-teacher sheet (pupils in p05, p08-p11, p17, p18, p21, p38) | The sheet shows the pupils only from behind, so the 12-year-old pupil and the 15-year-old seniors read 15-20 (already noted for p11, p17, p18, p21) | No face reference for any pupil | Add a pupil sheet: the one 12-year-old (same face in p08-p11) and the 15-year-old seniors, front and side, height next to Hari | Major | open |
 | 14 | Vasudatta (p05, p22, p29-p33, p38, p40, p41, p44-p46) | A different man in different panels: a heavy face with full moustache (p22), gaunt and about 65 (p29), broad-shouldered (p30, p31). The ledger says 55 with grey stubble; the prompts say "about fifty" | Ledger and prompts disagree on his age; p22, p30, p31 are kept v2 pictures made from an older sheet | One age (55) everywhere; edit p22 and p29 toward the p40/p44 face | Minor | open |
 | 15 | The wanderer (p13-p24) | In p14 he is broad and muscular with thick hair; in p21 a younger round face; elsewhere lean and wild-haired | One sheet, no build note in the text | Edit p14 to the lean, weathered build of p13 | Minor | open |
-| 16 | The last dog (p51, p52, p56, p59) | Short plain coat in p51, then long, fluffy and white-chested in p52, p56, p59: a different breed each time, not an ordinary pariah dog | The ledger describes him but there is no sheet | A short "last dog" sheet; edit p52, p56, p59 to a short plain brown coat, grey muzzle, same three marks | Minor | open |
-| 17 | The śamyā (p07-p11, p50-p59) | Bühler: about a foot and a half. Drawn as a thick club (p07), a 3-foot rod (p08-p11) and a 4-5-foot staff on the grave (p50, p51, p53, p58) | Length given in words only, nothing to measure it against | Give the scale in every prompt ("from a man's elbow to his fingertips, thinner than his wrist"); edit p50-p59 to a short stick | Minor | open |
-| 18 | The red brick (p51-p59) | In p53, p56, p59 it reads as a red box standing on the ground in front of the wall; its size changes. p58 is right | "A glossy lac-red brick set in the wall" leaves room for an object in front of it | "Set flush INTO the wall where the hole was, the size of the bricks around it" | Minor | open |
+| 16 | The last dog (p51, p53, p56, p59) | Short plain coat in p51, then long, fluffy and white-chested in p53, p56, p59: a different breed each time, not an ordinary pariah dog | The ledger describes him but there is no sheet | A short "last dog" sheet; edit p53, p56, p59 to a short plain brown coat, grey muzzle, same three marks | Minor | open |
+| 17 | The śamyā (p07-p11, p50-p59) | Bühler: about a foot and a half. Drawn as a thick club (p07), a 3-foot rod (p08-p11) and a 4-5-foot staff on the grave (p50, p51, p54, p58) | Length given in words only, nothing to measure it against | Give the scale in every prompt ("from a man's elbow to his fingertips, thinner than his wrist"); edit p50-p59 to a short stick | Minor | open |
+| 18 | The red brick (p51-p59) | In p54, p56, p59 it reads as a red box standing on the ground in front of the wall; its size changes. p58 is right | "A glossy lac-red brick set in the wall" leaves room for an object in front of it | "Set flush INTO the wall where the hole was, the size of the bricks around it" | Minor | open |
 
 **B. Panels**
 
@@ -100,10 +102,10 @@ Every panel in the app (58 pictures; p54 and p55 have none), its prompt, its cap
 | 41 | p46 | The elder points "toward the gate", which station A puts behind the camera, so he points at the reader | | Optional | Minor | open |
 | 42 | p47 | Sakshi runs TOWARD the camera and the den while the men chase her from the river end: she is driven away from the river, the opposite of "उसे नदी के पार" | The prompt does not fix which way the river is in frame | Re-roll: she runs AWAY from the camera down the lane toward the river at its far end, the men between her and the camera, her head turned back to the neem | Major | open |
 | 43 | p50 to p51 | The grave and the stick are in the middle of the lane, left of the gate; from p51 on they are under the neem beside the brick | No position given for the grave | Edit p50: mound and stick under the neem, right beside the hole | Major | open |
-| 44 | p52 | The son holds the palm-leaf upright and reads it calmly; the beat is that he cannot read | | Edit: the leaf upside down, his face lost | Major | open |
-| 45 | p53 | The creditor holds a wooden box or book, not a palm-leaf; the grandson reads about 25, not 20 | | Edit: one long narrow palm-leaf | Minor | open |
-| 46 | p51-p56 timeline | p51 is +25 years (Hari 35), p52 "+25 again" (Hari 60, son 25), p53 "a generation later again" (Hari about 85, grandson 20), p54 "long after"; then p55 shows Vasudatta at 80 (the years of p51) and p56 Hari at 70: time runs forward and then back | Years per panel are not in the ledger | Put years in the ledger: p52 Hari 55 and son 25; p53 and p56 the same year (Hari 70, grandson 20, granddaughter 7); p54 that same dusk. p55 belongs right after p51 (Vasudatta about 80): move it there, or drop his age | Major | needs the user's OK |
-| 47 | p54, p55 | No picture yet | | Generate (after row 46) | Missing | open |
+| 44 | p53 | The son holds the palm-leaf upright and reads it calmly; the beat is that he cannot read | | Edit: the leaf upside down, his face lost | Major | open |
+| 45 | p54 | The creditor holds a wooden box or book, not a palm-leaf; the grandson reads about 25, not 20 | | Edit: one long narrow palm-leaf | Minor | open |
+| 46 | p51-p56 timeline | p51 is +25 years (Hari 35), p53 "+25 again" (Hari 60, son 25), p54 "a generation later again" (Hari about 85, grandson 20), p55 "long after"; then p52 shows Vasudatta at 80 (the years of p51) and p56 Hari at 70: time runs forward and then back | Years per panel are not in the ledger | Put years in the ledger: p53 Hari 55 and son 25; p54 and p56 the same year (Hari 70, grandson 20, granddaughter 7); p55 that same dusk. p52 belongs right after p51 (Vasudatta about 80): move it there, or drop his age | Major | needs the user's OK |
+| 47 | p55, p52 | No picture yet | | Generate (after row 46) | Missing | open |
 | 48 | p57 | (kept v2) The scratches on the leaf read as writing (no text in pictures) | | Optional | Minor | open |
 | 49 | 23 prompts | No CAMERA STATION line: p01, p04, p07, p12-p21, p23, p24, p27, p32-p34, p41, p42, p45, p48. The ghat and the square have no map at all (where the river, the step and the gate are), so p16-p24 drift | Stations were written only for the lane | Write a map and stations for the ghat and the square | Major | open |
 | 50 | Sheets | `ref-hari`, `ref-teacher`, `ref-bhima`, `ref-ghat`, `ref-square`, `ref-cart` and the Ep 3 `ref-sakshi` are not in the repo (only `ref-town2` and `ref-wanderer` are) | They live in the user's Mac folder and ChatGPT | Commit every sheet to `style/prompt-pack/sheets/ep03/` so any AI can check against them | Major | open |
@@ -113,7 +115,7 @@ Every panel in the app (58 pictures; p54 and p55 have none), its prompt, its cap
 2. **The references are wrong or missing.** The location sheet contradicts its own map; there is no drawn plan of the courtyard; the ghat and square have no map or stations; the character sheets do not show the ages drawn; most sheets are not in the repo.
 3. **Contradictions inside one prompt.** Corrections are appended under old lines that say the opposite (p03 ear and eye, p37 station and scene); the generator averages them.
 4. **Each picture was checked only against its own prompt,** never against the panel before and after: screen direction, positions, light, time of day, who is present.
-5. **Pictures are not checked against their caption or story beat** (p04/p05 captions, p24 leaving or arriving, p47 direction, p52 reading).
+5. **Pictures are not checked against their caption or story beat** (p04/p05 captions, p24 leaving or arriving, p47 direction, p53 reading).
 6. **Props and time have no spec:** no scale (śamyā, brick), no position for the grave, no years per panel.
 7. **Kept v2 pictures** were made from older plans and sheets, so faces, props and rules differ (p02, p22, p26, p30, p31).
 
@@ -262,26 +264,26 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 |---|---|---|---|
 | [s1e03-p48](/art/s1e03/p48.webp) | PASS (ingested) | none: moon, wide dark river, the dog's head swimming right toward the town bank; near ear up, folded ear on the far side | |
 | s1e03-p51 | FAIL (not ingested) | The red brick sits on the far right of the neem roots, away from the gate; it must be at the trunk's LEFT base, between the trunk and the gate. The dog has a long fluffy golden coat (breed-like) | Edit: "Move the glossy red brick to the wall at the LEFT base of the neem trunk, between the trunk and the gate; remove it from the right side of the roots. Redraw the dog with a short plain rough coat like a village pariah dog, keep the grey muzzle, left ear folded, right ear up, pale left front foot. Change nothing else." File: "Lac Smoke Beneath the Neem Tree.png" |
-| [s1e03-p52](/art/s1e03/p52.webp) | PASS minor (ingested) | Young carpenter reading a palm-leaf on the threshold; stick, brick on the gate side; the dog reads as a different dog (bigger, grey muzzle), but the coat is long and fluffy, breed-like | Optional edit: "Give the dog a short plain rough coat like a village pariah dog, keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
-| s1e03-p53 | FAIL (not ingested) | A slim young dog stands between the two men; the scene has no dog | Edit: "Remove the dog standing between the two men. Change nothing else." File: "Bronze Shadows on the Village Lane.png" |
-| s1e03-p54, s1e03-p55 | Missing | Not received yet | Generate |
+| [s1e03-p53](/art/s1e03/p53.webp) | PASS minor (ingested) | Young carpenter reading a palm-leaf on the threshold; stick, brick on the gate side; the dog reads as a different dog (bigger, grey muzzle), but the coat is long and fluffy, breed-like | Optional edit: "Give the dog a short plain rough coat like a village pariah dog, keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
+| s1e03-p54 | FAIL (not ingested) | A slim young dog stands between the two men; the scene has no dog | Edit: "Remove the dog standing between the two men. Change nothing else." File: "Bronze Shadows on the Village Lane.png" |
+| s1e03-p55, s1e03-p52 | Missing | Not received yet | Generate |
 | [s1e03-p56](/art/s1e03/p56.webp) | PASS minor (ingested) | Old man, braided granddaughter about seven, stick and red brick; the dog is slimmer and lighter than the heavy last dog, and the near front paw looks pale although she faces right | Optional edit: "Make the dog heavier and older with a grey muzzle; make the near front paw brown, pale foot only on the far side" |
 | s1e03-p57 | Kept from v2 | Nothing to generate | |
 | [s1e03-p58](/art/s1e03/p58.webp) | PASS minor (ingested) | Close-up of the glossy red brick, grass, root; a leaning stick is also present; no dog | Optional |
 | [s1e03-p59](/art/s1e03/p59.webp) | PASS (ingested) | none: blue dusk, empty lane, faint lamp in the workshop, stick, small red brick, a heavy grey-muzzled old dog lying; clearly not Sakshi | |
 | s1e03-p60 | Kept from v2 | Nothing to generate | |
 
-### Ep 3 v4, batch 13 (p51, p53)
+### Ep 3 v4, batch 13 (p51, p54)
 | Id | Status | Problem | Fix |
 |---|---|---|---|
 | [s1e03-p51](/art/s1e03/p51.webp) | PASS minor (ingested; replaces the batch 12 fail) | The brick is now at the trunk's left base between trunk and gate and the coat is short; the dog is slimmer and redder than the heavy grey-muzzled last dog, and the near ear reads upright where the left side shows | Optional edit: "Make the dog heavier and older with a grey-white muzzle and grey eyebrows; the near ear on the side we see must be the folded flap" |
-| [s1e03-p53](/art/s1e03/p53.webp) | PASS (ingested; replaces the batch 12 fail) | none: the dog is removed | |
+| [s1e03-p54](/art/s1e03/p54.webp) | PASS (ingested; replaces the batch 12 fail) | none: the dog is removed | |
 
 ### Ep 3 v4, remaining changes (recommended)
 | Id | Problem | Edit prompt |
 |---|---|---|
 | s1e03-p49 | Sakshi may read as asleep, not clearly dead | Kept as is by the user's call (the optional edit prompt is not needed) |
-| s1e03-p52 (DONE, accepted in batch 14) | The last dog's coat is long and fluffy, breed-like | "Give the dog a short plain rough coat like a village pariah dog; keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
+| s1e03-p53 (DONE, accepted in batch 14) | The last dog's coat is long and fluffy, breed-like | "Give the dog a short plain rough coat like a village pariah dog; keep the grey muzzle, left ear folded, right ear up, pale left front foot" |
 | s1e03-p56 (DONE, accepted in batch 14) | The dog is slimmer and lighter than the heavy last dog; the near front paw looks pale although she faces right | "Make the dog heavier and older with a grey muzzle; make the near front paw brown, pale foot only on the far side" |
 | s1e03-p47 (DONE, accepted in batch 14) | Four pups at the neem where the scene says one; all four pups are alive and appear again in p49, so none is removed | "Keep only ONE pup visible at the neem root, the smallest with the folded left ear, at the hollow's opening looking toward the running dog. Move the other three pups back into the dark hollow under the root so they are hidden in shadow, only a faint shape if anything. Change nothing else." |
 | s1e03-p51 (DONE, accepted in batch 14) | The dog is still slim, not heavy | Optional edit: "Make the dog heavier and older with a grey-white muzzle and grey eyebrows; the near ear on the side we see must be the folded flap" |
@@ -290,17 +292,17 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | s1e03-p23 | The dog is too prominent and pups are shown | "Move the dog far back and small; remove the four pups" |
 | s1e03-p38 | The standing boy reads brown, not the darkest figure | "Make the standing boy's cloth and hair darker so he is the darkest thing in the picture" |
 | s1e03-p26, p27, p28, p30 | Brazier flame reads red; red is for lac only | "Make the brazier glow amber gold, no red" |
-| s1e03-p54, s1e03-p55 | Missing | Generate |
+| s1e03-p55, s1e03-p52 | Missing | Generate |
 
-### Ep 3 v4, batch 14 (p47, p51, p52, p56; each replaces its panel)
+### Ep 3 v4, batch 14 (p47, p51, p53, p56; each replaces its panel)
 | Id | Status | Problem | Fix |
 |---|---|---|---|
 | [s1e03-p47](/art/s1e03/p47.webp) | PASS minor (ingested) | One pup at the root and the others hidden, correct; but Sakshi runs facing right and her NEAR front foot is pale where it should be brown | Optional edit: "Make Sakshi's near front foot plain brown; only the far front foot is pale cream; change nothing else" |
 | [s1e03-p51](/art/s1e03/p51.webp) | PASS minor (ingested, the 12:05:56 version) | The brick is at the trunk's left base, the grave mound and stick are visible; the dog is still slim, not heavy | Optional |
-| [s1e03-p52](/art/s1e03/p52.webp) | PASS minor (ingested) | Grey muzzle, near folded ear and near pale foot are correct for the left-facing dog; the coat is still mid-long | Optional |
+| [s1e03-p53](/art/s1e03/p53.webp) | PASS minor (ingested) | Grey muzzle, near folded ear and near pale foot are correct for the left-facing dog; the coat is still mid-long | Optional |
 | [s1e03-p56](/art/s1e03/p56.webp) | PASS minor (ingested) | Heavier, grey muzzle, near ear up; the near front paw still looks pale although she faces right | Optional edit: "Make the near front paw plain brown" |
 | s1e03-p18, p21, p23, p38, p26-p30 flame | Open | Edits still to come | see "remaining changes" |
-| s1e03-p54, s1e03-p55 | Missing | Not received yet | Generate |
+| s1e03-p55, s1e03-p52 | Missing | Not received yet | Generate |
 
 ### Ep 3 v4, hole sequence review (user, 2026-12-17)
 | Id | Status | Problem | Fix |
