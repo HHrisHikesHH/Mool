@@ -33,7 +33,7 @@ Plan: [`story/s1/ep03/PLAN-v4.md`](../../../story/s1/ep03/PLAN-v4.md). Prompts a
 
 | # | Prompt file | What | Attach | Name it? |
 |---|---|---|---|---|
-| 1 | [`ref-town2.md`](ref-town2.md) | Reference sheet: the lane with the neem and the hole, the courtyard inside, and the workshop | style-s1 | **rename to `ref-town2.png`** (used by 30) |
+| 1 | [`ref-town2.md`](ref-town2.md) | Reference sheet: the lane with the neem and the hole, the courtyard inside, and the workshop | style-s1 | **rename to `ref-town2.png`** (used by 31) |
 | 2 | [`ref-wanderer.md`](ref-wanderer.md) | Reference sheet: the hair-blanket man | style-s1 | **rename to `ref-wanderer.png`** (used by 11) |
 | 3 | [`ref-square.md`](ref-square.md) | Reference sheet: the market square and the town gate | style-s1 | **rename to `ref-square.png`** (used by 8) |
 | 4 | [`ref-ghat.md`](ref-ghat.md) | Reference sheet: the river ghat | style-s1 | **rename to `ref-ghat.png`** (used by 4) |
@@ -73,9 +73,9 @@ Plan: [`story/s1/ep03/PLAN-v4.md`](../../../story/s1/ep03/PLAN-v4.md). Prompts a
 | 38 | [`s1e03-p40.md`](s1e03-p40.md) | Ep 3 v4, panel 40 (The test, dread) | ref-town2, ref-teacher, ref-hari, style-s1 | no, keep ChatGPT name |
 | 39 | [`s1e03-p41.md`](s1e03-p41.md) | Ep 3 v4, panel 41 (The test, dread) | ref-teacher, style-s1 | no, keep ChatGPT name |
 | 40 | [`s1e03-p42.md`](s1e03-p42.md) | Ep 3 v4, panel 42 (The test, dread) | ref-hari, style-s1 | no, keep ChatGPT name |
-| 41 | [`s1e03-p43.md`](s1e03-p43.md) | Ep 3 v4, panel 43 (The test, anger) | ref-sakshi, ref-town2, style-s1 | no, keep ChatGPT name |
+| 41 | [`s1e03-p43.md`](s1e03-p43.md) | Ep 3 v4, panel 43 (The test, anger) | ref-sakshi, ref-town2, ref-hari, style-s1 | no, keep ChatGPT name |
 | 42 | [`s1e03-p44.md`](s1e03-p44.md) | Ep 3 v4, panel 44 (The test, grief) | ref-town2, ref-teacher, ref-hari, style-s1 | no, keep ChatGPT name |
-| 43 | [`s1e03-p45.md`](s1e03-p45.md) | Ep 3 v4, panel 45 (The test, grief) | ref-teacher, ref-hari, style-s1 | no, keep ChatGPT name |
+| 43 | [`s1e03-p45.md`](s1e03-p45.md) | Ep 3 v4, panel 45 (The test, grief) | ref-town2, ref-teacher, ref-hari, style-s1 | no, keep ChatGPT name |
 | 44 | [`s1e03-p46.md`](s1e03-p46.md) | Ep 3 v4, panel 46 (The test, dread) | ref-town2, ref-teacher, ref-hari, style-s1 | no, keep ChatGPT name |
 | 45 | [`s1e03-p47.md`](s1e03-p47.md) | Ep 3 v4, panel 47 (The test, grief) | ref-sakshi, ref-town2, ref-bhima, ref-hari | no, keep ChatGPT name |
 | 46 | [`s1e03-p48.md`](s1e03-p48.md) | Ep 3 v4, panel 48 (The test, grief) | ref-sakshi, style-s1 | no, keep ChatGPT name |

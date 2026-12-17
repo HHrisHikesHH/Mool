@@ -37,3 +37,30 @@ Wall on the RIGHT from the lane mouth; ONE neem at the wall foot; ONE hole at gr
 
 ## Red
 Only the lac (pot, ladle, coated wood) and, from p50, the red brick. Every cloth, cord and awning is undyed cream, grey or earth-brown.
+
+## COURTYARD PLAN (user chose the recommended layout, 2026-12-17; every inside panel obeys it)
+
+Top-down, inside the courtyard. Coordinates in paces: x from the WEST wall (0) to the EAST wall (16), y from the SOUTH wall (0) to the NORTH wall (12).
+
+```text
+                                NORTH wall (far wall)
+        +----------------------------------------------------------------+
+  y=12  |                      [ PLATFORM  x6-10, y10-12 ]               |
+        |                        fire-altar (8,9)    sticks (10,10)      |
+        |                        teacher on the platform, facing SOUTH   |
+  y=7   |               .  .  .  .  .                                    |
+  WEST  |               .  .  .  .  .   mats, rows x4-12, y2-7           |  EAST
+  wall  |               .  .  .  .  .   pupils face NORTH (the teacher)   |  wall
+  y=2   |                                                                |
+  y=0   |                                                                |
+        +----------------[ GATE x4-6 ]--------------o--------------------+
+                                                  HOLE (9,0), ground level
+                                SOUTH wall = GATE WALL
+                                                  NEEM grows here, OUTSIDE; its crown hangs over the wall top
+                                        (lane and carpenter's workshop are further south)
+```
+
+- From INSIDE, facing the gate wall (south): the gate is on your RIGHT, the hole is 4 paces to its LEFT.
+- From the LANE, facing the same wall (north): the gate is on your LEFT, the neem and hole on your RIGHT.
+- Every pupil sits facing the teacher with his back to the gate wall and the hole. The teacher never looks at the hole.
+- Camera by panel: p05 through the hole, looking north (backs, then the teacher); p37 high at the east wall looking west-south-west (gate and hole left, platform right); p38 straight overhead, north at the top; p40 among the mats facing north (hole not in frame); p43 beside the platform looking south (hole blazing left of centre, gate right); p44-p46 looking west (platform right, gate wall left); the old teacher at the brick: facing south (gate at right edge).
