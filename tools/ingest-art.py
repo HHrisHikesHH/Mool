@@ -21,6 +21,11 @@ for ep in eps:
         page = next((p for p in pages['pages'] if p['id'] == pid), None)
         if not page:
             print('no such page', f.name); continue
+        gate = root / 'tools' / 'ingest-gate.py'
+        if gate.exists():
+            import subprocess
+            if subprocess.run([sys.executable, str(gate), ep, pid, str(f)]).returncode:
+                print('NOT ingested (gate):', f.name); continue
         out = root / 'app' / 'public' / 'art' / ep; out.mkdir(parents=True, exist_ok=True)
         im = Image.open(f).convert('RGB'); im.thumbnail((1600, 1600))
         im.save(out / f'{pid}.webp', 'WEBP', quality=82, method=6)
