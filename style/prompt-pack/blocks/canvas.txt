@@ -1,0 +1,1 @@
+Canvas: a 3:2 landscape image (1536 x 1024 pixels), composed for a 19.5:9 cinema crop: keep every figure and anything important inside the full width and the middle 70 percent of the height. The top 15 percent and bottom 15 percent are plain continuation of the background, because they will be cropped away.

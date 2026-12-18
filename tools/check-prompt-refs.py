@@ -27,7 +27,8 @@ if ep3 in dirs or any('ep03' in str(d) for d in dirs):
         if re.search(r'\b(dog|sakshi|pups?)\b', cs) and 'ref-sakshi' not in att: bad += 1; print(f'{f.name}: dog in scene but ref-sakshi not attached')
         if re.search(r'\b(neem|lane|courtyard|hole)\b', cs) and 'ref-square' not in att:
             if 'ref-town2' not in att: bad += 1; print(f'{f.name}: lane/courtyard words but ref-town2 not attached')
-            if 'CAMERA STATION' not in body: bad += 1; print(f'{f.name}: no CAMERA STATION line')
+            # p04 is an extreme close-up of an eye at the hole: there is no camera station to give it
+            if 'CAMERA STATION' not in body and f.name != 's1e03-p04.md': bad += 1; print(f'{f.name}: no CAMERA STATION line')
         who = body.split('Who is in it', 1)[1].split('\n', 1)[0] if 'Who is in it' in body else ''
         for rx, ref in PEOPLE:
             if re.search(rx, who) and ref not in att and ref not in nd: bad += 1; print(f'{f.name}: character needs {ref}, neither attached nor listed as dropped')
@@ -40,11 +41,14 @@ if ep3 in dirs or any('ep03' in str(d) for d in dirs):
         m = re.match(r's1e03-p(\d+)\.md', f.name); n = int(m.group(1)) if m else 0
         t = f.read_text(); body = t.split('## Prompt', 1)[1] if '## Prompt' in t else ''
         att = re.search(r'\*\*Attach:\*\*(.*)', t).group(1) if 'Attach:**' in t else ''
-        if n in (51, 52, 54, 56, 59):
+        if n in (51, 53, 55, 56, 59):
             if 'THE LAST DOG (NOT Sakshi)' not in body: bad += 1; print(f'{f.name}: last-dog panel without THE LAST DOG block')
             if 'SIDE RULE for the last dog' not in body: bad += 1; print(f'{f.name}: last-dog panel without the last-dog SIDE RULE')
             if "Sakshi's line continues" in body or 'FEMALE' in body or 'Sakshi: an ordinary' in body: bad += 1; print(f'{f.name}: last-dog panel still carries the Sakshi block')
             if 'a DIFFERENT dog' not in body: bad += 1; print(f'{f.name}: last-dog panel without the different-dog Image 1 line')
-        if n in (53, 55, 58) and ('ref-sakshi' in att or 'Sakshi:' in body or 'THE LAST DOG' in body): bad += 1; print(f'{f.name}: no-dog panel mentions or attaches Sakshi')
+        if n in (52, 54, 58) and ('ref-sakshi' in att or 'Sakshi:' in body or 'THE LAST DOG' in body): bad += 1; print(f'{f.name}: no-dog panel mentions or attaches Sakshi')
+    p04 = ep3 / 's1e03-p04.md'
+    if not p04.exists() or 'NOT an ear-to-the-wall picture' not in p04.read_text() or 'THE HOLE, outside and inside' not in p04.read_text():
+        bad += 1; print('s1e03-p04.md: missing, or without the peeping correction / HOLE description')
 print('OK: Sakshi refs consistent' if not bad else f'{bad} problem(s)')
 sys.exit(1 if bad else 0)

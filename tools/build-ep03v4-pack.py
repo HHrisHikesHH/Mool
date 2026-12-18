@@ -56,8 +56,8 @@ TOWN2 = ("The town (identical in every picture): a small town on a low river ban
          "The wall, the neem, the hole and the gate keep exactly these places in every picture.")
 
 COURT = ("Inside the teacher's courtyard (identical in every picture): a large bare packed-earth yard enclosed by the same tall plain plastered wall; rows of plain reed mats for pupils; "
-         "a low earthen platform with a small fire altar; a few round wooden sticks (each about a foot and a half long) stacked beside the platform; the heavy wooden gate on the right wall; "
-         "the neem's dark crown hanging over the wall top; and low in the foot of the gate wall, about four paces to the LEFT of the gate, just left of and behind the platform, the single fist-sized hole, a dark opening with a pale spot of daylight in it.")
+         "a low earthen platform with a small fire altar; a few round wooden sticks (each about a foot and a half long) stacked beside the platform; the heavy wooden gate in one wall (call it the gate wall); the platform, altar and sticks stand against the FAR wall opposite it, facing it, and the mats lie between with the pupils' backs to the gate wall; "
+         "the neem's dark crown hanging over the wall top; and low in the foot of the gate wall, about four paces to the LEFT of the gate as you face that wall, behind the pupils' backs, the single fist-sized hole, a dark opening with a pale spot of daylight in it.")
 
 PUPS = ("Her litter: four small brown pups of about four weeks; the smallest has its LEFT ear folded over like a flap, the other three have both ears up; none has her pale paw.")
 DOG = dict(O.DOG)
@@ -81,8 +81,8 @@ REF_DESC['ref-sakshi'] = REF_DESC['sakshi']
 SHEETS = [
  ('town2', "Reference sheet: the lane with the neem and the hole, the courtyard inside, and the workshop", ['style-s1'],
   "Three views of the SAME place on a plain ground: (top) the lane seen from its mouth: the tall plain wall along the right with the large neem at its foot, the dark fist-sized hole beside the neem's root on the gate side, "
-  "the heavy wooden gate four paces on, and the carpenter's open workshop on the left opposite the hole; (bottom left) the teacher's courtyard seen from inside the gate: bare packed earth, rows of reed mats, a low platform with a small fire altar, "
-  "a few round wooden sticks stacked beside it, and low in the far wall a fist-sized slit of daylight; (bottom right) the hole at the foot of the wall, close, with the neem's root and the scraped hollow beside it. No people, no animals.",
+  "the heavy wooden gate four paces on, and the carpenter's open workshop on the left opposite the hole; (bottom left) the teacher's courtyard seen from the platform side looking back at the GATE WALL: in the near foreground the low platform with a small fire altar, "
+  "a few round wooden sticks stacked beside it, beyond them bare packed earth and rows of reed mats, the heavy gate at the RIGHT of the far wall, the neem's crown over that wall, and low in it about four paces LEFT of the gate a fist-sized slit of daylight; (bottom right) the hole at the foot of the wall, close, with the neem's root and the scraped hollow beside it. No people, no animals.",
   [TOWN2, COURT], 'The place is in {n} of the 60 pictures; the fixed places of the neem, the hole and the gate depend on it. This replaces the old ref-town sheet, which had no neem.'),
  ('wanderer', "Reference sheet: the hair-blanket man", ['style-s1'],
   "One standing figure at the centre, front view, with a side view and a head-and-shoulders close-up above, on a plain ground; his long staff at his side.",
@@ -99,7 +99,7 @@ PANELS = [
   "Dawn in the lane: a boy lies on his belly with his ear to a hole at the foot of a tall wall beside a neem tree; beside him a young dog with her four pups.", "हरि। बढ़ई भीमा का इकलौता बेटा, ग्यारह बरस का..."),
  (5, ['teacher'], None, 'wonder',
   "Insert CU through an opening, 85mm, eye level. Light: a shaft of pale light inside. Blocking: the view from outside through a fist-sized hole whose rough dark edge frames the picture on all sides; beyond it, a courtyard in morning light, rows of seated white-clad boys from behind, and far off the teacher's raised hand marking the rise of a note. Quiet zone: the black frame of the hole.",
-  "Looking through a fist-sized hole in a mud-brick wall into a courtyard: rows of white-clad boys seated on mats, seen from behind, a teacher's raised hand far off; the hole's dark rough edge frames the whole picture.", "भीतर पंद्रह लड़के थे... वह सिर्फ़ सुनता नहीं था, गिनता था।"),
+  "Looking through a fist-sized hole in a mud-brick wall into a courtyard: rows of white-clad boys seated on mats, seen from behind, a teacher's raised hand far off; the hole's dark rough edge frames the whole picture.", "भीतर पंद्रह लड़के थे। बाहर एक।"),
  (6, ['radha'], None, 'calm',
   "WS, eye level, 35mm. Light: low gold dusk from frame right. Blocking: a small plain wooden back-door in the plain mud-brick wall; on the packed earth beside it a leaf-basket of leftover rice on leaf plates, a rolled worn reed mat, a pair of worn leather sandals; Radha, thin and quiet, bends to take the basket, her face half in shade. Quiet zone: the plain wall at left.",
   "At the small back door of a courtyard wall at dusk a poor woman bends to take what has been left out: a basket of leftover rice on leaf plates, a worn rolled mat, a pair of worn sandals.", "उस आँगन से जो कुछ इस पार आता, सब उनका था..."),
@@ -223,18 +223,18 @@ PANELS = [
  (51, ['hari-man'], 'adult', 'grief',
   "THE FIXED CAMERA: WS, eye level, 35mm, down the lane, about twenty-five years later. Light: warm afternoon. Blocking: the same lane: Hari at about thirty-five at the workshop brazier with his back to us; under the neem (now larger) the round stick stands upright on the grave and a grown dog with a folded left ear lies by it; beside the neem's root a glossy lac-red brick is set in the wall where the hole was. Quiet zone: the sky.",
   "The same lane, years later: a bearded carpenter at his brazier with his back to us; under the neem a round stick stands upright on a grave and a grown dog lies by it; beside the root a glossy red brick is set in the wall.", "उस दिन के बाद हरि ने कोई पद नहीं बोला। विद्या न रही, तो मति गई।"),
- (52, ['son'], 'adult', 'grief',
-  "THE FIXED CAMERA: the same lane frame, about twenty-five years later again. Light: warm afternoon. Blocking: Hari's son, about twenty-five, sits on the workshop threshold turning a palm-leaf upside down in his hands, unable to read it; the same wall, neem, stick and red brick; the dog by the stick. Quiet zone: the sky.",
-  "The same lane, a generation later: a young carpenter sits on his threshold turning a palm-leaf in his hands, unable to read it; under the neem a stick and a red brick in the wall.", "मति न रही, तो नीति गई। नीति न रही, तो गति गई।"),
- (53, ['grandson', 'creditor'], 'adult', 'grief',
-  "THE FIXED CAMERA: the same lane frame, a generation later again. Light: harsh afternoon. Blocking: the grandson stands with his hands behind his back and his eyes lowered before a well-fed creditor whose finger rests on a line of a palm-leaf; the same wall, neem, upright stick and red brick behind. Quiet zone: the sky.",
-  "The same lane, a generation later: a young man stands with his eyes lowered before a well-fed creditor whose finger rests on one line of a palm-leaf; behind them a stick under a neem and a red brick.", "गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए।"),
- (54, [], 'adult', 'grief',
-  "THE FIXED CAMERA: the same lane frame, long after. Light: grey dusk. Blocking: no people; the workshop on the left smaller and patched; the wall, the neem, the upright stick, the glossy red brick; a dog with a folded left ear asleep by the stick. Quiet zone: the sky.",
-  "The same lane, long after, with no people: a smaller patched workshop, a neem tree, an upright stick, a glossy red brick in the wall, a dog asleep by the stick.", "इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था।"),
- (55, ['teacher-old'], None, 'grief',
+ (52, ['teacher-old'], None, 'grief',
   "MS, eye level, 50mm, INSIDE the courtyard. Light: last dusk light. Blocking: old Vasudatta, thin and bent, alone in the empty courtyard, touches with his fingertips a glossy dark-red brick low in the wall; the platform and altar behind him cold. Quiet zone: the dark yard.",
   "An old, thin, bent white-bearded man alone in an empty courtyard at dusk, touching a glossy dark-red brick low in the wall with his fingertips.", "(silence)"),
+ (53, ['son'], 'adult', 'grief',
+  "THE FIXED CAMERA: the same lane frame, about twenty years later again (Hari is about fifty-five). Light: warm afternoon. Blocking: Hari's son, about twenty-five, sits on the workshop threshold turning a palm-leaf upside down in his hands, unable to read it; the same wall, neem, stick and red brick; the dog by the stick. Quiet zone: the sky.",
+  "The same lane, a generation later: a young carpenter sits on his threshold turning a palm-leaf in his hands, unable to read it; under the neem a stick and a red brick in the wall.", "मति न रही, तो नीति गई। नीति न रही, तो गति गई।"),
+ (54, ['grandson', 'creditor'], 'adult', 'grief',
+  "THE FIXED CAMERA: the same lane frame, about fifteen years later (Hari is about seventy; the same year as the panel of old Hari and his granddaughter). Light: harsh afternoon. Blocking: the grandson stands with his hands behind his back and his eyes lowered before a well-fed creditor whose finger rests on a line of a palm-leaf; the same wall, neem, upright stick and red brick behind. Quiet zone: the sky.",
+  "The same lane, a generation later: a young man stands with his eyes lowered before a well-fed creditor whose finger rests on one line of a palm-leaf; behind them a stick under a neem and a red brick.", "गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए।"),
+ (55, [], 'adult', 'grief',
+  "THE FIXED CAMERA: the same lane frame, dusk of that same year. Light: grey dusk. Blocking: no people; the workshop on the left smaller and patched; the wall, the neem, the upright stick, the glossy red brick; a dog with a folded left ear asleep by the stick. Quiet zone: the sky.",
+  "The same lane, long after, with no people: a smaller patched workshop, a neem tree, an upright stick, a glossy red brick in the wall, a dog asleep by the stick.", "इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था।"),
  (56, ['hari-old', 'girl'], 'adult', 'love',
   "MS, low camera at the child's height, 35mm. Light: gold dusk. Blocking: old Hari sits on his doorstep; his seven-year-old granddaughter stands looking across at the wall; the wall right with the neem, the upright stick and the red brick; the dog by the stick. Quiet zone: the wall's dark mass right.",
   "Dusk: an old man sits on a doorstep while his seven-year-old granddaughter stands looking across the lane at a tall wall with a neem tree, an upright stick and a red brick; a dog lies by the stick.", "बाबा, उधर क्यों नहीं जाते? लिखा है क्या? / पूछ, किसने लिखा।"),
@@ -374,8 +374,8 @@ TEXT = {
  1: [(N, '', 'तुम्हारे कानों पर आज कोई पहरा नहीं। जो चाहो सुनो, जिससे चाहो सीखो।'), (N, '', 'यह लाख है। लकड़ी पर चढ़ा दो, तो बारिश भीतर नहीं जाती।')],
  2: [(N, '', 'उन दिनों वेद लिखे नहीं जाते थे। गुरु बोलता, चेले रटते, कान से कान।'), (N, '', 'नदी किनारे के उस क़स्बे में सबसे पहले गुरु का आँगन जागता था।')],
  3: [(N, '', 'हरि। बढ़ई भीमा का इकलौता बेटा, ग्यारह बरस का।'), (N, '', 'दीवार के उस पार रोज़ भोर में एक ही पद दोहराया जाता था। इस पार, नीम की जड़ में, उसे रोज़ कोई सुनता था।')],
- 4: [(N, '', 'भीतर पंद्रह लड़के थे। बाहर एक।')],
- 5: [(N, '', 'वह सिर्फ़ सुनता नहीं था, गिनता था। उसे पहले से पता होता, आवाज़ कहाँ चढ़ेगी और कहाँ उतरेगी।')],
+ 4: [(N, '', 'वह सिर्फ़ सुनता नहीं था, गिनता था। उसे पहले से पता होता, आवाज़ कहाँ चढ़ेगी और कहाँ उतरेगी।')],
+ 5: [(N, '', 'भीतर पंद्रह लड़के थे। बाहर एक।')],
  6: [(N, '', 'उस आँगन से जो कुछ इस पार आता, सब उनका था: फटी चटाइयाँ, घिसी चप्पलें, पत्तलों पर बचा भात।'), (N, '', 'और दीवार के एक छेद से, बची हुई आवाज़।')],
  7: [(N, '', 'भीमा के हाथ उस आँगन में जा सकते थे। वेदी नापने की शम्या उसी की छेनी गढ़ती थी।')],
  8: [], 9: [],
@@ -422,10 +422,10 @@ TEXT = {
  49: [(N, '', 'भोर में वह नीम की जड़ में मिली, पिल्लों के चारों ओर लिपटी हुई। पिल्ले गरम थे।')],
  50: [],
  51: [(N, '', 'उस दिन के बाद हरि ने कोई पद नहीं बोला।'), (N, '', 'विद्या न रही, तो मति गई।')],
- 52: [(N, '', 'मति न रही, तो नीति गई। नीति न रही, तो गति गई।')],
- 53: [(N, '', 'गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए।')],
- 54: [(N, '', 'इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था।')],
- 55: [],
+ 52: [],
+ 53: [(N, '', 'मति न रही, तो नीति गई। नीति न रही, तो गति गई।')],
+ 54: [(N, '', 'गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए।')],
+ 55: [(N, '', 'इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था।')],
  56: [(P, 'पोती', 'बाबा, उधर क्यों नहीं जाते? लिखा है क्या?'), (P, 'हरि', 'पूछ, किसने लिखा।')],
  57: [(N, '', 'यह सूत्र गौतम का है। विद्वान इसे सवा दो हज़ार बरस पुराना मानते हैं, शायद कुछ कम।'),
       (N, '', 'कम्बल वाले जैसों की अपनी किताबें नहीं बचीं। जो बचा, उनके विरोधियों के हाथ से बचा।'),
@@ -460,9 +460,9 @@ META = {
  43: (['documented-prescribed', 'invented'], [GAU16, APA17], 'गौतम 16.8 और आपस्तंब I.3.10.17: कुत्तों के भौंकने पर वेद-पाठ रोक दिया जाता है (ब्यूलर, 1879, क्रमशः पृ. 257 और 38)। साक्षी की हूक और पाठ का टूटना हमारी रचना है।'),
  46: (['documented-prescribed', 'invented'], [GAU16], 'कुत्ते का भौंकना पाठ रोकता है (गौतम 16.8); कुतिया को नदी पार भेजने का फ़ैसला हमारी रचना है।'),
  51: (['documented-text', 'invented'], [PH], 'फुले के 1883 के शब्द: ‘शिक्षा के अभाव में बुद्धि गई; बुद्धि के अभाव में नीति गई; नीति के अभाव में गति गई; गति के अभाव में धन गया; धन के अभाव में शूद्र दीन हुए।’ (Collected Works of Mahatma Jotirao Phule, खंड II, पृ. 94)। यह फुले का विश्लेषण है; हरि की पीढ़ियाँ हमारी रचना हैं।'),
- 52: (['documented-text', 'invented'], [PH, B3], 'फुले (1883) की कड़ी का अगला हिस्सा; आंबेडकर ने भी लिखा कि निरक्षरता ‘निम्न वर्ग के बहुतों की नियति’ बन गई (Philosophy of Hinduism, पृ. 43)। यह उनका विश्लेषण है, किसी अभिलेख का प्रमाण नहीं।'),
- 53: (['documented-text', 'invented'], [PH], 'फुले की कड़ी (1883, पृ. 94)। साहूकार का पोथी पर उँगली रखना हमारी रचना है; यह फुले के ‘शेतकऱ्याचा असूड’ में वर्णित कर्ज़ और अनपढ़ किसान के विचार से मेल खाता है।'),
- 54: (['documented-text'], [PH], 'फुले (1883): ‘शिक्षा के अभाव ने ये सारे अनर्थ किए’ (Collected Works, खंड II, पृ. 94)।'),
+ 53: (['documented-text', 'invented'], [PH, B3], 'फुले (1883) की कड़ी का अगला हिस्सा; आंबेडकर ने भी लिखा कि निरक्षरता ‘निम्न वर्ग के बहुतों की नियति’ बन गई (Philosophy of Hinduism, पृ. 43)। यह उनका विश्लेषण है, किसी अभिलेख का प्रमाण नहीं।'),
+ 54: (['documented-text', 'invented'], [PH], 'फुले की कड़ी (1883, पृ. 94)। साहूकार का पोथी पर उँगली रखना हमारी रचना है; यह फुले के ‘शेतकऱ्याचा असूड’ में वर्णित कर्ज़ और अनपढ़ किसान के विचार से मेल खाता है।'),
+ 55: (['documented-text'], [PH], 'फुले (1883): ‘शिक्षा के अभाव ने ये सारे अनर्थ किए’ (Collected Works, खंड II, पृ. 94)।'),
  57: (['documented-text', 'tradition', 'inferred'], [OLI, COW10B, MBH], 'गौतम की तारीख़ केवल अनुमान है (ओलिवेल 2005, पृ. 21, टिप्पणी 32)। ‘सवा दो हज़ार बरस’ हमारी गिनती है। चार्वाक/लोकायत की अपनी रचनाएँ हमारे सामने नहीं; उनका मत विरोधियों के ग्रंथों में मिलता है: महाभारत (शांतिपर्व XXXIX) में एक ‘राक्षस चार्वाक’ और माधव की ‘सर्वदर्शनसंग्रह’ में, विरोधी की ओर से दोहराई पंक्ति: ‘वेदों के तीनों रचयिता भाँड, धूर्त और निशाचर थे’ (कॉवेल और गफ़, 1882, पृ. 10)। बृहस्पति का नाम परंपरा का है।'),
  59: (['documented-text', 'documented-prescribed'], [B7, GAU4], 'आंबेडकर: ‘Can anything be more barbarous than preventing a man to grow out of his disability?’ (Writings and Speeches खंड 7, पृ. 63)। गौतम 12.4–6 एक विधान है; इसके कभी लागू किए जाने का कोई उल्लेख हमें नहीं मिलता, और कथा में भी यह कहीं लागू नहीं होता।'),
  60: (['invented'], [], 'अंतिम चित्र की दुबली कुतिया एपिसोड 4 की ओर जाती कथा की डोर है; उसका कोई ऐतिहासिक दावा नहीं।'),

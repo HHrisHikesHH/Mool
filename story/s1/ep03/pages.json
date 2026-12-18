@@ -80,7 +80,7 @@
    "scene": "1.4",
    "kind": "scene",
    "text": [
-    "भीतर पंद्रह लड़के थे। बाहर एक।"
+    "वह सिर्फ़ सुनता नहीं था, गिनता था। उसे पहले से पता होता, आवाज़ कहाँ चढ़ेगी और कहाँ उतरेगी।"
    ],
    "voices": [
     "narrator"
@@ -100,7 +100,7 @@
    "scene": "1.5",
    "kind": "scene",
    "text": [
-    "वह सिर्फ़ सुनता नहीं था, गिनता था। उसे पहले से पता होता, आवाज़ कहाँ चढ़ेगी और कहाँ उतरेगी।"
+    "भीतर पंद्रह लड़के थे। बाहर एक।"
    ],
    "voices": [
     "narrator"
@@ -1176,6 +1176,21 @@
   {
    "id": "p52",
    "scene": "5.3",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "MS, eye level, 50mm, INSIDE the courtyard: An old, thin, bent white-bearded man alone in an empty courtyard at dusk, touching a glossy dark-red brick low in the wall with his fingertips.",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p53",
+   "scene": "5.4",
    "kind": "scene",
    "text": [
     "मति न रही, तो नीति गई। नीति न रही, तो गति गई।"
@@ -1186,7 +1201,7 @@
    "who": [
     ""
    ],
-   "image": "p52",
+   "image": "p53",
    "tags": [
     "documented-text",
     "invented"
@@ -1205,8 +1220,8 @@
    "note": "फुले (1883) की कड़ी का अगला हिस्सा; आंबेडकर ने भी लिखा कि निरक्षरता ‘निम्न वर्ग के बहुतों की नियति’ बन गई (Philosophy of Hinduism, पृ. 43)। यह उनका विश्लेषण है, किसी अभिलेख का प्रमाण नहीं।"
   },
   {
-   "id": "p53",
-   "scene": "5.4",
+   "id": "p54",
+   "scene": "5.5",
    "kind": "scene",
    "text": [
     "गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए।"
@@ -1217,7 +1232,7 @@
    "who": [
     ""
    ],
-   "image": "p53",
+   "image": "p54",
    "tags": [
     "documented-text",
     "invented"
@@ -1232,8 +1247,8 @@
    "note": "फुले की कड़ी (1883, पृ. 94)। साहूकार का पोथी पर उँगली रखना हमारी रचना है; यह फुले के ‘शेतकऱ्याचा असूड’ में वर्णित कर्ज़ और अनपढ़ किसान के विचार से मेल खाता है।"
   },
   {
-   "id": "p54",
-   "scene": "5.5",
+   "id": "p55",
+   "scene": "5.6",
    "kind": "scene",
    "text": [
     "इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था।"
@@ -1257,21 +1272,6 @@
     }
    ],
    "note": "फुले (1883): ‘शिक्षा के अभाव ने ये सारे अनर्थ किए’ (Collected Works, खंड II, पृ. 94)।"
-  },
-  {
-   "id": "p55",
-   "scene": "5.6",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
-   "brief": "MS, eye level, 50mm, INSIDE the courtyard: An old, thin, bent white-bearded man alone in an empty courtyard at dusk, touching a glossy dark-red brick low in the wall with his fingertips.",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p56",

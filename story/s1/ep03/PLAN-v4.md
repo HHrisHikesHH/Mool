@@ -58,7 +58,7 @@ Then the same frame of the lane, generation after generation: Phule's chain, lin
 | 2 The square | Wide and loud: crane and overhead shots, crowds as dark masses, one face lit |
 | 3 Night of lac | One light source (the brazier); faces half black; the lac in focus behind heads |
 | 4 The test | Cold dawn white; geometry: rows, the boy a single vertical; speed-ramped ECUs; then the howl splash from inside, toward the hole |
-| 5 Generations | The **same fixed lane frame** repeated (p51-54), time passing only in people, the red brick constant |
+| 5 Generations | The **same fixed lane frame** repeated (p51-55), time passing only in people, the red brick constant |
 
 **Signature shots:** (a) p09 the śamyā spinning over the lane, frozen mid-air, speed-ramp; (b) p19 overhead: a ring of crowd, Hari stepping into the empty centre; (c) p23 the roar: low angle on open mouths, Dutch tilt, the wanderer small and silent; (d) p38 God's-eye view of the assembly: rows of seated white heads, one standing boy; (e) p43 from inside the courtyard, the low hole as a blaze of light, every head turned to it.
 
@@ -87,7 +87,7 @@ Then the same frame of the lane, generation after generation: Phule's chain, lin
 | S12 | Lokāyata "definitely pre-Mauryan" | R. S. Sharma, *Śūdras in Ancient India* (Motilal Banarsidass 1958), p. 144 | dating (THINKING) |
 | S13 | The epic's Charvaka: a "Rakshasa" in a mendicant's guise reviles the king; the Brahmins "uttered the sound Hun" and "slew him there (with that very sound)" | *Mahābhārata* 12.39.22-36 (critical text, user's `mbh-12.pdf` pp. 145-147); Ganguli tr., Śānti Parva sect. XXXIX, p. 82, sacred-texts.com/book/the-mahabharata-book-12-santi-parva/section-xxxix | p23 (echo, no caption), p57 |
 | S14 | Babasaheb: "Can anything be more barbarous than preventing a man to grow out of his disability?" | BAWS vol. 7, *Who Were the Shudras?*, p. 63 | p59 |
-| S15 | Babasaheb: "reading and writing has become the right of the high class few and illeteracy has become the destiny of the low class many" | BAWS vol. 3, *Philosophy of Hinduism*, p. 43 | p51-54 (sources panel only) |
+| S15 | Babasaheb: "reading and writing has become the right of the high class few and illeteracy has become the destiny of the low class many" | BAWS vol. 3, *Philosophy of Hinduism*, p. 43 | p51-55 (sources panel only) |
 | S16 | Phule: "For want of education, intellect was lost; for want of intellect, morality was lost; for want of morality, dynamism was lost; for want of dynamism, wealth was lost; for want of wealth the Shudras were degraded... want of education... has caused all these disasters!" (Introduction to *The Cultivator's Whip-Cord*, 6 April 1883) | *Collected Works of Mahatma Jotirao Phule*, Vol. II, Selections, tr. P. G. Patil (Education Dept, Govt of Maharashtra 1991), p. 94; archive.org/details/PARI.collected-works-of-mahatma-jotirao-phule/page/93 | p51-p54 |
 
 Tags: law lines `documented (prescribed)`; the wanderer's ideas `documented-text` (his school), the man `invented`; the market roar `invented` (echo of S13, `tradition`); everything else `invented`; Phule montage = **Phule's reading** shown through invented people. Do **not** quote the Marathi original (not verified); translate Patil's English.
@@ -101,14 +101,14 @@ Key: **L** = LOCKED Hindi (use exactly). **I** = intent (Sonnet writes, max 2 sh
 | 01 | ECU, macro | Molten lac drips from a ladle onto a door frame in Bhima's workshop | **L** T: तुम्हारे कानों पर आज कोई पहरा नहीं। जो चाहो सुनो, जिससे चाहो सीखो। / यह लाख है। लकड़ी पर चढ़ा दो, तो बारिश भीतर नहीं जाती। |
 | 02 | EWS splash, low | River town at dawn; the teacher's courtyard; the neem over the wall | I T: an age when the chant lived only in ears, and new rules were being learned by heart the same way. No year |
 | 03 | Fixed lane view | Hari on his belly at the hole; pups tumbling out of the den | I T: Hari, Bhima's only son, eleven. Sakshi in the den, right ear toward the chant |
-| 04 | ECU hole | Through it: rows of boys, a teacher's raised hand marking the rise of a note | I T: inside, fifteen boys; outside, one |
-| 05 | Insert, long lens | Hari's fingers tapping beats in the dust, lips moving | I T: he didn't just hear; he counted; he knew where the voice would climb. Something in him was growing |
+| 04 | ECU hole | Hari's eye an inch from the one hole (peeping) | I T: he didn't just hear; he counted; he knew where the voice would climb. Something in him was growing |
+| 05 | Insert through the hole | Through it: the boys' backs, the teacher's raised hand marking the rise of a note | I T: inside, fifteen boys; outside, one |
 | 06 | WS, back gate of the courtyard at dusk | Radha takes a leaf-basket of leftover rice, an old mat, worn sandals left by the back gate | **L** T: उस आँगन से जो कुछ इस पार आता, सब उनका था: फटी चटाइयाँ, घिसी चप्पलें, पत्तलों पर बचा भात। / और दीवार के एक छेद से, बची हुई आवाज़। |
 | 07 | Insert, hands | Bhima carving a round stick, arm-length; cart on the shelf behind (no caption) | **L** T: भीमा के हाथ उस आँगन में जा सकते थे। वेदी नापने की शम्या उसी की छेनी गढ़ती थी। |
-| 08 | MS, child height | A pupil, 12, comes out of the gate with the śamyā and sees Hari at the hole | (silence) |
-| 09 | **Signature (a)**: speed-ramp | The śamyā spinning over the lane, frozen mid-air | (silence) |
-| 10 | CU two-shot | It lands at Hari's knees; the pupil points | **L** B (pupil): शम्या भर दूर रह। किताब कहती है, तू मसान है। |
-| 11 | MS, dog height | Sakshi lunges, takes the stick before the pupil can, drops it at Hari's feet; the pupil backs off. Hari turns it over | **L** T: लकड़ी पर बाप की छेनी के निशान थे। |
+| 08 | MS, side-on, child height | A pupil, 12, steps out of the OPEN gate (left) with the śamyā and sees Hari (11) peeping at the hole by the neem (right) | (silence) |
+| 09 | **Signature (a)**: speed-ramp, same side view | The pupil in the open gate has just thrown it: empty arm forward, the śamyā frozen mid-air between gate and neem; a measuring throw, not aimed to hit | (silence) |
+| 10 | Two-shot, same side view | It lands in the dust a hand-width before Hari's knees; Hari is not touched; the pupil (left, by the open gate) points | **L** B (pupil): शम्या भर दूर रह। किताब कहती है, तू मसान है। |
+| 11 | MS, same side view, dog height | Sakshi (beside him since p09) rises and stands over the stick at Hari's feet before the pupil can take it; the pupil (left) backs toward the open gate. Hari turns it over | **L** T: लकड़ी पर बाप की छेनी के निशान थे। |
 | 12 | EWS, golden, low | River ghat: Hari says the line aloud to the water for the first time | **L** T: उस दिन पहली बार वह लय दीवार से नहीं, उसके अपने सीने से उठी। |
 | 13 | MS | A man in a hair blanket in the heat, laughing on the steps | **L** B: W: किसका है यह? / H: उनका। / W: जिसके कान में पड़ गया, उसका। मतलब क्या है इसका? / H: पता नहीं। बस आवाज़ है। / W: तो छिलका तेरे पास है, गिरी उनके पास। |
 | 14 | CU two-shot, at the water | He presses Hari's hand into wet mud | **L** B (W): यह मिट्टी, यह पानी, यह धूप, यह साँस। बस इतना है आदमी: पंडित भी, तू भी। मरेगा तो सब यहीं लौटेगा, समझदार का भी, मूरख का भी। / जो तेरी आँख देखे, तेरा कान सुने, वही ज्ञान। बाक़ी सब किसी का कहा। / और जब कोई कहे "लिखा है", तो पूछना: किसने लिखा? — I T (one line): the town had a word for men like him: लोकायत |
@@ -165,10 +165,10 @@ Key: **L** = LOCKED Hindi (use exactly). **I** = intent (Sonnet writes, max 2 sh
 |---|---|---|---|
 | 50 | Fixed lane view | Bhima pours molten lac into the hole round a brick; Hari plants the śamyā upright on the fresh grave, the folded-ear pup in his arm; lane children carry the other pups away | (silence) |
 | 51 | Same frame, years later | Hari, about 35, at the brazier; never recites; a grown folded-ear dog by the śamyā | **L** T: उस दिन के बाद हरि ने कोई पद नहीं बोला। / विद्या न रही, तो मति गई। |
-| 52 | Same frame | Hari's son, grown, unlettered, signs nothing he can read; the sealed red brick | **L** T: मति न रही, तो नीति गई। नीति न रही, तो गति गई। |
-| 53 | Same frame | A grandson before a creditor's palm-leaf he can't read, the creditor's finger on a line | **L** T: गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए। |
-| 54 | Same frame, the workshop smaller | The red brick, the śamyā, a dog with a folded ear | **L** T: इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था। |
-| 55 | Inside view | Old Vasudatta at dusk touches the sealed red brick from the inside | (silence) |
+| 52 | Inside view | Old Vasudatta at dusk touches the sealed red brick from the inside | (silence) |
+| 53 | Same frame | Hari's son, grown, unlettered, signs nothing he can read; the sealed red brick | **L** T: मति न रही, तो नीति गई। नीति न रही, तो गति गई। |
+| 54 | Same frame | A grandson before a creditor's palm-leaf he can't read, the creditor's finger on a line | **L** T: गति न रही, तो धन गया। धन न रहा, तो शूद्र टूट गए। |
+| 55 | Same frame, the workshop smaller | The red brick, the śamyā, a dog with a folded ear | **L** T: इतने अनर्थ अकेली अविद्या ने किए। फुले ने यही लिखा था। |
 | 56 | MS, child height | Old Hari on his step; granddaughter (7) | **L** B: पोती: बाबा, उधर क्यों नहीं जाते? लिखा है क्या? / हरि: पूछ, किसने लिखा। |
 | 57 | Insert, scribe's hand copying palm-leaf | Honest teller | I T (2-3 lines): the rule is Gautama's, about 2,200 years old, maybe less; it was copied and taught as law for two thousand years. The wanderer's own books are lost; an epic remembered a "Charvaka" as a demon the Brahmins killed with one sound; a 14th-century scholar quoted his school only to refute it ("buffoons, knaves, demons") |
 | 58 | ECU silence | The lac-red brick, grass at its foot | (silence) |

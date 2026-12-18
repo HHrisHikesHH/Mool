@@ -97,6 +97,7 @@ What this means in practice:
   10. **Storytelling checks on every picture:** shot size matches the emotion (`style/cinematography.md` section 8), who stands higher, screen direction against the previous panel, the lit side is the side of hope.
   11. **Red** in Ep 3 only on the lac and the red brick (Ep 1 and 2 accepted small red cloths as accents; Ep 3 is stricter).
   The lint `tools/check-prompt-refs.py style/prompt-pack/ep03` enforces text area, panel job, side rule and hole description.
+- **Edits (user, 2026-12-17):** Edits lower image quality: prefer a fresh re-roll from the updated prompt; allow at most ONE edit pass per image, and only for small fixes (colour, one object, a foot).
 - **Panel count is free** (even 100) as long as the story is superb and never stretched; add a source or figure only if it carries real story impact.
 - **Improvement sheet:** one row per flagged image (id as a direct link to `/art/s1eNN/pNN.webp` on the preview site, problem, fix, paste-ready ChatGPT edit prompt, priority). Repo copy [`story/s1/IMPROVEMENTS.md`](story/s1/IMPROVEMENTS.md) is the one to keep; update it after every batch. Minor errors are fixed later; major (story-changing) at once.
 
@@ -115,6 +116,11 @@ What this means in practice:
 - **Merging and deploy:** the user trusts Claude to merge to `main` and handles nothing in Cloudflare. After every merge, verify the live site actually changed (use the user's built-in browser; the cloud sandbox gets 403 from workers.dev).
 - Plans and story decisions go to the user for approval before text is written. Ask when unsure, with a recommendation. Don't make the user repeat rules: if a new one appears, add it to this file.
 - Preview branch rule: push preview work only to `claude/project-thread-cygvfa` (pushing the same sha to two branches broke its build). Fetch first; other sessions push there too. Every other branch's Cloudflare build shows "failure"; that is expected.
+
+---
+
+### 2.7 THE PANEL PIPELINE (user, 2026-12-17: errors must be impossible; AI-agnostic) **Read [`story/PIPELINE.md`](story/PIPELINE.md) before making ANY image prompt or checking ANY picture.**
+Facts (places, cast, props, per-panel positions, doors, events, years) live in files (`story/world/`, `story/s1/epNN/shots.md`); prompts, QA files and maps are generated from them; `tools/shotcheck.py` fails on contradictions (run `--selftest` first in any new session); no picture is ingested without a passing QA on that exact file (`tools/ingest-gate.py`); at most ONE edit per image, otherwise regenerate; no sheet or prompt is made while its plan or sheet is unapproved. This supersedes hand-written prompts (`tools/ep03-prompts.py`) for any panel that has a record.
 
 ---
 
