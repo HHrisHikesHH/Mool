@@ -119,6 +119,11 @@ What this means in practice:
 
 ---
 
+### 2.7 THE PANEL PIPELINE (user, 2026-12-17: errors must be impossible; AI-agnostic) **Read [`story/PIPELINE.md`](story/PIPELINE.md) before making ANY image prompt or checking ANY picture.**
+Facts (places, cast, props, per-panel positions, doors, events, years) live in files (`story/world/`, `story/s1/epNN/shots.md`); prompts, QA files and maps are generated from them; `tools/shotcheck.py` fails on contradictions (run `--selftest` first in any new session); no picture is ingested without a passing QA on that exact file (`tools/ingest-gate.py`); at most ONE edit per image, otherwise regenerate; no sheet or prompt is made while its plan or sheet is unapproved. This supersedes hand-written prompts (`tools/ep03-prompts.py`) for any panel that has a record.
+
+---
+
 ## 3. Where things are live
 
 | What | URL / place |
