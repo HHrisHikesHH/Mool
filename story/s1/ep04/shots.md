@@ -232,6 +232,7 @@ off.punna: outside the gate, behind the camera
 off.kesi: outside the gate, behind the camera
 off.sakshi4: outside the gate, behind the camera
 light: bleached early dawn, the low sun from the east throwing long shadows across the main road
+at.crowd4: pose=listening-to-the-herald-backs-to-the-far-hall
 caption_sha: 5cab587c
 
 ## p18

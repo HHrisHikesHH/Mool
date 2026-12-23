@@ -407,6 +407,10 @@ def framing(world, shots):
                     E(s, 'E_STACK', f'{near} ({P[near][0]}%, {P[near][1]:.1f} paces) and {far} ({P[far][0]}%, {P[far][1]:.1f} paces) stand in one column: the nearer hides the farther. Move one, or say "overlap: {a} {b} <why>"')
         for e in fig:
             if P[e][0] is not None and (P[e][0] < 6 or P[e][0] > 94) and e not in edge: E(s, 'E_EDGE', f'{e} is at {P[e][0]}%, cut by the edge of the picture; bring it in or say "edge: {e} <why>"')
+        for en in describe(world, s)['ents']:   # a pose that names the camera side must agree with the computed facing
+            pose = en['pose'].lower(); fc = en['facing'].lower()
+            back = re.search(r'backs?-to-(?:the-)?(?:camera|us|viewer)|seen-from-behind', pose); front = re.search(r'(?:toward|facing)-(?:the-)?(?:camera|us|viewer)', pose)
+            if fc and ((back and 'toward' in fc) or (front and 'away' in fc)): E(s, 'E_POSE_FACING', f'{en["id"]}: pose "{en["pose"]}" but the body faces {en["facing"]}; give the pose for this camera')
         for e in vis:
             pt = s.pos[e].get('part', '')
             if pt and pt != 'shadow' and s.size in ('ms', 'ws', 'ews', 'splash'): E(s, 'E_PART', f'{e} is only "{pt}" in a {s.size} shot; a part is for close shots (ins, ecu, cu, mcu)')
