@@ -457,3 +457,21 @@ sees: both
 overhead: yes
 height: high
 note: STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky
+
+## station CG
+place: road5
+sees: both
+u: 48
+v: -3
+face: 180
+fov: 26
+note: on the road a few paces east of the crossroads, behind Revati, looking straight WEST down the road to the town wall and the east gate
+
+## station FG
+place: road5
+sees: both
+u: 993.5
+v: -1.6
+face: 135
+fov: 30
+note: on the near (west) bank of the ford, close by the water, looking NORTH-WEST at the girls at the water's edge

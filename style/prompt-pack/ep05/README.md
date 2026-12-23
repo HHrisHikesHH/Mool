@@ -22,13 +22,13 @@ Send each sheet back to be checked before you go on. A panel made from an unappr
 |---|---|---|
 | [`ref-front5.png`](gen/00-ref-front5.md) | Shrutadeva's house: the front court and the street door | ref-house5, style-s1 (waits for ref-house5) |
 
-## Panels to generate again, and new panels (58)
+## Panels to generate again, and new panels (59)
 
 New chat for each one. Start only when every sheet it attaches is approved.
 
 | Save as | What | Attach, in this order |
 |---|---|---|
-| [`s1e05-p01.png`](gen/s1e05-p01.md) | A child's wrist in thin glossy lac-red bangles gripping the carved frame of the inner doorway (continues Ep 4 p58); the rest of her is in the dark of the house. | ref-house5, ref-cast5, style-s1 (waits for ref-house5, ref-cast5) |
+| [`s1e05-p01.png`](gen/s1e05-p01.md) | A child's wrist in thin glossy lac-red bangles gripping the carved frame of the inner doorway (continues Ep 4 p59); the rest of her is in the dark of the house. | ref-house5, ref-cast5, style-s1 (waits for ref-house5, ref-cast5) |
 | [`s1e05-p02.png`](gen/s1e05-p02.md) | The big house in the north-east quarter on the wedding morning, from high above the street: its long lime-washed front wall, mango-leaf strings over the heavy carved street door, guests crowding in, drummers at the door; a tall man in white at his door receiving them. | ref-front5, ref-cast5, style-s1 (waits for ref-front5, ref-cast5) |
 | [`s1e05-p03.png`](gen/s1e05-p03.md) | From the ground at the mortar's rim, looking up past the stone: Tulsi and Gauri pound paddy, two pestles at opposite ends of their arcs, the women's faces above, the sky. | ref-house5, ref-cast4, style-s1 (waits for ref-house5) |
 | [`s1e05-p04.png`](gen/s1e05-p04.md) | Through the inner doorway, a frame within the frame: Revati, twelve, in bridal cloth and lac bangles, peeks out round the doorframe at the women and the mortar. | ref-house5, ref-cast5, style-s1 (waits for ref-house5, ref-cast5) |
@@ -42,7 +42,7 @@ New chat for each one. Start only when every sheet it attaches is approved.
 | [`s1e05-p12.png`](gen/s1e05-p12.md) | Revati, close, telling her grandmother's story, her eyes bright. | ref-house5, ref-cast5, style-s1 (waits for ref-house5, ref-cast5) |
 | [`s1e05-p13.png`](gen/s1e05-p13.md) | Told-legend splash: Gargi rises alone from a seated assembly, backlit; her long shadow on the floor is an archer's, bow raised. | style-s1 |
 | [`s1e05-p14.png`](gen/s1e05-p14.md) | Revati's hands and Gauri's on one pestle, close. | ref-house5, ref-cast5, style-s1 (waits for ref-house5, ref-cast5) |
-| [`s1e05-p15.png`](gen/s1e05-p15.md) | The burning ground at the river bend in the rain: a pyre smoking in the drizzle; Punna small beside it with his long pole; a white-clad group walking back toward the town. | ref-ground4, ref-cast4, style-s1 |
+| [`s1e05-p15.png`](gen/s1e05-p15.md) | The burning ground at the river bend in the rain: a pyre smoking in the drizzle; Punna small beside it with his long pole, Kesi a step behind him watching; a white-clad group walking back toward the town. | ref-ground4, ref-cast4, style-s1 |
 | [`s1e05-p16.png`](gen/s1e05-p16.md) | In the bride's room Subhadra slides the lac bangles off Revati's wrists into a brass bowl. | ref-house5, ref-cast5, style-s1 (waits for ref-house5, ref-cast5) |
 | [`s1e05-p17.png`](gen/s1e05-p17.md) | From the dark inner passage, past Subhadra's shoulder: the men of the house sit in a lamp-lit ring in the front court; a gap in the ring nearest us, where no woman sits. | ref-front5, ref-cast5, style-s1 (waits for ref-front5, ref-cast5) |
 | [`s1e05-p18.png`](gen/s1e05-p18.md) | Low, lamp from below: Bhavadatta counts on his fingers like a grain-keeper. | ref-front5, ref-cast5, style-s1 (waits for ref-front5, ref-cast5) |
@@ -76,16 +76,17 @@ New chat for each one. Start only when every sheet it attaches is approved.
 | [`s1e05-p46.png`](gen/s1e05-p46.md) | Tulsi's face, close. | ref-road5, ref-cast4, style-s1 (waits for ref-road5) |
 | [`s1e05-p47.png`](gen/s1e05-p47.md) | The men stare; Sakshi at Tulsi's leg, hackles up; Kesi steps onto the road; Gauri holds her mother's cloth. | ref-sakshi4, ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
 | [`s1e05-p48.png`](gen/s1e05-p48.md) | Low: Bhavadatta's own foot tips the pot; the water runs into the dust. | ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
-| [`s1e05-p49.png`](gen/s1e05-p49.md) | The household walks back toward the east gate, frame-LEFT; the dark water in the dust at the crossroads; Revati still standing. | ref-sakshi4, ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
+| [`s1e05-p49.png`](gen/s1e05-p49.md) | From behind Revati: she stands still in the foreground, her back to us; far down the road the white backs of the household go in through the east gate; the dark water in the dust beside her. | ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
 | [`s1e05-p50.png`](gen/s1e05-p50.md) | Kesi takes Bhuri's shawl off her own shoulders and puts it round Revati. | ref-sakshi4, ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
 | [`s1e05-p51.png`](gen/s1e05-p51.md) | Madhu's house at night: Tulsi home, sitting by the grinding stone; Madhu at the lamp, moving to sit down beside her. | ref-lane4, ref-cast4, style-s1 |
 | [`s1e05-p52.png`](gen/s1e05-p52.md) | Lateral, dawn, on the east road, moving frame-RIGHT: the nun, Revati in the shawl, Kesi, Gauri, and Sakshi limping a little. | ref-sakshi4, ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
-| [`s1e05-p53.png`](gen/s1e05-p53.md) | At the ford's edge Kesi asks the nun; the nun answers. | ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
-| [`s1e05-p54.png`](gen/s1e05-p54.md) | Crane-up: Revati and the nun crossing the wide ford eastward, small in the water; Kesi and Gauri on the near bank; Sakshi at the water's edge, right ear up; the widest sky of the season. | ref-sakshi4, ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
-| [`s1e05-p55.png`](gen/s1e05-p55.md) | Honest panel: the empty mortar in the back court, the pestles leaning against it; nobody. | ref-house5, style-s1 (waits for ref-house5) |
-| [`s1e05-p56.png`](gen/s1e05-p56.md) | Honest panel: the dry crossroads, the dark patch where the water fell, the pot lying on its side; nobody. | ref-road5, style-s1 (waits for ref-road5) |
-| [`s1e05-p57.png`](gen/s1e05-p57.md) | The road east in full morning, empty, to the horizon. | ref-road5, style-s1 (waits for ref-road5) |
-| [`s1e05-p58.png`](gen/s1e05-p58.md) | At dog height: Sakshi at the ford's edge looking east along the road over the water. | ref-sakshi4, ref-road5, style-s1 (waits for ref-road5) |
+| [`s1e05-p53.png`](gen/s1e05-p53.md) | At the water's edge Gauri presses a small cloth knot of parched grain into Revati's hands; their four hands on the knot, close, like the two girls' hands on one pestle (p14); Kesi and the nun a little way off. | ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
+| [`s1e05-p54.png`](gen/s1e05-p54.md) | At the ford's edge Kesi asks the nun; the nun answers; at her last words Kesi has turned her head to look back west, toward a thin smoke far behind over the fields, where her father is. | ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
+| [`s1e05-p55.png`](gen/s1e05-p55.md) | Crane-up: Revati and the nun crossing the wide ford eastward, small in the water; Kesi and Gauri on the near bank; Sakshi at the water's edge, right ear up; the widest sky of the season. | ref-sakshi4, ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
+| [`s1e05-p56.png`](gen/s1e05-p56.md) | Honest panel: the empty mortar in the back court, the pestles leaning against it; nobody. | ref-house5, style-s1 (waits for ref-house5) |
+| [`s1e05-p57.png`](gen/s1e05-p57.md) | Honest panel: the dry crossroads, the dark patch where the water fell, the pot lying on its side; nobody. | ref-road5, style-s1 (waits for ref-road5) |
+| [`s1e05-p58.png`](gen/s1e05-p58.md) | The road east in full morning, empty, to the horizon. | ref-road5, style-s1 (waits for ref-road5) |
+| [`s1e05-p59.png`](gen/s1e05-p59.md) | At dog height: Sakshi at the ford's edge looking east along the road over the water. | ref-sakshi4, ref-road5, style-s1 (waits for ref-road5) |
 
 ## Kept as they are (0)
 

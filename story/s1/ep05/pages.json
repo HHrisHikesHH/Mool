@@ -13,7 +13,7 @@
    "who": [
     ""
    ],
-   "brief": "ECU: a child's wrist in glossy lac-red bangles gripping a carved doorframe (continues Ep 4 p58)",
+   "brief": "ECU: a child's wrist in glossy lac-red bangles gripping a carved doorframe (continues Ep 4 p59)",
    "image": "none",
    "tags": [
     "invented"
@@ -47,12 +47,15 @@
    "scene": "1.3",
    "kind": "scene",
    "text": [
-    "पिछले आँगन में धान कुटता था। दो मूसल बारी-बारी गिरते: तुलसी का, फिर गौरी का।"
+    "पिछले आँगन में धान कुटता था। दो मूसल बारी-बारी गिरते: तुलसी का, फिर गौरी का।",
+    "कूटे हुए धान में से एक सेर तुलसी की मज़दूरी थी। मधु के घर का चूल्हा उसी से जलता था।"
    ],
    "voices": [
+    "narrator",
     "narrator"
    ],
    "who": [
+    "",
     ""
    ],
    "brief": "Station K3, low at the mortar's rim looking up past the stone (signature a): Tulsi and Gauri pound paddy, two pestles at opposite ends of their arcs, faces above, sky",
@@ -362,17 +365,20 @@
    "kind": "scene",
    "text": [
     "बरसात में बुख़ार आया। सोमदत्त सात दिन में चला गया।",
-    "उसे पूरबी फाटक से ले जाया गया। चिता पर आख़िरी हाथ पुन्ना के थे।"
+    "उसे पूरबी फाटक से ले जाया गया। चिता पर आख़िरी हाथ पुन्ना के थे।",
+    "केसी बाप के पीछे खड़ी देखती रही।"
    ],
    "voices": [
+    "narrator",
     "narrator",
     "narrator"
    ],
    "who": [
     "",
+    "",
     ""
    ],
-   "brief": "EWS, rain: the burning ground at the bend; a pyre in the drizzle; Punna small with a pole; a white-clad group walks back toward the east road",
+   "brief": "EWS, rain: the burning ground at the bend; a pyre in the drizzle; Punna small with a pole, Kesi a step behind him watching; a white-clad group walks back toward the east road",
    "image": "none",
    "tags": [
     "documented-prescribed",
@@ -1069,12 +1075,15 @@
    "scene": "4.2",
    "kind": "scene",
    "text": [
-    "शाम को, क़स्बे के बाहर, पूरबी फाटक के चौराहे पर, पानी से भरा एक घड़ा रखा गया।"
+    "शाम को, क़स्बे के बाहर, पूरबी फाटक के चौराहे पर, पानी से भरा एक घड़ा रखा गया।",
+    "केसी को गौरी बुला लाई थी।"
    ],
    "voices": [
+    "narrator",
     "narrator"
    ],
    "who": [
+    "",
     ""
    ],
    "brief": "EWS, dusk, the crossroads outside the east gate: the household (Bhavadatta, Shrutadeva, Subhadra veiled, a priest) on the gate side; the pot on the road's centre line; Tulsi brought with Gauri; Revati apart with a small bundle; Kesi arriving by the outer road from the south in Bhuri's shawl; Sakshi",
@@ -1276,18 +1285,18 @@
    "scene": "5.2",
    "kind": "scene",
    "text": [
-    "उधर हम कहाँ होंगे?",
-    "जहाँ सब बैठते हैं।"
+    "अम्मा ने भेजा है।",
+    "कपड़े की पोटली में मुट्ठी भर भुना धान था।"
    ],
    "voices": [
     "people",
-    "people"
+    "narrator"
    ],
    "who": [
-    "केसी",
-    "भिक्षुणी"
+    "गौरी",
+    ""
    ],
-   "brief": "Two-shot at the ford: Kesi to the nun",
+   "brief": "MS at the water's edge: Gauri presses a small cloth knot of parched grain into Revati's hands; their four hands on the knot (echo of p14); Gauri's goodbye",
    "image": "none",
    "tags": [
     "invented"
@@ -1297,6 +1306,33 @@
   },
   {
    "id": "p54",
+   "scene": "5.2",
+   "kind": "scene",
+   "text": [
+    "उधर हम कहाँ होंगे?",
+    "जहाँ सब बैठते हैं।",
+    "बाबा से पूछकर आऊँगी।"
+   ],
+   "voices": [
+    "people",
+    "people",
+    "people"
+   ],
+   "who": [
+    "केसी",
+    "भिक्षुणी",
+    "केसी"
+   ],
+   "brief": "Two-shot at the ford: Kesi to the nun; at her last line Kesi looks back west, toward a thin smoke far behind over the fields, where her father is",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p55",
    "scene": "5.3",
    "kind": "silence",
    "text": [],
@@ -1311,7 +1347,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p55",
+   "id": "p56",
    "scene": "5.4",
    "kind": "scene",
    "text": [
@@ -1349,7 +1385,7 @@
    "note": "गीत: थेरीगाथा 1.11। पत्थर: मथुरा का कुषाण-कालीन लेख, Epigraphia Indica खंड 8 (1905–06), पृ. 182; हम उसके साल को ईस्वी में नहीं बदलते। नियम: भिक्खुनी पाचित्तिय 80। रेवती और उसके माँ-बाप हमारी रचना हैं।"
   },
   {
-   "id": "p56",
+   "id": "p57",
    "scene": "5.5",
    "kind": "scene",
    "text": [
@@ -1389,7 +1425,7 @@
    "note": "बाबासाहेब का हिसाब: ‘Castes in India’ (1916), Writings and Speeches खंड 1, पृ. 11; मनु की बात: खंड 3, पृ. 431। दोनों उनकी पढ़त हैं। उलटे घड़े की क्रिया मनुस्मृति 11.183–184 में बहिष्कृत के लिए है; उसे एक विधवा पर लगाना हमारी रचना है। हिंदी भावानुवाद हमारे हैं।"
   },
   {
-   "id": "p57",
+   "id": "p58",
    "scene": "5.6",
    "kind": "scene",
    "text": [
@@ -1427,7 +1463,7 @@
    "note": "कबीर की पंक्तियाँ श्री गुरु ग्रंथ साहिब, अंग 324 (राग गौड़ी, कबीर) में हैं; कबीर के सटीक साल परंपरा के हैं, इसलिए हम केवल ‘हज़ार बरस से भी बाद’ कहते हैं। बाबासाहेब की पंक्ति ‘Castes in India’ (Indian Antiquary XLVI, मई 1917, पृ. 91) की है। हिंदी भावानुवाद हमारे हैं।"
   },
   {
-   "id": "p58",
+   "id": "p59",
    "scene": "5.7",
    "kind": "scene",
    "text": [

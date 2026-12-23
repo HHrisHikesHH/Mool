@@ -272,14 +272,16 @@ off.crowd4: inside the gate, out of frame
 caption_sha: ab6ac77c
 
 ## p21
-station: HP
+station: CF
 size: ms
 caption_ref: p21
-beat: The herald from below again, shouting the next order, drumstick raised.
-job: the trap, planted; the one thing at a glance: the raised drumstick
-at.herald: pose=shouting-drumstick-raised face=camera
-off.brokenpot: in Punna's hand outside the gate, too small to read
-off.crowd4: around and behind the camera
+beat: The faces that hear it: outside the gate Punna and Kesi look up at the gate while the herald's next order comes over it; Sakshi beside Kesi.
+job: the trap, planted, heard by the people it is for; the one thing at a glance: two upturned faces on the road
+at.punna: pose=standing-the-broken-pot-hanging-from-his-hand-looking-up-at-the-gate face=sgate
+at.kesi: pose=standing-her-counting-hand-dropped-looking-up-at-the-gate face=sgate
+at.sakshi4: pose=sitting-ears-up face=sgate
+off.herald: on his platform inside the gate, behind the camera; only his voice reaches them
+off.crowd4: inside the gate, behind the camera
 caption_sha: 72e9dfb1
 
 ## p22
@@ -633,27 +635,43 @@ show: two big black shadows on the wall: a man's raised arm with a stick, and a 
 caption_sha: 2560dd08
 
 ## p47
-station: LSW
-light: night; Madhu's lamp lights his face and the dog; torchlight from up the lane
+scene: new
+station: MD
 size: ms
+light: night; torchlight from the lane falls in thin stripes through the gaps of the plank door; the small clay lamp in Tulsi's hand
 caption_ref: p47
-beat: Sakshi still in her place, her RIGHT foreleg lifted off the ground; Madhu has come out of his door with a lamp and walks past her to the front of the body.
-job: a decent man finds his feet; the one thing at a glance: a lamp held high in front of the body
-enter: madhu from=workshop
-enter: lamp_m from=madhu
-at.madhu: pos=-23,0.4 pose=walking-holding-a-lamp-high face=mouth
-at.lamp_m: pos=-23,0.4 pose=held carried_by=madhu
-at.sakshi4: pose=standing-right-foreleg-lifted face=mouth
-off.torchmen: further up the lane to the right, out of frame; their torchlight falls on the scene
-show: Sakshi's RIGHT foreleg held up off the ground (no blood, no wound shown)
-caption_sha: 7ffb04e6
+beat: Inside Madhu's house: Madhu stands behind his own shut plank door, one hand on the wooden bar; Tulsi holds out the lit clay lamp to him. Silent.
+job: a man's choice and a woman's first act; the one thing at a glance: the lamp held out toward the hand on the bar
+at.madhu: pos=0.1,-2.6 pose=standing-at-the-shut-door-one-hand-on-the-wooden-bar-head-turned-to-her face=tulsi
+at.tulsi: pos=0.7,-1.7 pose=standing-holding-out-the-lit-clay-lamp-to-him face=madhu age=30
+at.lamp_m: pos=0.7,-1.7 pose=held carried_by=tulsi
+show: the lamp in Tulsi's outstretched hand and Madhu's hand on the door bar, both readable; nothing red
+caption_sha: 97d170e1
 
 ## p48
+scene: new
+station: LM
+size: ms
+light: night; Madhu's lamp lights his face and the body behind him; torchlight from behind the camera
+caption_ref: p48
+beat: Seen from the torches: Madhu walks toward us holding his lamp high, in front of the body on Punna's shoulder; Sakshi in front of them, her RIGHT foreleg lifted off the ground.
+job: a decent man finds his feet; the one thing at a glance: a lamp held high in front of the body
+at.madhu: pos=-23.5,0.3 pose=walking-toward-us-holding-a-lamp-high face=camera age=35
+at.lamp_m: pos=-23.5,0.3 pose=held carried_by=madhu
+at.punna: pos=-25.6,0 pose=walking-the-wrapped-body-on-his-shoulder face=camera
+at.bhuri: pos=-25.6,0 pose=wrapped-body-on-his-shoulder carried_by=punna
+at.sakshi4: pos=-21.8,-0.4 pose=standing-right-foreleg-lifted face=camera
+at.torchmen: pos=-15,0 pose=holding-torches face=madhu
+off.torchmen: behind the camera; only their torchlight falls on the three
+show: Sakshi's RIGHT foreleg held up off the ground (no blood, no wound shown); Madhu's lamp high, in front of the body
+caption_sha: 7ffb04e6
+
+## p49
 scene: new
 station: GL
 light: night; the gate torch, Madhu's lamp and the torches behind them
 size: ws
-caption_ref: p48
+caption_ref: p49
 beat: Out through the wicket in the shut south gate: Madhu first with the lamp, Punna with the body on his shoulder, Sakshi last, limping; behind them men with torches, one spitting.
 job: out by the gate of the Shudra dead; the one thing at a glance: the little procession going out of the gate
 state.sgate: shut
@@ -666,14 +684,14 @@ at.sakshi4: pos=0.2,4.6 pose=limping-right-foreleg-held-up face=sgate_in
 at.torchmen: pos=-1,10 pose=standing-with-torches-one-spitting face=punna
 caption_sha: ab05db8e
 
-## p49
+## p50
 scene: new
 station: O
 size: ws
 year: 0.006
 sun: east
 light: grey dawn
-caption_ref: p49
+caption_ref: p50
 beat: Grey dawn on the burning ground: the pyre stacked, thick logs below and thin above, Bhuri's wrapped body on it; Punna and Madhu by it; Kesi near the huts; Gauri sits on the slope above (she followed them out).
 job: the wood comes home; the one thing at a glance: the stacked pyre
 at.bhuri: pos=pyre pose=lying-wrapped-on-the-pyre
@@ -684,11 +702,11 @@ at.gauri: pos=-25,-128 pose=sitting-on-the-slope face=pyre age=10
 at.sakshi4: pos=pyre+4,2 pose=lying-licking-her-right-foreleg face=pyre
 caption_sha: 409c86be
 
-## p50
+## p51
 scene: new
 station: OPc
 size: ecu
-caption_ref: p50
+caption_ref: p51
 beat: Extreme close: a short burning stick held between Punna's ash-grey hand with the iron ring and Madhu's calloused hand; their fingertips touching on it.
 job: one touch; the one thing at a glance: two fingertips meeting on the burning stick
 at.punna: pos=-34.4,-139.5 pose=holding-out-a-burning-stick face=madhu
@@ -698,38 +716,39 @@ at.bhuri: pos=pyre pose=lying-wrapped-on-the-pyre
 show: only the two hands, the iron ring on Punna's RIGHT wrist and the stick fill the frame; the pyre is a dark blur behind
 caption_sha: 237b9b16
 
-## p51
+## p52
 scene: new
 station: X
 size: ews
 light: early morning, smoke against a pale sky
-caption_ref: p51
+caption_ref: p52
 beat: The same frame as p07: the pyre burns and a column of smoke rises from the river bend; two tiny figures by it.
 job: the ring of the episode; the one thing at a glance: the smoke column
 at.punna: pos=pyre+1,1 pose=standing face=pyre
 at.madhu: pos=pyre+-1,2 pose=standing face=pyre
 scene_note: frame it exactly like p07 (same lens, same horizon)
-caption_sha: 7c18f567
+caption_sha: 43657726
 
-## p52
+## p53
 scene: new
 station: OR
 size: ws
 sun: east
 light: sunrise, gold light low across the water
-caption_ref: p52
-beat: Madhu waist-deep in the river scrubbing his right wrist; Punna sitting on the bank with his back to the river, facing the burning pyre; the smoke column between them.
-job: the graded wound and the higher dignity; the one thing at a glance: one man scrubbing, one man's turned back
+caption_ref: p53
+beat: Madhu waist-deep in the river scrubbing his right wrist; Punna sitting on the bank with his back to the river; Kesi beside her father NOT turned away, standing, watching Madhu scrub; the smoke column between them.
+job: the graded wound, and a girl who will not look away; the one thing at a glance: the scrubbing man, the turned back, and the girl who watches
 at.madhu: pos=-41,-153 pose=waist-deep-scrubbing-his-right-wrist-wet-hair face=camera
 at.punna: pos=-26,-147 pose=sitting-on-the-bank-his-back-to-the-river face=away
-caption_sha: 2f0069e8
+at.kesi: pos=-28.5,-148.2 pose=standing-on-the-bank-watching-him-steadily face=madhu age=12
+caption_sha: dda3f556
 
-## p53
+## p54
 scene: new
 station: OHc
 light: early morning, clear
 size: ms
-caption_ref: p53
+caption_ref: p54
 beat: By the huts Kesi packs river mud on Sakshi's right shoulder and asks her father her question; Punna beside them.
 job: the question with no answer; the one thing at a glance: a girl's muddy hand on the dog's shoulder, the father silent
 at.kesi: pos=-18.5,-136 pose=kneeling-packing-mud-on-the-dog face=punna age=12
@@ -737,10 +756,10 @@ at.sakshi4: pos=-18,-136.6 pose=lying-mud-on-her-right-shoulder face=kesi
 at.punna: pos=-17.2,-135.2 pose=crouching-beside-them face=kesi
 caption_sha: 3b5df9b1
 
-## p54
+## p55
 station: OHc
 size: ins
-caption_ref: p54
+caption_ref: p55
 beat: Insert: Kesi puts Bhuri's undyed shawl with its dark-grey border round her own shoulders.
 job: the garment of the dead, given as love; the one thing at a glance: the dark-grey border on the girl's shoulders
 at.kesi: pose=wrapping-bhuri's-shawl-round-her-shoulders face=camera
@@ -748,26 +767,26 @@ off.punna: beside her, out of the close frame
 off.sakshi4: lying at her knee, out of the close frame
 caption_sha: 97d170e1
 
-## p55
+## p56
 scene: new
 station: I4
 size: ins
 sun:
 light: a single shaft of dusty light from a high window
-caption_ref: p55
+caption_ref: p56
 beat: An empty timber hall: a tied palm-leaf bundle on a low wooden stand in a shaft of dusty light.
 job: the trap is in the text itself; the one thing at a glance: the bundle alone in the light
 at.palmleaf: pos=standpost pose=standing
 caption_sha: 65f8b6e9
 
-## p56
+## p57
 scene: new
 station: FX
 size: ws
 year: 200
 sun: east
 light: morning, a larger city
-caption_ref: p56
+caption_ref: p57
 beat: About two centuries later at a larger city's gate: a monk seen from behind watches a man in grey enter striking two pieces of wood together; people step away; a folded-ear dog at the man's heel.
 job: written, then seen; the one thing at a glance: the crowd stepping away from the man with the wood
 at.faxian: pos=0,-8 pose=standing-back-to-camera face=citygate
@@ -777,7 +796,7 @@ at.sakshi_fx: pos=citygate+1.8,-1.5 pose=walking face=camera
 at.faxcrowd: pos=citygate+-2,0 pose=stepping-aside
 caption_sha: 3692a1ce
 
-## p57
+## p58
 scene: new
 station: O
 size: ws
@@ -785,21 +804,21 @@ year: 0.006
 flashback: yes
 sun: west
 light: dusk of day two, the cooled pyre, low light
-caption_ref: p57
+caption_ref: p58
 beat: Dusk on the burning ground: the cooled pyre platform; the huts; Kesi sitting in Bhuri's shawl; Sakshi lying against her, mud on her right shoulder.
 job: the ring back to the opening; a name kept; the one thing at a glance: a girl in a dead woman's shawl, the dog against her
 at.kesi: pos=pyre+5,3 pose=sitting-in-bhuri's-shawl face=pyre age=12
 at.sakshi4: pos=pyre+5.8,2.6 pose=lying-against-her-mud-on-right-shoulder face=pyre
 caption_sha: d83238a1
 
-## p58
+## p59
 scene: new
 station: KD
 size: ws
 year: 0.02
 light: dusk, lamps inside the house
 red: the ONLY red in the whole picture is the thin lac bangles on the child's wrist far inside; every cloth, flame and wall is free of red (lamp flames are amber gold).
-caption_ref: p58
+caption_ref: p59
 beat: A few days later, in the north quarter: wedding drums; Tulsi with a pestle on her shoulder at the narrow servants' door of a big house; far inside on the carved inner doorframe, a child's wrist in thin lac-red bangles.
 job: hook: a house, a child bride, a pestle; the one thing at a glance: the red bangles on the small wrist far inside
 at.tulsi: pos=servdoor+1.2,0.2 pose=standing-pestle-on-her-shoulder face=servdoor

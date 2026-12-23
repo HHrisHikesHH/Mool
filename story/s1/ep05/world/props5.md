@@ -44,3 +44,8 @@ poses: held, leaning
 name: the grinding stone
 size: a flat grinding stone with a round stone roller
 poses: standing
+
+## prop grainknot
+name: the knot of grain
+size: a small undyed cloth knot holding a fistful of parched rice, the size of a fist
+poses: held

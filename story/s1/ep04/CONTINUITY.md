@@ -1,5 +1,7 @@
 # Ep 4 continuity ledger (standing rule: check every picture against this before ingesting)
 
+> **v3.1 renumbering (2026-12-23):** one panel was inserted (Ep 4: new p47; Ep 5: new p53). Panel numbers below that are at or after the insertion are one lower than the live pages.json. See THINKING.md, v3.1.
+
 Copied from `PLAN-v3.md` sections 6 and 7 on 2026-12-18. If a picture or a prompt disagrees with this file, the picture or prompt is wrong. Panel numbers match `pages.json`.
 
 ## 6. Fixed map (draw this once as a sheet: `ref-town4`)

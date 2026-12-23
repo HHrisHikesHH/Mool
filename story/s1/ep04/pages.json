@@ -493,7 +493,7 @@
     "मुनादी वाला",
     "मुनादी वाला"
    ],
-   "brief": "MS, low: the herald, next order",
+   "brief": "MS, outside the gate: the faces that hear it: Punna and Kesi on the road, looking up at the gate, the herald's voice coming over it; Sakshi beside Kesi",
    "image": "none",
    "tags": [
     "documented-prescribed",
@@ -1075,6 +1075,21 @@
   {
    "id": "p47",
    "scene": "5.15",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "MS, night, inside Madhu's house: Madhu stands behind his own shut plank door, one hand on the wooden bar; torchlight from the lane through the gaps; Tulsi holds out the lit clay lamp to him (silent: his choice, and her first act)",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p48",
+   "scene": "5.15",
    "kind": "scene",
    "text": [
     "रास्ता दो। यह मेरी अम्मा है।",
@@ -1097,7 +1112,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p48",
+   "id": "p49",
    "scene": "5.16",
    "kind": "scene",
    "text": [
@@ -1128,7 +1143,7 @@
    "note": "मनुस्मृति 5.92 (ब्यूलर, 1886): मरे हुए शूद्र को नगर के दक्षिणी फाटक से बाहर ले जाया जाए; द्विजों को पश्चिमी, उत्तरी या पूर्वी से। भूरी का इसी फाटक से जाना उसी विधान के अनुसार है; बाक़ी दृश्य हमारी रचना है।"
   },
   {
-   "id": "p49",
+   "id": "p50",
    "scene": "6.1",
    "kind": "scene",
    "text": [
@@ -1149,7 +1164,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p50",
+   "id": "p51",
    "scene": "6.2",
    "kind": "scene",
    "text": [
@@ -1173,16 +1188,19 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p51",
+   "id": "p52",
    "scene": "6.3",
    "kind": "scene",
    "text": [
-    "धुआँ उठा, नदी के उसी मोड़ से।"
+    "धुआँ उठा, नदी के उसी मोड़ से।",
+    "गली में उस सुबह किसी ने किसी से कुछ नहीं कहा। मुर्दा उठ चुका था।"
    ],
    "voices": [
+    "narrator",
     "narrator"
    ],
    "who": [
+    "",
     ""
    ],
    "brief": "EWS, station O: the pyre burns; the smoke column rises from the bend, the same frame as p07",
@@ -1194,12 +1212,12 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p52",
+   "id": "p53",
    "scene": "6.4",
    "kind": "scene",
    "text": [
     "फिर मधु नदी में उतरा और कलाई रगड़ने लगा, वहीं, जहाँ उँगलियाँ छुई थीं। बहुत देर।",
-    "पुन्ना किनारे बैठा रहा, नदी की ओर पीठ करके, ताकि मधु को यह न लगे कि कोई देख रहा है।"
+    "पुन्ना किनारे बैठा रहा, नदी की ओर पीठ करके। केसी ने पीठ नहीं फेरी।"
    ],
    "voices": [
     "narrator",
@@ -1209,7 +1227,7 @@
     "",
     ""
    ],
-   "brief": "WS, sunrise (signature e): Madhu waist-deep scrubbing his RIGHT wrist; Punna on the bank with his back to the river, facing the pyre; the smoke column between them",
+   "brief": "WS, sunrise (signature e): Madhu waist-deep scrubbing his RIGHT wrist; Punna on the bank with his back to the river, facing the pyre; Kesi beside him NOT turned away, watching Madhu scrub; the smoke column between them",
    "image": "none",
    "tags": [
     "documented-prescribed",
@@ -1225,7 +1243,7 @@
    "note": "मनुस्मृति 5.85 (ब्यूलर, 1886): चांडाल या शव को छूने पर स्नान से शुद्धि। मधु का यह करना और पुन्ना का पीठ फेरना हमारी रचना है।"
   },
   {
-   "id": "p53",
+   "id": "p54",
    "scene": "6.5",
    "kind": "scene",
    "text": [
@@ -1249,7 +1267,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p54",
+   "id": "p55",
    "scene": "6.6",
    "kind": "silence",
    "text": [],
@@ -1264,7 +1282,7 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p55",
+   "id": "p56",
    "scene": "6.7",
    "kind": "scene",
    "text": [
@@ -1303,7 +1321,7 @@
    "note": "तारीख़: ओलिवेल (2005, भूमिका, पृ. 25) मनुस्मृति को ईसा के बाद दूसरी-तीसरी सदी में रखते हैं; बाबासाहेब (खंड 3, पृ. 240) ‘after 185 B.C.’ मानते थे: यह उनकी अपनी पढ़त है। दोनों श्लोक मनुस्मृति 10.54 और 10.55 हैं (ब्यूलर, 1886), एक के बाद एक।"
   },
   {
-   "id": "p56",
+   "id": "p57",
    "scene": "6.8",
    "kind": "scene",
    "text": [
@@ -1333,7 +1351,7 @@
    "note": "फ़ाहियान (399–414 ई.) ने जो देखा, वह जेम्स लेग (ऑक्सफ़र्ड, 1886) के अनुवाद, अध्याय XVI, पृ. 43 में है: चांडाल बस्ती से अलग रहते हैं और शहर के फाटक या बाज़ार में लकड़ी बजाकर अपने आने की सूचना देते हैं। दृश्य में पात्र हमारी रचना हैं; कुत्ते का मुड़ा कान उस डोर का निशान है।"
   },
   {
-   "id": "p57",
+   "id": "p58",
    "scene": "6.9",
    "kind": "scene",
    "text": [
@@ -1365,7 +1383,7 @@
    "note": "बाबासाहेब आंबेडकर, ‘Waiting for a Visa’, Writings and Speeches खंड 12, पृ. 663: अछूतों के बारे में, कि वे गाँव को अपना घर मानते हैं और फिर भी न किसी को छूते हैं, न कोई उन्हें छूता है। हिंदी भावानुवाद हमारा है।"
   },
   {
-   "id": "p58",
+   "id": "p59",
    "scene": "6.10",
    "kind": "scene",
    "text": [

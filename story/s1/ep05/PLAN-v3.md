@@ -1,5 +1,7 @@
 # Ep 5 plan v3: Whose (Season 1 finale; for approval, nothing written yet)
 
+> **v3.1 renumbering (2026-12-23):** one panel was inserted (Ep 4: new p47; Ep 5: new p53). Panel numbers below that are at or after the insertion are one lower than the live pages.json. See THINKING.md, v3.1.
+
 Status: Opus story plan, 2026-12-18. Supersedes `PLAN-v2.md` (*दो तीर*), whose shape repeated Ep 3 almost beat for beat. After approval a Sonnet session writes the Hindi **from this file only**: lines marked **L** are LOCKED and must be used word for word; lines marked **I** are intent. Images after the text is approved. Built on revised Ep 3 and on Ep 4 `PLAN-v3.md`.
 
 Title (recommended): **किसकी / Whose**. Alternatives: **अपनी / Her Own**, **उलटा घड़ा / The Overturned Pot** (gives away the climax).

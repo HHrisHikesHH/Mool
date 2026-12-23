@@ -66,3 +66,9 @@ The same week: the house of the man who read the book marries its son to a child
 | 56 | the folded-ear dog at the heel of the man striking wood | Sakshi's line among the people Faxian saw, about 400 CE: a door for any pilgrim spin-off |
 | 14, 29, 49 | carpenters' wood that ends on the burners' pyres | the artisan saints (Basavanna's Sharanas; Kabir the weaver, Ep 5's close) |
 | 57 | "never touch nor be touched" | Ep 16, Babasaheb's own childhood |
+
+## v3.1 (2026-12-23): the critic's gaps the owner approved
+- **Madhu's choice is now on the page (gap 3).** New silent p47: Madhu behind his own shut door, hand on the bar, Tulsi holding out the lamp to him. It is his decision and her first act, so her "no" in Ep 5 grows from something. Old p47-p58 are now p48-p59.
+- **Kesi does not look away (gap 5).** p53: Punna keeps his back to the river; Kesi does not. Her question at p54 ("हम कहाँ थे?") now comes out of what she saw. The line "ताकि मधु को यह न लगे कि कोई देख रहा है" is gone: it asked the insulted man to protect the feelings of the man insulting him.
+- **The lane knew (gap 5).** p52 adds: "गली में उस सुबह किसी ने किसी से कुछ नहीं कहा। मुर्दा उठ चुका था।" They needed the law broken, and they knew it.
+- **p21 is now the faces that hear the order** (Punna and Kesi on the road, looking up at the gate), not the herald again. p48 (Madhu with the lamp) is restaged from the torch-bearers' side so the lamp is in front of the body, with Punna and the body in frame.

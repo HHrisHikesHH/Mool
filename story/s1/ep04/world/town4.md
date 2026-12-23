@@ -619,3 +619,30 @@ sees: both
 overhead: yes
 height: high
 note: STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky
+
+## station CF
+place: ground
+sees: both
+u: 0
+v: -6.5
+face: 270
+fov: 30
+note: on the road just outside the gate, back to the gate, looking SOUTH at the faces of the people standing on the road
+
+## station LM
+place: lane4
+sees: both
+u: -17
+v: 0.2
+face: 180
+fov: 25
+note: in the lane among the torch-bearers, looking WEST down the lane toward the dead end: whoever comes toward the torches walks straight at us
+
+## station MD
+place: madhuhouse
+sees: both
+u: 2
+v: -2.2
+face: 178
+fov: 35
+note: inside Madhu's one room, by the wall, looking WEST along the plank door to the lane: the door and whoever stands at it, side-on

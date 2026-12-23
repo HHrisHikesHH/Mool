@@ -1,5 +1,7 @@
 # Ep 4 plan v3: Their Wealth (for approval, nothing written yet)
 
+> **v3.1 renumbering (2026-12-23):** one panel was inserted (Ep 4: new p47; Ep 5: new p53). Panel numbers below that are at or after the insertion are one lower than the live pages.json. See THINKING.md, v3.1.
+
 Status: Opus story plan, 2026-12-18. Supersedes `PLAN-v2.md` (v2's text and pack were written before Ep 3 was revised; they repeat Ep 3's devices and are kept only for history). After approval a Sonnet session writes the Hindi **from this file only**: lines marked **L** are LOCKED and must be used word for word; lines marked **I** are intent. Images come after the text is approved. Built on the revised Ep 3 (`story/s1/ep03/PLAN-v4.md`, `pages.json` p50-p60, `CONTINUITY.md`, the 2026-12-17 continuity scan).
 
 Title (keep): **उनका धन / Their Wealth**.

@@ -12,7 +12,7 @@ sun: west
 light: dusk, lamplight from inside the house falling on the carved doorframe
 red: the ONLY red in the whole picture is the six thin lac bangles on each of the bride's wrists; every cloth, flame and wall is free of red (flames are amber gold).
 caption_ref: p01
-beat: A child's wrist in thin glossy lac-red bangles gripping the carved frame of the inner doorway (continues Ep 4 p58); the rest of her is in the dark of the house.
+beat: A child's wrist in thin glossy lac-red bangles gripping the carved frame of the inner doorway (continues Ep 4 p59); the rest of her is in the dark of the house.
 job: the question of the episode, quietly; the one thing at a glance: the small wrist and the red bangles on the dark carved wood
 at.revati_b: pos=innerdoor+0.3,0.1 pose=only-her-small-hand-and-wrist-seen-gripping-the-carved-doorframe-the-rest-of-her-in-the-dark face=camera age=12
 show: the ONLY red in the picture: six thin lac bangles on the child's wrist against the dark carved wood
@@ -48,7 +48,7 @@ at.gauri: pos=7.8,3.6 pose=pounding-her-pestle-driven-down-into-the-mortar face=
 at.pestle: pos=6.4,3.5 pose=held carried_by=tulsi
 at.pestle2: pos=7.8,3.6 pose=held carried_by=gauri
 show: the grey stone rim of the mortar huge across the bottom of the frame, paddy husk on it; two pestles at opposite ends of their arcs; the two faces above; open sky
-caption_sha: 33c72203
+caption_sha: e3dfdc50
 
 ## p04
 scene: new
@@ -81,6 +81,8 @@ caption_sha: 3fb2ab02
 scene: new
 station: K1
 size: ms
+sun: south
+light: hot white noon in the back court, hard short shadows, a pale burnt sky
 red: the ONLY red in the whole picture is the six thin lac bangles on each of the bride's wrists; every cloth, flame and wall is free of red (flames are amber gold).
 caption_ref: p06
 beat: Revati at the mortar, her hand out for a pestle; Tulsi holds hers still; Gauri watches.
@@ -224,13 +226,14 @@ size: ews
 year: 0.3
 light: monsoon drizzle, green-grey, the pyre smoke flattened by rain
 caption_ref: p15
-beat: The burning ground at the river bend in the rain: a pyre smoking in the drizzle; Punna small beside it with his long pole; a white-clad group walking back toward the town.
+beat: The burning ground at the river bend in the rain: a pyre smoking in the drizzle; Punna small beside it with his long pole, Kesi a step behind him watching; a white-clad group walking back toward the town.
 job: death; the same last hands for the high-born; the one thing at a glance: the small dark burner beside the pyre in the rain
 at.somadatta: pos=pyre+0,0 pose=wrapped-in-white-on-the-smoking-pyre
 at.punna: pos=-33.2,-140.8 pose=standing-with-a-long-pole-at-the-pyre-rain-on-his-shoulders face=pyre
 at.burnstick: pos=-33.2,-140.8 pose=held carried_by=punna
+at.kesi: pos=-31.8,-139.4 pose=standing-a-step-behind-her-father-in-the-rain-wrapped-in-bhuri's-undyed-shawl-watching-the-white-clad-men-go face=mourners5 age=13
 at.mourners5: pos=-24,-118 pose=walking-away-in-the-rain-not-looking-back face=sgate
-caption_sha: 144de6ba
+caption_sha: 8bbe06de
 
 ## p16
 scene: new
@@ -455,9 +458,9 @@ job: the breath held; the one thing at a glance: three pestles leaning, nobody m
 at.pestle: pos=mortar+-0.4,0.3 pose=leaning
 at.pestle2: pos=mortar+0.3,0.4 pose=leaning
 at.pestle3: pos=mortar+0,0.5 pose=leaning
-at.tulsi: pos=5.9,4.3 pose=standing-still-arms-hanging face=mortar
-at.revati_w: pos=7,4.4 pose=standing-still face=mortar age=13
-at.gauri: pos=8.2,4.1 pose=standing-still face=mortar age=11
+at.tulsi: pos=6.5,4.5 pose=standing-still-arms-hanging face=mortar
+at.revati_w: pos=7.1,4.7 pose=standing-still face=mortar age=13
+at.gauri: pos=7.7,4.5 pose=standing-still face=mortar age=11
 caption_sha: 97d170e1
 
 ## p31
@@ -647,7 +650,7 @@ at.revati_w: pos=42.5,-3 pose=standing-apart-holding-a-small-bundle face=pot5 ag
 at.bundle5: pos=42.5,-3 pose=held carried_by=revati_w
 at.kesi: pos=40,-14 pose=walking-up-the-outer-road-wrapped-in-bhuri's-undyed-shawl-with-a-dark-grey-border face=crossroads age=13
 at.sakshi4: pos=43.2,-0.8 pose=standing-scar-line-on-her-right-shoulder face=tulsi
-caption_sha: 241db51b
+caption_sha: 05c02824
 
 ## p44
 station: CS
@@ -741,11 +744,11 @@ off.sakshi4: at Tulsi's leg, just out of the frame
 caption_sha: bf52a895
 
 ## p49
-station: CW
+station: CG
 size: ws
 caption_ref: p49
-beat: The household walks back toward the east gate, frame-LEFT; the dark water in the dust at the crossroads; Revati still standing.
-job: dead to them, alive; the one thing at a glance: the white backs going to the gate, the girl standing still
+beat: From behind Revati: she stands still in the foreground, her back to us; far down the road the white backs of the household go in through the east gate; the dark water in the dust beside her.
+job: dead to them, alive; the one thing at a glance: the girl standing still, the white backs small at the gate
 event: bhavadatta walks to=egate
 event: shrutadeva walks to=egate
 event: subhadra walks to=egate
@@ -760,6 +763,9 @@ at.gauri: pose=holding-her-mother's-cloth
 at.sakshi4: pose=standing-at-tulsi's-leg
 at.kesi: pose=standing-on-the-road-in-bhuri's-shawl
 show: the dark wet patch in the dust where the water fell, the pot on its side
+off.gauri: beside her mother, just out of the frame to the right
+off.tulsi: a few steps to the side, just out of the frame to the right
+off.sakshi4: at Tulsi's leg, just out of the frame to the right
 caption_sha: 6edb6609
 
 ## p50
@@ -816,15 +822,37 @@ caption_sha: 97d170e1
 
 ## p53
 scene: new
+station: FG
+size: ms
+year: 0.4536
+sun: east
+light: cold dawn at the water, the river grey and wide
+red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe (earthy, faded, never bright, never orange or saffron); nothing else is red.
+caption_ref: p53
+beat: At the water's edge Gauri presses a small cloth knot of parched grain into Revati's hands; their four hands on the knot, close, like the two girls' hands on one pestle (p14); Kesi and the nun a little way off.
+job: Gauri's goodbye, and Tulsi's gift through her; the one thing at a glance: four hands on one small cloth knot
+at.revati_w: pos=991.8,0.6 pose=standing-in-bhuri's-shawl-taking-the-knot-in-both-hands face=gauri age=13
+at.gauri: pos=992.3,-0.1 pose=pressing-the-cloth-knot-into-her-hands-with-both-hands face=revati_w age=11
+at.grainknot: pos=992.05,0.25 pose=held carried_by=gauri
+at.kesi: pos=990,0.5 pose=standing-watching-them face=revati_w age=13
+at.nun: pos=990.8,-0.3 pose=standing-waiting face=ford
+at.nunbowl: pos=990.8,-0.3 pose=held carried_by=nun
+at.sakshi4: pos=995,-1 pose=standing-at-the-water's-edge face=ford
+off.sakshi4: at the water's edge behind the camera
+show: the four hands on the small undyed cloth knot, readable
+caption_sha: 15d25f67
+
+## p54
+scene: new
 station: FK
 size: ms
 year: 0.4536
 light: cold dawn at the water, the river grey and wide
 red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe (earthy, faded, never bright, never orange or saffron); nothing else is red.
-caption_ref: p53
-beat: At the ford's edge Kesi asks the nun; the nun answers.
+caption_ref: p54
+beat: At the ford's edge Kesi asks the nun; the nun answers; at her last words Kesi has turned her head to look back west, toward a thin smoke far behind over the fields, where her father is.
 job: Ep 4's question answered with a place, not a promise; the one thing at a glance: the burner's girl asking the old nun
-at.kesi: pos=990,0.5 pose=standing-looking-up-at-her face=nun age=13
+at.kesi: pos=990,0.5 pose=standing-turned-to-look-back-west-over-her-shoulder face=egate age=13
 at.nun: pos=990.8,-0.3 pose=standing-answering-looking-across-the-water face=kesi
 at.nunbowl: pos=990.8,-0.3 pose=held carried_by=nun
 at.revati_w: pos=993,0.5 pose=standing-at-the-water's-edge face=ford age=13
@@ -835,9 +863,9 @@ off.revati_w: a few steps on at the water's edge, out of the frame to the right
 off.bundle5: in Revati's hands
 off.gauri: beside Revati, out of the frame
 off.sakshi4: at the water's edge, out of the frame
-caption_sha: 2c9ff0c4
+caption_sha: 431ba9bf
 
-## p54
+## p55
 scene: new
 station: FC
 size: ews
@@ -845,7 +873,7 @@ year: 0.4537
 sun: east
 light: cold dawn turning gold over the far bank, the season's widest sky
 red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe (earthy, faded, never bright, never orange or saffron); nothing else is red.
-caption_ref: p54
+caption_ref: p55
 beat: Crane-up: Revati and the nun crossing the wide ford eastward, small in the water; Kesi and Gauri on the near bank; Sakshi at the water's edge, right ear up; the widest sky of the season.
 job: air, and no promise; the one thing at a glance: two tiny figures in wide water under a huge sky
 at.revati_w: pos=1005,1 pose=wading-knee-deep-holding-the-shawl-close face=farbank age=13
@@ -857,14 +885,14 @@ at.sakshi4: pos=997.2,-0.6 pose=standing-at-the-water's-edge-right-ear-up face=f
 show: the open horizon east; nothing closes the sky
 caption_sha: 97d170e1
 
-## p55
+## p56
 scene: new
 station: K1
 size: ws
 year: 0.4537
 sun: east
 light: early morning, the empty back court
-caption_ref: p55
+caption_ref: p56
 beat: Honest panel: the empty mortar in the back court, the pestles leaning against it; nobody.
 job: recorded and invented, honestly; the ending stays open; the one thing at a glance: the empty mortar
 at.pestle: pos=mortar+-0.4,0.3 pose=leaning
@@ -872,12 +900,12 @@ at.pestle2: pos=mortar+0.3,0.4 pose=leaning
 scene_note: no people and no animals; a still, plain image to carry text
 caption_sha: 03dad134
 
-## p56
+## p57
 scene: new
 station: CS
 size: ws
 light: morning, the dry crossroads
-caption_ref: p56
+caption_ref: p57
 beat: Honest panel: the dry crossroads, the dark patch where the water fell, the pot lying on its side; nobody.
 job: his reading, our honesty; the one thing at a glance: the dark stain in the dust
 at.pot5: pos=41,0 pose=tipped
@@ -885,25 +913,25 @@ show: the dark dried patch in the dust round the pot on its side
 scene_note: no people and no animals; a still, plain image to carry text
 caption_sha: 58e4b94a
 
-## p57
+## p58
 scene: new
 station: RE
 size: ews
 light: full morning, gold, a long clear road
-caption_ref: p57
+caption_ref: p58
 beat: The road east in full morning, empty, to the horizon.
 job: the season's thesis: built, so it can be unbuilt; the one thing at a glance: one empty road and the open sky
 show: the road running straight east to the horizon, empty
 scene_note: no people and no animals
 caption_sha: c6dc22f3
 
-## p58
+## p59
 scene: new
 station: FW
 size: ws
 year: 0.4539
 light: morning on the ford, gold on the water
-caption_ref: p58
+caption_ref: p59
 beat: At dog height: Sakshi at the ford's edge looking east along the road over the water.
 job: hook into Season 2; the one thing at a glance: the dog's head turned east
 at.sakshi4: pos=998.5,-0.6 pose=standing-at-the-water's-edge-looking-east-scar-line-on-her-right-shoulder face=ford

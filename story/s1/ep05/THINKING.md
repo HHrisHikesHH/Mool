@@ -71,3 +71,10 @@ All invented, tagged so. [Recorded: plan §4]
 | 44-48 | the slave woman's foot that will not move | Savitribai and the women of Ep 14; Draupadi's question thread (`seasons/s1/threads.md` no. 4) |
 | 50 | Bhuri's shawl from Ep 4 on Revati | an easter egg: the garment of the dead as the garment of a new life |
 | 58 | the road east at dawn | Ep 6, Siddhartha's world |
+
+## v3.1 (2026-12-23): the critic's gaps the owner approved
+- **Tulsi's cost is known before her "no" (gap 2).** p03: a share of the pounded paddy is Tulsi's wage, and Madhu's hearth burns on it. So at the pot the reader already knows what the refusal will cost.
+- **Kesi is in the story before the crossroads (gap 2).** p15: she stands behind her father at Somadatta's pyre in the rain and watches the white-clad men go. p43: "केसी को गौरी बुला लाई थी।"
+- **Gauri says goodbye (gap 2).** New p53 at the ford: Gauri presses a knot of parched grain into Revati's hands: "अम्मा ने भेजा है।" Tulsi's smuggled meal (p23) becomes her farewell; the four hands echo p14. Old p53-p58 are now p54-p59.
+- **Kesi has a reason and a future (gap 1).** p54: after "जहाँ सब बैठते हैं।" Kesi looks back west toward the smoke where her father is: "बाबा से पूछकर आऊँगी।" The nuns' own rule asks for a parent's yes, so she stays for now, by choice, and the door stays open for Season 2.
+- Prompt fixes from the critic: p06-p08 now carry back-court light; p30 recentred; p49 is seen from behind Revati.
