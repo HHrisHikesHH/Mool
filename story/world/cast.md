@@ -6,7 +6,7 @@ kind: person
 name: Hari
 born: -11
 height_m: 1.32
-look: a small wiry boy of ELEVEN, a child, never a teenager: round child head a little big for the thin body, narrow shoulders, stick-thin arms, brown skin, cropped hair with one tuft and wood shavings in it, big listening eyes, a short undyed wrap held by an undyed waist-cord, bare feet; the top of his head reaches only a grown man's armpit
+look: a small wiry boy of ELEVEN, a child, never a teenager: round child head a little big for the thin body, narrow shoulders, stick-thin arms, brown skin, cropped hair with one tuft and wood shavings in it, big listening eyes, BARE chest, back and shoulders with no cloth over them, only a short undyed wrap round the hips held by an undyed waist-cord, bare feet; the top of his head reaches only a grown man's armpit
 look@30: a lean, silent carpenter of about thirty-five, the same big eyes and cropped hair with a tuft, patched undyed wrap, bare feet
 look@60: a thin old man of seventy with white hair and a white beard, the same big eyes, patched undyed cloth, bare feet
 never: looks older than his age, red cord or cloth, headband
@@ -169,7 +169,7 @@ name: the creditor
 nosheet: yes
 born: 14
 height_m: 1.7
-look: a well-fed man of about forty-five, smooth oiled hair, clean cream cotton wrap and shoulder cloth, soft hands
+look: a well-fed man of about forty-five, smooth oiled hair tied at the nape, a clean cream cotton wrap round the hips and one loose UNSTITCHED cloth thrown over a bare shoulder and belly, never a shirt, never sleeves or a collar, soft hands
 
 ## cast sakshi
 kind: dog

@@ -171,7 +171,7 @@ status: reroll
 station: W
 size: ms
 camera: 35mm at the dog's height
-blocking: Sakshi has stepped out of the hollow and stands stiff-legged over the stick, between the two boys, hackles up, teeth bared, her eyes on the pupil. The pupil backs toward the open gate, both hands half raised, his certainty gone. Behind the dog Hari, still on the ground beside the hole, reaches past her front legs and turns the stick over to look at its chisel marks. The pups are in the hollow.
+blocking: Sakshi has stepped out of the hollow and stands stiff-legged over the stick, between the two boys, hackles up, teeth bared, her eyes on the pupil. The pupil backs toward the open gate, both hands half raised, his certainty gone. Behind the dog Hari, still on the ground beside the hole, reaches past her front legs and turns the stick over to look at its chisel marks. The pups are in the hollow. Through the open gate only the bare yard and its plain far wall are seen: no building, no tree, no field inside.
 beat: Sakshi stands over the stick; the pupil backs away; Hari finds his father's chisel marks on it.
 job: first defiance, then a colder hurt; the one thing at a glance is a thin dog standing where the boy was told he may not
 event: sakshi steps
@@ -808,7 +808,7 @@ size: ws
 sun: none
 light: flat grey morning, no sun, no shadows
 camera: 35mm, eye level
-blocking: everything happens at the foot of the neem. A low fresh mound lies right beside the hole in the wall that is being closed. Hari kneels at it and pushes the short stick upright into the earth with one hand; it stands no higher than his bent knee; the smallest pup is in the crook of his other arm. On the other side of the brick, toward the trunk, Bhima kneels and pours dark-red lac from a ladle round the brick he has just pushed into the hole. Two lane children walk away down the lane with the other three pups in their arms, one looking back. Nobody speaks.
+blocking: everything happens at the foot of the neem. A low fresh mound lies right beside the hole in the wall that is being closed. Hari kneels at it and pushes the short stick upright into the earth with one hand; it stands no higher than his bent knee; the smallest pup is in the crook of his other arm. On the other side of the brick, toward the trunk, Bhima kneels and pours dark-red lac from a ladle round the brick he has just pushed into the hole. Two lane children walk away down the lane with the other three pups in their arms, one child carrying two pups and the other carrying one, one looking back. Nobody speaks.
 beat: Bhima seals the hole with a brick and lac; Hari plants the stick on her grave.
 job: a burial and a closing door in one act; the one thing at a glance is red lac closing a hole beside a small grave
 event: bhima seals wallhole
@@ -922,7 +922,7 @@ year: 59
 sun: west
 light: gold dusk, the wall glowing
 camera: 35mm, lower than usual, at the child's height
-blocking: old Hari sits on the workshop step, hands hanging between his knees. His granddaughter stands beside him, one hand on his shoulder, the other arm lifted, pointing straight across the lane at the red brick; she is looking at the wall, he is looking at HER, and for the first time in the story of his grown life his face has opened a little.
+blocking: old Hari sits on the workshop step, hands hanging between his knees. His granddaughter stands beside him, one hand on his shoulder, the other arm stretched out and sloping DOWN, her finger in line with the red brick at the foot of the wall across the lane; she is looking at the wall, he is looking at HER, and for the first time in the story of his grown life his face has opened a little.
 beat: The girl asks why they do not go over there. Ask who wrote it, he says.
 job: a spark after a long dark; the one thing at a glance is a child's arm pointing at the wall
 at.hari: pos=workshop+2.0,0.8 pose=sitting-on-the-step face=granddaughter eyes=the-girl age=70
