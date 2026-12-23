@@ -4,16 +4,17 @@
 
 Open a prompt, attach the images in the order given, paste the whole block in a new ChatGPT chat, and save the result under the name given. `prompts.html` is the same list with copy buttons.
 
-## Round 1: reference sheets (make these first) (4)
+## Round 1: reference sheets (make these first) (5)
 
 Send each sheet back to be checked before you go on. A panel made from an unapproved sheet is wasted work.
 
 | Save as | What | Attach, in this order |
 |---|---|---|
 | [`ref-sakshi4.png`](gen/00-ref-sakshi4.md) | Sakshi grown (Ep 4 and Ep 5), and the thin young dog of the prologue | ref-sakshi, style-s1 |
-| [`ref-cast4.png`](gen/00-ref-cast4.md) | The people of Ep 4: a height line-up | ref-hari, style-s1 |
+| [`ref-cast4.png`](gen/00-ref-cast4.md) | The people of Ep 4: a height line-up | style-s1 |
 | [`ref-ground4.png`](gen/00-ref-ground4.md) | Outside the south gate: the road, the burning ground, the river bend | style-s1 |
 | [`ref-lane4.png`](gen/00-ref-lane4.md) | The carpenters' lane and Madhu's one room | style-s1 |
+| [`ref-young4.png`](gen/00-ref-young4.md) | The two children of the prologue | ref-hari, style-s1 |
 
 ## Round 2: reference sheets (after round 1 is approved) (1)
 
@@ -30,11 +31,11 @@ New chat for each one. Start only when every sheet it attaches is approved.
 | Save as | What | Attach, in this order |
 |---|---|---|
 | [`s1e04-p01.png`](gen/s1e04-p01.md) | Behind the thin young dog at the river end of Hari's lane: she stands nose up toward a thin column of smoke rising at the river bend across open ground. | ref-sakshi4, ref-ground4, style-s1 (waits for ref-sakshi4, ref-ground4) |
-| [`s1e04-p02.png`](gen/s1e04-p02.md) | Hari's granddaughter has run after the dog and stops dead at the corner of the last house, one hand flat on its wall, not one step past it. | ref-ground4, ref-cast4, style-s1 (waits for ref-ground4, ref-cast4) |
-| [`s1e04-p03.png`](gen/s1e04-p03.md) | From just behind the girl: the dog halfway across the open ground looks back once over her shoulder toward the girl; the smoke beyond. | ref-sakshi4, ref-ground4, ref-cast4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-cast4) |
-| [`s1e04-p04.png`](gen/s1e04-p04.md) | Long lens across the open ground: the girl small at the corner of the last house, a burner's boy by his reed hut with a broken pot, the smoke behind him; they call to each other across the distance; the dog near the boy. | ref-sakshi4, ref-ground4, ref-cast4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-cast4) |
-| [`s1e04-p05.png`](gen/s1e04-p05.md) | The boy says nothing; he holds out his broken pot and the thin dog eats from it; his other hand rests on her neck. | ref-sakshi4, ref-ground4, ref-cast4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-cast4) |
-| [`s1e04-p06.png`](gen/s1e04-p06.md) | The match-cut frame in that era: the smoke and the boy's hut at the river bend, the boy and the dog tiny by it; open ground; the corner of the last house with the girl a dot beside it. | ref-sakshi4, ref-ground4, ref-cast4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-cast4) |
+| [`s1e04-p02.png`](gen/s1e04-p02.md) | Hari's granddaughter has run after the dog and stops dead at the corner of the last house, one hand flat on its wall, not one step past it. | ref-ground4, ref-young4, style-s1 (waits for ref-ground4, ref-young4) |
+| [`s1e04-p03.png`](gen/s1e04-p03.md) | From just behind the girl: the dog halfway across the open ground looks back once over her shoulder toward the girl; the smoke beyond. | ref-sakshi4, ref-ground4, ref-young4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-young4) |
+| [`s1e04-p04.png`](gen/s1e04-p04.md) | Long lens across the open ground: the girl small at the corner of the last house, a burner's boy by his reed hut with a broken pot, the smoke behind him; they call to each other across the distance; the dog near the boy. | ref-sakshi4, ref-ground4, ref-young4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-young4) |
+| [`s1e04-p05.png`](gen/s1e04-p05.md) | The boy says nothing; he holds out his broken pot and the thin dog eats from it; his other hand rests on her neck. | ref-sakshi4, ref-ground4, ref-young4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-young4) |
+| [`s1e04-p06.png`](gen/s1e04-p06.md) | The match-cut frame in that era: the smoke and the boy's hut at the river bend, the boy and the dog tiny by it; open ground; the corner of the last house with the girl a dot beside it. | ref-sakshi4, ref-ground4, ref-young4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-young4) |
 | [`s1e04-p07.png`](gen/s1e04-p07.md) | The SAME frame centuries later: where the last house stood there is now a brick town wall with a south gate; the same smoke rises at the same river bend; reed huts; one small figure at a pyre. | ref-ground4, ref-cast4, style-s1 (waits for ref-ground4, ref-cast4) |
 | [`s1e04-p08.png`](gen/s1e04-p08.md) | Punna stacks a pyre with great care: thick logs below, thin sticks above; a white-wrapped body waits on the ground beside it. | ref-ground4, ref-cast4, style-s1 (waits for ref-ground4, ref-cast4) |
 | [`s1e04-p09.png`](gen/s1e04-p09.md) | Insert: ash-grey hands gently closing an old man's eyelids; his face wrapped in white to the chin. | ref-ground4, ref-cast4, style-s1 (waits for ref-ground4, ref-cast4) |
@@ -80,7 +81,7 @@ New chat for each one. Start only when every sheet it attaches is approved.
 | [`s1e04-p49.png`](gen/s1e04-p49.md) | Out through the wicket in the shut south gate: Madhu first with the lamp, Punna with the body on his shoulder, Sakshi last, limping; behind them men with torches, one spitting. | ref-sakshi4, ref-gate4, ref-cast4, style-s1 (waits for ref-sakshi4, ref-gate4, ref-cast4) |
 | [`s1e04-p50.png`](gen/s1e04-p50.md) | Grey dawn on the burning ground: the pyre stacked, thick logs below and thin above, Bhuri's wrapped body on it; Punna and Madhu by it; Kesi near the huts; Gauri sits on the slope above (she followed them out). | ref-sakshi4, ref-ground4, ref-cast4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-cast4) |
 | [`s1e04-p51.png`](gen/s1e04-p51.md) | Extreme close: a short burning stick held between Punna's ash-grey hand with the iron ring and Madhu's calloused hand; their fingertips touching on it. | ref-ground4, ref-cast4, style-s1 (waits for ref-ground4, ref-cast4) |
-| [`s1e04-p52.png`](gen/s1e04-p52.md) | The same frame as p07: the pyre burns and a column of smoke rises from the river bend; two tiny figures by it. | ref-ground4, ref-cast4, style-s1 (waits for ref-ground4, ref-cast4) |
+| [`s1e04-p52.png`](gen/s1e04-p52.md) | The same far view across the open ground as before: the pyre burns and a column of smoke rises from the river bend; two tiny figures by it. | ref-ground4, ref-cast4, style-s1 (waits for ref-ground4, ref-cast4) |
 | [`s1e04-p53.png`](gen/s1e04-p53.md) | Madhu waist-deep in the river scrubbing his right wrist; Punna sitting on the bank with his back to the river; Kesi beside her father NOT turned away, standing, watching Madhu scrub; the smoke column between them. | ref-ground4, ref-cast4, style-s1 (waits for ref-ground4, ref-cast4) |
 | [`s1e04-p54.png`](gen/s1e04-p54.md) | By the huts Kesi packs river mud on Sakshi's right shoulder and asks her father her question; Punna beside them. | ref-sakshi4, ref-ground4, ref-cast4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-cast4) |
 | [`s1e04-p55.png`](gen/s1e04-p55.md) | Insert: Kesi puts Bhuri's undyed shawl with its dark-grey border round her own shoulders. | ref-ground4, ref-cast4, style-s1 (waits for ref-ground4, ref-cast4) |

@@ -8,7 +8,7 @@ kind: dog
 line: sakshi
 height_m: 0.55
 look: Sakshi, an adult female village dog of about three, lean, strong and long-legged; NO teats and NO pups; short plain brown coat; LEFT ear folded, RIGHT ear up, pale cream LEFT front foot, kinked tail tip
-this_ep: she is a grown female of about three years with no pups and no teats; any wound or scar is ONLY what the scene line says (on her RIGHT shoulder, from Ep 4 p46 on)
+this_ep: she is a grown female of about three years with no pups and no teats; any wound or scar is ONLY what the scene line says
 never: pups, teats, a collar, a red cloth, both ears up
 
 ## cast sakshi_young
@@ -25,7 +25,7 @@ name: Hari's granddaughter
 kind: person
 born: -407
 height_m: 1.15
-look: old Hari's granddaughter, a small girl of seven, two plaits, an undyed patched frock-wrap, bare feet
+look: old Hari's granddaughter, a girl of seven, thin, one plait, big eyes, patched undyed cloth, bare feet
 never: red, framed or lit like a heroine, looks older than seven
 
 ## cast burnerboy
@@ -41,15 +41,15 @@ name: Punna
 kind: person
 born: -40
 height_m: 1.7
-look: Punna the corpse-burner, about forty: lean and strong, shaved head, short greying beard, ash-grey hands and forearms, a grey frayed shroud-cloth wrap knotted at the waist and no upper cloth, bare feet; a plain dull black iron ring on his RIGHT wrist ONLY from Ep 4 p25 on
-never: a sacred thread, a weapon, a turban, a red cloth, the iron ring before p25
+look: Punna the corpse-burner, about forty: lean and strong, shaved head, short greying beard, ash-grey hands and forearms, a grey frayed shroud-cloth wrap knotted at the waist and no upper cloth, bare feet
+never: a sacred thread, a weapon, a turban, a red cloth
 
 ## cast kesi
 name: Kesi
 kind: person
 born: -12.3
 height_m: 1.42
-look: Kesi, Punna's daughter, a thin quick girl of twelve or thirteen, hair in ONE knot on top, a grey shroud-cloth wrap, bare feet; a plain black iron ring too big for her thin RIGHT wrist ONLY from Ep 4 p25 on
+look: Kesi, Punna's daughter, a thin quick girl of twelve or thirteen, hair in ONE knot on top, a grey shroud-cloth wrap, bare feet
 never: plaits, red, jewellery other than the iron ring
 
 ## cast madhu

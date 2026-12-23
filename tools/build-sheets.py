@@ -32,10 +32,20 @@ def main():
         if b.get('view'):
             fix = {f: fx.get('default', 'shut') for f, fx in w.fixtures.items()}
             for kv in filter(None, one('fix').split(',')): k, v = kv.strip().split('='); fix[k] = v
-            L.append(f'The sheet shows the SAME EMPTY PLACE in {len(b["view"])} pictures. It is one real place: every wall, opening, tree and object keeps its size and its position from picture to picture. No people, no animals.')
+            places = [w.stations[v.partition('|')[0].strip()]['place'] for v in b['view']]
+            if len(set(places)) == 1:
+                L.append(f'The sheet shows the SAME EMPTY PLACE in {len(b["view"])} pictures. It is one real place: every wall, opening, tree and object keeps its size and its position from picture to picture. No people, no animals.')
+            else:
+                groups = []
+                for p in dict.fromkeys(places):
+                    nums = [str(i) for i, x in enumerate(places, 1) if x == p]
+                    groups.append(('Picture ' if len(nums) == 1 else 'Pictures ') + (', '.join(nums[:-1]) + ' and ' + nums[-1] if len(nums) > 1 else nums[0]) + (' show ' if len(nums) > 1 else ' shows ') + (w.places[p].get('look') or p).split(';')[0])
+                L.append(f'The sheet shows {len(set(places))} DIFFERENT EMPTY PLACES in {len(b["view"])} pictures. ' + '. '.join(groups) + '. Within one place, every wall, opening and object keeps its size and its position from picture to picture. No people, no animals.')
             for i, v in enumerate(b['view'], 1):
-                stn, _, what = v.partition('|'); sh = View(); sh.station = stn.strip(); sh.fix = fix
-                d = S.describe(w, sh); g = BP.geography(w, d, fix)
+                stn, _, what = v.partition('|'); what, _, vfix = what.partition('|'); sh = View(); sh.station = stn.strip(); sh.fix = dict(fix)
+                for kv in filter(None, vfix.replace('fix:', '').split(',')): k, val = kv.strip().split('='); sh.fix[k.strip()] = val.strip()
+                fix_i = sh.fix
+                d = S.describe(w, sh); g = BP.geography(w, d, fix_i)
                 if i > 1: g = [x for x in g if not x.startswith('THE PLACE')]
                 L += ['', f'PICTURE {i} ({what.strip()}). The camera is {d["station"]["note"]}.'] + g
         else:

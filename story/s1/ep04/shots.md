@@ -337,8 +337,8 @@ light: hard noon, no shade
 caption_ref: p25
 beat: At the gate the king's men close a black iron ring on each burner's right wrist; Kesi's thin wrist in a ring too big for it.
 job: the badge, on a child; the one thing at a glance: the iron ring on a thin wrist
-at.punna: pos=0.5,-6.5 pose=holding-out-his-right-wrist face=kingsmen
-at.kesi: pos=1.5,-6.8 pose=holding-out-her-right-wrist face=kingsmen age=12
+at.punna: pos=0.5,-6.5 pose=holding-out-his-right-wrist-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=kingsmen
+at.kesi: pos=1.5,-6.8 pose=holding-out-her-right-wrist-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=kingsmen age=12
 at.kingsmen: pos=2.5,-5.5 pose=closing-an-iron-ring face=kesi count=2
 state.sgate: open
 caption_sha: cd644de7
@@ -350,8 +350,8 @@ size: ms
 caption_ref: p26
 beat: By the huts Punna puts the cowries into Kesi's palm and sends her in for wood; both wear the iron ring.
 job: her first time inside; the one thing at a glance: cowries passing from his ringed hand to hers
-at.punna: pos=-17.6,-134.4 pose=placing-cowries-in-her-palm face=kesi
-at.kesi: pos=-18.8,-135.4 pose=holding-out-her-palm face=punna age=12
+at.punna: pos=-17.6,-134.4 pose=placing-cowries-in-her-palm-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=kesi
+at.kesi: pos=-18.8,-135.4 pose=holding-out-her-palm-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=punna age=12
 at.cowries: pos=-18.2,-134.9 pose=held carried_by=punna
 caption_sha: 2012ea7e
 
@@ -362,7 +362,7 @@ size: ews
 caption_ref: p27
 beat: The market from the side at a girl's eye level: Kesi walks in with the donkey and Sakshi (shaving garland on); around her backs turn, a mother pulls her child aside, a water-seller covers his pot; an empty space travels with her.
 job: untouchability felt as space; the one thing at a glance: the empty ring of ground round a girl
-at.kesi: pos=0,1 pose=walking face=stalls age=12
+at.kesi: pos=0,1 pose=walking-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=stalls age=12
 at.donkey: pos=0.3,2.4 pose=walking
 at.sakshi4: pos=0.4,-0.5 pose=walking-garland-of-wood-shavings-on-her-neck face=stalls
 at.marketcrowd: pos=4,0 pose=turning-away
@@ -375,7 +375,7 @@ size: cu
 caption_ref: p28
 beat: Close: Kesi lifts her forearm to her nose and sniffs it.
 job: she thinks the fault is in her; the one thing at a glance: a child sniffing her own arm
-at.kesi: pose=sniffing-her-own-forearm face=camera
+at.kesi: pose=sniffing-her-own-forearm-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=camera
 off.donkey: beside her, out of the close frame
 off.sakshi4: at her heel, out of the close frame
 caption_sha: aaa6fe37
@@ -388,7 +388,7 @@ caption_ref: p29
 beat: At Madhu's door: Madhu points at the ground; Kesi sets the cowries down in the dust; he sets the wood bundle down beside them; Gauri, behind him, sees her own shaving garland on the dog at Kesi's heel; the girls' eyes meet; Tulsi's hand on Gauri's shoulder.
 job: nothing passes hand to hand; the one thing at a glance: cowries and wood lying side by side in the dust between two people
 at.madhu: pos=-8,1 pose=pointing-at-the-ground face=kesi
-at.kesi: pos=-6,-0.3 pose=bending-setting-cowries-in-the-dust face=madhu age=12
+at.kesi: pos=-6,-0.3 pose=bending-setting-cowries-in-the-dust-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=madhu age=12
 at.cowries: pos=-6.7,0.2 pose=lying
 at.woodbundle: pos=-7.1,0.5 pose=lying
 at.gauri: pos=-8.6,1.9 pose=standing-eyes-on-kesi face=kesi age=10
@@ -406,7 +406,7 @@ caption_ref: p30
 beat: At the dead end Bhuri beckons Kesi and holds out her own round water pot.
 job: one woman with nothing to lose; the one thing at a glance: the pot held out across the gap
 at.bhuri: pos=bhuri_step+0.3,0 pose=sitting-holding-out-her-water-pot face=kesi age=70
-at.kesi: pos=-27,-0.3 pose=standing-hesitating face=bhuri age=12
+at.kesi: pos=-27,-0.3 pose=standing-hesitating-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=bhuri age=12
 at.waterpot: pos=bhuri_step+0.8,-0.1 pose=held carried_by=bhuri
 caption_sha: f783a60e
 
@@ -417,7 +417,7 @@ caption_ref: p31
 beat: Kesi drinks from the old woman's pot; Bhuri watches the iron ring on the girl's wrist.
 job: a promise made by a child; the one thing at a glance: the girl's ringed wrist on the old woman's pot
 event: kesi steps to=bhuri_step
-at.kesi: pos=-28.3,-0.6 pose=drinking-from-the-pot face=waterpot
+at.kesi: pos=-28.3,-0.6 pose=drinking-from-the-pot-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=waterpot
 at.waterpot: pos=-28.6,-0.4 carried_by=kesi
 at.bhuri: pose=sitting-watching-the-ring face=kesi
 caption_sha: 1a0290ea
@@ -430,7 +430,7 @@ caption_ref: p32
 beat: Kesi leads the donkey, loaded with the wood bundle, out of the south gate down the road toward the river; Sakshi follows.
 job: out again; the one thing at a glance: the small procession leaving the gate
 state.sgate: open
-at.kesi: pos=0,-20 pose=walking-leading-the-donkey face=road age=12
+at.kesi: pos=0,-20 pose=walking-leading-the-donkey-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=road age=12
 at.donkey: pos=0.6,-18.6 pose=walking-loaded-with-wood
 at.woodbundle: pos=0.6,-18.6 pose=carried carried_by=donkey
 at.sakshi4: pos=0,-16.5 pose=walking face=road
@@ -526,8 +526,8 @@ caption_ref: p39
 beat: Outside the shut gate: Punna's face lit from below by his clay fire-pot, Kesi behind him in the dark.
 job: he chooses; the one thing at a glance: a face lit from below, eyes lifted
 state.sgate: shut
-at.punna: pos=0,-6 pose=standing-holding-a-fire-pot-eyes-lifted-to-the-gate-top face=camera
-at.kesi: pos=0.9,-7.2 pose=standing-behind-him face=punna age=12
+at.punna: pos=0,-6 pose=standing-holding-a-fire-pot-eyes-lifted-to-the-gate-top-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=camera
+at.kesi: pos=0.9,-7.2 pose=standing-behind-him-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=punna age=12
 at.firepot: pos=0,-6 pose=held carried_by=punna
 at.watchman: pos=sgate+0,0.5 pose=sitting-on-the-gate-platform face=punna
 off.watchman: on the gate platform behind the camera
@@ -557,7 +557,7 @@ beat: Lateral, in the narrow lane: Gauri leads with her lamp, Punna follows with
 job: the forbidden walk; the one thing at a glance: a burner walking among houses at night
 at.gauri: pos=-16.5,0 pose=walking face=bhuri_step age=10
 at.lamp_g: pos=-16.5,0 pose=held carried_by=gauri
-at.punna: pos=-15,0 pose=walking-poles-on-his-shoulder face=bhuri_step
+at.punna: pos=-15,0 pose=walking-poles-on-his-shoulder-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=bhuri_step
 at.poles: pos=-15,0 pose=carried carried_by=punna
 at.firepot: pos=-15,0 pose=held carried_by=punna
 caption_sha: 97d170e1
@@ -571,7 +571,7 @@ caption_ref: p42
 beat: At Bhuri's door Sakshi rises; Punna kneels and closes Bhuri's eyes; the fire-pot on the ground beside him.
 job: the same tenderness for anyone; the one thing at a glance: his hand over her eyes
 at.bhuri: pos=-30.4,0.2 pose=lying-face-up
-at.punna: pos=-29.4,0.1 pose=kneeling-closing-her-eyes face=bhuri
+at.punna: pos=-29.4,0.1 pose=kneeling-closing-her-eyes-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=bhuri
 at.sakshi4: pos=-28.8,-0.7 pose=rising face=punna
 at.firepot: pos=-28.9,0.6 pose=standing
 at.gauri: pos=-27.6,0.6 pose=holding-the-lamp face=punna
@@ -586,7 +586,7 @@ size: ws
 caption_ref: p43
 beat: Punna lifts the white-wrapped body to his shoulder at the far dead end; all along the lane doors open and torches come out.
 job: the hypocrisy, without a word of comment; the one thing at a glance: torches spilling from doors toward one man with a body
-at.punna: pos=-29,0 pose=lifting-the-body-to-his-shoulder face=camera
+at.punna: pos=-29,0 pose=lifting-the-body-to-his-shoulder-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=camera
 at.bhuri: pos=-29,0 pose=wrapped-body-on-his-shoulder carried_by=punna
 at.sakshi4: pos=-27.5,0 pose=standing face=torchmen
 at.gauri: pos=-28.2,0.8 pose=holding-the-lamp face=torchmen age=10
@@ -602,7 +602,7 @@ beat: Dog height down the whole narrow lane: at the near end Punna with the body
 job: the narrow place held by the smallest; the one thing at a glance: one dog between the torches and the man
 event: sakshi4 runs to=mouth
 event: punna steps to=mouth
-at.punna: pos=-27.6,0 pose=standing-body-on-his-shoulder face=torchmen
+at.punna: pos=-27.6,0 pose=standing-body-on-his-shoulder-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=torchmen
 at.bhuri: pos=-27.6,0 carried_by=punna
 at.sakshi4: pos=-22,0 pose=standing-planted-head-low face=torchmen
 off.gauri: behind Punna in the doorway, out of frame
@@ -658,7 +658,7 @@ beat: Seen from the torches: Madhu walks toward us holding his lamp high, in fro
 job: a decent man finds his feet; the one thing at a glance: a lamp held high in front of the body
 at.madhu: pos=-23.5,0.3 pose=walking-toward-us-holding-a-lamp-high face=camera age=35
 at.lamp_m: pos=-23.5,0.3 pose=held carried_by=madhu
-at.punna: pos=-25.6,0 pose=walking-the-wrapped-body-on-his-shoulder face=camera
+at.punna: pos=-25.6,0 pose=walking-the-wrapped-body-on-his-shoulder-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=camera
 at.bhuri: pos=-25.6,0 pose=wrapped-body-on-his-shoulder carried_by=punna
 at.sakshi4: pos=-21.8,-0.4 pose=standing-right-foreleg-lifted face=camera
 at.torchmen: pos=-15,0 pose=holding-torches face=madhu
@@ -678,7 +678,7 @@ state.sgate: shut
 state.wicket: open
 at.madhu: pos=0,1.2 pose=stepping-through-the-wicket face=sgate_in
 at.lamp_m: pos=0,1.2 pose=held carried_by=madhu
-at.punna: pos=-0.2,2.8 pose=walking-body-on-his-shoulder face=sgate_in
+at.punna: pos=-0.2,2.8 pose=walking-body-on-his-shoulder-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=sgate_in
 at.bhuri: pos=-0.2,2.8 pose=wrapped-body-on-his-shoulder carried_by=punna
 at.sakshi4: pos=0.2,4.6 pose=limping-right-foreleg-held-up face=sgate_in
 at.torchmen: pos=-1,10 pose=standing-with-torches-one-spitting face=punna
@@ -695,9 +695,9 @@ caption_ref: p50
 beat: Grey dawn on the burning ground: the pyre stacked, thick logs below and thin above, Bhuri's wrapped body on it; Punna and Madhu by it; Kesi near the huts; Gauri sits on the slope above (she followed them out).
 job: the wood comes home; the one thing at a glance: the stacked pyre
 at.bhuri: pos=pyre pose=lying-wrapped-on-the-pyre
-at.punna: pos=pyre+1.5,1.5 pose=standing face=pyre
+at.punna: pos=pyre+1.5,1.5 pose=standing-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=pyre
 at.madhu: pos=pyre+-1,2.5 pose=standing face=pyre
-at.kesi: pos=huts+-3,0 pose=standing face=pyre age=12
+at.kesi: pos=huts+-3,0 pose=standing-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=pyre age=12
 at.gauri: pos=-25,-128 pose=sitting-on-the-slope face=pyre age=10
 at.sakshi4: pos=pyre+4,2 pose=lying-licking-her-right-foreleg face=pyre
 caption_sha: 409c86be
@@ -709,7 +709,7 @@ size: ecu
 caption_ref: p51
 beat: Extreme close: a short burning stick held between Punna's ash-grey hand with the iron ring and Madhu's calloused hand; their fingertips touching on it.
 job: one touch; the one thing at a glance: two fingertips meeting on the burning stick
-at.punna: pos=-34.4,-139.5 pose=holding-out-a-burning-stick face=madhu
+at.punna: pos=-34.4,-139.5 pose=holding-out-a-burning-stick-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=madhu
 at.madhu: pos=-34.8,-138.9 pose=taking-the-stick face=punna
 at.burnstick: pos=-34.6,-139.2 pose=held carried_by=punna
 at.bhuri: pos=pyre pose=lying-wrapped-on-the-pyre
@@ -722,9 +722,9 @@ station: X
 size: ews
 light: early morning, smoke against a pale sky
 caption_ref: p52
-beat: The same frame as p07: the pyre burns and a column of smoke rises from the river bend; two tiny figures by it.
+beat: The same far view across the open ground as before: the pyre burns and a column of smoke rises from the river bend; two tiny figures by it.
 job: the ring of the episode; the one thing at a glance: the smoke column
-at.punna: pos=pyre+1,1 pose=standing face=pyre
+at.punna: pos=pyre+1,1 pose=standing-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=pyre
 at.madhu: pos=pyre+-1,2 pose=standing face=pyre
 scene_note: frame it exactly like p07 (same lens, same horizon)
 caption_sha: 43657726
@@ -739,8 +739,8 @@ caption_ref: p53
 beat: Madhu waist-deep in the river scrubbing his right wrist; Punna sitting on the bank with his back to the river; Kesi beside her father NOT turned away, standing, watching Madhu scrub; the smoke column between them.
 job: the graded wound, and a girl who will not look away; the one thing at a glance: the scrubbing man, the turned back, and the girl who watches
 at.madhu: pos=-41,-153 pose=waist-deep-scrubbing-his-right-wrist-wet-hair face=camera
-at.punna: pos=-26,-147 pose=sitting-on-the-bank-his-back-to-the-river face=away
-at.kesi: pos=-28.5,-148.2 pose=standing-on-the-bank-watching-him-steadily face=madhu age=12
+at.punna: pos=-26,-147 pose=sitting-on-the-bank-his-back-to-the-river-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=away
+at.kesi: pos=-28.5,-148.2 pose=standing-on-the-bank-watching-him-steadily-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=madhu age=12
 caption_sha: dda3f556
 
 ## p54
@@ -751,9 +751,9 @@ size: ms
 caption_ref: p54
 beat: By the huts Kesi packs river mud on Sakshi's right shoulder and asks her father her question; Punna beside them.
 job: the question with no answer; the one thing at a glance: a girl's muddy hand on the dog's shoulder, the father silent
-at.kesi: pos=-18.5,-136 pose=kneeling-packing-mud-on-the-dog face=punna age=12
+at.kesi: pos=-18.5,-136 pose=kneeling-packing-mud-on-the-dog-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=punna age=12
 at.sakshi4: pos=-18,-136.6 pose=lying-mud-on-her-right-shoulder face=kesi
-at.punna: pos=-17.2,-135.2 pose=crouching-beside-them face=kesi
+at.punna: pos=-17.2,-135.2 pose=crouching-beside-them-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=kesi
 caption_sha: 3b5df9b1
 
 ## p55
@@ -762,7 +762,7 @@ size: ins
 caption_ref: p55
 beat: Insert: Kesi puts Bhuri's undyed shawl with its dark-grey border round her own shoulders.
 job: the garment of the dead, given as love; the one thing at a glance: the dark-grey border on the girl's shoulders
-at.kesi: pose=wrapping-bhuri's-shawl-round-her-shoulders face=camera
+at.kesi: pose=wrapping-bhuri's-shawl-round-her-shoulders-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=camera
 off.punna: beside her, out of the close frame
 off.sakshi4: lying at her knee, out of the close frame
 caption_sha: 97d170e1
@@ -807,7 +807,7 @@ light: dusk of day two, the cooled pyre, low light
 caption_ref: p58
 beat: Dusk on the burning ground: the cooled pyre platform; the huts; Kesi sitting in Bhuri's shawl; Sakshi lying against her, mud on her right shoulder.
 job: the ring back to the opening; a name kept; the one thing at a glance: a girl in a dead woman's shawl, the dog against her
-at.kesi: pos=pyre+5,3 pose=sitting-in-bhuri's-shawl face=pyre age=12
+at.kesi: pos=pyre+5,3 pose=sitting-in-bhuri's-shawl-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=pyre age=12
 at.sakshi4: pos=pyre+5.8,2.6 pose=lying-against-her-mud-on-right-shoulder face=pyre
 caption_sha: d83238a1
 

@@ -6,23 +6,28 @@
 ## place back5
 era: s1-manu
 note: the BACK COURT of a big Brahmin house: packed earth, plain lime-washed mud walls, a stone mortar sunk flush in the ground, a well in the south-east corner, a small storeroom on the west side, a narrow servants' door in the east wall onto a back lane, the inner doorway to the house in the north side
+look: a walled back court of packed earth behind a big house: plain lime-washed mud walls a man and a half high, a stone mortar sunk flush in the ground, a low round well, a small dark storeroom with a low plank door, a narrow servants' door in the outer wall, and a carved wooden inner doorway into the house
 
 ## place front5
 era: s1-manu
 note: the FRONT COURT (men's court) of the same house: swept earth, a low household-fire platform on the EAST side, mats and a lamp at the centre, the heavy street door in the NORTH wall, the inner passage door in the SOUTH side
+look: a walled front court of swept earth: lime-washed walls, a low clay household-fire platform on one side, reed mats round a single clay lamp in the middle, a heavy carved street door in the outer wall and an inner passage door back into the house
 
 ## place room5
 era: s1-manu
 note: the bride's small inner room (the WEST one of the row of inner rooms): one small window, a low bed, a carved doorframe
+look: a small inner room of a big house: lime-washed mud walls, one small high window, a low wooden bed, and a carved wooden doorframe
 
 ## place road5
 era: s1-manu
 note: OUTSIDE the town's EAST gate: a dusty road running EAST across open fields to a wide ford; a crossroads 40 paces out with a dry stepped tank on its south side and a stone cattle trough on its north side; the outer road from the burning ground comes in from the south
+look: open flat country outside a brick town wall: a dusty road running away from a timber town gate across stubble fields; a crossroads of trodden earth with a dry stepped stone tank on one side and a long stone cattle trough on the other; further on, a wide shallow river ford under an open sky
 
 ## place legend5
 era: s1-legend
 nosheet: yes
 note: a told legend, painted as a memory: an assembly of seated sages in an open timber pavilion, a king's seat far back; one woman rising
+look: an open timber pavilion with rows of seated sages, a king's seat far back, hard light from the open side
 
 ## anchor storedoor
 place: back5
@@ -139,7 +144,7 @@ u: 3.5
 v: 3.6
 face: 0
 fov: 30
-note: from the storeroom door looking EAST across the back court: the mortar in the centre, the servants' door at the back, the inner doorway toward the LEFT
+note: in the storeroom door on the WEST side, looking EAST across the back court toward the mortar and the narrow servants' door in the far wall
 
 ## station K2
 place: back5
@@ -148,7 +153,8 @@ u: 19
 v: 3
 face: 180
 fov: 30
-note: from beside the servants' door looking WEST: the mortar near, the storeroom door far, the inner doorway on the RIGHT
+note: beside the servants' door on the EAST side, looking WEST across the back court toward the mortar and the storeroom door in the far wall
+shows: storedoor, mortar, innerdoor, well, servdoor
 
 ## station K3
 place: back5
@@ -276,6 +282,7 @@ note: low among the seated sages, looking at the one who rises
 ## place street5
 era: s1-manu
 note: the street on the NORTH side of Shrutadeva's house: a broad swept street of the north-east quarter, the house's long lime-washed front wall with a heavy carved street door, neighbouring big houses
+look: a broad swept street of big houses: long lime-washed front walls, heavy carved street doors with raised thresholds, flat roofs
 
 ## anchor housefront
 place: street5
@@ -427,36 +434,34 @@ note: on the road verge south-east of the crossroads, looking NORTH-WEST at the 
 
 ## station TB
 place: back5
-u: 10
-v: 3
-face: 90
-fov: 11
+u: 24
+v: -8
+face: 132
+fov: 34
 sees: both
-overhead: yes
 height: high
-note: STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky
+note: high above the back lane south-east of the house: a high three-quarter view looking NORTH-WEST down into the whole open back court over its wall
+shows: storedoor, mortar, innerdoor, servdoor, well
 
 ## station TF
 place: front5
-u: 10
-v: 13
-face: 90
-fov: 11
+u: 24
+v: 4
+face: 142
+fov: 25
 sees: both
-overhead: yes
 height: high
-note: STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky
+note: high above the house's east side: a high three-quarter view looking NORTH-WEST down into the whole front court
 
 ## station TR
 place: road5
-u: 40
-v: -15
-face: 90
-fov: 55
+u: 95
+v: -60
+face: 145
+fov: 26
 sees: both
-overhead: yes
 height: high
-note: STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky
+note: high above the fields south-east of the crossroads: a high three-quarter view looking NORTH-WEST over the crossroads, the tank and the trough, with the town wall and the east gate beyond
 
 ## station CG
 place: road5
@@ -475,3 +480,9 @@ v: -1.6
 face: 135
 fov: 30
 note: on the near (west) bank of the ford, close by the water, looking NORTH-WEST at the girls at the water's edge
+
+## anchor roadmid
+place: road5
+u: 600
+v: 3
+note: the dusty road running straight EAST across flat open fields of stubble, a few low trees far off, no buildings

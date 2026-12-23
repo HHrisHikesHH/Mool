@@ -14,29 +14,28 @@ Images attached, in this order:
 Image 1: style-s1: STYLE only: copy its brushwork, grain and colour; ignore its content.
 
 
-The sheet shows the SAME EMPTY PLACE in 5 pictures. It is one real place: every wall, opening, tree and object keeps its size and its position from picture to picture. No people, no animals.
+The sheet shows 2 DIFFERENT EMPTY PLACES in 5 pictures. Pictures 1, 2, 3 and 4 show a walled back court of packed earth behind a big house: plain lime-washed mud walls a man and a half high, a stone mortar sunk flush in the ground, a low round well, a small dark storeroom with a low plank door, a narrow servants' door in the outer wall, and a carved wooden inner doorway into the house. Picture 5 shows a small inner room of a big house: lime-washed mud walls, one small high window, a low wooden bed, and a carved wooden doorframe. Within one place, every wall, opening and object keeps its size and its position from picture to picture. No people, no animals.
 
-PICTURE 1 (the large top view, the full width of the sheet: the whole back court). The camera is STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky.
+PICTURE 1 (the large picture across the top, the full width of the sheet: the whole back court). The camera is high above the back lane south-east of the house: a high three-quarter view looking NORTH-WEST down into the whole open back court over its wall.
+THE PLACE: A walled back court of packed earth behind a big house: plain lime-washed mud walls a man and a half high, a stone mortar sunk flush in the ground, a low round well, a small dark storeroom with a low plank door, a narrow servants' door in the outer wall, and a carved wooden inner doorway into the house.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
-- at the far LEFT edge (about 10% across), middle height: a plank shelf on the back wall inside the small dark storeroom.
-- at the far LEFT edge (about 18% across), middle height: the low plank door of the small storeroom on the WEST side of the back court, facing EAST toward the mortar.
-- left of centre (about 36% across), middle height: a stone mortar sunk flush in the ground, knee-wide and a forearm deep, four paces east of the storeroom door; paddy and a flat winnowing basket beside it.
-- near the centre (about 50% across), upper half: the inner doorway from the house into the back court, with one step and a carved wooden frame.
-- at the far RIGHT edge (about 86% across), lower half: a low round well with a rope and a clay pot, in the south-east corner.
-- at the far RIGHT edge (about 95% across), middle height: the narrow servants' door in the EAST wall, opening onto the back lane.
+- left of centre (about 22% across), background: the low plank door of the small storeroom on the WEST side of the back court, facing EAST toward the mortar.
+- left of centre (about 30% across), background: a stone mortar sunk flush in the ground, knee-wide and a forearm deep, four paces east of the storeroom door; paddy and a flat winnowing basket beside it.
+- near the centre (about 46% across), background: the inner doorway from the house into the back court, with one step and a carved wooden frame.
+- near the centre (about 59% across), background: a low round well with a rope and a clay pot, in the south-east corner.
+- right of centre (about 77% across), background: the narrow servants' door in the EAST wall, opening onto the back lane.
 
-PICTURE 2 (lower row, first picture: from the storeroom door). The camera is from the storeroom door looking EAST across the back court: the mortar in the centre, the servants' door at the back, the inner doorway toward the LEFT.
+PICTURE 2 (lower row, first picture: from the storeroom door). The camera is in the storeroom door on the WEST side, looking EAST across the back court toward the mortar and the narrow servants' door in the far wall.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - at the far LEFT edge (about 18% across), midground: the inner doorway from the house into the back court, with one step and a carved wooden frame.
 - near the centre (about 58% across), background: the narrow servants' door in the EAST wall, opening onto the back lane.
 - right of centre (about 65% across), midground: a stone mortar sunk flush in the ground, knee-wide and a forearm deep, four paces east of the storeroom door; paddy and a flat winnowing basket beside it.
 - right of centre (about 68% across), background: a low round well with a rope and a clay pot, in the south-east corner.
 
-PICTURE 3 (lower row, second picture: from the servants' door). The camera is from beside the servants' door looking WEST: the mortar near, the storeroom door far, the inner doorway on the RIGHT.
+PICTURE 3 (lower row, second picture: from the servants' door). The camera is beside the servants' door on the EAST side, looking WEST across the back court toward the mortar and the storeroom door in the far wall.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - near the centre (about 50% across), background: a stone mortar sunk flush in the ground, knee-wide and a forearm deep, four paces east of the storeroom door; paddy and a flat winnowing basket beside it.
 - near the centre (about 50% across), background: the low plank door of the small storeroom on the WEST side of the back court, facing EAST toward the mortar.
-- near the centre (about 51% across), background: a plank shelf on the back wall inside the small dark storeroom.
 - right of centre (about 79% across), background: the inner doorway from the house into the back court, with one step and a carved wooden frame.
 
 PICTURE 4 (lower row, third picture: from the back lane, through the servants' door). The camera is in the back lane outside the servants' door, looking WEST-NORTH-WEST straight through the narrow door: across the back court to the carved inner doorway; the house's east wall fills the rest of the frame.
@@ -54,5 +53,5 @@ RED: there is NO red anywhere on this sheet.
 LOOK: hand-painted in the manner of the attached style image: bronze and sepia oil-wash with bold black brush-ink shapes, dry-brush strokes and grain; never photographic, not 3D, not anime.
 Canvas: a 3:2 landscape image (1536 x 1024 pixels).
 
-Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, red other than what the scene names (the bride's lac bangles before p16, the nun's ochre-red robe from p31), orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, wounds, gore, a cute dog, a breed dog, a dog with both ears up, a dog with both ears down, extra legs, soft pet-portrait lighting, temples, idols, gods or deities, Buddha images, palaces, weapons, swastikas, a child being hurt, a child bride sexualised or posed, a shaved widow's head, modern objects, gold.
+Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, red other than what the RED line names, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, wounds, gore, a cute dog, a breed dog, a dog with both ears up, a dog with both ears down, extra legs, soft pet-portrait lighting, temples, idols, gods or deities, Buddha images, palaces, weapons, swastikas, a child being hurt, a child bride sexualised or posed, a shaved widow's head, modern objects, gold.
 ```

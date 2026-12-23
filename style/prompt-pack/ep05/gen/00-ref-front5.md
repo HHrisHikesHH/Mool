@@ -15,14 +15,15 @@ Image 1: ref-house5.
 Image 2: style-s1: STYLE only: copy its brushwork, grain and colour; ignore its content.
 From the attached ref-house5 copy the house's walls, plaster, timber and carving exactly: this is the front half of the same house.
 
-The sheet shows the SAME EMPTY PLACE in 4 pictures. It is one real place: every wall, opening, tree and object keeps its size and its position from picture to picture. No people, no animals.
+The sheet shows 2 DIFFERENT EMPTY PLACES in 4 pictures. Pictures 1, 2 and 3 show a walled front court of swept earth: lime-washed walls, a low clay household-fire platform on one side, reed mats round a single clay lamp in the middle, a heavy carved street door in the outer wall and an inner passage door back into the house. Picture 4 shows a broad swept street of big houses: long lime-washed front walls, heavy carved street doors with raised thresholds, flat roofs. Within one place, every wall, opening and object keeps its size and its position from picture to picture. No people, no animals.
 
-PICTURE 1 (the large top view, the full width of the sheet: the whole front court). The camera is STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky.
+PICTURE 1 (the large picture across the top, the full width of the sheet: the whole front court). The camera is high above the house's east side: a high three-quarter view looking NORTH-WEST down into the whole front court.
+THE PLACE: A walled front court of swept earth: lime-washed walls, a low clay household-fire platform on one side, reed mats round a single clay lamp in the middle, a heavy carved street door in the outer wall and an inner passage door back into the house.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
-- near the centre (about 50% across), middle height: mats round a single clay lamp at the centre of the front court.
-- near the centre (about 50% across), lower half: the inner passage door in the SOUTH side of the front court, leading back into the house.
-- near the centre (about 50% across), upper half: the heavy street door in the NORTH wall, with a raised threshold.
-- at the far RIGHT edge (about 82% across), middle height: the low household-fire platform on the EAST side of the front court.
+- left of centre (about 22% across), background: the inner passage door in the SOUTH side of the front court, leading back into the house.
+- near the centre (about 40% across), background: mats round a single clay lamp at the centre of the front court.
+- near the centre (about 55% across), background: the heavy street door in the NORTH wall, with a raised threshold.
+- right of centre (about 77% across), background: the low household-fire platform on the EAST side of the front court.
 
 PICTURE 2 (lower row, first picture: from the inner passage door). The camera is in the inner passage door looking NORTH into the front court: the lamp and the mats in the centre, the heavy street door far behind them.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
@@ -43,5 +44,5 @@ RED: there is NO red anywhere on this sheet.
 LOOK: hand-painted in the manner of the attached style image: bronze and sepia oil-wash with bold black brush-ink shapes, dry-brush strokes and grain; never photographic, not 3D, not anime.
 Canvas: a 3:2 landscape image (1536 x 1024 pixels).
 
-Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, red other than what the scene names (the bride's lac bangles before p16, the nun's ochre-red robe from p31), orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, wounds, gore, a cute dog, a breed dog, a dog with both ears up, a dog with both ears down, extra legs, soft pet-portrait lighting, temples, idols, gods or deities, Buddha images, palaces, weapons, swastikas, a child being hurt, a child bride sexualised or posed, a shaved widow's head, modern objects, gold.
+Do not include: text, lettering, labels, numbers, signatures, watermarks, borders or frames, red other than what the RED line names, orange or pink sunset colours, glowing digital effects, lens flare, glossy CGI, photographic look, cartoon or anime style, 3D rendering, blood, wounds, gore, a cute dog, a breed dog, a dog with both ears up, a dog with both ears down, extra legs, soft pet-portrait lighting, temples, idols, gods or deities, Buddha images, palaces, weapons, swastikas, a child being hurt, a child bride sexualised or posed, a shaved widow's head, modern objects, gold.
 ```

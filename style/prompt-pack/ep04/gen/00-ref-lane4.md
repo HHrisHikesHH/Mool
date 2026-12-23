@@ -14,17 +14,18 @@ Images attached, in this order:
 Image 1: style-s1: STYLE only: copy its brushwork, grain and colour; ignore its content.
 
 
-The sheet shows the SAME EMPTY PLACE in 4 pictures. It is one real place: every wall, opening, tree and object keeps its size and its position from picture to picture. No people, no animals.
+The sheet shows 2 DIFFERENT EMPTY PLACES in 5 pictures. Pictures 1, 2 and 3 show a narrow packed-earth lane about three paces wide (a man with a body on his shoulder fills half of it) between low mud houses with flat roofs and small plank doors. Pictures 4 and 5 show a single small room with rough mud walls and a beaten-earth floor: reed sleeping mats, a small wall niche for a clay lamp, a flat grinding stone, and a plank door with a wooden bar. Within one place, every wall, opening and object keeps its size and its position from picture to picture. No people, no animals.
 
-PICTURE 1 (the large top view, the full width of the sheet: the whole lane from its mouth to the dead end). The camera is STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky.
+PICTURE 1 (the large picture across the top, the full width of the sheet: the whole lane). The camera is high above the roofs south-east of the lane's mouth: a high three-quarter view looking WEST-NORTH-WEST along the whole narrow lane, its mouth nearest, the dead end and the town wall farthest.
+THE PLACE: A narrow packed-earth lane about three paces wide (a man with a body on his shoulder fills half of it) between low mud houses with flat roofs and small plank doors; the walls are pale, rough mud plaster; the lane ends in a dead end against the tall brick town wall.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
-- at the far LEFT edge (about 6% across), middle height: the brick town wall closing the lane's dead end, rising behind Bhuri's house.
-- at the far LEFT edge (about 11% across), middle height: Bhuri's small mud house at the DEAD END, its low doorstep facing EAST down the lane; her round clay water pot on the step, on its LEFT side as seen from down the lane.
-- near the centre (about 44% across), middle height: small plank house doors on both sides of the lane.
-- right of centre (about 72% across), middle height: Madhu's open-fronted workshop on the lane's NORTH side: plank bench, hand plane, leaning planks, wood shavings, a bundle of forearm-length offcuts tied with grass rope by the door.
-- at the far RIGHT edge (about 94% across), middle height: the lane's mouth on the main road (east end).
+- at the far LEFT edge (about 17% across), background: the brick town wall closing the lane's dead end, rising behind Bhuri's house.
+- at the far LEFT edge (about 19% across), background: Bhuri's small mud house at the DEAD END, its low doorstep facing EAST down the lane; her round clay water pot on the step, on its LEFT side as seen from down the lane.
+- left of centre (about 36% across), background: small plank house doors on both sides of the lane.
+- near the centre (about 56% across), background: Madhu's open-fronted workshop on the lane's NORTH side: plank bench, hand plane, leaning planks, wood shavings, a bundle of forearm-length offcuts tied with grass rope by the door.
+- at the far RIGHT edge (about 82% across), background: the lane's mouth on the main road (east end).
 
-PICTURE 2 (lower row, first picture: down the lane from its mouth). The camera is THE LANE VIEW from its mouth looking WEST down the lane: Madhu's workshop on the RIGHT, house doors on both sides, Bhuri's step at the far dead end facing us, the town wall behind it.
+PICTURE 2 (lower row, first picture: down the lane from its mouth). The camera is at the lane's mouth looking WEST down the lane: Madhu's workshop on the RIGHT, house doors on both sides, Bhuri's step at the far dead end facing us, the town wall behind it.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - near the centre (about 50% across), background: Bhuri's small mud house at the DEAD END, its low doorstep facing EAST down the lane; her round clay water pot on the step, on its LEFT side as seen from down the lane.
 - near the centre (about 50% across), foreground: the lane's mouth on the main road (east end).
@@ -38,13 +39,17 @@ WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed
 - near the centre (about 46% across), background: Madhu's open-fronted workshop on the lane's NORTH side: plank bench, hand plane, leaning planks, wood shavings, a bundle of forearm-length offcuts tied with grass rope by the door.
 - near the centre (about 51% across), background: the lane's mouth on the main road (east end).
 
-PICTURE 4 (lower row, third picture: inside Madhu's one room (a different, small place)). The camera is inside Madhu's house from the door, looking at the mats and the lamp niche.
+PICTURE 4 (lower row, third picture: inside Madhu's room, toward the mats and the lamp niche). The camera is inside Madhu's house from the door, looking at the mats and the lamp niche.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - near the centre (about 50% across), foreground: reed sleeping mats on the floor.
 - right of centre (about 68% across), midground: a wall niche with a small clay lamp.
 
+PICTURE 5 (lower row, fourth picture: inside Madhu's room, toward the plank door and its wooden bar). The camera is inside Madhu's one room, by the wall, looking WEST along the plank door to the lane: the door and whoever stands at it, side-on.
+WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
+- at the far LEFT edge (about 19% across), foreground: the plank door to the lane.
+
 LIGHT: one soft, even light, so that every shape can be read; no deep shadow hides anything (this is a reference, not a scene).
-RED: the only red is the lac in the pot; nothing else is red.
+RED: there is NO red anywhere on this sheet.
 LOOK: hand-painted in the manner of the attached style image: bronze and sepia oil-wash with bold black brush-ink shapes, dry-brush strokes and grain; never photographic, not 3D, not anime.
 Canvas: a 3:2 landscape image (1536 x 1024 pixels).
 

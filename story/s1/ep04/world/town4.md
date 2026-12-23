@@ -7,36 +7,44 @@
 ## place ground
 era: s1-manu
 note: OUTSIDE the town's south wall. Origin = the south gate. A long brick town wall runs east-west through the origin; open dusty ground slopes south 150 paces to the river, which curves past the town's south-west and bends at the burning ground (SOUTH-WEST of the gate, toward the setting sun). No trees near the pyre; a few dry thorn bushes.
+look: open, dusty, sloping ground outside a long, plain, sun-baked brick town wall about three men high; a gated road runs down the slope to a wide slow river that bends past the burning ground; a few dry thorn bushes, no trees; bare earth the colour of ash
 
 ## place oldground
 era: s1-gautama
-note: THE SAME GROUND many centuries earlier (Ep 3's era, old Hari's year): NO brick wall and NO gate. Where the wall will stand there is only the corner of the LAST low mud house of Hari's lane; beyond it, to the west and south-west, open ground slopes to the same river bend, where one reed hut stands and a small pyre smokes.
+note: THE SAME GROUND many centuries earlier (old Hari's era): NO brick wall and NO gate. Where the wall will stand there is only the corner of the LAST low mud house of Hari's lane; beyond it, to the west and south-west, open ground slopes to the same river bend, where one reed hut stands and a small pyre smokes.
+look: the same open ground sloping to the same river bend, many centuries earlier: NO brick wall and NO gate anywhere; only the low mud houses of a village lane ending at the top of the slope; ONE small reed hut by the river bend; bare earth
 
 ## place gatein
 era: s1-manu
 note: INSIDE the south gate. Origin = the gate. The main road runs NORTH from the gate between low mud-and-brick houses with flat roofs; the king's hall stands at its far north end. A small open space just inside the gate where a crowd gathers.
+look: inside a brick town wall: a small open space of trodden earth just inside the gate, a plank platform against the wall beside the gate, and a straight main road running away from the gate between low flat-roofed mud-and-brick houses
 
 ## place lane4
 era: s1-manu
 note: the carpenters' lane. Origin = its mouth on the main road (60 paces inside the south gate). The lane runs WEST 30 paces to a DEAD END at the town wall. Narrow: two arm-spans wide (about 3 paces); a man with a body on his shoulder fills half of it. Low mud houses with small plank doors on both sides; packed earth.
+look: a narrow packed-earth lane about three paces wide (a man with a body on his shoulder fills half of it) between low mud houses with flat roofs and small plank doors; the walls are pale, rough mud plaster; the lane ends in a dead end against the tall brick town wall
 
 ## place madhuhouse
 era: s1-manu
 note: inside Madhu's one-room house behind his workshop: mud walls, a reed mat on the floor, a niche with a clay lamp, a grinding stone, a plank door to the lane on the SOUTH side.
+look: a single small room with rough mud walls and a beaten-earth floor: reed sleeping mats, a small wall niche for a clay lamp, a flat grinding stone, and a plank door with a wooden bar
 
 ## place market4
 era: s1-manu
 note: the market street at the centre of town: awnings on poles, stalls of grain and cloth, a water-seller with clay pots; the street runs north-south.
+look: a busy market street of trodden earth with cloth awnings on bamboo poles over low stalls of grain and cloth, low mud-brick shopfronts behind
 
 ## place insert4
 era: s1-manu
 nosheet: yes
 note: an empty timber hall in a shaft of light (honest panel); only a palm-leaf bundle on a low wooden stand; no people.
+look: an empty timber hall in a single shaft of light; only a bundle of palm-leaf pages on a low wooden stand
 
 ## place faxgate
 era: s1-gupta
 nosheet: yes
 note: about two centuries later: the gate of a larger, richer city: a tall brick gateway with a timber gallery, a paved threshold, a busy road; daylight.
+look: the gate of a larger, richer city: a tall brick gateway with a timber gallery above, a paved threshold, a busy road, daylight
 
 ## anchor sgate
 place: ground
@@ -66,7 +74,7 @@ note: the dusty road from the gate south toward the river
 place: ground
 u: -18
 v: -136
-note: the burners' three low reed-and-mud huts on a small rise, EAST of the pyre (the town side); a grey donkey tethered by them
+note: the burners' three low reed-and-mud huts on a small rise, EAST of the pyre (the town side); a wooden tether post by them
 
 ## anchor pyre
 place: ground
@@ -198,7 +206,7 @@ note: awnings on poles over stalls of grain and cloth
 place: market4
 u: 5
 v: -5
-note: a water-seller with his clay pots
+note: a water-seller's stand: big clay water pots on a low wooden frame under a cloth awning
 
 ## anchor standpost
 place: insert4
@@ -219,7 +227,7 @@ u: 100
 v: -70
 face: 180
 fov: 45
-note: THE MATCH-CUT FRAME (p07, p51): far out on the open ground EAST of the road, looking WEST: the burning ground, its smoke and the river bend at the LEFT, open ground, the town wall and its south gate at the RIGHT; at dusk the sun sets behind the smoke
+note: far out on the open ground EAST of the road, looking WEST: the burning ground, its smoke and the river bend at the LEFT, open ground, the town wall and its south gate at the RIGHT; at dusk the sun sets behind the smoke
 
 ## station O
 place: ground
@@ -229,7 +237,7 @@ v: -149
 face: 52
 fov: 45
 height: low
-note: on the burning ground near the water, looking NORTH-EAST: the pyre near, the huts on the rise to the RIGHT, the road climbing to the wall and the south gate far away
+note: on the burning ground near the water, looking NORTH-EAST: the pyre platform in front of the camera, the huts on the rise to the RIGHT, the road climbing to the wall and the south gate far away
 
 ## station OH
 place: ground
@@ -283,7 +291,7 @@ u: 100
 v: -70
 face: 180
 fov: 45
-note: THE MATCH-CUT FRAME in the older era (p06): the same position and lens as station X: the hut and the smoke at the river bend at the LEFT, open ground, the last house of the lane at the RIGHT
+note: far out on the open ground, long lens, looking WEST: the hut and the smoke at the river bend at the LEFT, open ground, the last house of the lane at the RIGHT
 
 ## station P1
 place: oldground
@@ -331,7 +339,7 @@ v: 28
 face: 270
 fov: 45
 height: low
-note: inside the town on the main road, low, looking SOUTH at the gate over the crowd: the herald's platform to the LEFT of the gate
+note: inside the town on the main road, low, looking SOUTH at the gate: the herald's platform to the LEFT of the gate
 
 ## station GN
 place: gatein
@@ -368,7 +376,7 @@ u: 2
 v: 0
 face: 180
 fov: 35
-note: THE LANE VIEW from its mouth looking WEST down the lane: Madhu's workshop on the RIGHT, house doors on both sides, Bhuri's step at the far dead end facing us, the town wall behind it
+note: at the lane's mouth looking WEST down the lane: Madhu's workshop on the RIGHT, house doors on both sides, Bhuri's step at the far dead end facing us, the town wall behind it
 
 ## station LW
 place: lane4
@@ -453,7 +461,7 @@ note: shut at night
 anchor: sgate, sgate_in
 default: shut
 say: The small wicket door in the gate
-note: chain latch; hangs loose when the watchman turns his back (p40)
+note: chain latch; hangs loose when the watchman turns his back
 
 # ---------- close and special stations (Ep 4) ----------
 
@@ -578,47 +586,33 @@ note: close by the burners' huts, looking SOUTH-EAST
 
 ## station TG
 place: ground
-u: -5
-v: -77
-face: 90
-fov: 108
+u: 40
+v: -190
+face: 122
+fov: 42
 sees: both
-overhead: yes
 height: high
-note: STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky
+note: high above the far side of the river bend, south-east of the burning ground: a high three-quarter view looking NORTH-WEST over the whole ground at once, the river and the pyre nearest, the town wall and the south gate on the far side of the slope
 
 ## station TGI
 place: gatein
-u: 1
-v: 8
-face: 90
-fov: 13
+u: 8
+v: 25
+face: 252
+fov: 28
 sees: both
-overhead: yes
 height: high
-note: STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky
+note: high above the main road inside the town, looking back SOUTH-WEST down at the inside of the south gate, the plank platform beside it and the trodden open space; the main road runs away below the camera
 
 ## station TL
 place: lane4
-u: -16
-v: 0.5
-face: 90
-fov: 18
+u: 8
+v: -14
+face: 140
+fov: 30
 sees: both
-overhead: yes
 height: high
-note: STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky
-
-## station TMH
-place: madhuhouse
-u: 0.5
-v: -0.3
-face: 90
-fov: 4
-sees: both
-overhead: yes
-height: high
-note: STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky
+note: high above the roofs south-east of the lane's mouth: a high three-quarter view looking WEST-NORTH-WEST along the whole narrow lane, its mouth nearest, the dead end and the town wall farthest
 
 ## station CF
 place: ground

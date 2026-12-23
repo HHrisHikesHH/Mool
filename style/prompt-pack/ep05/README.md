@@ -12,7 +12,7 @@ Send each sheet back to be checked before you go on. A panel made from an unappr
 |---|---|---|
 | [`ref-cast5.png`](gen/00-ref-cast5.md) | The people of Ep 5: a height line-up | ref-cast4, style-s1 |
 | [`ref-house5.png`](gen/00-ref-house5.md) | Shrutadeva's house: the back court and the bride's room | style-s1 |
-| [`ref-road5.png`](gen/00-ref-road5.md) | Outside the east gate: the crossroads, the road and the ford | ref-gate4, style-s1 |
+| [`ref-road5.png`](gen/00-ref-road5.md) | Outside the east gate: the crossroads, the road and the ford | ref-ground4, style-s1 |
 
 ## Round 2: reference sheets (after round 1 is approved) (1)
 
@@ -28,7 +28,7 @@ New chat for each one. Start only when every sheet it attaches is approved.
 
 | Save as | What | Attach, in this order |
 |---|---|---|
-| [`s1e05-p01.png`](gen/s1e05-p01.md) | A child's wrist in thin glossy lac-red bangles gripping the carved frame of the inner doorway (continues Ep 4 p59); the rest of her is in the dark of the house. | ref-house5, ref-cast5, style-s1 (waits for ref-house5, ref-cast5) |
+| [`s1e05-p01.png`](gen/s1e05-p01.md) | A child's wrist in thin glossy lac-red bangles gripping the carved frame of the inner doorway; the rest of her is in the dark of the house. | ref-house5, ref-cast5, style-s1 (waits for ref-house5, ref-cast5) |
 | [`s1e05-p02.png`](gen/s1e05-p02.md) | The big house in the north-east quarter on the wedding morning, from high above the street: its long lime-washed front wall, mango-leaf strings over the heavy carved street door, guests crowding in, drummers at the door; a tall man in white at his door receiving them. | ref-front5, ref-cast5, style-s1 (waits for ref-front5, ref-cast5) |
 | [`s1e05-p03.png`](gen/s1e05-p03.md) | From the ground at the mortar's rim, looking up past the stone: Tulsi and Gauri pound paddy, two pestles at opposite ends of their arcs, the women's faces above, the sky. | ref-house5, ref-cast4, style-s1 (waits for ref-house5) |
 | [`s1e05-p04.png`](gen/s1e05-p04.md) | Through the inner doorway, a frame within the frame: Revati, twelve, in bridal cloth and lac bangles, peeks out round the doorframe at the women and the mortar. | ref-house5, ref-cast5, style-s1 (waits for ref-house5, ref-cast5) |
@@ -80,7 +80,7 @@ New chat for each one. Start only when every sheet it attaches is approved.
 | [`s1e05-p50.png`](gen/s1e05-p50.md) | Kesi takes Bhuri's shawl off her own shoulders and puts it round Revati. | ref-sakshi4, ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
 | [`s1e05-p51.png`](gen/s1e05-p51.md) | Madhu's house at night: Tulsi home, sitting by the grinding stone; Madhu at the lamp, moving to sit down beside her. | ref-lane4, ref-cast4, style-s1 |
 | [`s1e05-p52.png`](gen/s1e05-p52.md) | Lateral, dawn, on the east road, moving frame-RIGHT: the nun, Revati in the shawl, Kesi, Gauri, and Sakshi limping a little. | ref-sakshi4, ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
-| [`s1e05-p53.png`](gen/s1e05-p53.md) | At the water's edge Gauri presses a small cloth knot of parched grain into Revati's hands; their four hands on the knot, close, like the two girls' hands on one pestle (p14); Kesi and the nun a little way off. | ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
+| [`s1e05-p53.png`](gen/s1e05-p53.md) | At the water's edge Gauri presses a small cloth knot of parched grain into Revati's hands; their four hands on the knot, close, like the two girls' hands on one pestle at the mortar months before; Kesi and the nun a little way off. | ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
 | [`s1e05-p54.png`](gen/s1e05-p54.md) | At the ford's edge Kesi asks the nun; the nun answers; at her last words Kesi has turned her head to look back west, toward a thin smoke far behind over the fields, where her father is. | ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
 | [`s1e05-p55.png`](gen/s1e05-p55.md) | Crane-up: Revati and the nun crossing the wide ford eastward, small in the water; Kesi and Gauri on the near bank; Sakshi at the water's edge, right ear up; the widest sky of the season. | ref-sakshi4, ref-road5, ref-cast5, style-s1 (waits for ref-road5, ref-cast5) |
 | [`s1e05-p56.png`](gen/s1e05-p56.md) | Honest panel: the empty mortar in the back court, the pestles leaning against it; nobody. | ref-house5, style-s1 (waits for ref-house5) |

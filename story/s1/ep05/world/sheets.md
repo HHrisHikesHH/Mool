@@ -20,7 +20,7 @@ status: missing
 round: 1
 title: Shrutadeva's house: the back court and the bride's room
 attach: style-s1
-view: TB | the large top view, the full width of the sheet: the whole back court
+view: TB | the large picture across the top, the full width of the sheet: the whole back court
 view: K1 | lower row, first picture: from the storeroom door
 view: K2 | lower row, second picture: from the servants' door
 view: KD | lower row, third picture: from the back lane, through the servants' door
@@ -33,7 +33,7 @@ status: missing
 round: 2
 title: Shrutadeva's house: the front court and the street door
 attach: ref-house5, style-s1
-view: TF | the large top view, the full width of the sheet: the whole front court
+view: TF | the large picture across the top, the full width of the sheet: the whole front court
 view: F | lower row, first picture: from the inner passage door
 view: FF | lower row, second picture: the household fire on its platform
 view: ST | lower row, third picture: the house front from high above the street
@@ -45,9 +45,9 @@ covers: place:road5
 status: missing
 round: 1
 title: Outside the east gate: the crossroads, the road and the ford
-attach: ref-gate4, style-s1
-view: TR | the large top view, the full width of the sheet: the gate, the crossroads, the tank and the trough
+attach: ref-ground4, style-s1
+view: TR | the large picture across the top, the full width of the sheet: the crossroads with the town wall and the east gate beyond
 view: C | lower row, first picture: the crossroads from the north-east
 view: RD | lower row, second picture: the road across the fields
 view: FD | lower row, third picture: the wide ford
-extra: From the attached ref-gate4 copy ONLY the town's brick wall and the timber gate leaves; this is the EAST gate of the same town, from outside.
+extra: From the attached ref-ground4 copy ONLY the outside of the town's brick wall and the timber gate leaves; this is the EAST gate of the same town, seen from outside.

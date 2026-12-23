@@ -12,43 +12,44 @@ Paint ONE reference sheet: several clean pictures on one plain dark charcoal-gre
 
 Images attached, in this order:
 Image 1: style-s1: STYLE only: copy its brushwork, grain and colour; ignore its content.
-The fourth picture is the same ground in an older era: there is NO brick wall and NO gate yet; where the wall will stand there is only the corner of the last house of a village lane. Everything else in the fourth picture (the slope, the river bend, the huts and the smoke) matches the third picture exactly.
+Picture 5 is the same ground in an older era: there is NO brick wall and NO gate yet, only the corner of the last house of a village lane where the wall will stand, and ONE reed hut by the river instead of three. The slope and the river bend in picture 5 match picture 4 exactly.
 
-The sheet shows the SAME EMPTY PLACE in 5 pictures. It is one real place: every wall, opening, tree and object keeps its size and its position from picture to picture. No people, no animals.
+The sheet shows 2 DIFFERENT EMPTY PLACES in 5 pictures. Pictures 1, 2, 3 and 4 show open, dusty, sloping ground outside a long, plain, sun-baked brick town wall about three men high. Picture 5 shows the same open ground sloping to the same river bend, many centuries earlier: NO brick wall and NO gate anywhere. Within one place, every wall, opening and object keeps its size and its position from picture to picture. No people, no animals.
 
-PICTURE 1 (the large top view, the full width of the sheet). The camera is STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky.
+PICTURE 1 (the large picture across the top, the full width of the sheet). The camera is high above the far side of the river bend, south-east of the burning ground: a high three-quarter view looking NORTH-WEST over the whole ground at once, the river and the pyre nearest, the town wall and the south gate on the far side of the slope.
+THE PLACE: Open, dusty, sloping ground outside a long, plain, sun-baked brick town wall about three men high; a gated road runs down the slope to a wide slow river that bends past the burning ground; a few dry thorn bushes, no trees; bare earth the colour of ash.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
-- left of centre (about 31% across), at the TOP of the picture: the brick town wall running WEST from the gate.
-- left of centre (about 33% across), at the BOTTOM of the picture: the river at its bend: a wide slow river curving past the town's south-west, the bank sloping down to it.
-- left of centre (about 36% across), at the BOTTOM of the picture: the knee-high stone-and-earth pyre platform, two body-lengths long, near the water at the river bend SOUTH-WEST of the gate; a thin column of smoke when a pyre burns.
-- near the centre (about 44% across), at the BOTTOM of the picture: the burners' three low reed-and-mud huts on a small rise, EAST of the pyre (the town side); a grey donkey tethered by them.
-- near the centre (about 52% across), upper half: the dusty road from the gate south toward the river.
-- near the centre (about 52% across), at the TOP of the picture: the town's SOUTH GATE seen from outside: two tall timber leaves in the brick wall, a small wicket door in the LEFT leaf (the west leaf), a chain latch on it, a watchman's plank platform on top of the gate.
-- right of centre (about 73% across), at the TOP of the picture: the brick town wall running EAST from the gate.
+- at the far LEFT edge (about 14% across), background: the river at its bend: a wide slow river curving past the town's south-west, the bank sloping down to it.
+- left of centre (about 24% across), background: the knee-high stone-and-earth pyre platform, two body-lengths long, near the water at the river bend SOUTH-WEST of the gate; a thin column of smoke when a pyre burns.
+- left of centre (about 35% across), background: the burners' three low reed-and-mud huts on a small rise, EAST of the pyre (the town side); a wooden tether post by them.
+- near the centre (about 58% across), background: the brick town wall running WEST from the gate.
+- right of centre (about 65% across), background: the dusty road from the gate south toward the river.
+- right of centre (about 70% across), background: the town's SOUTH GATE seen from outside: two tall timber leaves in the brick wall, a small wicket door in the LEFT leaf (the west leaf), a chain latch on it, a watchman's plank platform on top of the gate.
+- at the far RIGHT edge (about 87% across), background: the brick town wall running EAST from the gate.
 The town's south gate (the two big leaves) is OPEN.
 The small wicket door in the gate is SHUT.
 
-PICTURE 2 (lower row, first picture: the gate from the road outside). The camera is on the road just OUTSIDE the south gate, facing NORTH at it: the gate in the centre, the wall running off to both sides.
+PICTURE 2 (lower row, first picture: the gate from the road outside, gate SHUT). The camera is on the road just OUTSIDE the south gate, facing NORTH at it: the gate in the centre, the wall running off to both sides.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - near the centre (about 50% across), background: the town's SOUTH GATE seen from outside: two tall timber leaves in the brick wall, a small wicket door in the LEFT leaf (the west leaf), a chain latch on it, a watchman's plank platform on top of the gate.
-The town's south gate (the two big leaves) is OPEN.
+The town's south gate (the two big leaves) is SHUT.
 The small wicket door in the gate is SHUT.
 
-PICTURE 3 (lower row, second picture: the burning ground by the water). The camera is on the burning ground near the water, looking NORTH-EAST: the pyre near, the huts on the rise to the RIGHT, the road climbing to the wall and the south gate far away.
+PICTURE 3 (lower row, second picture: the burning ground by the water). The camera is on the burning ground near the water, looking NORTH-EAST: the pyre platform in front of the camera, the huts on the rise to the RIGHT, the road climbing to the wall and the south gate far away.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - at the far LEFT edge (about 9% across), background: the brick town wall running WEST from the gate.
 - left of centre (about 30% across), background: the town's SOUTH GATE seen from outside: two tall timber leaves in the brick wall, a small wicket door in the LEFT leaf (the west leaf), a chain latch on it, a watchman's plank platform on top of the gate.
 - left of centre (about 39% across), background: the dusty road from the gate south toward the river.
 - near the centre (about 43% across), background: the brick town wall running EAST from the gate.
 - near the centre (about 56% across), background: the knee-high stone-and-earth pyre platform, two body-lengths long, near the water at the river bend SOUTH-WEST of the gate; a thin column of smoke when a pyre burns.
-- right of centre (about 72% across), background: the burners' three low reed-and-mud huts on a small rise, EAST of the pyre (the town side); a grey donkey tethered by them.
+- right of centre (about 72% across), background: the burners' three low reed-and-mud huts on a small rise, EAST of the pyre (the town side); a wooden tether post by them.
 The town's south gate (the two big leaves) is OPEN.
 The small wicket door in the gate is SHUT.
 
-PICTURE 4 (lower row, third picture: the match-cut frame). The camera is THE MATCH-CUT FRAME (p07, p51): far out on the open ground EAST of the road, looking WEST: the burning ground, its smoke and the river bend at the LEFT, open ground, the town wall and its south gate at the RIGHT; at dusk the sun sets behind the smoke.
+PICTURE 4 (lower row, third picture: far out on the open ground). The camera is far out on the open ground EAST of the road, looking WEST: the burning ground, its smoke and the river bend at the LEFT, open ground, the town wall and its south gate at the RIGHT; at dusk the sun sets behind the smoke.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - left of centre (about 21% across), background: the river at its bend: a wide slow river curving past the town's south-west, the bank sloping down to it.
-- left of centre (about 22% across), background: the burners' three low reed-and-mud huts on a small rise, EAST of the pyre (the town side); a grey donkey tethered by them.
+- left of centre (about 22% across), background: the burners' three low reed-and-mud huts on a small rise, EAST of the pyre (the town side); a wooden tether post by them.
 - left of centre (about 23% across), background: the knee-high stone-and-earth pyre platform, two body-lengths long, near the water at the river bend SOUTH-WEST of the gate; a thin column of smoke when a pyre burns.
 - near the centre (about 55% across), background: the dusty road from the gate south toward the river.
 - right of centre (about 74% across), background: the brick town wall running WEST from the gate.
@@ -56,7 +57,7 @@ WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed
 The town's south gate (the two big leaves) is OPEN.
 The small wicket door in the gate is SHUT.
 
-PICTURE 5 (lower row, fourth picture: the SAME frame as the third, many centuries earlier). The camera is THE MATCH-CUT FRAME in the older era (p06): the same position and lens as station X: the hut and the smoke at the river bend at the LEFT, open ground, the last house of the lane at the RIGHT.
+PICTURE 5 (lower row, fourth picture: the SAME view as the third picture, many centuries earlier). The camera is far out on the open ground, long lens, looking WEST: the hut and the smoke at the river bend at the LEFT, open ground, the last house of the lane at the RIGHT.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - left of centre (about 21% across), background: the same river at the same bend, south-west of the lane's end.
 - left of centre (about 23% across), background: a small pyre at the river bend with a thin column of grey smoke rising straight up.

@@ -48,7 +48,7 @@ class World:
             for bid, b in parse_blocks(f):
                 typ, _, name = bid.partition(' ')
                 one = lambda k, d='': (b.get(k) or [d])[0]
-                if typ == 'place': self.places[name] = {'era': one('era'), 'note': one('note'), 'nosheet': one('nosheet')}
+                if typ == 'place': self.places[name] = {'era': one('era'), 'look': one('look'), 'note': one('note'), 'nosheet': one('nosheet')}
                 elif typ == 'anchor': self.anchors[name] = {'look': one('look'), 'name': one('name'), 'show_if': one('show_if'), 'alts': {k[5:]: v[0] for k, v in b.items() if k.startswith('look@')}, 'hide': one('hide_geo'), 'r': float(one('occlude_r', 0)), 'place': one('place'), 'u': float(one('u', 0)), 'v': float(one('v', 0)), 'note': one('note')}
                 elif typ == 'station':
                     self.stations[name] = {'place': one('place'), 'u': float(one('u')), 'v': float(one('v')), 'face': float(one('face')),

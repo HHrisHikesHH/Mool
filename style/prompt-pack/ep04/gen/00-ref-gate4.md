@@ -13,22 +13,23 @@ Paint ONE reference sheet: several clean pictures on one plain dark charcoal-gre
 Images attached, in this order:
 Image 1: ref-ground4.
 Image 2: style-s1: STYLE only: copy its brushwork, grain and colour; ignore its content.
-From the attached ref-ground4 copy the gate itself (its brick, timber leaves and the wicket) exactly; this sheet shows it from INSIDE the town.
+From the attached ref-ground4 copy the gate itself (its brick, timber leaves and the small wicket door in one leaf) exactly; this sheet shows it from INSIDE the town, so the wicket is in the leaf on the other side of the picture.
 
-The sheet shows the SAME EMPTY PLACE in 4 pictures. It is one real place: every wall, opening, tree and object keeps its size and its position from picture to picture. No people, no animals.
+The sheet shows 2 DIFFERENT EMPTY PLACES in 4 pictures. Pictures 1, 2 and 3 show inside a brick town wall: a small open space of trodden earth just inside the gate, a plank platform against the wall beside the gate, and a straight main road running away from the gate between low flat-roofed mud-and-brick houses. Picture 4 shows a busy market street of trodden earth with cloth awnings on bamboo poles over low stalls of grain and cloth, low mud-brick shopfronts behind. Within one place, every wall, opening and object keeps its size and its position from picture to picture. No people, no animals.
 
-PICTURE 1 (the large top view, the full width of the sheet: the gate from inside, the herald's platform, the start of the main road). The camera is STRAIGHT OVERHEAD, exactly 90 degrees down, a true plan view with NORTH at the top; no horizon, no sky.
+PICTURE 1 (the large picture across the top, the full width of the sheet: the gate from inside, open). The camera is high above the main road inside the town, looking back SOUTH-WEST down at the inside of the south gate, the plank platform beside it and the trodden open space; the main road runs away below the camera.
+THE PLACE: Inside a brick town wall: a small open space of trodden earth just inside the gate, a plank platform against the wall beside the gate, and a straight main road running away from the gate between low flat-roofed mud-and-brick houses.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
-- near the centre (about 46% across), at the BOTTOM of the picture: the south gate seen from INSIDE: two tall timber leaves, the wicket door in the RIGHT leaf (the west leaf), one torch in an iron bracket on the inside of the gate, the watchman's plank platform on top.
-- right of centre (about 65% across), at the BOTTOM of the picture: the herald's raised plank platform, chest-high, with a big kettle drum on a stand, just EAST of the gate inside (LEFT of the gate when you face it from inside).
+- left of centre (about 32% across), background: the herald's raised plank platform, chest-high, with a big kettle drum on a stand, just EAST of the gate inside (LEFT of the gate when you face it from inside).
+- near the centre (about 50% across), background: the south gate seen from INSIDE: two tall timber leaves, the wicket door in the RIGHT leaf (the west leaf), one torch in an iron bracket on the inside of the gate, the watchman's plank platform on top.
 The town's south gate (the two big leaves) is OPEN.
 The small wicket door in the gate is SHUT.
 
-PICTURE 2 (lower row, first picture: looking back at the gate from inside). The camera is inside the town on the main road, low, looking SOUTH at the gate over the crowd: the herald's platform to the LEFT of the gate.
+PICTURE 2 (lower row, first picture: looking back at the gate from inside, gate SHUT). The camera is inside the town on the main road, low, looking SOUTH at the gate: the herald's platform to the LEFT of the gate.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - left of centre (about 35% across), background: the herald's raised plank platform, chest-high, with a big kettle drum on a stand, just EAST of the gate inside (LEFT of the gate when you face it from inside).
 - near the centre (about 45% across), background: the south gate seen from INSIDE: two tall timber leaves, the wicket door in the RIGHT leaf (the west leaf), one torch in an iron bracket on the inside of the gate, the watchman's plank platform on top.
-The town's south gate (the two big leaves) is OPEN.
+The town's south gate (the two big leaves) is SHUT.
 The small wicket door in the gate is SHUT.
 
 PICTURE 3 (lower row, second picture: up the long main road to the king's hall). The camera is just inside the gate looking NORTH up the main road, long lens: the road running far away to the king's hall.
@@ -40,7 +41,7 @@ WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed
 PICTURE 4 (lower row, third picture: the market street (a different street in the town centre)). The camera is lateral at a girl's eye level across the market street, facing EAST: the street runs from the LEFT (north, deeper into town) to the RIGHT (south, toward the gate).
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - left of centre (about 38% across), background: awnings on poles over stalls of grain and cloth.
-- right of centre (about 66% across), background: a water-seller with his clay pots.
+- right of centre (about 66% across), background: a water-seller's stand: big clay water pots on a low wooden frame under a cloth awning.
 
 LIGHT: one soft, even light, so that every shape can be read; no deep shadow hides anything (this is a reference, not a scene).
 RED: there is NO red anywhere on this sheet.

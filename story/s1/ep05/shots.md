@@ -12,7 +12,7 @@ sun: west
 light: dusk, lamplight from inside the house falling on the carved doorframe
 red: the ONLY red in the whole picture is the six thin lac bangles on each of the bride's wrists; every cloth, flame and wall is free of red (flames are amber gold).
 caption_ref: p01
-beat: A child's wrist in thin glossy lac-red bangles gripping the carved frame of the inner doorway (continues Ep 4 p59); the rest of her is in the dark of the house.
+beat: A child's wrist in thin glossy lac-red bangles gripping the carved frame of the inner doorway; the rest of her is in the dark of the house.
 job: the question of the episode, quietly; the one thing at a glance: the small wrist and the red bangles on the dark carved wood
 at.revati_b: pos=innerdoor+0.3,0.1 pose=only-her-small-hand-and-wrist-seen-gripping-the-carved-doorframe-the-rest-of-her-in-the-dark face=camera age=12
 show: the ONLY red in the picture: six thin lac bangles on the child's wrist against the dark carved wood
@@ -229,9 +229,9 @@ caption_ref: p15
 beat: The burning ground at the river bend in the rain: a pyre smoking in the drizzle; Punna small beside it with his long pole, Kesi a step behind him watching; a white-clad group walking back toward the town.
 job: death; the same last hands for the high-born; the one thing at a glance: the small dark burner beside the pyre in the rain
 at.somadatta: pos=pyre+0,0 pose=wrapped-in-white-on-the-smoking-pyre
-at.punna: pos=-33.2,-140.8 pose=standing-with-a-long-pole-at-the-pyre-rain-on-his-shoulders face=pyre
+at.punna: pos=-33.2,-140.8 pose=standing-with-a-long-pole-at-the-pyre-rain-on-his-shoulders-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=pyre
 at.burnstick: pos=-33.2,-140.8 pose=held carried_by=punna
-at.kesi: pos=-31.8,-139.4 pose=standing-a-step-behind-her-father-in-the-rain-wrapped-in-bhuri's-undyed-shawl-watching-the-white-clad-men-go face=mourners5 age=13
+at.kesi: pos=-31.8,-139.4 pose=standing-a-step-behind-her-father-in-the-rain-wrapped-in-bhuri's-undyed-shawl-watching-the-white-clad-men-go-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=mourners5 age=13
 at.mourners5: pos=-24,-118 pose=walking-away-in-the-rain-not-looking-back face=sgate
 caption_sha: 8bbe06de
 
@@ -648,7 +648,7 @@ at.tulsi: pos=41.9,0.5 pose=standing-brought-to-the-pot face=bhavadatta
 at.gauri: pos=42.4,1.3 pose=standing-behind-her-mother face=bhavadatta age=11
 at.revati_w: pos=42.5,-3 pose=standing-apart-holding-a-small-bundle face=pot5 age=13
 at.bundle5: pos=42.5,-3 pose=held carried_by=revati_w
-at.kesi: pos=40,-14 pose=walking-up-the-outer-road-wrapped-in-bhuri's-undyed-shawl-with-a-dark-grey-border face=crossroads age=13
+at.kesi: pos=40,-14 pose=walking-up-the-outer-road-wrapped-in-bhuri's-undyed-shawl-with-a-dark-grey-border-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=crossroads age=13
 at.sakshi4: pos=43.2,-0.8 pose=standing-scar-line-on-her-right-shoulder face=tulsi
 caption_sha: 05c02824
 
@@ -716,7 +716,7 @@ job: the lowest stand together; the one thing at a glance: the woman, the child,
 event: sakshi4 walks to=42.2,0.1
 event: kesi walks to=41.5,-2.5
 at.sakshi4: pos=42.2,0.1 pose=standing-at-tulsi's-leg-hackles-up face=bhavadatta
-at.kesi: pos=41.5,-2.5 pose=stepping-onto-the-road-in-bhuri's-shawl face=bhavadatta
+at.kesi: pos=41.5,-2.5 pose=stepping-onto-the-road-in-bhuri's-shawl-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=bhavadatta
 at.gauri: pose=holding-her-mother's-cloth face=bhavadatta
 at.shrutadeva: pose=staring
 at.bhavadatta: pose=staring
@@ -761,7 +761,7 @@ at.revati_w: pose=standing-still-holding-her-bundle face=egate
 at.tulsi: pose=standing-still-watching-them-go
 at.gauri: pose=holding-her-mother's-cloth
 at.sakshi4: pose=standing-at-tulsi's-leg
-at.kesi: pose=standing-on-the-road-in-bhuri's-shawl
+at.kesi: pose=standing-on-the-road-in-bhuri's-shawl-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist
 show: the dark wet patch in the dust where the water fell, the pot on its side
 off.gauri: beside her mother, just out of the frame to the right
 off.tulsi: a few steps to the side, just out of the frame to the right
@@ -775,7 +775,7 @@ caption_ref: p50
 beat: Kesi takes Bhuri's shawl off her own shoulders and puts it round Revati.
 job: the dead's garment on a living girl, as love; the one thing at a glance: the shawl going round Revati's shoulders
 event: kesi steps to=42.1,-3.2
-at.kesi: pos=42.1,-3.2 pose=putting-bhuri's-shawl-round-revati's-shoulders face=revati_w
+at.kesi: pos=42.1,-3.2 pose=putting-bhuri's-shawl-round-revati's-shoulders-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=revati_w
 at.revati_w: pose=standing-letting-the-shawl-be-put-round-her face=kesi
 show: the undyed shawl with its dark-grey border moving from Kesi's shoulders to Revati's
 off.bhavadatta: gone back through the gate
@@ -815,7 +815,7 @@ at.nun: pos=604,0 pose=walking-ahead-bowl-in-hand face=ford
 at.nunbowl: pos=604,0 pose=held carried_by=nun
 at.revati_w: pos=602.6,0.3 pose=walking-in-bhuri's-shawl-bundle-in-hand face=ford age=13
 at.bundle5: pos=602.6,0.3 pose=held carried_by=revati_w
-at.kesi: pos=601.3,-0.2 pose=walking-without-her-shawl face=ford age=13
+at.kesi: pos=601.3,-0.2 pose=walking-without-her-shawl-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=ford age=13
 at.gauri: pos=600.1,0.3 pose=walking face=ford age=11
 at.sakshi4: pos=598.8,-0.4 pose=walking-limping-a-little-scar-line-on-her-right-shoulder face=ford
 caption_sha: 97d170e1
@@ -829,12 +829,12 @@ sun: east
 light: cold dawn at the water, the river grey and wide
 red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe (earthy, faded, never bright, never orange or saffron); nothing else is red.
 caption_ref: p53
-beat: At the water's edge Gauri presses a small cloth knot of parched grain into Revati's hands; their four hands on the knot, close, like the two girls' hands on one pestle (p14); Kesi and the nun a little way off.
+beat: At the water's edge Gauri presses a small cloth knot of parched grain into Revati's hands; their four hands on the knot, close, like the two girls' hands on one pestle at the mortar months before; Kesi and the nun a little way off.
 job: Gauri's goodbye, and Tulsi's gift through her; the one thing at a glance: four hands on one small cloth knot
 at.revati_w: pos=991.8,0.6 pose=standing-in-bhuri's-shawl-taking-the-knot-in-both-hands face=gauri age=13
 at.gauri: pos=992.3,-0.1 pose=pressing-the-cloth-knot-into-her-hands-with-both-hands face=revati_w age=11
 at.grainknot: pos=992.05,0.25 pose=held carried_by=gauri
-at.kesi: pos=990,0.5 pose=standing-watching-them face=revati_w age=13
+at.kesi: pos=990,0.5 pose=standing-watching-them-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=revati_w age=13
 at.nun: pos=990.8,-0.3 pose=standing-waiting face=ford
 at.nunbowl: pos=990.8,-0.3 pose=held carried_by=nun
 at.sakshi4: pos=995,-1 pose=standing-at-the-water's-edge face=ford
@@ -852,7 +852,7 @@ red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe 
 caption_ref: p54
 beat: At the ford's edge Kesi asks the nun; the nun answers; at her last words Kesi has turned her head to look back west, toward a thin smoke far behind over the fields, where her father is.
 job: Ep 4's question answered with a place, not a promise; the one thing at a glance: the burner's girl asking the old nun
-at.kesi: pos=990,0.5 pose=standing-turned-to-look-back-west-over-her-shoulder face=egate age=13
+at.kesi: pos=990,0.5 pose=standing-turned-to-look-back-west-over-her-shoulder-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=egate age=13
 at.nun: pos=990.8,-0.3 pose=standing-answering-looking-across-the-water face=kesi
 at.nunbowl: pos=990.8,-0.3 pose=held carried_by=nun
 at.revati_w: pos=993,0.5 pose=standing-at-the-water's-edge face=ford age=13
@@ -879,7 +879,7 @@ job: air, and no promise; the one thing at a glance: two tiny figures in wide wa
 at.revati_w: pos=1005,1 pose=wading-knee-deep-holding-the-shawl-close face=farbank age=13
 at.nun: pos=1006,0.2 pose=wading-ahead face=farbank
 at.nunbowl: pos=1006,0.2 pose=held carried_by=nun
-at.kesi: pos=995,0.3 pose=standing-on-the-bank face=ford age=13
+at.kesi: pos=995,0.3 pose=standing-on-the-bank-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=ford age=13
 at.gauri: pos=995.6,-0.6 pose=standing-on-the-bank face=ford age=11
 at.sakshi4: pos=997.2,-0.6 pose=standing-at-the-water's-edge-right-ear-up face=ford
 show: the open horizon east; nothing closes the sky
