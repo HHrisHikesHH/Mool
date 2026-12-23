@@ -5,38 +5,28 @@
    "scene": "1.1",
    "kind": "scene",
    "text": [
-    "तुमने कभी अपनी चीज़ों की सूची बनाई है? घर, कपड़े, बर्तन, जो कुछ तुम्हारा है?",
-    "इस कथा में कुछ लोगों की सूची किसी और ने बनाई थी। उसमें दो ही चीज़ें थीं।"
+    "जिस हाथ से तुम्हारी बस्ती का हर आदमी आख़िरी बार उठाया जाता है, उसका नाम शायद तुम नहीं जानते।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
-   "brief": "ECU, dog height, macro 100mm: Extreme close-up of a thin young brown dog's head at dusk, nose lifted toward a far column of thin grey smoke; her folded left ear hangs toward the camera.",
+   "brief": "WS, dog height, from behind the thin young female dog (left ear folded) at the far bend of Hari's lane, looking AWAY from the lane toward the river and a thin column of smoke at the river bend; blue-amber dusk",
    "image": "none",
    "tags": [
-    "documented-prescribed",
     "invented"
    ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "X.51–52, पृ. 414",
-     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
-    }
-   ],
-   "note": "जिस सूची की बात है, वह मनुस्मृति 10.51 की है: चांडालों और श्वपचों का धन ‘कुत्ते और गधे’ (ब्यूलर, 1886)। कथा के पात्र और दृश्य हमारी रचना हैं।"
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p02",
    "scene": "1.2",
    "kind": "scene",
    "text": [
-    "वह दुबली कुतिया उस शाम धुएँ तक पहुँच गई। धुआँ मुर्दों का था: बस्ती के बाहर, नदी के मोड़ पर, जहाँ हर घर का आख़िरी दिन जलता था।"
+    "आख़िरी घर के उस कोने से आगे वह कभी नहीं गई थी।"
    ],
    "voices": [
     "narrator"
@@ -44,7 +34,7 @@
    "who": [
     ""
    ],
-   "brief": "EWS splash, low camera, 24mm: Dusk, many centuries before the rest of the story: the town has no wall yet, only its last houses at frame left. A thin young dog walks alone toward the smoke of two pyre",
+   "brief": "MS, child height: Hari's granddaughter (7, two plaits, undyed patched wrap) has run after the dog and stops dead at the corner of the last house, one hand on its wall",
    "image": "none",
    "tags": [
     "invented"
@@ -57,42 +47,42 @@
    "scene": "1.3",
    "kind": "scene",
    "text": [
-    "पीछे, आख़िरी घर का कोना पकड़े, हरि की पोती खड़ी थी। उसके आगे जाने की मनाही थी।",
-    "साक्षी!"
+    "लौट आ।"
    ],
    "voices": [
-    "narrator",
     "people"
    ],
    "who": [
-    "",
     "पोती"
    ],
-   "brief": "MS, eye level, 35mm: At the corner of the last house of a small town at dusk, a seven-year-old girl with two plaits holds the wall with one hand and calls out with the other hand cupped at he",
+   "brief": "WS from behind the girl: the dog halfway across the open ground looks back once, right ear turned toward the girl",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "हरि की पोती एपिसोड 3 से आई है; यह दृश्य, और नाम का धुएँ के पार पहुँचना, कथा की डोर है, कोई ऐतिहासिक दावा नहीं।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p04",
    "scene": "1.4",
    "kind": "scene",
    "text": [
-    "धुएँ के पास टूटी हाँडी लिए एक लड़के ने वह नाम सुना, और कुतिया का एक कान उठते देखा।",
-    "उसने वही नाम पुकारा। कान फिर उठा।"
+    "तू उधर क्यों रहता है?",
+    "हम उधर के हैं।",
+    "किसने कहा?"
    ],
    "voices": [
-    "narrator",
-    "narrator"
+    "people",
+    "people",
+    "people"
    ],
    "who": [
-    "",
-    ""
+    "पोती",
+    "लड़का",
+    "पोती"
    ],
-   "brief": "CU two-shot, dog height, 50mm: At a burning ground by a river at dusk, a thin eight-year-old boy in a patched grey wrap holds out a broken clay pot of scraps to a thin young brown dog; both turn their ",
+   "brief": "Long-lens two-shot across open ground: the girl small at the corner frame-LEFT; a burner's boy (8, grey patched wrap) by a reed hut frame-RIGHT; the smoke behind him",
    "image": "none",
    "tags": [
     "invented"
@@ -103,65 +93,11 @@
   {
    "id": "p05",
    "scene": "1.5",
-   "kind": "scene",
-   "text": [
-    "फिर वह वहीं रह गई। उसके पिल्ले धुएँ के पास जन्मे, उनके पिल्ले भी।",
-    "सदियाँ बीतीं। बस्ती क़स्बा बनी, क़स्बे के चारों ओर परकोटा उठा, परकोटे में फाटक लगा। धुएँ के पार हर पीढ़ी में एक कान मुड़ा रहा, और एक ही नाम पुकारा गया।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "EWS frieze, eye level, 35mm: One wide picture that reads like a frieze of time from left to right: at the far left only the burning ground and huts; toward the right the town wall rises behind them a",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "सदियों का यह सिलसिला कथा की डोर है। कोई जाति किसी प्राचीन समूह से निकली, ऐसा कोई दावा यहाँ नहीं है।"
-  },
-  {
-   "id": "p06",
-   "scene": "1.6",
-   "kind": "scene",
-   "text": [
-    "उन सदियों के पार, उसी घाट पर पुन्ना था।",
-    "क़स्बा उसे नाम से नहीं, काम से जानता था: आख़िरी हाथ। कोई भी मरे, सबसे आख़िर में उसे पुन्ना के हाथ छूते थे।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "WS, low camera, 35mm: Dawn at the burning ground: a lean strong man with a shaved head and greying beard stacks firewood on a pyre platform with great care; a body wrapped in white cloth lies ",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "पुन्ना, उसका घाट और ‘आख़िरी हाथ’ नाम हमारी रचना हैं।"
-  },
-  {
-   "id": "p07",
-   "scene": "1.7",
-   "kind": "scene",
-   "text": [
-    "वह हर मुर्दे की आँखें बंद करता, किसी का भी हो। अपनी घरवाली की भी की थीं, इसी घाट पर, इसी लकड़ी के पास।"
-   ],
-   "voices": [
-    "narrator"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "Insert CU, eye level, 85mm: Close view of a man's big, gentle, ash-greyed hands closing the eyelids of a peaceful old woman's face, which is wrapped in white cloth to the chin; tenderness, no horror",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "CU, dog height: the boy, silent, holds out a broken clay pot; the dog eats from it; his hand on her neck",
    "image": "none",
    "tags": [
     "invented"
@@ -170,12 +106,124 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p08",
-   "scene": "1.8",
+   "id": "p06",
+   "scene": "1.6",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "EWS from the burning-ground side in that era: last houses frame-LEFT with the girl a dot at the corner; open ground; the boy and the dog at the smoke frame-RIGHT (signature a, part 1)",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p07",
+   "scene": "1.7",
    "kind": "scene",
    "text": [
-    "उसकी बेटी केसी बारह बरस की थी और गिनती में तेज़: किस चिता में कितनी लकड़ी लगी, किसने पूरा दिया, किसने नहीं।",
-    "बाबा, कल वाले सेठ के घर से दो कौड़ी कम आईं।",
+    "सदियों बाद भी धुआँ नदी के उसी मोड़ से उठता था। बीच में अब एक परकोटा था।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "The SAME frame as p06, centuries later, hard white dawn: a brick wall with a south gate stands where the last houses were; same smoke at the same bend; reed huts; a figure at a pyre (signature a, part 2)",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "olivelle2005",
+     "loc": "भूमिका, पृ. 25: मनुस्मृति का काल ईसा के बाद दूसरी-तीसरी सदी"
+    }
+   ],
+   "note": "‘सदियों बाद’ का आधार ओलिवेल (2005, भूमिका, पृ. 25) का काल-निर्धारण है; एपिसोड 3 का क़स्बा इससे कई सदी पहले का है। दृश्य हमारी रचना है।"
+  },
+  {
+   "id": "p08",
+   "scene": "2.1",
+   "kind": "scene",
+   "text": [
+    "उस परकोटे के बाहर, उसी मोड़ पर, पुन्ना रहता था। क़स्बा उसे नाम से नहीं, काम से जानता था: आख़िरी हाथ।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS, low, station O: Punna (about 40, shaved head, greying beard, ash-grey hands, grey shroud-cloth wrap) stacks a pyre, thick logs below and thin sticks above; a white-wrapped body waits",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p09",
+   "scene": "2.2",
+   "kind": "scene",
+   "text": [
+    "वह हर मुर्दे की आँखें बंद करता, किसी का भी हो। अपनी घरवाली की भी इसी घाट पर की थीं।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "Insert CU: ash-grey hands gently closing an old man's eyelids",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p10",
+   "scene": "2.3",
+   "kind": "scene",
+   "text": [
+    "उसके बदन पर जो कपड़ा था, वह कभी किसी मुर्दे पर था।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "MS: Punna straightens; his grey wrap is frayed, once someone's shroud",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "X.52: ‘Their dress (shall be) the garments of the dead’; पृ. 414",
+     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
+    }
+   ],
+   "note": "मनुस्मृति 10.52 (ब्यूलर, 1886, पृ. 414): चांडालों और श्वपचों का वस्त्र ‘मुर्दों के कपड़े’। यह विधान है; पुन्ना और उसका जीवन हमारी रचना हैं।"
+  },
+  {
+   "id": "p11",
+   "scene": "2.4",
+   "kind": "scene",
+   "text": [
+    "उसकी बेटी केसी बारह की थी, और गिनती में तेज़।",
+    "बाबा, सेठ के घर से दो कौड़ी कम आईं।",
     "पुन्ना हँस दिया। मुर्दों से वह हिसाब नहीं करता था।"
    ],
    "voices": [
@@ -188,79 +236,7 @@
     "केसी",
     ""
    ],
-   "brief": "MS two-shot, eye level, 35mm: Outside a reed-and-mud hut by the burning ground: a twelve-year-old girl squats counting a small heap of cowrie shells with one finger, talking to her father, who laughs;",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p09",
-   "scene": "1.9",
-   "kind": "scene",
-   "text": [
-    "साक्षी अब जवान थी, उस दुबली कुतिया की न जाने कितनी पीढ़ी बाद की।",
-    "रात को सियार ठंडी होती चिता की ओर आते। वह उनके और राख के बीच खड़ी हो जाती: राख किसी की भी हो।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "WS, dog height, 35mm: Night at a burning ground: a healthy adult brown village dog stands square between a cooling pyre and two jackals, head low, hackles raised, teeth bared, guarding the ash",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p10",
-   "scene": "1.10",
-   "kind": "scene",
-   "text": [
-    "फाटक केसी के लिए वहीं ख़त्म हो जाता था, जहाँ सड़क की धूल में कोई लकीर नहीं खिंची थी, फिर भी सब जानते थे।",
-    "साक्षी के लिए फाटक कहीं ख़त्म नहीं होता था। वह भीतर जाती, गलियाँ सूँघती, लौट आती।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "WS, eye level, 35mm: Midday at the town gate seen from the road outside: the gate stands open; a brown dog trots in through it; a twelve-year-old girl in a greyish patched wrap stops on the r",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p11",
-   "scene": "1.11",
-   "kind": "scene",
-   "text": [
-    "भीतर बढ़ई माधु की बेटी गौरी उसके गले में लकड़ी की छीलन की माला बाँध देती। शाम को साक्षी लौटती तो मुँह में नदी का कोई चिकना पत्थर होता: केसी का भेजा हुआ।",
-    "दोनों लड़कियों ने एक-दूसरे को कभी पास से नहीं देखा था।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "CU two-shot, low camera at child height, 50mm: At a carpenter's low doorstep, a ten-year-old girl with two plaits kneels and ties a garland of pale curled wood-shavings round the neck of a sitting brown village dog; a",
+   "brief": "MS two-shot by the reed huts, grey donkey behind: Kesi (12, one hair knot, grey wrap) counts five cowries into heaps with one finger; Punna laughs",
    "image": "none",
    "tags": [
     "invented"
@@ -270,21 +246,18 @@
   },
   {
    "id": "p12",
-   "scene": "1.12",
+   "scene": "2.5",
    "kind": "scene",
    "text": [
-    "माधु का घर हरि की पोती के घर से कई पीढ़ियाँ आगे था। ताक पर मिट्टी की वही गाड़ी थी, चौखट पर वही पहली रोटी: अब माधु की घरवाली तुलसी रखती थी।",
-    "माधु का बूढ़ा बाप सुक्खू बची हुई लकड़ी घाट भिजवाता था। पुन्ना को चिता सजाना उसी ने सिखाया था: नीचे मोटी लकड़ी, ऊपर पतली।"
+    "रात को सियार ठंडी होती चिता की ओर आते। साक्षी उनके और राख के बीच खड़ी हो जाती: राख किसी की भी हो।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
-   "brief": "MS, eye level, 35mm: Inside a poor carpenter's open-fronted workshop at morning: a slim woman lays a torn piece of flatbread on the doorstep; an old white-stubbled carpenter on a low stool ti",
+   "brief": "WS, night, dog height: an adult brown dog (Sakshi, three marks, no pups) stands square between a cooling pyre and two jackals, hackles up",
    "image": "none",
    "tags": [
     "invented"
@@ -294,35 +267,32 @@
   },
   {
    "id": "p13",
-   "scene": "2.1",
+   "scene": "2.6",
    "kind": "scene",
    "text": [
-    "फिर एक सुबह फाटक पर नगाड़ा बजा।",
-    "राजा की सभा में धर्म की एक किताब पढ़ी जा रही थी। उसके हुक्म फाटक तक पहुँचाने थे।"
+    "फाटक केसी के लिए वहीं ख़त्म होता था। साक्षी के लिए कहीं नहीं।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
-   "brief": "EWS splash, low camera, 24mm: Dawn: the town gate stands open in black silhouette against a bleached sky; a burly herald on the platform beside it beats a big drum; a dense crowd has gathered inside t",
+   "brief": "WS, midday, station O moved near the gate: the south gate stands open; Sakshi trots in; Kesi stops at the threshold holding the donkey",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "किसी राजा ने मनुस्मृति की ऐसी मुनादी करवाई, इसका कोई अभिलेख हमें नहीं मिलता। सभा और फाटक के दो पाठ हमारी रचना हैं: किताब के हुक्म कैसे लोगों तक बिना कारण के पहुँचते, यह दिखाने के लिए।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p14",
-   "scene": "2.2",
+   "scene": "2.7",
    "kind": "scene",
    "text": [
-    "भीतर, सभा में, श्रुतदेव पढ़ रहे थे: संस्कृत में, सधे हुए सुर में, जैसे उनके घर में पीढ़ियों से पढ़ा जाता था।",
-    "हर हुक्म के साथ उसका कारण भी लिखा था। कारण सभा के लिए थे।"
+    "हरि के कुनबे में अब भी लकड़ी का काम होता था।",
+    "बढ़ई मधु की दुकान से हर हफ़्ते बची हुई लकड़ी फाटक के बाहर जाती थी। उसकी बेटी गौरी ने उस लकड़ी के दूसरे सिरे वाली लड़की को कभी पास से नहीं देखा था।"
    ],
    "voices": [
     "narrator",
@@ -332,31 +302,28 @@
     "",
     ""
    ],
-   "brief": "MS, eye level, 50mm: Inside a plain timber-pillared assembly hall: a tall lean learned man in white stands in a shaft of light reading aloud from palm-leaf manuscripts in a composed, beautifu",
+   "brief": "MS, station L, Madhu's workshop: Gauri (10, two plaits) ties a wood-shaving garland on Sakshi; Madhu (about 35) planes at his bench; a bundle of offcuts tied with grass rope by the door; Tulsi in the back",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "श्रुतदेव हमारी रचना हैं। वह खलनायक नहीं, एक पाठ करने वाले विद्वान हैं।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
    "id": "p15",
-   "scene": "2.3",
+   "scene": "2.8",
    "kind": "scene",
    "text": [
-    "बाहर, फाटक पर, मुनादी वाला सिर्फ़ हुक्म चिल्लाता था, लोगों की बोली में।",
-    "कारण फाटक तक नहीं आते थे।"
+    "गली के बंद सिरे पर बूढ़ी भूरी रहती थी। पति गया, बेटे गए। वह कातती रहती, और गली उसे रहने देती।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
-   "brief": "MS, low camera, 35mm: A burly herald with a big drum at his hip stands on the platform beside a town gate and shouts with his mouth wide and one arm flung out; below him the upturned faces of ",
+   "brief": "WS, station L, the dead end: Bhuri (about 70, white hair, undyed shawl with dark-grey border) spins on her step; she sets a shard of water for Sakshi",
    "image": "none",
    "tags": [
     "invented"
@@ -366,21 +333,18 @@
   },
   {
    "id": "p16",
-   "scene": "2.4",
+   "scene": "3.1",
    "kind": "scene",
    "text": [
-    "फाटक के भीतर, भीड़ में सबसे पीछे, शूद्र खड़े थे। माधु ने तुलसी को अपनी बाँह के पीछे कर लिया।",
-    "फाटक के बाहर, जहाँ आवाज़ बस पहुँचती भर थी, घाट वाले।"
+    "फिर एक सुबह दक्खिनी फाटक पर नगाड़ा बजा।"
    ],
    "voices": [
-    "narrator",
     "narrator"
    ],
    "who": [
-    "",
     ""
    ],
-   "brief": "WS, eye level, 35mm: At the back of a crowd just inside the open town gate: a carpenter holds one arm out to keep his wife behind him; she stands behind his arm with her ten-year-old daughter",
+   "brief": "EWS splash, low, station H: dawn; the herald beats a big drum on the platform LEFT of the south gate; crowd inside; the burners small on the road outside",
    "image": "none",
    "tags": [
     "invented"
@@ -390,196 +354,11 @@
   },
   {
    "id": "p17",
-   "scene": "2.5",
+   "scene": "3.2",
    "kind": "scene",
    "text": [
-    "स्वामी छोड़ दे, तब भी शूद्र दासता से नहीं छूटता; वह उसमें जन्म से है। उसे उससे कौन छुड़ाए?"
-   ],
-   "voices": [
-    "chant"
-   ],
-   "who": [
-    "श्रुतदेव"
-   ],
-   "brief": "CU, eye level, 85mm: Close view of a learned man's composed face in a shaft of light, eyes on a palm-leaf manuscript held just below his chin, lips parted as he recites; calm, precise, untrou",
-   "image": "none",
-   "tags": [
-    "documented-prescribed"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "VIII.413–414, पृ. 326",
-     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
-    }
-   ],
-   "note": "मनुस्मृति 8.414 (ब्यूलर, 1886, पृ. 326): ‘A Sudra, though emancipated by his master, is not released from servitude; since that is innate in him, who can set him free from it?’ हिंदी भावानुवाद हमारा है।"
-  },
-  {
-   "id": "p18",
-   "scene": "2.6",
-   "kind": "scene",
-   "text": [
-    "शूद्र सेवा करेगा! मालिक छोड़ दे, तब भी सेवा करेगा!",
-    "सभा में वह एक प्रश्न था: कौन छुड़ाए? फाटक तक प्रश्न नहीं पहुँचा। सिर्फ़ उसका उत्तर पहुँचा।"
-   ],
-   "voices": [
-    "people",
-    "narrator"
-   ],
-   "who": [
-    "मुनादी वाला",
-    ""
-   ],
-   "brief": "MS, low camera, 35mm: A herald shouts from a platform beside a town gate; below him in the crowd an old carpenter and his grown son look up at him, the son's jaw set.",
-   "image": "none",
-   "tags": [
-    "documented-prescribed",
-    "invented"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "VIII.413–414, पृ. 326",
-     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
-    }
-   ],
-   "note": "मनुस्मृति 8.413–414 (ब्यूलर, पृ. 326)। मुनादी के शब्द हमारे हैं।"
-  },
-  {
-   "id": "p19",
-   "scene": "2.7",
-   "kind": "scene",
-   "text": [
-    "पत्नी, पुत्र और दास: इन तीनों का अपना कोई धन नहीं। वे जो कमाएँ, वह उसका है जिसके वे हैं।"
-   ],
-   "voices": [
-    "chant"
-   ],
-   "who": [
-    "श्रुतदेव"
-   ],
-   "brief": "Insert CU, eye level, 85mm: Close view of a bundle of palm-leaf manuscript pages held in two clean hands, the incised script catching a shaft of light, a finger resting under one line; the pillared ",
-   "image": "none",
-   "tags": [
-    "documented-prescribed"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "VIII.416, पृ. 326",
-     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
-    }
-   ],
-   "note": "मनुस्मृति 8.416 (ब्यूलर, 1886, पृ. 326): ‘A wife, a son, and a slave, these three are declared to have no property; the wealth which they earn is (acquired) for him to whom they belong.’ हिंदी भावानुवाद हमारा है।"
-  },
-  {
-   "id": "p20",
-   "scene": "2.8",
-   "kind": "scene",
-   "text": [
-    "औरत, बेटा और दास, इनका अपना कुछ नहीं!",
-    "तुलसी ने माधु की बाँह के पीछे से सुना। औरत, और फिर दास, एक ही साँस में।"
-   ],
-   "voices": [
-    "people",
-    "narrator"
-   ],
-   "who": [
-    "मुनादी वाला",
-    ""
-   ],
-   "brief": "CU, eye level, 85mm: Close view of a slim woman's face half hidden behind the out-of-focus arm of her husband held out in front of her; her eyes are fixed forward, very still, her mouth close",
-   "image": "none",
-   "tags": [
-    "documented-prescribed",
-    "invented"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "VIII.416, पृ. 326",
-     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
-    }
-   ],
-   "note": "मनुस्मृति 8.416 (ब्यूलर, पृ. 326)। तुलसी और मुनादी के शब्द हमारी रचना हैं।"
-  },
-  {
-   "id": "p21",
-   "scene": "2.9",
-   "kind": "scene",
-   "text": [
-    "जो एक-जन्मा द्विज को कठोर गाली दे, उसकी जीभ काटी जाए; क्योंकि वह नीच से जन्मा है।",
-    "जो घमंड में ब्राह्मणों को उनका धर्म सिखाए, राजा उसके मुँह और कानों में गरम तेल डलवाए।"
-   ],
-   "voices": [
-    "chant",
-    "chant"
-   ],
-   "who": [
-    "श्रुतदेव",
-    "श्रुतदेव"
-   ],
-   "brief": "MS, low camera, 50mm: A tall learned man in white recites in a dark pillared hall, a palm-leaf manuscript in one hand, the other hand lifted, two fingers marking the measure of the verse; seat",
-   "image": "none",
-   "tags": [
-    "documented-prescribed"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "VIII.270–272, पृ. 302",
-     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
-    },
-    {
-     "id": "olivelle2005",
-     "loc": "8.272, पृ. 182"
-    },
-    {
-     "id": "baws7",
-     "loc": "Who Were the Shudras?, पृ. 54–55 (मनु 8.270–272 का उद्धरण), पृ. 200 (मनु 10.51: ‘their wealth (shall be) dogs and donkeys’)"
-    }
-   ],
-   "note": "मनुस्मृति 8.270 (जीभ काटी जाए, ‘for he is of low origin’) और 8.272 (‘the king shall cause hot oil to be poured into his mouth and into his ears’): ब्यूलर, 1886, पृ. 302; ओलिवेल, 2005, पृ. 182। ये विधान हैं; इन्हें किसी पर लागू किए जाने का अभिलेख हमें नहीं मिलता। बाबासाहेब ने इन्हें ‘Who Were the Shudras?’ में एक साथ उद्धृत किया (खंड 7, पृ. 54–55)।"
-  },
-  {
-   "id": "p22",
-   "scene": "2.10",
-   "kind": "scene",
-   "text": [
-    "जो ब्राह्मण को धर्म सिखाए, उसके मुँह में और कानों में गरम तेल!",
-    "बूढ़े सुक्खू का हाथ अपने-आप कान पर चला गया। क्यों, यह वह नहीं जानता था। उसके बाप का भी जाता था।"
-   ],
-   "voices": [
-    "people",
-    "narrator"
-   ],
-   "who": [
-    "मुनादी वाला",
-    ""
-   ],
-   "brief": "CU, eye level, 85mm: Close view of an old white-stubbled carpenter whose big knuckled hand has risen to cover his own ear, as if by itself; his eyes look puzzled, not afraid.",
-   "image": "none",
-   "tags": [
-    "documented-prescribed",
-    "invented"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "VIII.270–272, पृ. 302",
-     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
-    }
-   ],
-   "note": "मनुस्मृति 8.272 (ब्यूलर, पृ. 302)। सुक्खू का कान पर हाथ एपिसोड 3 के पिघली लाख वाले विधान की गूँज है, हमारी रचना।"
-  },
-  {
-   "id": "p23",
-   "scene": "2.11",
-   "kind": "scene",
-   "text": [
-    "उस सुबह फाटक पार करने वाली अकेली साक्षी थी।",
-    "वह भीड़ के पैरों के बीच से निकली, सभा की सीढ़ियाँ चढ़ी, और दरवाज़े पर बैठ गई।"
+    "उत्तर में, राजा की सभा में, धर्म की एक किताब पढ़ी जा रही थी: संस्कृत में, हर हुक्म के साथ उसका कारण।",
+    "उसी किताब में लिखा था कि धर्म का अर्थ कोई शूद्र कभी न बताए।"
    ],
    "voices": [
     "narrator",
@@ -589,34 +368,42 @@
     "",
     ""
    ],
-   "brief": "WS, dog height, 35mm: Seen from behind at dog height: a brown village dog sits upright on the top step of the assembly hall's wide doorway, looking in; inside, small in a shaft of light, a lea",
+   "brief": "EWS, station H looking up the main road: far away the king's hall; in its doorway a tiny faceless white figure reading from palm leaves; nobody near enough to hear",
    "image": "none",
    "tags": [
+    "documented-prescribed",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "VIII.20: a Brahmin ‘may, at the king's pleasure, interpret the law to him, but never a Sudra’",
+     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
+    }
+   ],
+   "note": "मनुस्मृति 8.20 (ब्यूलर, 1886): ब्राह्मण राजा को क़ानून का अर्थ बता सकता है, ‘शूद्र कभी नहीं’। सभा का यह पाठ और उसका राजा के हुक्म से फाटक तक पहुँचना हमारी रचना है; किसी राजा ने यह मुनादी करवाई, इसका अभिलेख हमें नहीं मिलता।"
   },
   {
-   "id": "p24",
-   "scene": "2.12",
+   "id": "p18",
+   "scene": "3.3",
    "kind": "scene",
    "text": [
-    "चांडालों और श्वपचों के घर गाँव के बाहर हों। उनका धन हो: कुत्ते और गधे।",
-    "मुर्दों के कपड़े उनका वस्त्र, टूटे बर्तन में उनका भोजन, काला लोहा उनका गहना। और वे सदा भटकते रहें।"
+    "फाटक तक सिर्फ़ हुक्म पहुँचे, लोगों की बोली में।",
+    "चांडाल और श्वपच गाँव के बाहर रहेंगे। उनका धन होगा: कुत्ते और गधे।"
    ],
    "voices": [
-    "chant",
-    "chant"
+    "narrator",
+    "people"
    ],
    "who": [
-    "श्रुतदेव",
-    "श्रुतदेव"
+    "",
+    "मुनादी वाला"
    ],
-   "brief": "MS, eye level, 50mm: In a dark pillared hall a learned man in white reads aloud from palm leaves; far behind him the wide doorway is a bright rectangle, and in it sits the small dark shape of",
+   "brief": "MS, low: the herald, mouth wide, one arm flung toward the open gate",
    "image": "none",
    "tags": [
-    "documented-prescribed"
+    "documented-prescribed",
+    "invented"
    ],
    "sources": [
     {
@@ -630,92 +417,17 @@
     },
     {
      "id": "baws7",
-     "loc": "Who Were the Shudras?, पृ. 54–55 (मनु 8.270–272 का उद्धरण), पृ. 200 (मनु 10.51: ‘their wealth (shall be) dogs and donkeys’)"
+     "loc": "Who Were the Shudras?, पृ. 200: मनु 10.51 का उद्धरण"
     }
    ],
-   "note": "मनुस्मृति 10.51–52 (ब्यूलर, 1886, पृ. 414): ‘the dwellings of Kandalas and Svapakas shall be outside the village … and their wealth (shall be) dogs and donkeys’; मुर्दों के कपड़े, टूटे बर्तन, काला लोहा, सदा भटकना। ओलिवेल (2005, पृ. 210): ‘Their property consists of dogs and donkeys.’ यह नियम चांडाल और श्वपच के लिए है, शूद्र के लिए नहीं। हिंदी भावानुवाद हमारा है।"
+   "note": "मनुस्मृति 10.51–52 (ब्यूलर, 1886, पृ. 414; ओलिवेल, 2005, पृ. 210): चांडालों और श्वपचों के घर गाँव के बाहर, उनका धन ‘कुत्ते और गधे’। बाबासाहेब ने भी इसे उद्धृत किया (खंड 7, पृ. 200)। मुनादी वाला और उसकी घोषणा हमारी रचना है।"
   },
   {
-   "id": "p25",
-   "scene": "2.13",
-   "kind": "silence",
-   "text": [],
-   "voices": [],
-   "who": [],
-   "brief": "ECU silence, eye level, 100mm: A split extreme close-up: on the left, a learned man's eye looking up over the edge of a palm-leaf manuscript; on the right, a brown village dog's steady dark eye looking",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p26",
-   "scene": "2.14",
+   "id": "p19",
+   "scene": "3.4",
    "kind": "scene",
    "text": [
-    "एक सेवक डंडा लेकर उठा। साक्षी ने दाँत नहीं दिखाए।",
-    "वह खड़ी रही, डंडा खाया, और अपनी चाल से सीढ़ियाँ उतर गई।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "WS, low camera, 35mm: A brown village dog walks slowly and unhurriedly down three steps from the assembly hall's doorway, head level; behind her at the top of the steps a servant stands with a",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p27",
-   "scene": "2.15",
-   "kind": "scene",
-   "text": [
-    "चांडाल गाँव के बाहर! उनका धन: कुत्ते और गधे! मुर्दों के कपड़े, टूटे बर्तन, लोहे के गहने!",
-    "और रात को गाँव-शहर में कोई चांडाल नहीं घूमेगा!"
-   ],
-   "voices": [
-    "people",
-    "people"
-   ],
-   "who": [
-    "मुनादी वाला",
-    "मुनादी वाला"
-   ],
-   "brief": "WS, low camera behind the burners, 35mm: Seen from behind a small group of burners standing on the road outside the town gate: the herald on the platform shouts toward them; the crowd inside the gate turns to lo",
-   "image": "none",
-   "tags": [
-    "documented-prescribed",
-    "invented"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "X.51–52, पृ. 414",
-     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
-    },
-    {
-     "id": "manu-buhler1886",
-     "loc": "X.53–54, पृ. 414",
-     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
-    }
-   ],
-   "note": "मनुस्मृति 10.51–52 और 10.54 (रात को गाँवों और नगरों में न घूमें): ब्यूलर, पृ. 414। मुनादी के शब्द हमारे हैं।"
-  },
-  {
-   "id": "p28",
-   "scene": "2.16",
-   "kind": "scene",
-   "text": [
-    "केसी गिनती में तेज़ थी। उसने उँगलियों पर गिना।",
+    "केसी ने उँगलियों पर गिना।",
     "दो।"
    ],
    "voices": [
@@ -726,7 +438,31 @@
     "",
     ""
    ],
-   "brief": "CU, eye level, 85mm: Close view of a twelve-year-old girl in a greyish patched wrap counting under her breath, two fingers raised beside her cheek; behind her, out of focus, a brown dog's hea",
+   "brief": "CU, Kesi outside the gate: two fingers raised by her cheek, lips moving; donkey's ear and Sakshi's back out of focus behind her",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p20",
+   "scene": "3.5",
+   "kind": "scene",
+   "text": [
+    "मुर्दों के कपड़े पहनेंगे। टूटे बर्तन में खाएँगे। लोहा पहनेंगे।",
+    "जो वे बरसों से पहनते आए थे, उस सुबह वह हुक्म बन गया।"
+   ],
+   "voices": [
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "मुनादी वाला",
+    ""
+   ],
+   "brief": "MS: Punna looks down at his grey wrap and at the broken pot in his hand while the herald shouts",
    "image": "none",
    "tags": [
     "documented-prescribed",
@@ -735,20 +471,66 @@
    "sources": [
     {
      "id": "manu-buhler1886",
-     "loc": "X.51–52, पृ. 414",
+     "loc": "X.52: garments of the dead, food from broken dishes, black iron ornaments; पृ. 414",
      "url": "https://sacred-texts.com/hin/manu/manu10.htm"
     }
    ],
-   "note": "मनुस्मृति 10.51 (ब्यूलर, पृ. 414)। केसी की गिनती हमारी रचना है।"
+   "note": "मनुस्मृति 10.52 (ब्यूलर, 1886, पृ. 414): मुर्दों के कपड़े, टूटे बर्तन में भोजन, काला लोहा। कथा में ये पहले से उनकी हालत हैं; किताब उसे नियम बनाती है, यह पढ़त हमारी है।"
   },
   {
-   "id": "p29",
-   "scene": "2.17",
+   "id": "p21",
+   "scene": "3.6",
    "kind": "scene",
    "text": [
-    "पुन्ना ने फाटक पर कभी मुँह नहीं खोला था। उस दिन उसने एक सवाल पूछा, धीमे, काम की बात की तरह।",
-    "रात को कोई मरे, तो?",
-    "राजा का हुक्म है।",
+    "रात को गाँव-शहर में कोई चांडाल नहीं घूमेगा। दिन में आएँ, तो राजा का निशान पहनकर।",
+    "और जिस मुर्दे का कोई न हो, उसे वही उठाएँगे।"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "मुनादी वाला",
+    "मुनादी वाला"
+   ],
+   "brief": "MS, low: the herald, next order",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "X.54: ‘At night they shall not walk about in villages and in towns’; X.55: by day, ‘distinguished by marks at the king's command’, they ‘shall carry out the corpses (of persons) who have no relatives’",
+     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
+    }
+   ],
+   "note": "मनुस्मृति 10.54–55 (ब्यूलर, 1886): रात को गाँव-शहर में नहीं घूमना; दिन में राजा के निशान के साथ, और जिनका कोई संबंधी न हो उन मुर्दों को वही उठाएँ। ये दो श्लोक आमने-सामने आते हैं। इन्हें मुनादी में रखना हमारी रचना है।"
+  },
+  {
+   "id": "p22",
+   "scene": "3.7",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "CU: Bhuri at the back of the crowd inside; at the words about the dead who have no one, her hand stops on her shawl",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p23",
+   "scene": "3.8",
+   "kind": "scene",
+   "text": [
+    "पुन्ना ने फाटक पर कभी मुँह नहीं खोला था। उस दिन उसने एक सवाल पूछा, काम की बात की तरह।",
+    "रात को कोई मरे, जिसका कोई न हो, तो?",
+    "हुक्म है।",
     "मुर्दा सुबह तक रुकेगा?",
     "मुनादी वाले ने नगाड़ा उठाया और आगे बढ़ गया।"
    ],
@@ -766,7 +548,31 @@
     "पुन्ना",
     ""
    ],
-   "brief": "MS two-shot, low camera, 35mm: A lean strong man with a shaved head and greying beard takes one step forward on the road outside a town gate and looks up, his hands open at his sides, asking something ",
+   "brief": "MS two-shot, low, outside the gate: Punna takes one step forward on the road, hands open; the herald above on his platform",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p24",
+   "scene": "3.9",
+   "kind": "scene",
+   "text": [
+    "शूद्र धन न जोड़े। पत्नी, बेटा और दास: इनका अपना कुछ नहीं। जो कमाएँ, मालिक का।",
+    "तुलसी ने मधु की बाँह के पीछे से सुना: औरत, और फिर दास, एक ही साँस में।"
+   ],
+   "voices": [
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "मुनादी वाला",
+    ""
+   ],
+   "brief": "WS, back of the crowd inside the gate: Madhu holds Tulsi (about 30, head covered) behind his arm while the herald turns to the Shudras",
    "image": "none",
    "tags": [
     "documented-prescribed",
@@ -775,32 +581,141 @@
    "sources": [
     {
      "id": "manu-buhler1886",
-     "loc": "X.53–54, पृ. 414",
+     "loc": "X.129: no collection of wealth by a Shudra; VIII.416: ‘A wife, a son, and a slave, these three are declared to have no property’, पृ. 326",
      "url": "https://sacred-texts.com/hin/manu/manu10.htm"
     }
    ],
-   "note": "रात वाला नियम मनुस्मृति 10.54 का है (ब्यूलर, पृ. 414)। पुन्ना का सवाल हमारी रचना है।"
+   "note": "मनुस्मृति 10.129 और 8.416 (ब्यूलर, 1886, पृ. 326): शूद्र धन न जोड़े; पत्नी, पुत्र और दास की अपनी कोई संपत्ति नहीं। मुनादी में इनका आना हमारी रचना है।"
   },
   {
-   "id": "p30",
-   "scene": "3.1",
+   "id": "p25",
+   "scene": "4.1",
    "kind": "scene",
    "text": [
-    "उसी रात सुक्खू की साँस उखड़ने लगी।",
-    "पुन्ना... आँखें वही बंद करे। उसके हाथ हल्के हैं।",
-    "फिर वह चला गया, आँखें खोले।"
+    "उसी दोपहर राजा के आदमी आए, और हर चांडाल की कलाई पर काला लोहा चढ़ा।"
    ],
    "voices": [
-    "narrator",
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "MS, at the gate, noon: the king's men close a black iron ring on each burner's RIGHT wrist; Kesi's thin wrist in a ring too big for it",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "X.52: ‘black iron (shall be) their ornaments’; X.55: ‘distinguished by marks at the king's command’",
+     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
+    }
+   ],
+   "note": "मनुस्मृति 10.52 और 10.55 (ब्यूलर, 1886): काला लोहा उनका गहना; दिन में राजा के आदेश से निशान। निशान का लोहे का कड़ा होना हमारी रचना है।"
+  },
+  {
+   "id": "p26",
+   "scene": "4.2",
+   "kind": "scene",
+   "text": [
+    "मधु से लकड़ी ले आ। आज से हुक्म है: दिन में, काम से, निशान पहनकर।",
+    "उस दिन केसी पहली बार फाटक के भीतर गई।"
+   ],
+   "voices": [
     "people",
     "narrator"
    ],
    "who": [
-    "",
-    "सुक्खू",
+    "पुन्ना",
     ""
    ],
-   "brief": "MS two-shot, eye level, 35mm: Night in a poor house lit by one clay lamp: a dying old carpenter lies on a mat and whispers; his grown son kneels with his ear bent close to his father's lips.",
+   "brief": "MS two-shot by the huts: Punna puts the cowries in Kesi's palm",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p27",
+   "scene": "4.3",
+   "kind": "scene",
+   "text": [
+    "भीड़ में उसके चारों ओर एक ख़ाली जगह चलती थी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "Lateral panorama at Kesi's eye level through the market, station M (moving frame-LEFT, inward): backs turn; a mother pulls a child aside; a water-seller covers his pot; an empty space travels with Kesi, the donkey and Sakshi (garland on) (signature b)",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p28",
+   "scene": "4.4",
+   "kind": "scene",
+   "text": [
+    "केसी ने अपनी बाँह सूँघी।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "CU: Kesi lifts her forearm to her nose and sniffs it",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p29",
+   "scene": "4.5",
+   "kind": "scene",
+   "text": [
+    "ज़मीन पर रख दे।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "मधु"
+   ],
+   "brief": "MS, station L, Madhu's door: Madhu points at the ground; Kesi sets the cowries in the dust; he sets the wood bundle down beside them; Gauri sees Sakshi's garland at Kesi's heel; the girls' eyes meet; Tulsi's hand on Gauri's shoulder",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p30",
+   "scene": "4.6",
+   "kind": "scene",
+   "text": [
+    "इधर आ। पी ले। मेरा घड़ा अब कौन गिनता है।"
+   ],
+   "voices": [
+    "people"
+   ],
+   "who": [
+    "भूरी"
+   ],
+   "brief": "WS, station L, the dead end: Bhuri beckons Kesi and holds out her own round clay water pot",
    "image": "none",
    "tags": [
     "invented"
@@ -810,18 +725,21 @@
   },
   {
    "id": "p31",
-   "scene": "3.2",
+   "scene": "4.7",
    "kind": "scene",
    "text": [
-    "किसी ने वे आँखें बंद नहीं कीं। माधु ने भी नहीं।"
+    "तेरा बाप मुझे भी उठाएगा? मेरा कोई नहीं।",
+    "बाबा सबको उठाते हैं।"
    ],
    "voices": [
-    "narrator"
+    "people",
+    "people"
    ],
    "who": [
-    ""
+    "भूरी",
+    "केसी"
    ],
-   "brief": "WS, eye level, 35mm: Night in a poor house lit by one clay lamp: a carpenter kneels motionless beside his father, who lies still on a mat with his face turned away from us; the wife stands wi",
+   "brief": "Two-shot: Kesi drinks from the old woman's pot; Bhuri watches the iron ring",
    "image": "none",
    "tags": [
     "invented"
@@ -831,18 +749,12 @@
   },
   {
    "id": "p32",
-   "scene": "3.3",
-   "kind": "scene",
-   "text": [
-    "माधु फाटक की ओर दौड़ा। गौरी उसके पीछे, नंगे पाँव।"
-   ],
-   "voices": [
-    "narrator"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "WS, low camera, 24mm: Night: a carpenter runs down the dark lane toward the shut town gate, which has one torch burning on it; a ten-year-old girl runs barefoot behind him; seen from behind. T",
+   "scene": "4.8",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "WS, station O: Kesi leads the donkey with the wood out of the south gate (moving frame-RIGHT); Sakshi behind",
    "image": "none",
    "tags": [
     "invented"
@@ -852,52 +764,18 @@
   },
   {
    "id": "p33",
-   "scene": "3.4",
+   "scene": "5.1",
    "kind": "scene",
    "text": [
-    "पुन्ना! बाबा चले गए। तुझे बुलाया है।",
-    "रात है, माधु। सुबह का हुक्म नहीं सुना?"
+    "शाम को गौरी पानी लेकर गई। भूरी तकली गोद में लिए बैठी थी, और नहीं उठी।"
    ],
    "voices": [
-    "people",
-    "people"
+    "narrator"
    ],
    "who": [
-    "माधु",
-    "पहरेदार"
+    ""
    ],
-   "brief": "MS, eye level, 35mm: At night at a shut town gate: through the gap between the timber leaves, a lean man outside is lit by a clay fire-pot he carries, a girl and a brown dog behind him; insid",
-   "image": "none",
-   "tags": [
-    "documented-prescribed",
-    "invented"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "X.53–54, पृ. 414",
-     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
-    }
-   ],
-   "note": "रात का नियम: मनुस्मृति 10.54 (ब्यूलर, पृ. 414)। यह रात और इसकी घटनाएँ हमारी रचना हैं।"
-  },
-  {
-   "id": "p34",
-   "scene": "3.5",
-   "kind": "scene",
-   "text": [
-    "पुन्ना ने सुबह का हुक्म सुना था। अब उसने यह भी सुना कि एक बूढ़ा आँखें खोले उसकी राह देख रहा है।",
-    "मुर्दा सुबह तक नहीं रुकता, बाबा।"
-   ],
-   "voices": [
-    "narrator",
-    "people"
-   ],
-   "who": [
-    "",
-    "पुन्ना"
-   ],
-   "brief": "CU, eye level, 85mm: Close view of a lean man's face with a greying beard lit from below by the glow of a clay fire-pot he holds; his eyes are lifted, and a decision settles in his jaw. THE O",
+   "brief": "MS, station L, the dead end, dusk: Gauri with a water pot; Bhuri on her step, spindle in her lap, chin down, still",
    "image": "none",
    "tags": [
     "invented"
@@ -906,22 +784,56 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p35",
-   "scene": "3.6",
+   "id": "p34",
+   "scene": "5.2",
    "kind": "scene",
    "text": [
-    "जिस पहरेदार ने बरसों हर अर्थी इसी फाटक से बाहर जाती देखी थी, उसने उस रात पीठ फेर ली।",
-    "साँकल खुली रह गई।"
+    "जिसका कोई नहीं, उसे चांडाल उठाते हैं।",
+    "रात को? हुक्म नहीं सुना?",
+    "तो सुबह।",
+    "फिर सबने अपने दरवाज़े बंद कर लिए।"
    ],
    "voices": [
-    "narrator",
+    "people",
+    "people",
+    "people",
     "narrator"
    ],
    "who": [
-    "",
+    "पहला आदमी",
+    "दूसरा आदमी",
+    "पहला आदमी",
     ""
    ],
-   "brief": "WS, eye level, 35mm: Night: an old watchman stands on the platform with his back turned to the gate, looking away into the dark; below him the iron chain hangs loose and one leaf of the gate ",
+   "brief": "WS, station L: three men and Madhu stand at a distance from the step, nobody stepping closer",
+   "image": "none",
+   "tags": [
+    "documented-prescribed",
+    "invented"
+   ],
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "X.54–55 (रात को प्रवेश-निषेध; बिना संबंधी वालों के शव)",
+     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
+    }
+   ],
+   "note": "मनुस्मृति 10.54–55 (ब्यूलर, 1886): जिसका कोई संबंधी न हो, उस मुर्दे को चांडाल उठाएँ; और रात को चांडाल गाँव-शहर में न घूमें। गली के लोगों का इन्हें इस तरह बोलना हमारी रचना है।"
+  },
+  {
+   "id": "p35",
+   "scene": "5.3",
+   "kind": "scene",
+   "text": [
+    "रात को गली के कुत्ते आए। साक्षी चौखट पर लेटी रही, सिर उठाए।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS, night, dog height: the body under a cloth inside the doorway; Sakshi lying across the threshold, head up; town dogs' eyes in the dark down the lane",
    "image": "none",
    "tags": [
     "invented"
@@ -931,18 +843,18 @@
   },
   {
    "id": "p36",
-   "scene": "3.7",
+   "scene": "5.4",
    "kind": "scene",
    "text": [
-    "पुन्ना ने सुक्खू की आँखें बंद कीं, उतने ही हल्के हाथ से, जितने से अपनी घरवाली की की थीं।"
+    "बापू, अम्मा अकेली पड़ी है।"
    ],
    "voices": [
-    "narrator"
+    "people"
    ],
    "who": [
-    ""
+    "गौरी"
    ],
-   "brief": "MS, eye level, 50mm: Night in a poor house: a lean man with ash-greyed hands kneels at a dead old man's head and passes one hand gently over his eyes to close them; a woman and a girl watch f",
+   "brief": "MS, one lamp, inside Madhu's house: Gauri sits up on her mat; Madhu awake, facing the wall, does not answer",
    "image": "none",
    "tags": [
     "invented"
@@ -952,21 +864,12 @@
   },
   {
    "id": "p37",
-   "scene": "3.8",
-   "kind": "scene",
-   "text": [
-    "वह मुर्दे को कंधे पर लेकर निकला। माधु दीया लिए आगे। गली में दरवाज़े खुलने लगे।",
-    "चांडाल! रात को! घरों के बीच!"
-   ],
-   "voices": [
-    "narrator",
-    "people"
-   ],
-   "who": [
-    "",
-    "कोई"
-   ],
-   "brief": "WS, low camera, 35mm: Night in the lane: a lean man walks toward us carrying a white-wrapped body over his shoulder; a carpenter with a small lamp walks ahead of him; on both sides doors are o",
+   "scene": "5.5",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "WS, low, the main road: Gauri runs barefoot with a lamp toward the shut south gate (moving frame-RIGHT); one torch burns on the gate",
    "image": "none",
    "tags": [
     "invented"
@@ -976,10 +879,139 @@
   },
   {
    "id": "p38",
-   "scene": "3.9",
+   "scene": "5.6",
    "kind": "scene",
    "text": [
-    "गली संकरी थी। एक ओर एक आदमी, कंधे पर मुर्दा। दूसरी ओर मशालें।",
+    "पुन्ना काका! बूढ़ी अम्मा चली गई। उसका कोई नहीं।",
+    "रात है, लड़की। सुबह का हुक्म नहीं सुना?"
+   ],
+   "voices": [
+    "people",
+    "people"
+   ],
+   "who": [
+    "गौरी",
+    "पहरेदार"
+   ],
+   "brief": "MS at the gate: Gauri calls up over the shut leaves; the watchman (60, grey blanket) on the platform",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p39",
+   "scene": "5.7",
+   "kind": "scene",
+   "text": [
+    "पुन्ना ने सुबह का हुक्म सुना था। दोनों पंक्तियाँ।",
+    "मुर्दा सुबह तक नहीं रुकता।"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "पुन्ना"
+   ],
+   "brief": "CU, outside the gate: Punna's face lit from below by his clay fire-pot; Kesi behind him",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p40",
+   "scene": "5.8",
+   "kind": "scene",
+   "text": [
+    "उस रात पहरेदार ने पीठ फेर ली। साँकल खुली रह गई।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS: the watchman turns his back and looks out over the dark; the wicket chain hangs loose",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p41",
+   "scene": "5.9",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "Lateral tracking, station L (moving frame-LEFT, inward): Punna in the lane behind Gauri's lamp, bamboo poles and rope on his shoulder, fire-pot in hand",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p42",
+   "scene": "5.10",
+   "kind": "scene",
+   "text": [
+    "पुन्ना ने उसकी आँखें बंद कीं, उतने ही हल्के हाथ से, जितने से अपनी घरवाली की की थीं।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "MS, Bhuri's door: Sakshi rises; Punna kneels and closes Bhuri's eyes",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p43",
+   "scene": "5.11",
+   "kind": "scene",
+   "text": [
+    "दरवाज़े वही खुले, जो शाम को बंद हुए थे।",
+    "चांडाल। रात को। घरों के बीच।"
+   ],
+   "voices": [
+    "narrator",
+    "people"
+   ],
+   "who": [
+    "",
+    "गली के आदमी"
+   ],
+   "brief": "WS, low, station L: Punna lifts the wrapped body to his shoulder; doors open; torches",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p44",
+   "scene": "5.12",
+   "kind": "scene",
+   "text": [
+    "गली संकरी थी। एक ओर मशालें, दूसरी ओर एक आदमी, कंधे पर मुर्दा।",
     "बीच में साक्षी आकर खड़ी हो गई।"
    ],
    "voices": [
@@ -990,17 +1022,17 @@
     "",
     ""
    ],
-   "brief": "EWS splash, dog height, 24mm: Night in a very narrow lane between two black walls: at one end a knot of townsmen with torches and sticks blocks the way; at the other end a man stands with a white-wrap",
+   "brief": "EWS splash, dog height, the narrow lane (signature c): torches at the lane's mouth; Punna with the white-wrapped body at the near end; Sakshi planted between",
    "image": "none",
    "tags": [
     "invented"
    ],
    "sources": [],
-   "note": "गली की यह रात हमारी रचना है। हिंसा दिखाई नहीं गई, उसका निशान दिखाया गया है।"
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p39",
-   "scene": "3.10",
+   "id": "p45",
+   "scene": "5.13",
    "kind": "scene",
    "text": [
     "सियारों से वह हर रात लड़ती थी। आदमियों से पहली बार।"
@@ -1011,7 +1043,7 @@
    "who": [
     ""
    ],
-   "brief": "ECU, dog height, 100mm: Extreme close-up of a brown village dog's head held low, teeth bared and hackles up, a torch flame reflected in her dark eye; the flame itself out of focus at the edge. T",
+   "brief": "ECU, dog height: Sakshi's teeth bared, hackles up, a torch reflected in her eye",
    "image": "none",
    "tags": [
     "invented"
@@ -1020,11 +1052,11 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p40",
-   "scene": "3.11",
+   "id": "p46",
+   "scene": "5.14",
    "kind": "scene",
    "text": [
-    "एक मशाल नीचे आई।"
+    "एक लाठी उठी।"
    ],
    "voices": [
     "narrator"
@@ -1032,7 +1064,7 @@
    "who": [
     ""
    ],
-   "brief": "WS silhouette, eye level, 35mm: On a plastered mud wall at night, only shadows: the huge shadow of a man's arm swinging a torch downward, and the shadow of a dog leaping; sparks in the air; the people a",
+   "brief": "WS silhouette on a plastered wall: only shadows, a man's arm with a stick coming down, a dog's shape",
    "image": "none",
    "tags": [
     "invented"
@@ -1041,22 +1073,22 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p41",
-   "scene": "3.12",
+   "id": "p47",
+   "scene": "5.15",
    "kind": "scene",
    "text": [
-    "साक्षी अपनी जगह से नहीं हटी। माधु ने दीया ऊँचा किया और मुर्दे के आगे चलने लगा, जैसे बेटा चलता है।",
-    "मेरे बाप को जाने दो।"
+    "रास्ता दो। यह मेरी अम्मा है।",
+    "मधु दीया ऊँचा करके मुर्दे के आगे चला, जैसे बेटा चलता है।"
    ],
    "voices": [
-    "narrator",
-    "people"
+    "people",
+    "narrator"
    ],
    "who": [
-    "",
-    "माधु"
+    "मधु",
+    ""
    ],
-   "brief": "MS, low camera, 35mm: Night in a narrow lane: a carpenter raises a small lamp high and walks in front of a man who carries a white-wrapped body on his shoulder; a brown dog with a fresh burn o",
+   "brief": "MS, low: Sakshi still in place, RIGHT foreleg lifted; Madhu steps out of his door with a lamp and walks to the front of the body",
    "image": "none",
    "tags": [
     "invented"
@@ -1065,12 +1097,12 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p42",
-   "scene": "3.13",
+   "id": "p48",
+   "scene": "5.16",
    "kind": "scene",
    "text": [
     "किसी ने रास्ता छोड़ा। किसी ने थूका।",
-    "वे फाटक से बाहर निकले। साक्षी सबसे पीछे, लँगड़ाती हुई।"
+    "वे दक्खिनी फाटक से निकले। साक्षी सबसे पीछे, लँगड़ाती हुई।"
    ],
    "voices": [
     "narrator",
@@ -1080,20 +1112,27 @@
     "",
     ""
    ],
-   "brief": "WS, eye level, 35mm, looking out through the gate: Night, looking out through the open town gate: a man carrying a white-wrapped body and a carpenter with a lamp pass out onto the dark road; a brown dog follows last, limp",
+   "brief": "WS, station G, looking OUT through the south gate (moving frame-RIGHT): Madhu with the lamp, Punna with the body, Sakshi last; men with torches behind, one spitting",
    "image": "none",
    "tags": [
+    "documented-prescribed",
     "invented"
    ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+   "sources": [
+    {
+     "id": "manu-buhler1886",
+     "loc": "V.92: ‘Let him carry out a dead Sudra by the southern gate of the town’",
+     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
+    }
+   ],
+   "note": "मनुस्मृति 5.92 (ब्यूलर, 1886): मरे हुए शूद्र को नगर के दक्षिणी फाटक से बाहर ले जाया जाए; द्विजों को पश्चिमी, उत्तरी या पूर्वी से। भूरी का इसी फाटक से जाना उसी विधान के अनुसार है; बाक़ी दृश्य हमारी रचना है।"
   },
   {
-   "id": "p43",
-   "scene": "4.1",
+   "id": "p49",
+   "scene": "6.1",
    "kind": "scene",
    "text": [
-    "भोर में पुन्ना ने चिता सजाई: नीचे मोटी लकड़ी, ऊपर पतली, जैसे सुक्खू ने कभी उसे सिखाया था।"
+    "भोर में पुन्ना ने चिता सजाई: नीचे मोटी लकड़ी, ऊपर पतली। लकड़ी मधु की दुकान से आई थी।"
    ],
    "voices": [
     "narrator"
@@ -1101,7 +1140,7 @@
    "who": [
     ""
    ],
-   "brief": "WS, low camera, 35mm: First grey dawn at the burning ground: a lean man finishes a pyre, thick logs below and thin sticks above, with a white-wrapped body laid on it; a carpenter stands on the",
+   "brief": "WS, low, station O, grey dawn: the pyre stacked; Bhuri on it; Gauri sits on the slope above (she followed)",
    "image": "none",
    "tags": [
     "invented"
@@ -1110,11 +1149,11 @@
    "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   },
   {
-   "id": "p44",
-   "scene": "4.2",
+   "id": "p50",
+   "scene": "6.2",
    "kind": "scene",
    "text": [
-    "आग बेटा देता है। पुन्ना ने जलती लकड़ी माधु की ओर बढ़ाई।",
+    "आग बेटा देता है। पुन्ना ने जलती लकड़ी मधु की ओर बढ़ाई।",
     "लकड़ी छोटी थी। उँगलियाँ छू गईं।"
    ],
    "voices": [
@@ -1125,182 +1164,7 @@
     "",
     ""
    ],
-   "brief": "Insert CU, eye level, 85mm: Close view of a short burning stick passing from one man's ash-greyed hand to another man's calloused carpenter's hand; for a moment their fingertips touch on the wood. T",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p45",
-   "scene": "4.3",
-   "kind": "scene",
-   "text": [
-    "माधु ने आग दी। धुआँ उठा, नदी के उसी मोड़ से, जहाँ सदियों पहले एक दुबली कुतिया ने उसे पहली बार देखा था।"
-   ],
-   "voices": [
-    "narrator"
-   ],
-   "who": [
-    ""
-   ],
-   "brief": "EWS splash, low camera, 24mm: Dawn: a pyre burns at the river bend, flames and a tall column of smoke rising into a bleached sky; two small black figures stand apart on either side of it. THE ONLY RED",
-   "image": "none",
-   "tags": [
-    "invented"
-   ],
-   "sources": [],
-   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
-  },
-  {
-   "id": "p46",
-   "scene": "4.4",
-   "kind": "scene",
-   "text": [
-    "फिर माधु नदी में उतरा और अपनी कलाई रगड़ने लगा: वहीं, जहाँ उँगलियाँ छुई थीं। उसने बहुत देर रगड़ा।",
-    "पुन्ना किनारे बैठा रहा, नदी की ओर पीठ करके, ताकि माधु को यह न लगे कि कोई देख रहा है।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "WS, eye level, 35mm: Sunrise at a river: a carpenter stands waist-deep in the water scrubbing his forearm and hand hard; on the bank a lean man sits with his back deliberately turned to him; ",
-   "image": "none",
-   "tags": [
-    "documented-prescribed",
-    "inferred",
-    "invented"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "X.53–54, पृ. 414",
-     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
-    }
-   ],
-   "note": "मनुस्मृति 10.53 (ब्यूलर, पृ. 414): धर्म का पालन करने वाला उनसे मेल-जोल न रखे। माधु का कलाई धोना हमारी रचना है; छूने के बाद धुलने का भाव उसी नियम से निकाला गया है।"
-  },
-  {
-   "id": "p47",
-   "scene": "4.5",
-   "kind": "scene",
-   "text": [
-    "केसी ने साक्षी के जले कंधे पर नदी की ठंडी मिट्टी लीपी।",
-    "बाबा, उस सूची में कुत्ते थे, गधे थे। हम कहाँ थे?",
-    "पुन्ना ने उत्तर नहीं दिया। उसने उसे अपनी ओर खींच लिया।"
-   ],
-   "voices": [
-    "narrator",
-    "people",
-    "narrator"
-   ],
-   "who": [
-    "",
-    "केसी",
-    ""
-   ],
-   "brief": "MS two-shot, eye level, 50mm: Outside a reed hut in the morning: a twelve-year-old girl kneels and smears cool grey river mud on the burn on a brown dog's right shoulder; her father sits beside her an",
-   "image": "none",
-   "tags": [
-    "documented-prescribed",
-    "invented"
-   ],
-   "sources": [
-    {
-     "id": "manu-buhler1886",
-     "loc": "X.51–52, पृ. 414",
-     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
-    }
-   ],
-   "note": "मनुस्मृति 10.51 की सूची में चांडालों का धन ‘कुत्ते और गधे’ है। केसी का सवाल हमारी रचना है।"
-  },
-  {
-   "id": "p48",
-   "scene": "4.6",
-   "kind": "scene",
-   "text": [
-    "यह किताब मनुस्मृति है। विद्वान इसे ईसा के बाद की दूसरी-तीसरी सदी में रखते हैं; बाबासाहेब आंबेडकर इसे 185 ई.पू. के बाद का मानते थे।",
-    "गौतम के सूत्र की तरह यह भी विधान है, अभिलेख नहीं। पर इस बार एक गवाह आया।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "Insert CU, eye level, 85mm: A bundle of palm-leaf manuscripts tied with cord on a low wooden stand in an empty timber-pillared hall, dust hanging in a shaft of light; no people.",
-   "image": "none",
-   "tags": [
-    "documented-text",
-    "inferred"
-   ],
-   "sources": [
-    {
-     "id": "olivelle2005",
-     "loc": "भूमिका, पृ. 25 (तारीख़)"
-    },
-    {
-     "id": "baws3",
-     "loc": "Revolution and Counter-Revolution in Ancient India, पृ. 240: मनुस्मृति ‘after 185 B.C.’"
-    }
-   ],
-   "note": "तारीख़: ओलिवेल (2005, पृ. 25) मनुस्मृति को ईसा के बाद दूसरी-तीसरी सदी में रखते हैं। बाबासाहेब का पाठ: ‘after 185 B.C.’ (खंड 3, पृ. 240)। दोनों तारीख़ें हम खुलकर देते हैं; कथा ओलिवेल की तारीख़ पर चलती है।"
-  },
-  {
-   "id": "p49",
-   "scene": "4.7",
-   "kind": "scene",
-   "text": [
-    "सौ-दो सौ बरस बाद चीन से एक भिक्षु आया, फ़ाहियान। उसने लिखा: चांडाल दूसरों से अलग रहते हैं; शहर के फाटक या बाज़ार में घुसते हुए लकड़ी बजाते हैं, ताकि लोग जान लें और उनसे बचें।",
-    "जो सभा में पढ़ा गया था, अब वह गली में सुनाई देता था।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "WS, eye level, 35mm: A busy market street inside a larger city gate, a few centuries later: a man in a greyish patched wrap enters striking two pieces of wood together as he walks, and the pe",
-   "image": "none",
-   "tags": [
-    "documented-observed"
-   ],
-   "sources": [
-    {
-     "id": "fahien-legge",
-     "loc": "अध्याय XVI, पृ. 43",
-     "url": "https://www.gutenberg.org/files/2124/2124-h/2124-h.htm"
-    }
-   ],
-   "note": "फ़ाहियान (यात्रा लगभग 399–414 ई.), लेग का अनुवाद, 1886, अध्याय XVI, पृ. 43: चांडाल ‘live apart from others’, और शहर के फाटक या बाज़ार में घुसते हुए लकड़ी बजाते हैं ‘so that men know and avoid them’। यह किसी यात्री की देखी हुई बात है। चित्र का भिक्षु पीछे से दिखाया गया है; दृश्य हमारी रचना है।"
-  },
-  {
-   "id": "p50",
-   "scene": "4.8",
-   "kind": "scene",
-   "text": [
-    "शाम को माधु गीले बालों में चौखट पर बैठा रहा। गौरी ने पहली रोटी रखी।",
-    "जली हुई साक्षी फाटक से आई, रोटी उठाई, और धुएँ की ओर लौट गई।"
-   ],
-   "voices": [
-    "narrator",
-    "narrator"
-   ],
-   "who": [
-    "",
-    ""
-   ],
-   "brief": "MS, dog height, 35mm: Dusk at a carpenter's doorstep: the carpenter sits with wet hair, staring at nothing; his ten-year-old daughter lays a torn flatbread on the step; a brown dog with a mud-",
+   "brief": "Insert ECU (signature d): a short burning stick between Punna's ash-grey hand with the black iron ring and Madhu's calloused hand; fingertips touching",
    "image": "none",
    "tags": [
     "invented"
@@ -1310,11 +1174,32 @@
   },
   {
    "id": "p51",
-   "scene": "4.9",
+   "scene": "6.3",
    "kind": "scene",
    "text": [
-    "तुलसी देर तक चौखट पर खड़ी रही, फाटक की ओर देखती। सुबह उसने भी एक सूची सुनी थी।",
-    "तुम अपनी सूची ख़ुद बनाते हो। उनकी सूचियाँ फाटक पर चिल्लाकर सुनाई गई थीं।"
+    "धुआँ उठा, नदी के उसी मोड़ से।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "EWS, station O: the pyre burns; the smoke column rises from the bend, the same frame as p07",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p52",
+   "scene": "6.4",
+   "kind": "scene",
+   "text": [
+    "फिर मधु नदी में उतरा और कलाई रगड़ने लगा, वहीं, जहाँ उँगलियाँ छुई थीं। बहुत देर।",
+    "पुन्ना किनारे बैठा रहा, नदी की ओर पीठ करके, ताकि मधु को यह न लगे कि कोई देख रहा है।"
    ],
    "voices": [
     "narrator",
@@ -1324,7 +1209,7 @@
     "",
     ""
    ],
-   "brief": "WS, eye level, 35mm, THE LANE LOOKING TOWARD THE GATE: Dusk, looking down the lane from the carpenter's doorstep toward the town gate: a slim woman stands with one hand on the doorframe looking toward the gate; far down the l",
+   "brief": "WS, sunrise (signature e): Madhu waist-deep scrubbing his RIGHT wrist; Punna on the bank with his back to the river, facing the pyre; the smoke column between them",
    "image": "none",
    "tags": [
     "documented-prescribed",
@@ -1333,11 +1218,172 @@
    "sources": [
     {
      "id": "manu-buhler1886",
-     "loc": "VIII.416, पृ. 326",
-     "url": "https://sacred-texts.com/hin/manu/manu08.htm"
+     "loc": "V.85: ‘When he has touched a Kandala … a corpse … he becomes pure by bathing’",
+     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
     }
    ],
-   "note": "तुलसी ने सुबह जो सूची सुनी, वह मनुस्मृति 8.416 की है (ब्यूलर, पृ. 326)। यह कथा एपिसोड 5 में आगे बढ़ती है।"
+   "note": "मनुस्मृति 5.85 (ब्यूलर, 1886): चांडाल या शव को छूने पर स्नान से शुद्धि। मधु का यह करना और पुन्ना का पीठ फेरना हमारी रचना है।"
+  },
+  {
+   "id": "p53",
+   "scene": "6.5",
+   "kind": "scene",
+   "text": [
+    "बाबा, उस सूची में कुत्ते थे, गधे थे। हम कहाँ थे?",
+    "पुन्ना ने उत्तर नहीं दिया। उसने उसे अपनी ओर खींच लिया।"
+   ],
+   "voices": [
+    "people",
+    "narrator"
+   ],
+   "who": [
+    "केसी",
+    ""
+   ],
+   "brief": "MS two-shot by the huts: Kesi packs river mud on Sakshi's RIGHT shoulder; Punna beside them",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p54",
+   "scene": "6.6",
+   "kind": "silence",
+   "text": [],
+   "voices": [],
+   "who": [],
+   "brief": "Insert: Kesi puts Bhuri's shawl (undyed, dark-grey border) round her own shoulders",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
+  },
+  {
+   "id": "p55",
+   "scene": "6.7",
+   "kind": "scene",
+   "text": [
+    "यह किताब मनुस्मृति है। विद्वान इसे ईसा के बाद की दूसरी-तीसरी सदी में रखते हैं; बाबासाहेब इसे 185 ई.पू. के बाद का मानते थे।",
+    "इसमें दो पंक्तियाँ एक के ठीक बाद एक आती हैं: रात को वे गाँव-शहर में न घूमें। और जिस मुर्दे का कोई न हो, उसे वही उठाएँ।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "Insert, honest panel: a palm-leaf bundle on a stand in an empty hall, dust in a shaft of light",
+   "image": "none",
+   "tags": [
+    "documented-text",
+    "documented-prescribed"
+   ],
+   "sources": [
+    {
+     "id": "olivelle2005",
+     "loc": "भूमिका, पृ. 25: दूसरी-तीसरी सदी ई."
+    },
+    {
+     "id": "baws3",
+     "loc": "Revolution and Counter-Revolution in Ancient India, पृ. 240: ‘after 185 B.C.’"
+    },
+    {
+     "id": "manu-buhler1886",
+     "loc": "X.54–55",
+     "url": "https://sacred-texts.com/hin/manu/manu10.htm"
+    }
+   ],
+   "note": "तारीख़: ओलिवेल (2005, भूमिका, पृ. 25) मनुस्मृति को ईसा के बाद दूसरी-तीसरी सदी में रखते हैं; बाबासाहेब (खंड 3, पृ. 240) ‘after 185 B.C.’ मानते थे: यह उनकी अपनी पढ़त है। दोनों श्लोक मनुस्मृति 10.54 और 10.55 हैं (ब्यूलर, 1886), एक के बाद एक।"
+  },
+  {
+   "id": "p56",
+   "scene": "6.8",
+   "kind": "scene",
+   "text": [
+    "सौ-दो सौ बरस बाद चीन से एक भिक्षु आया, फ़ाहियान। उसने उस देश के राजा की तारीफ़ लिखी: वहाँ किसी का सिर नहीं काटा जाता था।",
+    "और यह भी लिखा: चांडाल शहर के फाटक या बाज़ार में घुसते हुए लकड़ी बजाते हैं, ताकि लोग जान लें और उनसे बचें।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    ""
+   ],
+   "brief": "WS, a larger city gate, about two centuries later: a monk seen from behind at the gate; a man in grey enters striking two pieces of wood; people step away; a folded-ear dog at his heel",
+   "image": "none",
+   "tags": [
+    "documented-observed"
+   ],
+   "sources": [
+    {
+     "id": "fahien-legge",
+     "loc": "अध्याय XVI, पृ. 43: Chandalas ‘strike a piece of wood to make themselves known, so that men know and avoid them’",
+     "url": "https://www.gutenberg.org/files/2124/2124-h/2124-h.htm"
+    }
+   ],
+   "note": "फ़ाहियान (399–414 ई.) ने जो देखा, वह जेम्स लेग (ऑक्सफ़र्ड, 1886) के अनुवाद, अध्याय XVI, पृ. 43 में है: चांडाल बस्ती से अलग रहते हैं और शहर के फाटक या बाज़ार में लकड़ी बजाकर अपने आने की सूचना देते हैं। दृश्य में पात्र हमारी रचना हैं; कुत्ते का मुड़ा कान उस डोर का निशान है।"
+  },
+  {
+   "id": "p57",
+   "scene": "6.9",
+   "kind": "scene",
+   "text": [
+    "सैकड़ों बरस बाद बाबासाहेब ने अपने ही लोगों के बारे में लिखा:",
+    "‘वे गाँव को हर तरह से अपना घर मानते हैं, फिर भी न किसी को छूते हैं, न कोई उन्हें छूता है।’",
+    "जिस हाथ से तुम्हारी बस्ती का हर आदमी आख़िरी बार उठाया जाता है, अब तुम उसका एक नाम जानते हो।"
+   ],
+   "voices": [
+    "narrator",
+    "narrator",
+    "narrator"
+   ],
+   "who": [
+    "",
+    "",
+    ""
+   ],
+   "brief": "Teller close (ओज), WS, station O, dusk of day 2: the cooled pyre platform; the huts; Kesi in the shawl; Sakshi lying by her, the RIGHT shoulder muddy",
+   "image": "none",
+   "tags": [
+    "documented-text"
+   ],
+   "sources": [
+    {
+     "id": "baws12",
+     "loc": "‘Waiting for a Visa’, पृ. 663: they ‘regard the village in every way as their home, and yet never touch nor be touched by any one belonging to the village’"
+    }
+   ],
+   "note": "बाबासाहेब आंबेडकर, ‘Waiting for a Visa’, Writings and Speeches खंड 12, पृ. 663: अछूतों के बारे में, कि वे गाँव को अपना घर मानते हैं और फिर भी न किसी को छूते हैं, न कोई उन्हें छूता है। हिंदी भावानुवाद हमारा है।"
+  },
+  {
+   "id": "p58",
+   "scene": "6.10",
+   "kind": "scene",
+   "text": [
+    "उसी हफ़्ते उत्तरी मोहल्ले में ब्याह के नगाड़े बजे: उस आदमी के बेटे का ब्याह, जिसने सभा में किताब पढ़ी थी। तुलसी को धान कूटने बुलाया गया।"
+   ],
+   "voices": [
+    "narrator"
+   ],
+   "who": [
+    ""
+   ],
+   "brief": "WS, dusk, the north quarter, a few days later: wedding drums; Tulsi with a pestle on her shoulder at the servants' door of a big house; on the inner doorframe a child's wrist with red lac bangles (the one red in the episode)",
+   "image": "none",
+   "tags": [
+    "invented"
+   ],
+   "sources": [],
+   "note": "यह दृश्य और इसके संवाद हमारी रचना हैं।"
   }
  ]
 }
