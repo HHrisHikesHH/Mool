@@ -127,7 +127,6 @@ at.revati_b: pose=standing-still-hands-empty-looking-at-subhadra face=subhadra
 at.pestle: pos=7.3,2.3 pose=falling-from-her-hands carried_by=
 at.tulsi: pose=standing-eyes-down face=mortar
 at.gauri: pose=standing-eyes-down face=mortar
-off.sakshi4: lying by the well, behind the women and out of this frame
 caption_sha: fdad4eb8
 
 ## p09
@@ -297,7 +296,7 @@ beat: Shrutadeva, eyes half closed, recites as calmly as a physician giving a di
 job: cruelty as care; the one thing at a glance: the calm half-closed eyes
 at.shrutadeva: pose=seated-reciting-eyes-half-closed face=camera
 show: Shrutadeva's calm face close, lamp below
-off.subhadra: in the passage behind the camera
+off.subhadra: in the dark passage, outside this close frame
 off.bhavadatta: in the ring, cut by the close frame
 off.kinsmen5: in the ring, cut by the close frame
 caption_sha: 5d279bcb
@@ -405,9 +404,9 @@ caption_ref: p26
 beat: Madhu from his mat in the dim lamplight, raised on one elbow.
 job: fear, priced; the one thing at a glance: the man on one elbow in the dark
 at.madhu: pose=raised-on-one-elbow-on-his-mat face=tulsi
-off.tulsi: at the grinding stone behind the camera
-off.gauri: beside her mother behind the camera
-off.spicestone: behind the camera
+off.tulsi: kneeling at the grinding stone just behind the camera
+off.spicestone: just behind the camera
+off.lamp_m: in its wall niche behind the camera; only its light reaches him
 caption_sha: ba5d9c70
 
 ## p27
@@ -737,6 +736,7 @@ at.kesi: pos=44.5,-0.6 pose=stepping-onto-the-road-in-bhuri's-shawl-a-plain-blac
 at.gauri: pose=holding-her-mother's-cloth face=bhavadatta
 at.shrutadeva: pose=staring
 at.bhavadatta: pose=staring
+overlap: sakshi4 tulsi the dog stands pressed against Tulsi's leg
 caption_sha: 97d170e1
 
 ## p48
@@ -772,9 +772,9 @@ event: shrutadeva walks to=egate
 event: subhadra walks to=egate
 event: priest5 walks to=egate
 at.bhavadatta: pos=18,0.6 pose=walking-back-not-looking-back face=egate
-at.shrutadeva: pos=16.5,1.5 pose=walking-back-not-looking-back face=egate
+at.shrutadeva: pos=16.5,1.9 pose=walking-back-not-looking-back face=egate
 at.subhadra: pos=17,-0.4 pose=walking-back-veiled face=egate
-at.priest5: pos=19,-1.2 pose=walking-back face=egate
+at.priest5: pos=19,-1.6 pose=walking-back face=egate
 at.revati_w: pose=standing-still-holding-her-bundle face=egate
 at.tulsi: pose=standing-still-watching-them-go
 at.gauri: pose=holding-her-mother's-cloth
@@ -801,6 +801,8 @@ off.shrutadeva: gone back through the gate
 off.subhadra: gone back through the gate
 off.priest5: gone back through the gate
 overlap: sakshi4 tulsi the dog stands pressed against Tulsi's leg
+event: gauri steps to=42.5,1
+at.gauri: pos=42.5,1
 caption_sha: 53a0974a
 
 ## p51

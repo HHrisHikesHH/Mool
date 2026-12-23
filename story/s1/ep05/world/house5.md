@@ -411,11 +411,11 @@ note: in the inner passage door looking NORTH-EAST across the front court to the
 ## station MM
 place: madhuhouse
 sees: both
-u: 1.5
-v: -2.5
-face: 105
-fov: 40
-note: inside Madhu's one room, by the door, looking NORTH across the room to the sleeping mats and the lamp niche
+u: 1.2
+v: 1.6
+face: 180
+fov: 30
+note: inside Madhu's one room, low by the grinding stone, looking WEST at the sleeping mats
 
 ## anchor farbank
 place: road5
@@ -547,9 +547,9 @@ note: high above the road north of the crossroads, looking SOUTH down at it
 ## station CT
 place: road5
 sees: both
-u: 40.5
+u: 40.6
 v: -9
-face: 84
+face: 83
 fov: 25
 note: on the outer road just south of the crossroads, looking NORTH
 

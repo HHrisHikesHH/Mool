@@ -218,7 +218,7 @@ def load_episode(world, shots_path, pages_path=None):
         # carried state
         new_scene = one('scene') == 'new' or prev is None
         s.present = set() if new_scene else set(prev.present)
-        s.pos = {} if new_scene else {k: dict(v) for k, v in prev.pos.items()}
+        s.pos = {} if new_scene else {k: {a: z for a, z in v.items() if a != 'part'} for k, v in prev.pos.items()}   # part= (only hands, feet...) holds for its own panel only
         s.fix = {k: v for k, v in (prev.fix.items() if prev else []) if not new_scene or world.fixtures.get(k, {}).get('persist') == 'yes'}
         for f, fx in world.fixtures.items(): s.fix.setdefault(f, fx.get('default', 'shut'))
         s.enter, s.exit, s.events, s.off = {}, {}, [], {}
@@ -407,6 +407,9 @@ def framing(world, shots):
                     E(s, 'E_STACK', f'{near} ({P[near][0]}%, {P[near][1]:.1f} paces) and {far} ({P[far][0]}%, {P[far][1]:.1f} paces) stand in one column: the nearer hides the farther. Move one, or say "overlap: {a} {b} <why>"')
         for e in fig:
             if P[e][0] is not None and (P[e][0] < 6 or P[e][0] > 94) and e not in edge: E(s, 'E_EDGE', f'{e} is at {P[e][0]}%, cut by the edge of the picture; bring it in or say "edge: {e} <why>"')
+        for e in vis:
+            pt = s.pos[e].get('part', '')
+            if pt and pt != 'shadow' and s.size in ('ms', 'ws', 'ews', 'splash'): E(s, 'E_PART', f'{e} is only "{pt}" in a {s.size} shot; a part is for close shots (ins, ecu, cu, mcu)')
         if s.focus and s.size in ('ecu', 'cu', 'mcu', 'ins') and s.focus in s.pos and s.focus in vis:
             f = pct(st, entity_xy(world, s, s.focus))
             if f is not None and not 25 <= f <= 75: E(s, 'E_FOCUS', f'{s.focus}, the subject of this close shot, is at {f}%; centre it')

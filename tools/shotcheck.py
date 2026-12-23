@@ -84,6 +84,13 @@ def selftest(ep='s1e03'):
         ok = (not errs) if want is None else want in codes
         print(('PASS ' if ok else 'FAIL ') + name + ('' if ok else f'   expected {want}, got {sorted(codes) or errs}'))
         bad += (not ok)
+    # part= (only hands, feet...) must not carry into the next panel
+    w2 = S.World(); txt = edit('p09', 'at.pupil1: ', 'at.pupil1: part=hands ')
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / 'shots.md'; f.write_text(txt, encoding='utf-8'); sh = S.load_episode(w2, f, pp)
+    i = next(k for k, x in enumerate(sh) if x.id == 'p09'); nxt = sh[i + 1]
+    ok = sh[i].pos['pupil1'].get('part') == 'hands' and not nxt.pos.get('pupil1', {}).get('part')
+    print(('PASS ' if ok else 'FAIL ') + 'part= holds for its own panel only'); bad += (not ok)
     print('selftest:', 'all caught' if not bad else f'{bad} NOT caught'); return 1 if bad else 0
 
 if __name__ == '__main__':

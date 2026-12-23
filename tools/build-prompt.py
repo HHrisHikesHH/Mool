@@ -156,7 +156,7 @@ def build(world, shot, allow_pending):
         L.append('WHO IS WHERE, from left to right in the picture:')
         for e in ppl:
             c = world.cast.get(e['id'], {})
-            part = f'ONLY THE {e["part"].upper().replace("-", " ")} {"ARE" if e["part"].endswith("s") else "IS"} SEEN' if e['part'] else ''
+            part = f'ONLY THE {e["part"].upper().replace("-", " ")} {"ARE" if e["part"].endswith(("s", "feet", "teeth")) else "IS"} SEEN' if e['part'] else ''
             bits = [part, ('seen through the opening' if e['through'] else e['where']), sided(words(e['pose']), e['facing'], errs, e['name'], shot.beat + ' ' + ' '.join(shot.raw.get('show', [])))]
             if e['facing'] and not e['through']: bits.append(('bodies face ' if e['count'] > 1 or c.get('group') else 'body faces ') + e['facing'].replace('camera', 'viewer'))
             if e['eyes']: bits.append('eyes on ' + words(e['eyes']))

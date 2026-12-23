@@ -231,7 +231,6 @@ off.herald: on his platform beside the gate, behind the camera
 off.punna: outside the gate, behind the camera
 off.kesi: outside the gate, behind the camera
 off.sakshi4: outside the gate, behind the camera
-off.crowd4: round the gate, out of this long-lens frame
 light: bleached early dawn, the low sun from the east throwing long shadows across the main road
 caption_sha: 5cab587c
 
@@ -316,9 +315,9 @@ job: a working man's question, no answer; the one thing at a glance: one man a s
 event: punna steps to=sgate
 at.punna: pos=-0.5,-8 pose=one-step-forward-the-broken-pot-in-one-hand-the-other-hand-open face=sgate
 at.brokenpot: pos=-0.5,-8 carried_by=punna
-off.bhuri: deep in the crowd inside, hidden
-off.crowd4: inside the gate behind the herald, hidden by the gate leaves
-off.herald: on his platform inside the wall, hidden by it; only his voice comes over the gate
+off.bhuri: hidden: by the town wall; she is deep in the crowd inside
+off.crowd4: hidden: by the town wall and the gate leaves
+off.herald: hidden: by the town wall; only his voice comes over the gate
 caption_sha: 553d31c5
 
 ## p24
@@ -591,8 +590,7 @@ at.bhuri: pos=-30.4,0.2 pose=lying-face-up
 at.punna: pos=-29.4,0.1 pose=kneeling-closing-her-eyes-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=bhuri
 at.sakshi4: pos=-28.8,-0.7 pose=rising face=punna
 at.firepot: pos=-28.9,0.6 pose=standing
-at.gauri: pos=-27.6,0.6 pose=holding-the-lamp face=punna
-off.gauri: in the lane just beyond the frame, her lamp's light falling on them
+at.gauri: pos=-27.4,2 pose=holding-the-lamp face=punna
 caption_sha: 0f4be168
 
 ## p43
