@@ -15,7 +15,8 @@ def main():
     ep = next((a for a in sys.argv[1:] if not a.startswith('-')), 's1e03'); n = ep.split('e')[-1]; w = C.world(ep)
     BP.WORLD, BP.EP, BP.EPB = w, ep, S.ROOT / 'style/prompt-pack' / f'ep{n}' / 'blocks'
     out = S.ROOT / 'style/prompt-pack' / f'ep{n}' / 'gen'; out.mkdir(parents=True, exist_ok=True)
-    for sid, b in S.parse_blocks(S.ROOT / 'story/world/sheets.md'):
+    own = S.ROOT / 'story' / ep[:2] / f'ep{n}' / 'world' / 'sheets.md'   # an episode with its own world builds only its own sheets
+    for sid, b in S.parse_blocks(own if own.exists() else S.ROOT / 'story/world/sheets.md'):
         name = sid.split(' ', 1)[1]; one = lambda k: (b.get(k) or [''])[0]
         f = out / f'00-{name}.md'
         if one('status') == 'approved' or not one('attach'):
@@ -42,9 +43,12 @@ def main():
             for p in [x.strip() for x in one('people').split(',')]: c = w.cast[p]; L.append(f'- {BP.cap(c.get("name", p))}: {c["look"]}.')
             L += ['', one('layout')]
         L += ['', 'LIGHT: one soft, even light, so that every shape can be read; no deep shadow hides anything (this is a reference, not a scene).',
-              'RED: ' + ('the only red is the lac in the pot' + (' and the one lac-red brick' if 'sealed' in one('fix') else '') + '; nothing else is red.' if name.startswith('ref-lane') else 'there is NO red anywhere on this sheet.'),
+              'RED: ' + (one('red') or ('the only red is the lac in the pot' + (' and the one lac-red brick' if 'sealed' in one('fix') else '') + '; nothing else is red.' if name.startswith('ref-lane') else 'there is NO red anywhere on this sheet.')),
               'LOOK: hand-painted in the manner of the attached style image: bronze and sepia oil-wash with bold black brush-ink shapes, dry-brush strokes and grain; never photographic, not 3D, not anime.']
-        if one('people'): L.append(BP.blk('clothes.txt') if 'hari' in one('people') else 'The dog is an ordinary Indian village dog, not a breed, not cute, never humanised; no genitals visible.')
+        if one('people'):
+            ppl = [x.strip() for x in one('people').split(',')]
+            if 'hari' in ppl or any(w.cast[p].get('kind', '').startswith('person') for p in ppl): L.append(BP.blk('clothes.txt'))
+            if any(S.is_sakshi(w, p) or w.cast[p].get('kind', '').startswith('dog') for p in ppl): L.append('The dog is an ordinary Indian village dog, not a breed, not cute, never humanised; no genitals visible.')
         L += ['Canvas: a 3:2 landscape image (1536 x 1024 pixels).', '', BP.blk('donot.txt').replace('a child being hurt, an animal being killed, blood, ', ''), '```']
         f.write_text('\n'.join(L) + '\n', encoding='utf-8'); print('built', f.name)
 main() if __name__ == '__main__' else None

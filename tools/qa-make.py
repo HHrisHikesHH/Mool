@@ -32,7 +32,7 @@ def make(w, s):
     A(f'Exactly {n["people"]} named people, {n["dogs"]} dogs' + (f', {n["animals"]} other animals' if n.get('animals') else '') + (f', plus only the crowd ({", ".join(crowd)})' if crowd else '') + ' are in the picture, no extras.')
     for e in d['ents']:
         if e['kind'] == 'prop': continue
-        age = f' Reads {e["age"]:g} years old next to the others (height {w.cast[e["id"]].get("height_m","?")} m).' if e['age'] is not None else ''
+        age = f' Reads {round(e["age"]):g} years old next to the others (height {w.cast[e["id"]].get("height_m","?")} m).' if e['age'] is not None else ''
         A(f'{e["name"]}: {e["where"]}; {S.unhyph(e["pose"])}; faces {e["facing"] or "n/a"}; eyes on {e["eyes"] or "n/a"}.{age}')
     ents = [e['id'] for e in d['ents'] if e['kind'] != 'prop']
     if len(ents) > 1: A('Left-to-right order is exactly: ' + ' < '.join(ents))

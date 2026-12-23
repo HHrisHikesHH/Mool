@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MOVE_VERBS = {'walks', 'runs', 'steps', 'emerges', 'turns', 'crouches', 'lies', 'rises', 'stands', 'sits', 'kneels', 'leaves', 'enters', 'trots', 'crawls', 'swims', 'drags'}
-PROP_VERBS = {'throws', 'drops', 'lifts', 'carries', 'sets', 'plants', 'hands', 'picks', 'lands', 'places', 'pulls'}
+PROP_VERBS = {'throws', 'drops', 'lifts', 'carries', 'sets', 'plants', 'hands', 'picks', 'lands', 'places', 'pulls', 'tips', 'pours'}
 FIX_VERBS = {'opens': 'open', 'shuts': 'shut', 'seals': 'sealed', 'digs': 'present'}
 HANDED = re.compile(r'\b(?:frame[- ](?:left|right)|(?:on|at|to|from|in) (?:the )?(?:far |lower |upper |near )?(?:left|right)\b(?! (?:ear|hand|foot|paw|side of (?:his|her)|front))|(?:left|right) (?:edge|half|third|foreground|of (?:the )?frame))', re.I)
 
@@ -52,7 +52,7 @@ class World:
                 elif typ == 'anchor': self.anchors[name] = {'look': one('look'), 'name': one('name'), 'show_if': one('show_if'), 'alts': {k[5:]: v[0] for k, v in b.items() if k.startswith('look@')}, 'hide': one('hide_geo'), 'r': float(one('occlude_r', 0)), 'place': one('place'), 'u': float(one('u', 0)), 'v': float(one('v', 0)), 'note': one('note')}
                 elif typ == 'station':
                     self.stations[name] = {'place': one('place'), 'u': float(one('u')), 'v': float(one('v')), 'face': float(one('face')),
-                                           'fov': float(one('fov', 42)), 'sees': one('sees', 'lane'), 'overhead': one('overhead') == 'yes', 'height': one('height', 'eye'), 'note': one('note')}
+                                           'fov': float(one('fov', 42)), 'sees': one('sees', 'lane'), 'overhead': one('overhead') == 'yes', 'height': one('height', 'eye'), 'note': one('note'), 'shows': one('shows')}
                 elif typ == 'cast':
                     self.cast[name] = {k: v[0] for k, v in b.items()}
                 elif typ == 'prop': self.props[name] = {k: v[0] for k, v in b.items()}
@@ -352,6 +352,7 @@ def describe(world, shot):
         if a['show_if'] and shot.fix.get(a['show_if'].partition('=')[0]) != a['show_if'].partition('=')[2]: continue
         if a['place'] != st['place']: continue   # the inside and the outside of the gate wall have their own anchors (gate / gate_in)
         p = (a['u'], a['v'])
+        if st.get('shows') and n not in [x.strip() for x in st['shows'].split(',')]: continue   # walls hide every other anchor from this station
         if visible(st, p, on_wall=True) and n not in ('lane_mouth',):
             anchors.append((xnorm(st, p), n, where_words(st, p)))
     if shot.montage or getattr(shot, 'blur', False): anchors = []   # nothing of the place can be read

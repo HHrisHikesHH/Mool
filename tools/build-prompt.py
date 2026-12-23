@@ -151,8 +151,9 @@ def build(world, shot, allow_pending):
             bits = [('seen through the opening' if e['through'] else e['where']), words(e['pose'])]
             if e['facing'] and not e['through']: bits.append(('bodies face ' if e['count'] > 1 or c.get('group') else 'body faces ') + e['facing'].replace('camera', 'viewer'))
             if e['eyes']: bits.append('eyes on ' + words(e['eyes']))
-            if e['age'] is not None and e['id'] not in ('hari', 'pupil1') : bits.append(f'age {e["age"]:g}')
+            if e['age'] is not None and e['id'] not in ('hari', 'pupil1') : bits.append(f'age {round(e["age"]):g}')
             L.append(f'- {cap(e["name"])}: ' + '; '.join(b for b in bits if b) + f'. LOOK: {e["look"]}.')
+    else: L.append('WHO IS WHERE: nobody. No person and no animal anywhere in the picture.')
     pr = [e for e in d['ents'] if e['kind'] == 'prop']
     if pr:
         L.append('OBJECTS:')
@@ -178,6 +179,8 @@ def build(world, shot, allow_pending):
     L += ['', blk('core-look.txt'), blk('manner-s1.txt'), blk('clothes.txt'), blk('canvas.txt'), TEXT_AREA, '']
     red = [x for x in L[L.index('```text'):] if re.search(r'\bred\b', x)]
     if EP == 's1e03': L.append('RED: ' + ('the ONLY red in the whole picture is the lac or the lac-red brick named above; every cloth, cord, flame and roof is free of red (flames are amber gold).' if red else 'there is NO red anywhere in this picture; every cloth is undyed cream, grey or earth-brown; flames are amber gold.'))
+    elif shot.raw.get('red'): L.append('RED: ' + shot.raw['red'][0])
+    elif EPB and (EPB / 'red.txt').exists(): L.append('RED: ' + blk('red.txt'))
     L += ['', blk('donot.txt'), '```']
     return '\n'.join(L) + '\n', errs
 
