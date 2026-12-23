@@ -96,7 +96,7 @@ What this means in practice:
   9. **Continuity ledger per episode** (`story/s1/epNN/CONTINUITY.md`): age, cloth, marks, time of day, weather, places. Check each picture against it.
   10. **Storytelling checks on every picture:** shot size matches the emotion (`style/cinematography.md` section 8), who stands higher, screen direction against the previous panel, the lit side is the side of hope.
   11. **Red** in Ep 3 only on the lac and the red brick (Ep 1 and 2 accepted small red cloths as accents; Ep 3 is stricter).
-  The lint `tools/check-prompt-refs.py style/prompt-pack/ep03` enforces text area, panel job, side rule and hole description.
+  From 2026-12-23 every Ep 3 prompt is generated from shot records (`story/PIPELINE.md`); `tools/shotcheck.py` and `tools/check-prompt-refs.py` must both pass.
 - **Edits (user, 2026-12-17):** Edits lower image quality: prefer a fresh re-roll from the updated prompt; allow at most ONE edit pass per image, and only for small fixes (colour, one object, a foot).
 - **Panel count is free** (even 100) as long as the story is superb and never stretched; add a source or figure only if it carries real story impact.
 - **Improvement sheet:** one row per flagged image (id as a direct link to `/art/s1eNN/pNN.webp` on the preview site, problem, fix, paste-ready ChatGPT edit prompt, priority). Repo copy [`story/s1/IMPROVEMENTS.md`](story/s1/IMPROVEMENTS.md) is the one to keep; update it after every batch. Minor errors are fixed later; major (story-changing) at once.
@@ -152,7 +152,7 @@ Facts (places, cast, props, per-panel positions, doors, events, years) live in f
 | 6-25 | | Not written. Episode map in [`spine/SPINE.md`](spine/SPINE.md); S2-S4 are outlines only (`seasons/s2..s4/season.md`). "Step 8" (restructure S2-S4 with the S1 template) not done. |
 
 ### Open items
-1. Ep 3 v4: the user generates `ref-ghat` and `ref-square`, then re-rolls p03/05/06/08/09/10 and makes the other new panels; Claude checks each strictly (see 2.4) before ingesting. The user is also reading the text in the app (line edits come via the admin editor).
+1. Ep 3 images: follow [`style/prompt-pack/ep03/README.md`](style/prompt-pack/ep03/README.md) in order. The user makes the round 1 sheets, Claude checks each, then `ref-lane-after`, then 27 panels and 16 single edits. Status and rules: [`story/PIPELINE.md`](story/PIPELINE.md) section 6. `ref-town2` is replaced by `ref-lane` and `ref-courtyard`.
 2. Re-check Ep 4 and Ep 5 against the new Ep 3 and rewrite to the vision (Opus plan first): they repeat Ep 3's devices (a time frieze, Tulsi's roti on the threshold, Revati listening through an inner wall).
 3. [`research/ambedkar/S1-PLAN.md`](research/ambedkar/S1-PLAN.md): source fixes F1-F6 and Babasaheb additions for S1 were proposed; approval not recorded. Done 2026-12-15: the Gautama locator now gives both paginations (Oxford 1879 first edition p. 236; the sacred-texts.com reprint p. 239).
 4. S4 Sakshi death: Kilvenmani (ep 23) is provisional, user has not picked vs Sankar (ep 24).
@@ -207,7 +207,7 @@ Spin-off series for individual figures come later, as a **shared universe** with
 ## 8. First message for the new account's first session (paste this)
 
 ```
-Read HANDOFF.md at the root of the GitHub repo HHrisHikesHH/Mool (branch main) completely, then story/s1/ep03/PLAN-v4.md, style/prompt-pack/ep03/README.md and EDITS.md (Round 4). Confirm to me in 5 lines: (1) you can read the repo and see the preview https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/#/s1/3 ; (2) which standing rules you will not make me repeat; (3) the Ep 3 image status. Then connect my Mac folder ~/Downloads/s01e03-v4 (ask me to approve it; it has the new images and a ref/ folder of reference sheets), and check EVERY image in it strictly against the reference sheets and its prompt (HANDOFF 2.4 image checking rules): give me one table (panel, verdict, exact problem). Ingest only the ones that pass. Do not start Ep 4 or Ep 5.
+Read HANDOFF.md at the root of the GitHub repo HHrisHikesHH/Mool (branch main) completely, then story/PIPELINE.md, story/s1/ep03/PLAN-v4.md and style/prompt-pack/ep03/README.md. Confirm to me in 5 lines: (1) you can read the repo and see the preview https://claude-project-thread-cygvfa-mool.gather-family.workers.dev/#/s1/3 ; (2) which standing rules you will not make me repeat; (3) the Ep 3 image status. Then connect my Mac folder ~/Downloads/s01e03-v4 (ask me to approve it; it has the new images and a ref/ folder of reference sheets), and check EVERY image in it strictly against the reference sheets and its prompt (HANDOFF 2.4 image checking rules): give me one table (panel, verdict, exact problem). Ingest only the ones that pass. Do not start Ep 4 or Ep 5.
 ```
 
 Project-instructions block (section 0): still valid; item 9 (image checking) was added on 2026-12-15.

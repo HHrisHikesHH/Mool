@@ -15,7 +15,7 @@ def main():
     ep, pid, f = a[0], a[1], Path(a[2]); sp, pp = C.paths(ep)
     if not sp.exists():
         print(f'gate: {ep} has no shots.md (legacy episode): not gated'); return 0
-    w = S.World(); shots = {s.id: s for s in S.load_episode(w, sp, pp)}
+    w = C.world(ep); shots = {s.id: s for s in S.load_episode(w, sp, pp)}
     sha = hashlib.sha1(f.read_bytes()).hexdigest()
     if pid not in shots:
         print(f'gate: {pid} has no shot record yet: {"REFUSED (--strict)" if strict else "passing with a warning; write the record, run shotcheck and QA"}'); return 1 if strict else 0

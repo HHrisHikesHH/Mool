@@ -7,7 +7,7 @@
 ## 1. Where everything is
 | What | File |
 |---|---|
-| One plan per place (anchors in paces, stations with camera angle and field of view, fixtures with states). North = the wall. | `story/world/lane.md` (add `ghat.md`, `square.md` the same way) |
+| One plan per place (anchors in paces, stations with camera angle and field of view, fixtures with states). North = the wall. | `story/world/lane.md` ; also `ghat.md`, `square.md`, `misc.md` (macros) |
 | Cast: born year (age = year - born, computed), height, look, never-list | `story/world/cast.md` |
 | Props: SIZE and poses | `story/world/props.md` |
 | Reference sheets and their status (approved / pending / missing), what each covers | `story/world/sheets.md` |
@@ -17,6 +17,7 @@
 | Which image version is live per panel | `story/s1/epNN/versions.md` (append-only) |
 | Generated prompts (never hand-edit) | `style/prompt-pack/epNN/gen/` |
 | Prompt blocks (look, manner, canvas, do-not) | `style/prompt-pack/blocks/` |
+| **What to generate, in order** (generated) | `style/prompt-pack/epNN/README.md`, and `prompts.html` with copy buttons |
 | Map page | `story/s1/epNN/storyboard.html` (generated) |
 
 ## 2. The procedure, in order. Do not skip a step; do not start a step before the one above is done.
@@ -26,7 +27,7 @@
 4. **Write the shot records** (section 3). Run `python3 tools/shotcheck.py s1e03`. Fix until it says OK.
 5. **Look at the map:** `python3 tools/storyboard.py s1e03`, open `story/s1/ep03/storyboard.html`. Is everyone where the story says?
 6. **Stamp captions:** `python3 tools/shotcheck.py --stamp` (after re-reading each caption against its beat). If a caption is edited later, the checker fails until the record is re-read and re-stamped.
-7. **Build prompts:** `python3 tools/build-prompt.py s1e03 p09`. It refuses while a sheet is not approved or more than 4 attachments are needed. Corrections go into the RECORD, then rebuild; never append a correction to a prompt.
+7. **Build prompts:** `python3 tools/build-sheets.py s1e03` (sheets not yet approved), `python3 tools/build-prompt.py s1e03 [p09] [--allow-pending]`, `python3 tools/prompt-index.py s1e03`, then `python3 tools/check-prompt-refs.py`. `--allow-pending` writes the panel prompts early so they can be read; the index marks what each one waits for. It refuses while a sheet is not approved or more than 4 attachments are needed. Corrections go into the RECORD, then rebuild; never append a correction to a prompt.
 8. **Generate** (new chat per image). **At most one edit per image** (edits lower quality); a problem panel is regenerated from the rebuilt prompt.
 9. **QA (the real gate):** `python3 tools/qa-make.py s1e03 p09`. Open previous, this, next picture and the storyboard map side by side. Mark every line `[x]` pass or `[!]` fail with a note after `--`. Fill `image_file`, `image_sha1` (`sha1sum file`), `reviewer`, set `verdict: pass` only if every line passes. A failure goes in the improvement sheet with the exact cause.
 10. **Ingest:** `python3 tools/ingest-art.py s1e03` (it calls `tools/ingest-gate.py`: refused without a passing QA on that exact file; logs `versions.md`; a live approved image is replaced only with `--replace "reason"`).
@@ -39,6 +40,10 @@
 - `at.<who>: pos=<anchor or anchor+du,dv> pose=... face=<anchor|entity|camera|away> eyes=... age=... carried_by=...` (positions are in paces on the plan; v<0 is the lane, v>0 the courtyard).
 - `enter: <who> from=...` / `exit: <who> to=...`: required whenever someone appears or vanishes between panels.
 - `off.<who>: <where they are and why they are out of frame>`: required for anyone present but not visible.
+- `status:` keep (picture stays, still needs QA), edit (one small edit, text in `edit:`), reroll, new. Only reroll and new get a full prompt.
+- `blocking:` what is seen, in plain words. **Never write left or right in it** (E_HANDED); name the place or person instead. `camera:` lens and angle.
+- `montage: yes` (several scenes or a macro: no plan check), `backdrop: blur` (nothing of the place can be read), `source: moon`.
+- `look@30:` in cast.md gives the look from age 30 on; `look@fixture=state:` in a world file gives a place its look in that state; a fixture with `persist: yes` keeps its state across scenes.
 - `event: <agent> <verb> <object> [to=anchor]`: verbs: walks runs steps emerges turns crouches lies rises stands sits (movers); throws drops lifts carries sets plants hands picks lands places (props); opens shuts (fixtures). A prop moves, a pose changes or a door changes state ONLY through an event.
 - `state.<fixture>: open|shut`. `beat:` what the reader must see. `job:` the feeling and the one thing at a glance. `caption_ref:` the page. `caption_sha:` stamped by the tool.
 
@@ -49,6 +54,10 @@ E_STATION, E_ANCHOR, E_ENTITY, E_NOPOS, E_HIDDEN (present but the camera cannot 
 ## 5. Rules that stay (from HANDOFF.md section 2.4 and the standing image rules)
 Sakshi's marks and the side rule are generated from her computed facing; the extras count is computed; red only on lac; no text in images; 19.5:9 crop-safe middle 70 percent; one calm text area; the panel job line. Text edits to captions never silently change a beat (E_CAPTION).
 
-## 6. Status (2026-12-17)
-Built and tested on the Ep 3 pilot p03-p11. Not yet done: records for p12-p60; the ghat and square plans; sheets approved; plates made; the base-plate method must be proven on p03-p11 before scaling (if it gains nothing, keep sheets + QA only). Decisions taken (user defaults): courtyard = hole in the gate wall behind the pupils' backs, platform and altar on the far wall; p04/p05 captions swapped; p55 moves right after p51; one edit at most per image.
-**Found while building:** the fixed camera F at the lane mouth cannot see the hole (the neem trunk is in front of it), so every hole panel must use W, U, G or N. Light is geography too: dawn sun is EAST, which at station W is frame-RIGHT; the old prompts said "from frame left".
+## 6. Status (2026-12-23, Ep 3)
+Records for all 60 panels pass the checker. 27 panels are to be generated (25 again, 2 new), 16 get one small edit, 17 are kept. Prompts for all of them are built.
+**Waiting on:** four round 1 sheets (`ref-lane`, `ref-courtyard`, `ref-hari-pupil`, `ref-gravedog`), then `ref-lane-after`. When a sheet passes: put the file in `style/prompt-pack/sheets/ep03/`, set `status: approved` in `sheets.md`, rebuild. Only then generate the panels that attach it.
+**Sheets that exist only on the owner's Mac** are marked `in_repo: no` in `sheets.md`; commit them, or another AI cannot check a picture against them.
+**No panel has a recorded QA pass yet.** All 60 files in `qa/` are open, the 17 kept pictures included. The kept ones were compared with the plan by eye on 2026-12-23; that look moved p38 and p45 to re-roll and p29, p34, p41 to one edit.
+**Kept with a known small flaw:** p15, fifth evening: both ears look pricked on a very small dog.
+**Camera F** now stands at (8.6, -8) facing 160, from where the hole is visible beside the trunk. Light is geography too: dawn sun is EAST, which at station W is frame-RIGHT.

@@ -4,9 +4,10 @@ import hashlib, json, math, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MOVE_VERBS = {'walks', 'runs', 'steps', 'emerges', 'turns', 'crouches', 'lies', 'rises', 'stands', 'sits', 'kneels', 'leaves', 'enters', 'trots', 'crawls'}
+MOVE_VERBS = {'walks', 'runs', 'steps', 'emerges', 'turns', 'crouches', 'lies', 'rises', 'stands', 'sits', 'kneels', 'leaves', 'enters', 'trots', 'crawls', 'swims', 'drags'}
 PROP_VERBS = {'throws', 'drops', 'lifts', 'carries', 'sets', 'plants', 'hands', 'picks', 'lands', 'places', 'pulls'}
-FIX_VERBS = {'opens': 'open', 'shuts': 'shut'}
+FIX_VERBS = {'opens': 'open', 'shuts': 'shut', 'seals': 'sealed', 'digs': 'present'}
+HANDED = re.compile(r'\b(?:frame[- ](?:left|right)|(?:on|at|to|from|in) (?:the )?(?:far |lower |upper |near )?(?:left|right)\b(?! (?:ear|hand|foot|paw|side of (?:his|her)|front))|(?:left|right) (?:edge|half|third|foreground|of (?:the )?frame))', re.I)
 
 # ---------- parsing ----------
 def parse_blocks(path):
@@ -36,25 +37,29 @@ def kv(s):
 
 # ---------- world ----------
 class World:
-    def __init__(self, root=ROOT / 'story' / 'world'):
+    def __init__(self, root=ROOT / 'story' / 'world', extra=()):
+        """extra: further world directories (an episode's own world, listed in its episode.json "world"); loaded after
+        the shared one, so an entry with the same name replaces the shared entry for that episode only."""
         self.anchors, self.stations, self.cast, self.props, self.fixtures, self.places = {}, {}, {}, {}, {}, {}
-        for f in sorted(root.glob('*.md')):
+        self.dirs = [Path(root)] + [Path(d) for d in extra]
+        files = [f for d in self.dirs for f in sorted(d.glob('*.md'))]
+        for f in files:
             if f.name in ('sheets.md', 'plates.md'): continue
             for bid, b in parse_blocks(f):
                 typ, _, name = bid.partition(' ')
                 one = lambda k, d='': (b.get(k) or [d])[0]
-                if typ == 'place': self.places[name] = {'era': one('era'), 'note': one('note')}
-                elif typ == 'anchor': self.anchors[name] = {'hide': one('hide_geo'), 'r': float(one('occlude_r', 0)), 'place': one('place'), 'u': float(one('u', 0)), 'v': float(one('v', 0)), 'note': one('note')}
+                if typ == 'place': self.places[name] = {'era': one('era'), 'note': one('note'), 'nosheet': one('nosheet')}
+                elif typ == 'anchor': self.anchors[name] = {'look': one('look'), 'name': one('name'), 'show_if': one('show_if'), 'alts': {k[5:]: v[0] for k, v in b.items() if k.startswith('look@')}, 'hide': one('hide_geo'), 'r': float(one('occlude_r', 0)), 'place': one('place'), 'u': float(one('u', 0)), 'v': float(one('v', 0)), 'note': one('note')}
                 elif typ == 'station':
                     self.stations[name] = {'place': one('place'), 'u': float(one('u')), 'v': float(one('v')), 'face': float(one('face')),
-                                           'fov': float(one('fov', 42)), 'sees': one('sees', 'lane'), 'height': one('height', 'eye'), 'note': one('note')}
+                                           'fov': float(one('fov', 42)), 'sees': one('sees', 'lane'), 'overhead': one('overhead') == 'yes', 'height': one('height', 'eye'), 'note': one('note')}
                 elif typ == 'cast':
                     self.cast[name] = {k: v[0] for k, v in b.items()}
                 elif typ == 'prop': self.props[name] = {k: v[0] for k, v in b.items()}
                 elif typ == 'fixture': self.fixtures[name] = {k: v[0] for k, v in b.items()}
         self.finish()
     def finish(self):
-        self.occluders = [(n, a['u'], a['v'], a['r']) for n, a in self.anchors.items() if a.get('r')]
+        self.occluders = [(n, a['u'], a['v'], a['r'], a['place']) for n, a in self.anchors.items() if a.get('r')]
         return self
     def ents(self): return set(self.cast) | set(self.props)
 
@@ -71,6 +76,7 @@ def resolve_pos(world, s):
 
 # ---------- geometry (north = the wall side; u east; camera angle 0=east, 90=north) ----------
 def project(st, p):
+    if st.get('overhead'): return 5.0, p[0] - st['u']   # straight down, north at the top of the frame
     th = math.radians(st['face'])
     fwd = (math.cos(th), math.sin(th)); right = (math.sin(th), -math.cos(th))
     d = (p[0] - st['u'], p[1] - st['v'])
@@ -78,7 +84,9 @@ def project(st, p):
     return depth, lat
 
 def occluded(world, st, p):
-    for (n, ou, ov, r) in getattr(world, 'occluders', []):
+    same = lambda pl: pl == st['place'] or {pl, st['place']} <= {'lane', 'courtyard'}
+    for (n, ou, ov, r, pl) in getattr(world, 'occluders', []):
+        if not same(pl): continue   # a tree in another place never hides anything here
         if math.hypot(p[0]-ou, p[1]-ov) <= r: continue   # the thing itself
         dx, dy = p[0]-st['u'], p[1]-st['v']; L2 = dx*dx + dy*dy
         if L2 == 0: continue
@@ -89,6 +97,7 @@ def occluded(world, st, p):
     return False
 
 def visible(st, p, on_wall=False, world=None):
+    if st.get('overhead'): return abs(p[0] - st['u']) <= st['fov'] and abs(p[1] - st['v']) <= st['fov'] * 0.72   # fov = half-width in paces
     if world is not None and occluded(world, st, p): return False
     side_ok = on_wall or st['sees'] == 'both' or (st['sees'] == 'court') == (p[1] > 0.05)
     depth, lat = project(st, p)
@@ -96,6 +105,7 @@ def visible(st, p, on_wall=False, world=None):
     return side_ok and abs(math.degrees(math.atan2(lat, depth))) <= st['fov']
 
 def xnorm(st, p):
+    if st.get('overhead'): return (p[0] - st['u']) / st['fov']
     depth, lat = project(st, p)
     if depth <= 0.01: return None
     return lat / (depth * math.tan(math.radians(st['fov'])))
@@ -104,17 +114,31 @@ def where_words(st, p):
     x = xnorm(st, p); depth, _ = project(st, p)
     if x is None: return 'behind the camera'
     h = 'at the far LEFT edge' if x < -0.6 else 'left of centre' if x < -0.2 else 'near the centre' if x <= 0.2 else 'right of centre' if x <= 0.6 else 'at the far RIGHT edge'
+    h += f' (about {round((max(-1, min(1, x)) + 1) * 50)}% across)'
+    if st.get('overhead'):
+        y = (p[1] - st['v']) / (st['fov'] * 0.72)
+        return h + ', ' + ('at the TOP of the picture' if y > 0.5 else 'upper half' if y > 0.15 else 'middle height' if y >= -0.15 else 'lower half' if y >= -0.5 else 'at the BOTTOM of the picture')
     d = 'foreground' if depth < 3 else 'midground' if depth < 8 else 'background'
     return f'{h}, {d}'
 
 def facing_words(st, p, tgt):
     """frame direction an entity at p faces when it looks at point tgt"""
     if tgt is None: return ''
+    if st.get('overhead'):
+        dx, dy = tgt[0] - p[0], tgt[1] - p[1]
+        return ('the TOP of the picture' if dy > 0 else 'the BOTTOM of the picture') if abs(dy) >= abs(dx) else ('frame-RIGHT' if dx > 0 else 'frame-LEFT')
     th = math.radians(st['face']); right = (math.sin(th), -math.cos(th)); fwd = (math.cos(th), math.sin(th))
     d = (tgt[0] - p[0], tgt[1] - p[1])
     lat = d[0] * right[0] + d[1] * right[1]; dep = d[0] * fwd[0] + d[1] * fwd[1]
-    if abs(lat) < abs(dep) * 0.5: return 'AWAY from the camera' if dep > 0 else 'TOWARD the camera'
-    return 'frame-RIGHT' if lat > 0 else 'frame-LEFT'
+    side = 'frame-RIGHT' if lat > 0 else 'frame-LEFT'
+    if abs(lat) < abs(dep) * 0.35: return 'AWAY from the camera' if dep > 0 else 'TOWARD the camera'
+    if abs(lat) < abs(dep) * 1.1: return side + (' and away from the camera (three-quarter back view)' if dep > 0 else ' and toward the camera (three-quarter front view)')
+    return side
+
+def is_sakshi(world, e):
+    """True for any dog of Sakshi's line (cast 'line: sakshi' or the id 'sakshi'): gets the Sakshi sheet, marks and side rule."""
+    c = world.cast.get(e, {})
+    return e == 'sakshi' or c.get('line') == 'sakshi'
 
 # ---------- records and state ----------
 def caption_sha(page):
@@ -144,7 +168,7 @@ def load_episode(world, shots_path, pages_path=None):
         new_scene = one('scene') == 'new' or prev is None
         s.present = set() if new_scene else set(prev.present)
         s.pos = {} if new_scene else {k: dict(v) for k, v in prev.pos.items()}
-        s.fix = {k: v for k, v in (prev.fix.items() if prev and not new_scene else [])}
+        s.fix = {k: v for k, v in (prev.fix.items() if prev else []) if not new_scene or world.fixtures.get(k, {}).get('persist') == 'yes'}
         for f, fx in world.fixtures.items(): s.fix.setdefault(f, fx.get('default', 'shut'))
         s.enter, s.exit, s.events, s.off = {}, {}, [], {}
         for v in b.get('enter', []):
@@ -167,7 +191,7 @@ def load_episode(world, shots_path, pages_path=None):
             toks = v.split()
             ev = {'agent': toks[0], 'verb': toks[1] if len(toks) > 1 else '', 'object': toks[2] if len(toks) > 2 and '=' not in toks[2] else '', 'kv': kv(' '.join(t for t in toks[2:] if '=' in t))}
             s.events.append(ev)
-        s.new_scene = new_scene
+        s.new_scene = new_scene; s.montage = one('montage') == 'yes'; s.blur = one('backdrop') == 'blur'; s.blocking = ' '.join(b.get('blocking', [])); s.camera = one('camera'); s.status = one('status', 'reroll'); s.source = one('source', prev.source if prev and not new_scene else 'sun')
         s.prev = prev; prev = s; shots.append(s)
     return shots
 
@@ -181,16 +205,17 @@ def visible_entities(world, shot):
     out = []
     for e in sorted(shot.present):
         xy = entity_xy(world, shot, e)
-        if xy and e not in shot.off and visible(st, xy, world=world): out.append(e)
+        thr = world.anchors.get(shot.pos.get(e, {}).get('through', ''))   # seen through an opening (the dog's head in the hole)
+        if xy and e not in shot.off and (shot.montage or (thr and visible(st, (thr['u'], thr['v']), on_wall=True)) or visible(st, xy, world=world)): out.append(e)
     return out
 
 def count_figures(world, shot, vis):
-    n = {'people': 0, 'dogs': 0}
+    n = {'people': 0, 'dogs': 0, 'animals': 0}
     for e in vis:
         c = world.cast.get(e)
-        if not c: continue
-        k = int(c.get('count', 1))
-        n['dogs' if c.get('kind', '').startswith('dog') else 'people'] += k
+        if not c or c.get('crowd') == 'yes': continue
+        k = int(c.get('count', 1)); kind = c.get('kind', '')
+        n['dogs' if kind.startswith('dog') else 'animals' if kind.startswith('animal') else 'people'] += k
     return n
 
 # ---------- checks ----------
@@ -202,6 +227,9 @@ def check(world, shots, strict_captions=True):
         if not st: E(s, 'E_STATION', f'unknown or missing station "{s.station}"'); continue
         for need in ('beat', 'job', 'size'):
             if not getattr(s, need): E(s, 'E_FIELD', f'missing field {need}')
+        for f in ('blocking', 'camera'):
+            m = HANDED.search(' '.join(s.raw.get(f, [])))
+            if m and not s.montage: E(s, 'E_HANDED', f'{f} says "{m.group(0)}": left and right are computed from the plan, never typed; give the position instead')
         # unknown entities, anchors
         for e, d in s.pos.items():
             if e not in world.ents(): E(s, 'E_ENTITY', f'"{e}" is not in cast.md or props.md')
@@ -211,7 +239,7 @@ def check(world, shots, strict_captions=True):
         # presence must be positioned
         for e in s.present:
             if e not in s.pos or 'pos' not in s.pos[e]: E(s, 'E_NOPOS', f'{e} is present but has no position')
-        p = None if s.new_scene else s.prev
+        p = None if s.new_scene or s.montage or (s.prev and s.prev.montage) else s.prev
         vis = visible_entities(world, s)
         # hidden but not declared
         for e in sorted(s.present):
@@ -234,7 +262,7 @@ def check(world, shots, strict_captions=True):
                 agent_ok = any(ev['agent'] == e and ev['verb'] in MOVE_VERBS | PROP_VERBS for ev in s.events)
                 prop_ok = any(ev['object'] == e and ev['verb'] in PROP_VERBS for ev in s.events) or any(ev['agent'] == e and ev['verb'] == 'lands' for ev in s.events)
                 carried = s.pos[e].get('carried_by')
-                if dist > 0.6 and not (prop_ok if is_prop else agent_ok) and not carried:
+                if dist > 0.6 and world.cast.get(e, {}).get('crowd') != 'yes' and not (prop_ok if is_prop else agent_ok) and not carried:
                     E(s, 'E_MOVE', f'{e} moved {dist:.1f} paces with no event naming the mover ({"throws/lifts/..." if is_prop else "walks/runs/..."})')
                 if is_prop and s.pos[e].get('pose') != p.pos.get(e, {}).get('pose') and not prop_ok:
                     E(s, 'E_PROP_POSE', f'{e} changed pose {p.pos[e].get("pose")} -> {s.pos[e].get("pose")} with no event')
@@ -294,18 +322,39 @@ def sun_words(st, sun):
     if sun not in SUN: return ''
     th = math.radians(st['face']); right = (math.sin(th), -math.cos(th)); fwd = (math.cos(th), math.sin(th))
     v = SUN[sun]; lat = v[0]*right[0] + v[1]*right[1]; dep = v[0]*fwd[0] + v[1]*fwd[1]
-    if abs(lat) < abs(dep) * 0.5: return 'from BEHIND the camera (the subjects are front-lit)' if dep < 0 else 'from IN FRONT of the camera (the subjects are backlit, low against the light)'
+    if abs(lat) < abs(dep) * 0.5: return 'from BEHIND the camera (the subjects are front-lit)' if dep < 0 else 'from IN FRONT of the camera (the subjects are backlit)'
     return 'from frame-RIGHT' if lat > 0 else 'from frame-LEFT'
+
+def aged(c, prefix, age):
+    """'look@30: ...' replaces 'look: ...' from age 30 on. Returns (threshold or None, text)."""
+    best = None
+    for k in c:
+        m = re.match(prefix + r'@(\d+)$', k)
+        if m and age is not None and age >= int(m.group(1)) and (best is None or int(m.group(1)) > best): best = int(m.group(1))
+    return best, c.get(f'{prefix}@{best}' if best is not None else prefix, '')
+
+def unhyph(s): return s.replace('-', ' ')
+
+def where_label(world, n):
+    a = world.anchors[n]; return a['name'] or n.replace('_in', ' (seen from inside)').replace('_', ' ')
+
+def anchor_look(a, fix):
+    for cond, txt in a['alts'].items():
+        f, _, v = cond.partition('=')
+        if fix.get(f) == v: return txt
+    return a['look'] or a['note']
 
 def describe(world, shot):
     st = world.stations[shot.station]; d = {'station': st}
     anchors = []
     for n, a in world.anchors.items():
         if a.get('hide') == 'yes': continue
-        if a['place'] != st['place'] and not (a['place'] in ('lane', 'courtyard') and st['place'] in ('lane', 'courtyard') and n in ('gate', 'hole')): continue
+        if a['show_if'] and shot.fix.get(a['show_if'].partition('=')[0]) != a['show_if'].partition('=')[2]: continue
+        if a['place'] != st['place']: continue   # the inside and the outside of the gate wall have their own anchors (gate / gate_in)
         p = (a['u'], a['v'])
         if visible(st, p, on_wall=True) and n not in ('lane_mouth',):
             anchors.append((xnorm(st, p), n, where_words(st, p)))
+    if shot.montage or getattr(shot, 'blur', False): anchors = []   # nothing of the place can be read
     d['anchors'] = [(n, w) for x, n, w in sorted(anchors)]
     vis = visible_entities(world, shot); d['vis'] = vis
     ents = []
@@ -315,9 +364,10 @@ def describe(world, shot):
         if tgt is None and pd.get('face') in world.ents(): tgt = entity_xy(world, shot, pd['face'])
         age = None
         if 'born' in c and not c.get('group'): age = shot.year - float(c['born'])
-        ents.append({'id': e, 'x': xnorm(st, xy) or 0, 'where': where_words(st, xy), 'pose': pd.get('pose', ''), 'face': pd.get('face', ''),
+        band, look = aged(c, 'look', age)
+        ents.append({'name': c.get('name') or pr.get('name') or e, 'cover': f'{e}@{band}' if band is not None else e, 'id': e, 'x': xnorm(st, xy) or 0, 'where': where_words(st, xy), 'pose': pd.get('pose', ''), 'face': pd.get('face', ''),
                      'facing': facing_words(st, xy, tgt) if tgt else ('toward the camera' if pd.get('face') == 'camera' else 'away from the camera' if pd.get('face') == 'away' else ''),
-                     'eyes': pd.get('eyes', ''), 'age': age, 'look': c.get('look') or pr.get('size', ''), 'kind': c.get('kind', 'prop' if e in world.props else ''), 'xy': xy,
+                     'eyes': pd.get('eyes', ''), 'through': pd.get('through', ''), 'age': age, 'look': look or pr.get('size', ''), 'kind': c.get('kind', 'prop' if e in world.props else ''), 'xy': xy,
                      'carried_by': pd.get('carried_by', ''), 'count': int(c.get('count', 1))})
     d['ents'] = sorted(ents, key=lambda z: z['x'])
     d['off'] = {e: shot.off[e] for e in shot.off}
