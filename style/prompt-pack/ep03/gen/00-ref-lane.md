@@ -18,14 +18,15 @@ The attached old sheet is right in ONE picture only: its large top view of the l
 The sheet shows the SAME EMPTY PLACE in 3 pictures. It is one real place: every wall, opening, tree and object keeps its size and its position from picture to picture. No people, no animals.
 
 PICTURE 1 (the large top view, the full width of the sheet). The camera is standing at the near corner of the lane, close to the workshop front, looking down the length of the lane (the fixed lane view: identical framing in every picture of this lane).
+THE PLACE: A packed-earth lane along the outside of a tall, plain, windowless, plastered mud-brick wall about three men high; no other door, window or opening in the wall than those named.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
-- at the far LEFT edge (about 15% across), midground: the carpenter's open-fronted workshop across the lane, on a low earthen plinth: tiled roof on rough posts, plank bench, leaning planks, wood shavings, a squat clay brazier with a pot of dark-red lac at its near end.
-- left of centre (about 40% across), background: the lane's far end: low roofs, two palms and a pale line of river.
-- near the centre (about 53% across), background: a small, plain, low wooden back door in the same wall, no higher than a woman's shoulders, no iron, no posts.
-- right of centre (about 68% across), background: the courtyard's heavy gate: two plank doors with iron studs between plain square posts, a plain lintel.
-- at the far RIGHT edge (about 85% across), midground: ONE dark hole the size of a man's fist (a single missing brick), at ground level at the very foot of the wall, touching the neem's root, a thin crack running up from it; never bigger, never higher, never a second one.
-- at the far RIGHT edge (about 86% across), midground: the shallow scraped hollow under the neem's root, right beside the hole.
-- at the far RIGHT edge (about 91% across), midground: ONE large old neem tree growing against the foot of the wall, thick gnarled trunk, its crown spreading over the wall top.
+- at the far LEFT edge (about 14% across), foreground: the carpenter's open-fronted workshop across the lane, on a low earthen plinth: tiled roof on rough posts, plank bench, leaning planks, wood shavings, a squat clay brazier with a pot of dark-red lac at its near end.
+- left of centre (about 38% across), background: the lane's far end: low roofs, two palms and a pale line of river.
+- near the centre (about 48% across), background: a small, plain, low wooden back door in the same wall, no higher than a woman's shoulders, no iron, no posts.
+- near the centre (about 58% across), background: the courtyard's heavy gate: two plank doors with iron studs between plain square posts, a plain lintel.
+- right of centre (about 69% across), midground: ONE dark hole the size of a man's fist (a single missing brick), at ground level at the very foot of the wall, touching the neem's root, a thin crack running up from it; never bigger, never higher, never a second one.
+- right of centre (about 70% across), midground: the shallow scraped hollow under the neem's root, right beside the hole.
+- right of centre (about 73% across), midground: ONE large old neem tree growing against the foot of the wall, thick gnarled trunk, its crown spreading over the wall top.
 The heavy courtyard gate is SHUT.
 
 PICTURE 2 (lower row, first picture: the flat side-on stage). The camera is across the lane, squarely facing the wall, the workshop behind the camera.

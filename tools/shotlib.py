@@ -49,7 +49,7 @@ class World:
                 typ, _, name = bid.partition(' ')
                 one = lambda k, d='': (b.get(k) or [d])[0]
                 if typ == 'place': self.places[name] = {'era': one('era'), 'look': one('look'), 'note': one('note'), 'nosheet': one('nosheet')}
-                elif typ == 'anchor': self.anchors[name] = {'look': one('look'), 'name': one('name'), 'show_if': one('show_if'), 'alts': {k[5:]: v[0] for k, v in b.items() if k.startswith('look@')}, 'hide': one('hide_geo'), 'r': float(one('occlude_r', 0)), 'place': one('place'), 'u': float(one('u', 0)), 'v': float(one('v', 0)), 'note': one('note')}
+                elif typ == 'anchor': self.anchors[name] = {'look': one('look'), 'name': one('name'), 'show_if': one('show_if'), 'alts': {k[5:]: v[0] for k, v in b.items() if k.startswith('look@')}, 'hide': one('hide_geo'), 'extent': [float(x) for x in one('extent').split(',')] if one('extent') else None, 'r': float(one('occlude_r', 0)), 'place': one('place'), 'u': float(one('u', 0)), 'v': float(one('v', 0)), 'note': one('note')}
                 elif typ == 'station':
                     self.stations[name] = {'place': one('place'), 'u': float(one('u')), 'v': float(one('v')), 'face': float(one('face')),
                                            'fov': float(one('fov', 42)), 'sees': one('sees', 'lane'), 'overhead': one('overhead') == 'yes', 'height': one('height', 'eye'), 'note': one('note'), 'shows': one('shows')}
@@ -120,6 +120,18 @@ def where_words(st, p):
         return h + ', ' + ('at the TOP of the picture' if y > 0.5 else 'upper half' if y > 0.15 else 'middle height' if y >= -0.15 else 'lower half' if y >= -0.5 else 'at the BOTTOM of the picture')
     d = 'foreground' if depth < 3 else 'midground' if depth < 8 else 'background'
     return f'{h}, {d}'
+
+def spread_words(st, p, extent):
+    """A thing that covers ground (rows of mats) is placed by its whole width, not by its centre. Returns (middle of what is seen, words)."""
+    u0, u1, v0, v1 = extent; xs = []
+    for i in range(17):
+        for j in range(17):
+            q = (u0 + (u1 - u0) * i / 16, v0 + (v1 - v0) * j / 16)
+            if project(st, q)[0] > 0.5 and visible(st, q): xs.append(xnorm(st, q))
+    if not xs: return xnorm(st, p), where_words(st, p)
+    a, b = max(-1, min(xs)), min(1, max(xs)); pct = lambda x: round((x + 1) * 50)
+    if b - a < 0.4: return xnorm(st, p), where_words(st, p)
+    return (a + b) / 2, f'spread across the ground from about {pct(a)}% to about {pct(b)}% across' + ('' if st.get('overhead') else ', ' + where_words(st, p).rsplit(', ', 1)[1])
 
 def facing_words(st, p, tgt):
     """frame direction an entity at p faces when it looks at point tgt"""
@@ -354,7 +366,8 @@ def describe(world, shot):
         p = (a['u'], a['v'])
         if st.get('shows') and n not in [x.strip() for x in st['shows'].split(',')]: continue   # walls hide every other anchor from this station
         if visible(st, p, on_wall=True) and n not in ('lane_mouth',):
-            anchors.append((xnorm(st, p), n, where_words(st, p)))
+            x, words = spread_words(st, p, a['extent']) if a['extent'] else (xnorm(st, p), where_words(st, p))
+            anchors.append((x, n, words))
     if shot.montage or getattr(shot, 'blur', False): anchors = []   # nothing of the place can be read
     d['anchors'] = [(n, w) for x, n, w in sorted(anchors)]
     vis = visible_entities(world, shot); d['vis'] = vis

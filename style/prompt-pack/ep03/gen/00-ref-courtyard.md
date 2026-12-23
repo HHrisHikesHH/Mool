@@ -18,11 +18,12 @@ From the attached old sheet copy ONLY the materials: the plaster of the wall, th
 The sheet shows the SAME EMPTY PLACE in 3 pictures. It is one real place: every wall, opening, tree and object keeps its size and its position from picture to picture. No people, no animals.
 
 PICTURE 1 (the large top view, the full width of the sheet: the whole yard at once). The camera is high in the far corner of the courtyard, looking back at the gate wall.
+THE PLACE: A bare packed-earth yard enclosed by the same tall plain plastered wall; no workshop, no bench, no lac, no tree inside.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - at the far LEFT edge (about 20% across), background: the dark crown of the neem showing ABOVE the top of the gate wall (the tree itself stands outside).
 - left of centre (about 24% across), background: the same single fist-sized hole, at ground level at the very foot of the gate wall, a small spot of white daylight in it.
 - left of centre (about 37% across), background: the inside face of the heavy plank gate.
-- near the centre (about 43% across), background: rows of plain reed mats with a bare aisle down the middle; whoever sits on them faces the platform and has his back to the gate wall.
+- spread across the ground from about 13% to about 60% across, background: rows of plain reed mats with a bare aisle down the middle; whoever sits on them faces the platform and has his back to the gate wall.
 - right of centre (about 67% across), midground: a small square brick fire-altar in front of the platform.
 - right of centre (about 76% across), midground: a small stack of round wooden sticks, each a foot and a half long, beside the platform.
 - at the far RIGHT edge (about 83% across), midground: a low earthen platform against the wall farthest from the gate.
@@ -31,9 +32,9 @@ The heavy courtyard gate is SHUT.
 PICTURE 2 (lower row, first picture: looking at the platform). The camera is low among the mats, facing the platform; the gate wall is behind the camera.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - near the centre (about 50% across), midground: a low earthen platform against the wall farthest from the gate.
+- spread across the ground from about 1% to about 99% across, foreground: rows of plain reed mats with a bare aisle down the middle; whoever sits on them faces the platform and has his back to the gate wall.
 - near the centre (about 51% across), midground: a small square brick fire-altar in front of the platform.
 - right of centre (about 68% across), midground: a small stack of round wooden sticks, each a foot and a half long, beside the platform.
-- at the far RIGHT edge (about 83% across), foreground: rows of plain reed mats with a bare aisle down the middle; whoever sits on them faces the platform and has his back to the gate wall.
 
 PICTURE 3 (lower row, second picture: looking at the gate wall). The camera is in the empty yard, facing the gate wall.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):

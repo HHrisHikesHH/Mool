@@ -177,7 +177,7 @@ def build(world, shot, allow_pending):
     gd = next((e for e in dogs if world.cast.get(e['id'], {}).get('marks') == 'sakshi' and e is not sk), None)
     if gd: L.append(side_rule(world, gd, 'he', 'his'))
     L += ['', blk('core-look.txt'), blk('manner-s1.txt'), blk('clothes.txt'), blk('canvas.txt'), TEXT_AREA, '']
-    red = [x for x in L[L.index('```text'):] if re.search(r'\bred\b', x)]
+    red = [x for x in L[L.index('```text'):] if re.search(r'\bred\b', re.sub(r'\b(?:no|never|not)\s+red\b', '', x))]   # 'no red cloth' does not put red in the picture
     if EP == 's1e03': L.append('RED: ' + ('the ONLY red in the whole picture is the lac or the lac-red brick named above; every cloth, cord, flame and roof is free of red (flames are amber gold).' if red else 'there is NO red anywhere in this picture; every cloth is undyed cream, grey or earth-brown; flames are amber gold.'))
     elif shot.raw.get('red'): L.append('RED: ' + shot.raw['red'][0])
     elif EPB and (EPB / 'red.txt').exists(): L.append('RED: ' + blk('red.txt'))

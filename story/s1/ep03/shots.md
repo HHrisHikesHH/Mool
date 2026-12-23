@@ -42,7 +42,7 @@ blocking: Hari's whole body lies along the ground from the foot of the wall into
 beat: Dawn. Hari lies on his belly with his eye at the hole in the teacher's wall, and beside him, in the hollow under the neem, Sakshi lies with her four pups.
 job: secret joy: a boy completely at home in the dust, taking the one thing nobody gave him; the one thing at a glance is a small boy joined to a huge wall at one tiny dark hole
 at.hari: pos=hole+0,-0.5 pose=lying-flat-on-his-belly face=hole eyes=the-hole age=11
-at.sakshi: pos=den pose=lying-curled face=hari
+at.sakshi: pos=den pose=lying-curled face=workshop
 at.pups: pos=den+0.1,-0.3 pose=tumbling-over-her count=4
 caption_sha: f1d3d8f5
 
@@ -805,7 +805,7 @@ size: ws
 sun: none
 light: flat grey morning, no sun, no shadows
 camera: 35mm, eye level
-blocking: everything happens at the foot of the neem. A low fresh mound lies right beside the hole in the wall that is being closed. Hari kneels at it and pushes the short stick upright into the earth with one hand; it stands no higher than his bent knee; the smallest pup is in the crook of his other arm. Close beside him Bhima kneels at the wall and pours dark-red lac from a ladle round the brick he has just pushed into the hole. Two lane children walk away down the lane with the other three pups in their arms, one looking back. Nobody speaks.
+blocking: everything happens at the foot of the neem. A low fresh mound lies right beside the hole in the wall that is being closed. Hari kneels at it and pushes the short stick upright into the earth with one hand; it stands no higher than his bent knee; the smallest pup is in the crook of his other arm. On the other side of the brick, toward the trunk, Bhima kneels and pours dark-red lac from a ladle round the brick he has just pushed into the hole. Two lane children walk away down the lane with the other three pups in their arms, one looking back. Nobody speaks.
 beat: Bhima seals the hole with a brick and lac; Hari plants the stick on her grave.
 job: a burial and a closing door in one act; the one thing at a glance is red lac closing a hole beside a small grave
 event: bhima seals wallhole
@@ -813,7 +813,7 @@ event: hari plants gravestick
 event: hari digs graveplot
 state.wallhole: sealed
 state.graveplot: present
-at.bhima: pos=hole+0,-0.7 pose=kneeling,-pouring-lac-from-a-ladle face=hole eyes=the-brick
+at.bhima: pos=hole+0.7,-0.7 pose=kneeling,-pouring-lac-from-a-ladle face=hole eyes=the-brick
 at.lac_pot: pos=hole+-0.7,-0.9 pose=standing
 at.hari: pos=grave+-0.6,-0.4 pose=kneeling-at-the-mound face=grave eyes=the-stick age=11
 at.gravestick: pos=grave pose=standing

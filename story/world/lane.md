@@ -150,6 +150,7 @@ place: courtyard
 u: 3
 v: 4.5
 look: rows of plain reed mats with a bare aisle down the middle; whoever sits on them faces the platform and has his back to the gate wall
+extent: -1,7,2,7
 note: rows u -1..7, v 2..7; aisle at u=3
 
 ## anchor crown_in
@@ -179,10 +180,10 @@ look: the worn front step of the workshop
 
 ## station F
 place: lane
-u: 8.6
-v: -8
-face: 160
-fov: 50
+u: 7.5
+v: -8.1
+face: 149.5
+fov: 62
 note: standing at the near corner of the lane, close to the workshop front, looking down the length of the lane (the fixed lane view: identical framing in every picture of this lane)
 
 ## station W
