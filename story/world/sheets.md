@@ -6,7 +6,7 @@
 ## sheet ref-lane
 file: style/prompt-pack/sheets/ep03/ref-lane.png
 covers: place:lane
-status: missing
+status: approved
 round: 1
 title: The lane, from outside (replaces ref-town2)
 attach: ref-town2, style-s1
@@ -43,7 +43,7 @@ extra: This is the same lane as the attached sheet, many years later. Keep the c
 ## sheet ref-hari-pupil
 file: style/prompt-pack/sheets/ep03/ref-hari-pupil.png
 covers: hari, pupil1, bhima
-status: missing
+status: approved
 round: 1
 title: Hari at eleven, the pupil of twelve, and Bhima for height
 attach: ref-hari, ref-bhima, style-s1
@@ -68,26 +68,22 @@ note: scan row 16
 file: style/prompt-pack/sheets/ep03/ref-sakshi.png
 covers: sakshi, pups, pup1, thindog
 status: approved
-in_repo: no
 
 ## sheet ref-hari
 file: style/prompt-pack/sheets/ep03/ref-hari.png
 covers: hari@30, hari@60, granddaughter
 status: approved
-in_repo: no
 note: for the grown and the old Hari only; for the boy use ref-hari-pupil
 
 ## sheet ref-bhima
 file: style/prompt-pack/sheets/ep03/ref-bhima.png
 covers: radha, bhima
 status: approved
-in_repo: no
 
 ## sheet ref-teacher
 file: style/prompt-pack/sheets/ep03/ref-teacher.png
 covers: vasudatta
 status: approved
-in_repo: no
 
 ## sheet ref-wanderer
 file: style/prompt-pack/sheets/ep03/ref-wanderer.png
@@ -98,19 +94,16 @@ status: approved
 file: style/prompt-pack/sheets/ep03/ref-square.png
 covers: place:square
 status: approved
-in_repo: no
 
 ## sheet ref-ghat
 file: style/prompt-pack/sheets/ep03/ref-ghat.png
 covers: place:ghat
 status: approved
-in_repo: no
 
 ## sheet ref-cart
 file: style/prompt-pack/sheets/ep03/ref-cart.png
 covers: clay_cart
 status: approved
-in_repo: no
 
 ## sheet style-s1
 file: app/public/art/showcase/style-s1.png
