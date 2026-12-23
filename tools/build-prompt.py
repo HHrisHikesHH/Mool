@@ -57,11 +57,12 @@ def pick_attachments(world, shot, d, allow_pending):
         # prefer a sheet that covers the most still-unmet wants
         cand.sort(key=lambda n: -sum(1 for x in wants if x in sh[n]['covers']))
         chosen.append(cand[0])
+    if shot.raw.get('match'): chosen.append('@match')
     chosen.append('style-s1')
     pl = plates().get(shot.station)
     if pl and pl['status'] == 'approved' and len(chosen) < 4: chosen.insert(len(chosen) - 1, '@plate')
     for c in chosen:
-        if c == '@plate': continue
+        if c in ('@plate', '@match'): continue
         if c in sh and sh[c]['status'] != 'approved':
             (print if allow_pending else errs.append)(f'WARNING: sheet {c} is {sh[c]["status"]}') if allow_pending else errs.append(f'sheet {c} is {sh[c]["status"]}, not approved')
     if len(chosen) > 4: errs.append(f'needs {len(chosen)} attachments ({", ".join(chosen)}); ChatGPT takes 4. Make a composite sheet covering more of these, or reduce who is in frame')
@@ -82,6 +83,7 @@ def ref_role(c, sh, world):
         elif base in world.cast:
             nm = world.cast[base].get('name', base); out.append(nm + (f' at {band} and older' if band and band.isdigit() else ''))
         elif base in world.props: out.append(world.props[base].get('name', base))
+    out = list(dict.fromkeys(out))
     return 'look of ' + '; '.join(out) + '. Use only what this scene needs; ignore the sheet\'s layout and background.'
 
 def geography(world, d, fix):
@@ -121,7 +123,7 @@ def build(world, shot, allow_pending):
     d = S.describe(world, shot); st = d['station']; chosen, sh, errs = pick_attachments(world, shot, d, allow_pending)
     L = [f'# {shot.id}: {shot.beat}', '', f'Save as `{EP}-{shot.id}.png`. New ChatGPT chat, outside any Project. Attach the images in this order, then paste the whole block.', '',
          '(Generated from the shot record. DO NOT HAND-EDIT: edit shots.md or the world files and rebuild.)', '',
-         '**Attach (in this order):** ' + ', '.join(('plate-' + shot.station) if c == '@plate' else c for c in chosen), '']
+         '**Attach (in this order):** ' + ', '.join(('plate-' + shot.station) if c == '@plate' else f'your finished {EP}-{shot.raw["match"][0]}.png' if c == '@match' else c for c in chosen), '']
     if shot.page and shot.page.get('text'): L += ['**Planned words (context, not part of the prompt):** ' + ' / '.join(shot.page['text']), '']
     L += ['## Prompt', '```text']
     L.append('Paint ONE picture: a single full-bleed frame of an epic painted graphic novel. No panels, no text.')
@@ -129,6 +131,7 @@ def build(world, shot, allow_pending):
     L.append('Images attached, in this order:')
     for i, c in enumerate(chosen, 1):
         if c == '@plate': L.append(f'Image {i}: plate-{shot.station}: the EMPTY place from exactly this camera; copy its geography exactly.'); continue
+        if c == '@match': L.append(f'Image {i}: the earlier picture of this same view: copy its framing, lens, horizon and the shape of the land exactly; change only what the text below changes, and take its people, buildings and light from the text, not from that picture.'); continue
         L.append(f'Image {i}: {c}: ' + ref_role(c, sh, world))
     L.append('')
     L.append('THE MOMENT: ' + shot.beat)
@@ -153,7 +156,8 @@ def build(world, shot, allow_pending):
         L.append('WHO IS WHERE, from left to right in the picture:')
         for e in ppl:
             c = world.cast.get(e['id'], {})
-            bits = [('seen through the opening' if e['through'] else e['where']), words(e['pose'])]
+            part = f'ONLY THE {e["part"].upper().replace("-", " ")} {"ARE" if e["part"].endswith("s") else "IS"} SEEN' if e['part'] else ''
+            bits = [part, ('seen through the opening' if e['through'] else e['where']), sided(words(e['pose']), e['facing'], errs, e['name'], shot.beat + ' ' + ' '.join(shot.raw.get('show', [])))]
             if e['facing'] and not e['through']: bits.append(('bodies face ' if e['count'] > 1 or c.get('group') else 'body faces ') + e['facing'].replace('camera', 'viewer'))
             if e['eyes']: bits.append('eyes on ' + words(e['eyes']))
             if e['age'] is not None and e['id'] not in ('hari', 'pupil1') : bits.append(f'age {round(e["age"]):g}')
@@ -171,11 +175,19 @@ def build(world, shot, allow_pending):
     P = lambda k, one, many: f'{k} {one if k == 1 else many}'
     ani = f', {n["animals"]} other animals as listed' if n.get('animals') else ''
     cnt = f'{P(n["people"], "person", "people")}, {(P(n["dogs"], "dog", "dogs") + (" (pups included)" if n["dogs"] > 1 else "")) if n["dogs"] else "no dog"}{ani}'
-    L.append(f'COUNT: {"besides " + ", ".join(nm(c["id"]) for c in crowd) + ", " if crowd else ""}exactly {cnt}. No other person, child or animal, not even small in the background.')
+    parts = [e for e in d['ents'] if e['part'] and e['kind'] != 'prop']
+    if shot.raw.get('count'): L.append('COUNT: ' + shot.raw['count'][0])   # said by hand when the picture holds only shadows or signs
+    elif parts:
+        whole = [e for e in d['ents'] if e['kind'] != 'prop' and not e['part'] and world.cast.get(e['id'], {}).get('crowd') != 'yes']
+        seen = [f'{e["name"]}\'s {words(e["part"])}' for e in parts]
+        L.append('COUNT: ' + (f'exactly {", ".join(cap(e["name"]) for e in whole)} in full, and ' if whole else 'what is seen is ONLY ') + '; '.join(seen) + '. No other person, face, child or animal, not even small in the background.')
+    else: L.append(f'COUNT: {"besides " + ", ".join(nm(c["id"]) for c in crowd) + ", " if crowd else ""}exactly {cnt}. No other person, child or animal, not even small in the background.')
     L.append('')
     dogs = [e for e in d['ents'] if e['kind'].startswith('dog')]
     sk = next((e for e in dogs if S.is_sakshi(world, e['id'])), None)
-    if sk:
+    if sk and sk['part'] == 'shadow':
+        L.append(f'{cap(sk["name"])} is seen ONLY as a shadow: no dog\'s body, fur or colour anywhere; the shadow\'s head shows one ear standing and one ear folded over.')
+    elif sk:
         L.append(blk('sakshi-core.txt'))
         if world.cast.get(sk['id'], {}).get('this_ep'): L.append('In this picture: ' + world.cast[sk['id']]['this_ep'])
         L.append(side_rule(world, sk, 'she', 'her'))
@@ -189,11 +201,33 @@ def build(world, shot, allow_pending):
     L += ['', blk('donot.txt'), '```']
     return '\n'.join(L) + '\n', errs
 
+SIDED = re.compile(r'\b(her|his|its) (left|right) (\w+)', re.I)
+def sided(text, facing, errs, who, point=''):
+    """'mud on her RIGHT shoulder' -> where that side falls in this picture, from the computed facing. A body turned frame-RIGHT (in
+    profile or three-quarter) shows its RIGHT side and hides its LEFT; frame-LEFT the reverse; straight toward or away shows both.
+    A hidden side is an error when the beat or the MUST BE TRUE line names that body part (the point would be hidden)."""
+    f = facing.lower()
+    def one(m):
+        side = m.group(2).upper(); said = f'{m.group(1)} {side} {m.group(3)}'
+        if not f: return said
+        seen = {'RIGHT'} if 'frame-right' in f else {'LEFT'} if 'frame-left' in f else {'LEFT', 'RIGHT'}
+        if side not in seen:
+            if re.search(r'\b' + m.group(3) + r'\b', point, re.I): errs.append(f'{who}: "{said}" is on the far side, hidden from this camera (body faces {facing}); turn the body or drop it')
+            return f'{said} (on the far side, hidden from us)'
+        if 'toward' in f: where = 'on the ' + ('LEFT' if side == 'RIGHT' else 'RIGHT') + ' side of the picture'
+        elif 'away' in f: where = f'on the {side} side of the picture'
+        else: where = 'on the side turned to us'
+        return f'{said} ({where})'
+    return SIDED.sub(one, text)
+
 def side_rule(world, e, he, his):
     """Only the half of the rule that applies to this picture, so the model gets one instruction and not two."""
     f = e['facing']; nm = cap(e['name'])
     near = f'the ear nearest to us is {his} upright RIGHT ear and the front foot nearest to us is plain BROWN; the folded LEFT ear and the pale LEFT foot are on the far side, hidden or barely seen'
     far = f'the ear nearest to us is {his} folded LEFT ear, hanging like a flap, and the front foot nearest to us is the PALE cream one; the upright RIGHT ear stands behind it'
+    if e.get('part') == 'head':
+        sd = 'on the RIGHT side of the picture' if 'toward' in f.lower() else 'on the LEFT side of the picture' if 'away' in f.lower() else 'on the near side' if f.startswith('frame-LEFT') else 'on the far side'
+        return f'MARKS IN THIS PICTURE: only {his} head is seen: the folded LEFT ear is {sd}, the other ear stands upright. No feet, tail or body.'
     if e.get('head'):
         h = e['head'].upper(); feet = f'the pale LEFT front foot is on the near side' if f.startswith('frame-LEFT') else f'the pale LEFT front foot is on the far side, hardly seen' if f.startswith('frame-RIGHT') else f'the pale LEFT front foot is on the LEFT side of the picture' if f.upper().startswith('AWAY') else 'the pale LEFT front foot is on the RIGHT side of the picture'
         ears = 'we see the face, so the folded LEFT ear is on the RIGHT side of the picture and the upright RIGHT ear on the left' if 'TOWARD' in h else 'the head is in profile to the right: the near ear is the upright RIGHT one' if h.startswith('FRAME-RIGHT') else 'the head is in profile to the left: the near ear is the folded LEFT one' if h.startswith('FRAME-LEFT') else 'the head is seen from behind: folded LEFT ear on the LEFT side of the picture, upright RIGHT ear on the right'
@@ -213,7 +247,10 @@ def main():
     EPB = R / 'style/prompt-pack' / f'ep{ep.split("e")[-1]}' / 'blocks'
     sp, pp = C.paths(ep); w = C.world(ep); WORLD = w; shots = S.load_episode(w, sp, pp)
     rc = 0
-    if S.check(w, shots): print('records do not check: run tools/shotcheck.py'); sys.exit(1)
+    import json
+    ej = sp.parent / 'episode.json'
+    strict = ej.exists() and json.loads(ej.read_text(encoding='utf-8')).get('strict_framing')
+    if S.check(w, shots) or (strict and S.framing(w, shots)): print('records do not check: run tools/shotcheck.py'); sys.exit(1)
     out = R / 'style/prompt-pack' / f'ep{ep.split("e")[-1]}' / 'gen'; out.mkdir(parents=True, exist_ok=True)
     for s in shots:
         if only and s.id not in only: continue

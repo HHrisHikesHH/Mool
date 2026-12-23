@@ -35,6 +35,9 @@ def stamp(ep):
 def run(ep):
     sp, pp = paths(ep); w = world(ep); shots = S.load_episode(w, sp, pp)
     errs = S.check(w, shots)
+    import json
+    ej = sp.parent / 'episode.json'
+    if ej.exists() and json.loads(ej.read_text(encoding='utf-8')).get('strict_framing'): errs += S.framing(w, shots)
     for e in errs: print(e)
     print(f'{len(shots)} records, ' + ('OK' if not errs else f'{len(errs)} problem(s)'))
     return 1 if errs else 0

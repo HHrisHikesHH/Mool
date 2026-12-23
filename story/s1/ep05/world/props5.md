@@ -23,6 +23,7 @@ poses: held
 ## prop pot5
 name: the water pot
 size: a round clay pot the size of a head, filled with water to the brim
+size@empty: a round clay pot the size of a head, lying on its side, EMPTY, its water already spilled out
 poses: standing, tipped
 
 ## prop bundle5
@@ -48,4 +49,9 @@ poses: standing
 ## prop grainknot
 name: the knot of grain
 size: a small undyed cloth knot holding a fistful of parched rice, the size of a fist
+poses: held
+
+## prop pole5
+name: Punna's long pole
+size: a long bamboo pole, taller than a man, one end charred black
 poses: held

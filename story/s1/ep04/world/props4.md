@@ -44,7 +44,7 @@ size: two bamboo poles a man's length and a coil of rope
 poses: carried, lying
 
 ## prop burnstick
-name: the burner's pole
+name: the burning stick
 size: a forearm-length stick burning at one end
 poses: held
 

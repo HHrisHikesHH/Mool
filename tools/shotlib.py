@@ -372,6 +372,43 @@ def check(world, shots, strict_captions=True):
             if c.get('group') == 'yes' and 'count' in c and s.pos[e].get('count') and s.pos[e]['count'] != c['count']: E(s, 'E_COUNT', f'{e} count {s.pos[e]["count"]} but cast says {c["count"]}')
     return errs
 
+def pct(st, xy):
+    x = xnorm(st, xy); return None if x is None else round((max(-1, min(1, x)) + 1) * 50)
+
+def framing(world, shots):
+    """Picture-level checks that need the computed layout. Run when the episode's episode.json sets "strict_framing": true.
+    E_STACK: two figures closer across the picture than their two half-widths (at least 3% of the width): the nearer hides the
+    farther, or the two merge. Allow with
+    'overlap: a b <why>' when one is meant to touch or hold the other. E_EDGE: a figure (not a crowd) beyond 6% from an edge is
+    cut by the frame; allow with 'edge: a <why>'. E_FOCUS: a close shot whose 'focus:' entity is not in the middle half."""
+    errs = []
+    E = lambda s, code, msg: errs.append(f'{s.id}: {code}: {msg}')
+    for s in shots:
+        st = world.stations.get(s.station)
+        if not st or s.montage: continue
+        vis = visible_entities(world, s)
+        fig = [e for e in vis if world.cast.get(e, {}).get('kind', '').split('-')[0] in ('person', 'dog', 'animal', 'figures') and world.cast[e].get('crowd') != 'yes']
+        ok = [set(v.split()[:2]) for v in s.raw.get('overlap', [])]
+        edge = {v.split()[0] for v in s.raw.get('edge', [])}
+        P = {e: (pct(st, entity_xy(world, s, e)), project(st, entity_xy(world, s, e))[0]) for e in fig}
+        for i, a in enumerate(fig):
+            for b in fig[i + 1:]:
+                if {a, b} in ok or s.pos[a].get('carried_by') == b or s.pos[b].get('carried_by') == a: continue
+                if P[a][0] is None or P[b][0] is None: continue
+                near, far = (a, b) if P[a][1] < P[b][1] else (b, a)
+                if s.pos[a].get('part') or s.pos[b].get('part'): continue   # only hands, feet or a shadow: meant to meet
+                tan = math.tan(math.radians(st['fov'])) if not st.get('overhead') else None
+                half = lambda e: 0.2 if world.cast[e].get('kind', '').startswith('dog') else 0.3   # half a body, in paces
+                w = lambda e: min(5, half(e) * 50 / (P[e][1] * tan)) if tan else 0   # ... in percent of the width, at most 5
+                if abs(P[a][0] - P[b][0]) < max(3, w(near) + w(far)):
+                    E(s, 'E_STACK', f'{near} ({P[near][0]}%, {P[near][1]:.1f} paces) and {far} ({P[far][0]}%, {P[far][1]:.1f} paces) stand in one column: the nearer hides the farther. Move one, or say "overlap: {a} {b} <why>"')
+        for e in fig:
+            if P[e][0] is not None and (P[e][0] < 6 or P[e][0] > 94) and e not in edge: E(s, 'E_EDGE', f'{e} is at {P[e][0]}%, cut by the edge of the picture; bring it in or say "edge: {e} <why>"')
+        if s.focus and s.size in ('ecu', 'cu', 'mcu', 'ins') and s.focus in s.pos and s.focus in vis:
+            f = pct(st, entity_xy(world, s, s.focus))
+            if f is not None and not 25 <= f <= 75: E(s, 'E_FOCUS', f'{s.focus}, the subject of this close shot, is at {f}%; centre it')
+    return errs
+
 # ---------- description (shared by the prompt generator, the QA maker and the storyboard) ----------
 SUN = {'east': (1, 0), 'west': (-1, 0), 'north': (0, 1), 'south': (0, -1)}
 
@@ -424,10 +461,11 @@ def describe(world, shot):
         age = None
         if 'born' in c and not c.get('group'): age = shot.year - float(c['born'])
         band, look = aged(c, 'look', age)
+        if pd.get('state') and pr.get('size@' + pd['state']): look = pr['size@' + pd['state']]   # a prop in another state (an emptied pot)
         ents.append({'name': c.get('name') or pr.get('name') or e, 'cover': f'{e}@{band}' if band is not None else e, 'id': e, 'x': xnorm(st, xy) or 0, 'where': where_words(st, xy), 'pose': pd.get('pose', ''), 'face': pd.get('face', ''),
                      'facing': facing_words(st, xy, tgt) if tgt else ('toward the camera' if pd.get('face') == 'camera' else 'away from the camera' if pd.get('face') == 'away' else ''),
                      'eyes': pd.get('eyes', ''), 'through': pd.get('through', ''), 'head': facing_words(st, xy, resolve_pos(world, pd['head'])) if pd.get('head') and xy else '', 'age': age, 'look': look or pr.get('size', ''), 'kind': c.get('kind', 'prop' if e in world.props else ''), 'xy': xy,
-                     'carried_by': pd.get('carried_by', ''), 'count': int(c.get('count', 1))})
+                     'carried_by': pd.get('carried_by', ''), 'count': int(c.get('count', 1)), 'part': pd.get('part', '')})
     d['ents'] = sorted(ents, key=lambda z: z['x'])
     d['off'] = {e: shot.off[e] for e in shot.off}
     d['counts'] = count_figures(world, shot, vis)

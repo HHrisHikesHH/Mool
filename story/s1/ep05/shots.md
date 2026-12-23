@@ -71,9 +71,9 @@ red: the ONLY red in the whole picture is the six thin lac bangles on each of th
 caption_ref: p05
 beat: Through the passage door: the wedding fire on its low platform; the groom seen from behind; Revati small beside him; a priest across the fire.
 job: her whole education, named and closed; the one thing at a glance: the small bride beside the large back of the man
-at.somadatta: pos=15.2,12.4 pose=seated-cross-legged-before-the-fire-seen-from-behind face=fireplat
-at.revati_b: pos=15.3,11.6 pose=seated-small-beside-him-head-bowed face=fireplat age=12
-at.priest5: pos=18,13.8 pose=seated-across-the-fire-pouring-ghee face=somadatta
+at.somadatta: pos=14.8,13 pose=seated-cross-legged-before-the-fire-seen-from-behind face=fireplat
+at.revati_b: pos=15,12.5 pose=seated-small-beside-him-head-bowed face=fireplat age=12
+at.priest5: pos=19,12.9 pose=seated-across-the-fire-pouring-ghee face=somadatta
 show: the groom's broad white back and topknot fill one side; the bride is a small figure beside him; the red bangles are the only red
 caption_sha: 3fb2ab02
 
@@ -87,11 +87,12 @@ red: the ONLY red in the whole picture is the six thin lac bangles on each of th
 caption_ref: p06
 beat: Revati at the mortar, her hand out for a pestle; Tulsi holds hers still; Gauri watches.
 job: a child wants to play; the one thing at a glance: the small hand reaching for the pestle
-at.revati_b: pos=5.6,3.1 pose=standing-one-hand-held-out-for-the-pestle face=tulsi age=12
-at.tulsi: pos=6.6,3.8 pose=standing-holding-her-pestle-still face=revati_b
-at.gauri: pos=7.9,3.2 pose=standing-leaning-on-her-pestle-watching face=revati_b age=10
-at.pestle: pos=6.6,3.8 pose=held carried_by=tulsi
-at.pestle2: pos=7.9,3.2 pose=held carried_by=gauri
+at.revati_b: pos=5.9,4.3 pose=standing-one-hand-held-out-for-the-pestle face=tulsi age=12
+at.tulsi: pos=7,3.8 pose=standing-holding-her-pestle-still face=revati_b
+at.gauri: pos=7,2.2 pose=standing-leaning-on-her-pestle-watching face=revati_b age=10
+at.pestle: pos=7,3.8 pose=held carried_by=tulsi
+at.pestle2: pos=7,2.2 pose=held carried_by=gauri
+at.sakshi4: pos=15.5,1.6 pose=lying-by-the-well-a-healing-split-on-her-right-shoulder face=revati_b
 caption_sha: a95e26af
 
 ## p07
@@ -102,12 +103,14 @@ caption_ref: p07
 beat: Revati pounding badly, laughing, the bangles flying on her wrists; Gauri laughing; Sakshi lying by the well, a healing split on her right shoulder.
 job: joy, briefly; the one thing at a glance: the bride laughing with the heavy pestle
 event: tulsi hands pestle to=revati_b
-enter: sakshi4 from=servdoor
-at.revati_b: pose=pounding-clumsily-laughing-bangles-flying
-at.tulsi: pose=standing-hands-on-hips-laughing
-at.gauri: pose=laughing-leaning-on-her-pestle
-at.pestle: pos=5.6,3.1 carried_by=revati_b
-at.sakshi4: pos=well+-2.5,1 pose=lying-a-healing-split-on-her-right-shoulder face=revati_b
+at.revati_b: pose=pounding-clumsily-laughing-bangles-flying pos=7.3,2.3
+at.tulsi: pose=standing-hands-on-hips-laughing pos=8.8,5
+at.gauri: pose=laughing-leaning-on-her-pestle pos=7,3.8
+at.pestle: pos=7.3,2.3 carried_by=revati_b
+at.sakshi4: pose=lying-a-healing-split-on-her-right-shoulder face=revati_b
+at.pestle2: pos=7,3.8 carried_by=gauri
+event: revati_b steps
+event: gauri steps
 caption_sha: 97d170e1
 
 ## p08
@@ -121,7 +124,7 @@ enter: subhadra from=innerdoor
 event: revati_b drops pestle
 at.subhadra: pos=innerdoor+0,0.3 pose=standing-in-the-doorway-hands-folded face=revati_b
 at.revati_b: pose=standing-still-hands-empty-looking-at-subhadra face=subhadra
-at.pestle: pos=5.6,3.1 pose=lying carried_by=
+at.pestle: pos=7.3,2.3 pose=falling-from-her-hands carried_by=
 at.tulsi: pose=standing-eyes-down face=mortar
 at.gauri: pose=standing-eyes-down face=mortar
 off.sakshi4: lying by the well, behind the women and out of this frame
@@ -139,10 +142,10 @@ caption_ref: p09
 beat: Another day: Revati sits on the inner step, just inside the threshold line, chin on her knees, watching the pestles rise and fall.
 job: longing as habit; the one thing at a glance: the small bride on the step, the pestles in the sun
 at.revati_b: pos=innerdoor+0,0.2 pose=sitting-on-the-inner-step-chin-on-her-knees face=mortar age=12
-at.tulsi: pos=6.4,3.5 pose=pounding face=mortar
-at.gauri: pos=7.8,3.6 pose=pounding face=mortar age=10
-at.pestle: pos=6.4,3.5 pose=held carried_by=tulsi
-at.pestle2: pos=7.8,3.6 pose=held carried_by=gauri
+at.tulsi: pos=7,3.8 pose=pounding face=mortar
+at.gauri: pos=7,2.3 pose=pounding face=mortar age=10
+at.pestle: pos=7,3.8 pose=held carried_by=tulsi
+at.pestle2: pos=7,2.3 pose=held carried_by=gauri
 caption_sha: 96157ac1
 
 ## p10
@@ -153,9 +156,9 @@ red: the ONLY red in the whole picture is the six thin lac bangles on each of th
 caption_ref: p10
 beat: Low at the mortar: Gauri tells the fair-singer's story while she pounds; Revati, close beside the mortar now, listens.
 job: the open story anyone could hear; the one thing at a glance: Gauri talking with the pestle high
-at.gauri: pos=7.8,3.6 pose=pounding-and-talking-pestle-high face=revati_b age=10
-at.revati_b: pos=6.6,3.7 pose=squatting-at-the-rim-listening face=gauri age=12
-at.pestle2: pos=7.8,3.6 pose=held carried_by=gauri
+at.gauri: pos=7,3.8 pose=pounding-and-talking-pestle-high face=revati_b age=10
+at.revati_b: pos=6.2,3 pose=squatting-at-the-rim-listening face=gauri age=12
+at.pestle2: pos=7,3.8 pose=held carried_by=gauri
 off.tulsi: pounding on the far side of the mortar, behind the camera
 caption_sha: e800d14d
 
@@ -167,13 +170,13 @@ caption_ref: p11
 beat: Three at the mortar: Revati asking, Gauri answering, Tulsi's pestle never stopping.
 job: laughter with a blade in it; the one thing at a glance: Tulsi's pestle in mid-stroke while the girls talk
 enter: tulsi from=mortar
-at.tulsi: pos=7.1,2.2 pose=pounding-steadily-never-stopping face=mortar
-at.pestle: pos=7.1,2.2 pose=held carried_by=tulsi
+at.tulsi: pos=7,2.2 pose=pounding-steadily-never-stopping face=mortar
+at.pestle: pos=7,2.2 pose=held carried_by=tulsi
 enter: pestle from=tulsi
 caption_sha: 46fd7028
 
 ## p12
-station: K1
+station: KC
 size: cu
 red: the ONLY red in the whole picture is the six thin lac bangles on each of the bride's wrists; every cloth, flame and wall is free of red (flames are amber gold).
 caption_ref: p12
@@ -183,6 +186,9 @@ at.revati_b: pose=squatting-telling-a-story-eyes-bright face=camera
 show: Revati's face close; the bangles at her chin
 off.gauri: beside her, cut by the close frame
 off.tulsi: pounding beyond her, cut by the close frame
+focus: revati_b
+off.pestle: in Tulsi's hands, cut by the close frame
+off.pestle2: in Gauri's hands, cut by the close frame
 caption_sha: 2f004a30
 
 ## p13
@@ -212,10 +218,11 @@ red: the ONLY red in the whole picture is the six thin lac bangles on each of th
 caption_ref: p14
 beat: Revati's hands and Gauri's on one pestle, close.
 job: two girls, one tool; the one thing at a glance: four small hands on one wooden pole
-at.revati_b: pos=7.2,3.5 pose=both-hands-on-the-pestle-only-hands-and-wrists-seen face=mortar age=12
-at.gauri: pos=7.7,3.6 pose=both-hands-on-the-same-pestle-only-hands-and-wrists-seen face=mortar age=10
-at.pestle2: pos=7.45,3.55 pose=held carried_by=gauri
+at.revati_b: pos=6.9,2.6 pose=both-hands-on-the-pestle face=mortar age=12 part=hands
+at.gauri: pos=7.15,2.6 pose=both-hands-on-the-same-pestle face=mortar age=10 part=hands
+at.pestle2: pos=7.02,2.6 pose=held carried_by=gauri
 show: four small hands on one pestle: two with lac bangles, two bare
+focus: pestle2
 caption_sha: 97d170e1
 
 ## p15
@@ -229,10 +236,10 @@ caption_ref: p15
 beat: The burning ground at the river bend in the rain: a pyre smoking in the drizzle; Punna small beside it with his long pole, Kesi a step behind him watching; a white-clad group walking back toward the town.
 job: death; the same last hands for the high-born; the one thing at a glance: the small dark burner beside the pyre in the rain
 at.somadatta: pos=pyre+0,0 pose=wrapped-in-white-on-the-smoking-pyre
-at.punna: pos=-33.2,-140.8 pose=standing-with-a-long-pole-at-the-pyre-rain-on-his-shoulders-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=pyre
-at.burnstick: pos=-33.2,-140.8 pose=held carried_by=punna
-at.kesi: pos=-31.8,-139.4 pose=standing-a-step-behind-her-father-in-the-rain-wrapped-in-bhuri's-undyed-shawl-watching-the-white-clad-men-go-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=mourners5 age=13
-at.mourners5: pos=-24,-118 pose=walking-away-in-the-rain-not-looking-back face=sgate
+at.punna: pos=-35.9,-139.8 pose=standing-with-a-long-pole-at-the-pyre-rain-on-his-shoulders-a-plain-dull-black-iron-ring-on-his-RIGHT-wrist face=pyre
+at.kesi: pos=-37.3,-136.8 pose=standing-a-step-behind-her-father-in-the-rain-wrapped-in-bhuri's-undyed-shawl-watching-the-white-clad-men-go-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=mourners5 age=13
+at.mourners5: pos=-35.8,-115.8 pose=walking-away-in-the-rain-not-looking-back face=sgate
+at.pole5: pos=-35.9,-139.8 pose=held carried_by=punna
 caption_sha: 8bbe06de
 
 ## p16
@@ -242,7 +249,7 @@ station: R5
 size: ms
 year: 0.3
 light: grey monsoon light from the small high window
-red: the ONLY red in the whole picture is the six thin lac bangles on each of the bride's wrists; every cloth, flame and wall is free of red (flames are amber gold).
+red: the ONLY red in the whole picture is the thin lac bangles, the last ones still on the bride's wrists and those already lying in the brass bowl; every cloth, flame and wall is free of red (flames are amber gold).
 caption_ref: p16
 beat: In the bride's room Subhadra slides the lac bangles off Revati's wrists into a brass bowl.
 job: the red leaves the picture; the one thing at a glance: the last bangles sliding into the bowl
@@ -270,7 +277,7 @@ show: the ring of men round the lamp is open on the near side: an empty mat faci
 caption_sha: 094f6094
 
 ## p18
-station: FL
+station: FB
 size: ms
 caption_ref: p18
 beat: Low, lamp from below: Bhavadatta counts on his fingers like a grain-keeper.
@@ -278,6 +285,8 @@ job: the arithmetic; the one thing at a glance: the heavy hand counting fingers 
 at.bhavadatta: pose=seated-counting-on-his-thick-fingers
 off.subhadra: in the dark passage, behind the camera
 off.kinsmen5: in the ring, beyond the frame
+off.shrutadeva: beside the lamp, out of this narrow frame
+focus: bhavadatta
 caption_sha: 51aa421d
 
 ## p19
@@ -304,8 +313,8 @@ red: the ONLY red in the whole picture is the lac bangles lying in the brass bow
 caption_ref: p20
 beat: On the storeroom shelf: a clay bowl with two boiled roots and one small fruit; beside it the brass bowl of red bangles.
 job: how a permission becomes a rule; the one thing at a glance: two roots, one fruit, the bangles beside
-at.rootbowl: pos=shelf+0,0 pose=standing
-at.bowl_bangles: pos=shelf+0.3,0 pose=standing
+at.rootbowl: pos=shelf+0,0.2 pose=standing
+at.bowl_bangles: pos=shelf+0,-0.2 pose=standing
 show: the brass bowl of lac bangles is the only red, dull in the gloom
 caption_sha: 2fc7074e
 
@@ -333,12 +342,12 @@ light: green-grey monsoon daylight, wet earth
 caption_ref: p22
 beat: Three pestles now: Tulsi, Gauri and Revati in coarse undyed cloth pound at the mortar.
 job: top and bottom meet at the mortar; the one thing at a glance: three pestles over one stone
-at.tulsi: pos=6.4,3.5 pose=pounding face=mortar
-at.gauri: pos=7.8,3.6 pose=pounding face=mortar age=11
-at.revati_w: pos=7.1,2.3 pose=pounding-hard-her-face-set face=mortar age=13
-at.pestle: pos=6.4,3.5 pose=held carried_by=tulsi
-at.pestle2: pos=7.8,3.6 pose=held carried_by=gauri
-at.pestle3: pos=7.1,2.3 pose=held carried_by=revati_w
+at.tulsi: pos=6.1,3 pose=pounding face=mortar
+at.gauri: pos=7,4.2 pose=pounding face=mortar age=11
+at.revati_w: pos=7,1.8 pose=pounding-hard-her-face-set face=mortar age=13
+at.pestle: pos=6.1,3 pose=held carried_by=tulsi
+at.pestle2: pos=7,4.2 pose=held carried_by=gauri
+at.pestle3: pos=7,1.8 pose=held carried_by=revati_w
 caption_sha: 37f014a7
 
 ## p23
@@ -351,10 +360,11 @@ light: green-grey monsoon daylight
 caption_ref: p23
 beat: Low under the mortar's lip: Tulsi's hand slides a fistful of parched grain into Revati's palm.
 job: a smuggled meal; the one thing at a glance: grain passing between two hands below the stone rim
-at.tulsi: pos=6.6,3.4 pose=only-her-strong-hand-seen-low-sliding-grain face=revati_w
-at.revati_w: pos=7.6,3.4 pose=only-her-open-palm-seen-low face=tulsi age=13
-at.grain: pos=7.1,3.3 pose=held carried_by=tulsi
+at.tulsi: pos=6.85,2.7 pose=her-strong-hand-sliding-grain face=revati_w part=hand
+at.revati_w: pos=7.15,2.7 pose=her-open-palm face=tulsi age=13 part=hand
+at.grain: pos=7,2.7 pose=held carried_by=tulsi
 show: the grain passing from the woman's hand into the girl's palm, hidden below the mortar's rim
+focus: grain
 caption_sha: dcd90ed0
 
 ## p24
@@ -403,7 +413,7 @@ caption_sha: ba5d9c70
 ## p27
 scene: new
 sun: none
-station: K2
+station: K2N
 size: ws
 year: 0.42
 light: monsoon night, no lamp in the back court, wet earth gleaming
@@ -427,6 +437,7 @@ beat: Inside the open storeroom door: Revati sits on the floor with Sakshi's hea
 job: warmth inside the box; the one thing at a glance: the dog's head in the girl's lap
 at.revati_w: pos=2,3 pose=sitting-on-the-floor-against-the-sacks-hand-on-the-dog face=sakshi4 age=13
 at.sakshi4: pos=2.6,3 pose=lying-head-in-her-lap-scar-line-on-her-right-shoulder face=revati_w
+overlap: sakshi4 revati_w the dog's head lies in the girl's lap
 caption_sha: 97d170e1
 
 ## p29
@@ -474,15 +485,15 @@ red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe 
 caption_ref: p31
 beat: After the rains: an old woman, shaved head, patched dull ochre-red robe, black bowl, stands backlit in the narrow servants' door; in the foreground the three pestles stopped high in the air.
 job: a woman who belongs to no one, and is not afraid; the one thing at a glance: the robed figure in the bright narrow door
-at.tulsi: pos=6.2,4.2 pose=pestle-stopped-high-looking-at-the-door face=servdoor
-at.gauri: pos=6.6,2.6 pose=pestle-stopped-high-looking-at-the-door face=servdoor age=11
-at.revati_w: pos=7.8,3.4 pose=pestle-stopped-high-looking-at-the-door face=servdoor age=13
-at.pestle: pos=6.2,4.2 pose=held carried_by=tulsi
-at.pestle2: pos=6.6,2.6 pose=held carried_by=gauri
-at.pestle3: pos=7.8,3.4 pose=held carried_by=revati_w
+at.tulsi: pos=6.5,4.4 pose=pestle-stopped-high-looking-at-the-door face=servdoor
+at.gauri: pos=7.5,2.3 pose=pestle-stopped-high-looking-at-the-door face=servdoor age=11
+at.revati_w: pos=6.8,3.8 pose=pestle-stopped-high-looking-at-the-door face=servdoor age=13
+at.pestle: pos=6.5,4.4 pose=held carried_by=tulsi
+at.pestle2: pos=7.5,2.3 pose=held carried_by=gauri
+at.pestle3: pos=6.8,3.8 pose=held carried_by=revati_w
 at.nun: pos=servdoor+0,0 pose=standing-in-the-doorway-holding-out-a-black-bowl face=camera
 at.nunbowl: pos=servdoor+0,0 pose=held carried_by=nun
-at.sakshi4: pos=12,1.6 pose=standing-ears-up-looking-at-the-door-scar-line-on-her-right-shoulder face=servdoor
+at.sakshi4: pos=12,1.6 pose=standing-alert-head-raised-looking-at-the-door-a-scar-line-on-her-right-shoulder face=servdoor
 show: the dull ochre-red robe is the ONLY red in the picture; the three pestles raised high in the foreground
 caption_sha: ac4387bc
 
@@ -496,7 +507,7 @@ beat: At the servants' door Tulsi pours pounded rice into the black bowl; the nu
 job: recognition; the one thing at a glance: the nun's face beginning to laugh
 at.nun: pos=20.3,2 pose=holding-out-the-bowl-starting-to-laugh-softly face=mortar
 at.nunbowl: pos=20.3,2 pose=held carried_by=nun
-at.tulsi: pos=19.3,2.2 pose=pouring-pounded-rice-from-a-basket-into-the-bowl face=nun
+at.tulsi: pos=19.3,2.8 pose=pouring-pounded-rice-from-a-basket-into-the-bowl face=nun
 caption_sha: 97d170e1
 
 ## p33
@@ -517,11 +528,11 @@ size: ws
 caption_ref: p34
 beat: The back court bursts: Tulsi bent over her pestle laughing, Gauri helpless with laughter, Revati with her hand over her mouth; Sakshi with her right ear up.
 job: air; the one thing at a glance: the three women doubled with laughter round the mortar
-at.tulsi: pos=6.4,3.5 pose=bent-over-her-pestle-laughing face=gauri
-at.gauri: pos=7.8,3.6 pose=helpless-with-laughter face=tulsi age=11
-at.revati_w: pos=7.1,2.3 pose=laughing-a-hand-over-her-mouth face=camera age=13
-at.pestle: pos=6.4,3.5 pose=held carried_by=tulsi
-at.sakshi4: pos=9.5,1.6 pose=standing-right-ear-up-scar-line-on-her-right-shoulder face=camera
+at.tulsi: pos=7,4.2 pose=bent-over-her-pestle-laughing face=gauri
+at.gauri: pos=7,1.8 pose=helpless-with-laughter face=tulsi age=11
+at.revati_w: pos=8.6,3 pose=laughing-a-hand-over-her-mouth face=camera age=13
+at.pestle: pos=7,4.2 pose=held carried_by=tulsi
+at.sakshi4: pos=10.5,1 pose=standing-alert-her-right-ear-up-scar-line-on-her-right-shoulder face=camera
 off.nun: in the servants' door just behind the camera
 caption_sha: 97d170e1
 
@@ -533,9 +544,9 @@ red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe 
 caption_ref: p35
 beat: A quiet two-shot at the servants' door: Revati asks the nun whose she is.
 job: the answer to the title; the one thing at a glance: the old face answering the young one
-at.revati_w: pos=19,2.4 pose=standing-close-looking-up-at-her face=nun age=13
-at.nun: pos=20.3,2 pose=standing-in-the-doorway-answering-simply face=revati_w
-at.nunbowl: pos=20.3,2 pose=held carried_by=nun
+at.revati_w: pos=19.6,2.9 pose=standing-close-looking-up-at-her face=nun age=13
+at.nun: pos=20.4,1.7 pose=standing-in-the-doorway-answering-simply face=revati_w
+at.nunbowl: pos=20.4,1.7 pose=held carried_by=nun
 caption_sha: 76511a23
 
 ## p36
@@ -545,20 +556,26 @@ red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe 
 caption_ref: p36
 beat: Revati and the nun at the servants' door, talking.
 job: knowledge in a woman's mouth, elsewhere; the one thing at a glance: the girl leaning in to listen
-at.revati_w: pose=leaning-in-listening
+at.revati_w: pose=leaning-in-listening-her-face-turned-up-to-the-nun
 at.nun: pose=speaking-one-hand-open
 caption_sha: 4c3a5fed
 
 ## p37
 scene: new
-station: K1
+station: KM
 size: ms
 caption_ref: p37
 beat: Subhadra in the inner doorway, speaking across the court toward the servants' door.
 job: the house answers; the one thing at a glance: the woman in white in the doorway
 at.subhadra: pos=innerdoor+0,0.2 pose=standing-in-the-doorway-one-hand-on-the-frame face=servdoor
-at.tulsi: pos=6.4,3.5 pose=standing-at-the-mortar-eyes-down face=mortar
-at.pestle: pos=6.4,3.5 pose=held carried_by=tulsi
+at.tulsi: pos=7,3.8 pose=standing-at-the-mortar-eyes-down face=mortar
+at.pestle: pos=7,3.8 pose=held carried_by=tulsi
+at.revati_w: pos=19.6,2.9 pose=standing-at-the-servants'-door face=nun age=13
+at.nun: pos=20.4,1.7 pose=standing-in-the-servants'-door face=revati_w
+at.nunbowl: pos=20.4,1.7 pose=held carried_by=nun
+off.revati_w: at the servants' door with the nun, behind the camera
+off.nun: in the servants' door, behind the camera
+off.nunbowl: in the nun's hands, behind the camera
 caption_sha: 412bc25c
 
 ## p38
@@ -581,12 +598,12 @@ station: KL
 size: ws
 red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe (earthy, faded, never bright, never orange or saffron); nothing else is red.
 caption_ref: p39
-beat: From the back lane: Revati alone in the doorway, Sakshi beside her; the nun walking away east along the lane, frame-RIGHT.
+beat: From the back lane: Revati alone in the doorway, Sakshi beside her just outside the threshold; the nun walking away east, frame-RIGHT.
 job: decision forming; the one thing at a glance: the girl in the door, the robed figure going away
 at.revati_w: pos=19.8,2 pose=standing-in-the-doorway-watching-her-go face=nun age=13
-at.sakshi4: pos=19.8,1.4 pose=standing-beside-her-scar-line-on-her-right-shoulder face=nun
-at.nun: pos=26.5,2 pose=walking-away-along-the-lane face=away
-at.nunbowl: pos=26.5,2 pose=held carried_by=nun
+at.sakshi4: pos=20.6,1.4 pose=standing-beside-her-scar-line-on-her-right-shoulder face=nun
+at.nun: pos=24.5,2 pose=walking-away-along-the-lane face=31,2
+at.nunbowl: pos=24.5,2 pose=held carried_by=nun
 caption_sha: 97d170e1
 
 ## p40
@@ -605,14 +622,14 @@ at.bhavadatta: pos=11.3,13.4 pose=seated-in-the-shadow-at-the-edge-of-the-light 
 caption_sha: b5a65009
 
 ## p41
-station: F
+station: FS
 size: ms
 caption_ref: p41
 beat: Lamp between them: Shrutadeva looks at the lamp, not at her; Bhavadatta at the dark edge.
 job: the answer that is no answer, and the threat; the one thing at a glance: the man looking at the flame, not at the girl
 event: revati_w steps to=lampc+0,-0.9
 event: bhavadatta walks to=12.6,14.2
-at.revati_w: pos=10,12.1 pose=standing-her-back-to-us face=shrutadeva
+at.revati_w: pos=10,12.1 pose=standing-before-him-straight face=shrutadeva
 at.shrutadeva: pose=seated-looking-at-the-lamp-not-at-her face=lampc
 at.bhavadatta: pos=12.6,14.2 pose=sitting-at-the-dark-edge-speaking face=revati_w
 caption_sha: 6c21e3c4
@@ -633,27 +650,27 @@ caption_sha: 3d82608e
 
 ## p43
 scene: new
-station: C
+station: CY
 size: ews
 light: dusk amber, long shadows, the town wall dark
 caption_ref: p43
 beat: Dusk, the crossroads outside the east gate: the household on the gate side; a full pot on the road's centre line; Tulsi brought with Gauri; Revati apart with a small bundle; Kesi coming up the outer road from the south in Bhuri's shawl; Sakshi.
 job: a rite at the edge of town; the one thing at a glance: the small pot in the centre of the crossroads between the groups
-at.bhavadatta: pos=38,0.8 pose=standing-hands-behind-his-back face=pot5
-at.shrutadeva: pos=37,2 pose=standing-straight face=pot5
-at.subhadra: pos=36.5,-0.5 pose=standing-veiled face=pot5
-at.priest5: pos=37.5,-1.6 pose=standing-holding-a-palm-leaf face=pot5
+at.bhavadatta: pos=38.5,0.8 pose=standing-hands-behind-his-back face=pot5
+at.shrutadeva: pos=37.3,0.8 pose=standing-straight face=pot5
+at.subhadra: pos=36.1,0.5 pose=standing-veiled face=pot5
+at.priest5: pos=34.9,0.6 pose=standing-holding-a-palm-leaf face=pot5
 at.pot5: pos=41,0 pose=standing
-at.tulsi: pos=41.9,0.5 pose=standing-brought-to-the-pot face=bhavadatta
-at.gauri: pos=42.4,1.3 pose=standing-behind-her-mother face=bhavadatta age=11
-at.revati_w: pos=42.5,-3 pose=standing-apart-holding-a-small-bundle face=pot5 age=13
-at.bundle5: pos=42.5,-3 pose=held carried_by=revati_w
+at.tulsi: pos=42,0.6 pose=standing-brought-to-the-pot face=bhavadatta
+at.gauri: pos=43.3,1 pose=standing-behind-her-mother face=bhavadatta age=11
+at.revati_w: pos=45.6,-2.8 pose=standing-apart-holding-a-small-bundle face=pot5 age=13
+at.bundle5: pos=45.6,-2.8 pose=held carried_by=revati_w
 at.kesi: pos=40,-14 pose=walking-up-the-outer-road-wrapped-in-bhuri's-undyed-shawl-with-a-dark-grey-border-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=crossroads age=13
-at.sakshi4: pos=43.2,-0.8 pose=standing-scar-line-on-her-right-shoulder face=tulsi
+at.sakshi4: pos=44.2,0.2 pose=standing-scar-line-on-her-right-shoulder face=tulsi
 caption_sha: 05c02824
 
 ## p44
-station: CS
+station: CT
 size: ms
 caption_ref: p44
 beat: Bhavadatta to Tulsi, pointing down at the pot with two fingers.
@@ -663,7 +680,6 @@ off.shrutadeva: behind Bhavadatta, out of the frame to the left
 off.subhadra: behind the men, out of the frame to the left
 off.priest5: behind the men, out of the frame to the left
 off.kesi: coming up the outer road behind the camera
-off.sakshi4: beside Tulsi, just out of the frame to the right
 off.revati_w: apart, behind the camera's right shoulder
 off.bundle5: in Revati's hands, behind the camera
 caption_sha: beb3f5a5
@@ -674,8 +690,8 @@ size: ecu
 caption_ref: p45
 beat: At ground level: the full clay pot; Tulsi's bare foot beside it, not moving; the dust.
 job: the refusal as stillness; the one thing at a glance: one bare foot that does not move
-at.tulsi: pose=standing-still-only-her-bare-foot-and-ankle-seen
-at.gauri: pose=only-her-small-feet-seen-behind-her-mother
+at.tulsi: pose=standing-still part=bare-foot-and-ankle
+at.gauri: pose=standing-behind-her-mother part=small-feet
 show: the full pot and Tulsi's bare foot fill the frame at ground level; dust; nothing else
 off.bhavadatta: above and beyond the low frame
 off.shrutadeva: beyond the frame
@@ -688,7 +704,7 @@ off.kesi: on the outer road behind the camera
 caption_sha: 97d170e1
 
 ## p46
-station: CS
+station: CS2
 size: cu
 caption_ref: p46
 beat: Tulsi's face, close.
@@ -705,6 +721,7 @@ off.kesi: behind the camera
 off.revati_w: behind the camera
 off.bundle5: in Revati's hands
 off.pot5: at her feet, below the close frame
+focus: tulsi
 caption_sha: 8d5dd839
 
 ## p47
@@ -713,10 +730,10 @@ size: ws
 caption_ref: p47
 beat: The men stare; Sakshi at Tulsi's leg, hackles up; Kesi steps onto the road; Gauri holds her mother's cloth.
 job: the lowest stand together; the one thing at a glance: the woman, the child, the dog and the burner's girl in one line facing the men
-event: sakshi4 walks to=42.2,0.1
-event: kesi walks to=41.5,-2.5
-at.sakshi4: pos=42.2,0.1 pose=standing-at-tulsi's-leg-hackles-up face=bhavadatta
-at.kesi: pos=41.5,-2.5 pose=stepping-onto-the-road-in-bhuri's-shawl-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=bhavadatta
+event: sakshi4 walks to=41.6,0.3
+event: kesi walks to=44.5,-0.6
+at.sakshi4: pos=41.6,0.3 pose=standing-at-tulsi's-leg-hackles-up face=bhavadatta
+at.kesi: pos=44.5,-0.6 pose=stepping-onto-the-road-in-bhuri's-shawl-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=bhavadatta
 at.gauri: pose=holding-her-mother's-cloth face=bhavadatta
 at.shrutadeva: pose=staring
 at.bhavadatta: pose=staring
@@ -730,9 +747,9 @@ beat: Low: Bhavadatta's own foot tips the pot; the water runs into the dust.
 job: the owner does his own dirty work; the one thing at a glance: the man's foot and the water running out
 event: bhavadatta walks to=40.7,0.35
 event: bhavadatta tips pot5
-at.bhavadatta: pos=40.7,0.35 pose=only-his-foot-and-white-hem-seen-tipping-the-pot face=pot5
-at.pot5: pose=tipped
-at.tulsi: pose=only-her-bare-feet-seen-not-moving
+at.bhavadatta: pos=40.5,0.3 pose=tipping-the-pot-with-his-foot face=pot5 part=foot-and-white-hem
+at.pot5: pose=tipped state=empty
+at.tulsi: pose=not-moving part=bare-feet
 show: the tipped pot, the water running out dark into the dust
 off.shrutadeva: beyond the low frame
 off.subhadra: beyond the frame
@@ -740,14 +757,15 @@ off.priest5: beyond the frame
 off.revati_w: out of the frame behind
 off.bundle5: in Revati's hands
 off.kesi: just out of the frame
-off.sakshi4: at Tulsi's leg, just out of the frame
+at.gauri: pose=standing-behind-her-mother part=small-feet
+at.sakshi4: pose=standing-at-tulsi's-leg part=forepaws
 caption_sha: bf52a895
 
 ## p49
 station: CG
 size: ws
 caption_ref: p49
-beat: From behind Revati: she stands still in the foreground, her back to us; far down the road the white backs of the household go in through the east gate; the dark water in the dust beside her.
+beat: From behind Revati: she stands still in the foreground, her back to us; far down the road the white backs of the household go in through the east gate; the dark water in the dust a few steps from her.
 job: dead to them, alive; the one thing at a glance: the girl standing still, the white backs small at the gate
 event: bhavadatta walks to=egate
 event: shrutadeva walks to=egate
@@ -761,11 +779,11 @@ at.revati_w: pose=standing-still-holding-her-bundle face=egate
 at.tulsi: pose=standing-still-watching-them-go
 at.gauri: pose=holding-her-mother's-cloth
 at.sakshi4: pose=standing-at-tulsi's-leg
-at.kesi: pose=standing-on-the-road-in-bhuri's-shawl-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist
-show: the dark wet patch in the dust where the water fell, the pot on its side
+show: the dark wet patch in the dust where the water fell, the pot on its side, a few steps from her
 off.gauri: beside her mother, just out of the frame to the right
 off.tulsi: a few steps to the side, just out of the frame to the right
 off.sakshi4: at Tulsi's leg, just out of the frame to the right
+off.kesi: on the road a few steps behind Revati, out of the frame
 caption_sha: 6edb6609
 
 ## p50
@@ -774,14 +792,15 @@ size: ms
 caption_ref: p50
 beat: Kesi takes Bhuri's shawl off her own shoulders and puts it round Revati.
 job: the dead's garment on a living girl, as love; the one thing at a glance: the shawl going round Revati's shoulders
-event: kesi steps to=42.1,-3.2
-at.kesi: pos=42.1,-3.2 pose=putting-bhuri's-shawl-round-revati's-shoulders-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=revati_w
+event: kesi steps to=44.9,-2.9
+at.kesi: pos=44.9,-2.9 pose=putting-bhuri's-shawl-round-revati's-shoulders-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=revati_w
 at.revati_w: pose=standing-letting-the-shawl-be-put-round-her face=kesi
 show: the undyed shawl with its dark-grey border moving from Kesi's shoulders to Revati's
 off.bhavadatta: gone back through the gate
 off.shrutadeva: gone back through the gate
 off.subhadra: gone back through the gate
 off.priest5: gone back through the gate
+overlap: sakshi4 tulsi the dog stands pressed against Tulsi's leg
 caption_sha: 53a0974a
 
 ## p51
@@ -831,12 +850,12 @@ red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe 
 caption_ref: p53
 beat: At the water's edge Gauri presses a small cloth knot of parched grain into Revati's hands; their four hands on the knot, close, like the two girls' hands on one pestle at the mortar months before; Kesi and the nun a little way off.
 job: Gauri's goodbye, and Tulsi's gift through her; the one thing at a glance: four hands on one small cloth knot
-at.revati_w: pos=991.8,0.6 pose=standing-in-bhuri's-shawl-taking-the-knot-in-both-hands face=gauri age=13
-at.gauri: pos=992.3,-0.1 pose=pressing-the-cloth-knot-into-her-hands-with-both-hands face=revati_w age=11
-at.grainknot: pos=992.05,0.25 pose=held carried_by=gauri
-at.kesi: pos=990,0.5 pose=standing-watching-them-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=revati_w age=13
-at.nun: pos=990.8,-0.3 pose=standing-waiting face=ford
-at.nunbowl: pos=990.8,-0.3 pose=held carried_by=nun
+at.revati_w: pos=991.8,0.1 pose=standing-in-bhuri's-shawl-taking-the-knot-in-both-hands face=gauri age=13
+at.gauri: pos=992.2,0.5 pose=pressing-the-cloth-knot-into-her-hands-with-both-hands face=revati_w age=11
+at.grainknot: pos=992,0.3 pose=held carried_by=gauri
+at.kesi: pos=989.7,0.9 pose=standing-watching-them-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=revati_w age=13
+at.nun: pos=988.6,0.5 pose=standing-waiting face=ford
+at.nunbowl: pos=988.6,0.5 pose=held carried_by=nun
 at.sakshi4: pos=995,-1 pose=standing-at-the-water's-edge face=ford
 off.sakshi4: at the water's edge behind the camera
 show: the four hands on the small undyed cloth knot, readable
@@ -851,9 +870,9 @@ light: cold dawn at the water, the river grey and wide
 red: the ONLY red in the whole picture is the nun's patched DULL ochre-red robe (earthy, faded, never bright, never orange or saffron); nothing else is red.
 caption_ref: p54
 beat: At the ford's edge Kesi asks the nun; the nun answers; at her last words Kesi has turned her head to look back west, toward a thin smoke far behind over the fields, where her father is.
-job: Ep 4's question answered with a place, not a promise; the one thing at a glance: the burner's girl asking the old nun
-at.kesi: pos=990,0.5 pose=standing-turned-to-look-back-west-over-her-shoulder-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=egate age=13
-at.nun: pos=990.8,-0.3 pose=standing-answering-looking-across-the-water face=kesi
+job: the burner's girl's question answered with a place, not a promise; the one thing at a glance: the burner's girl asking the old nun
+at.kesi: pos=990,0.5 pose=standing-turned-to-look-back-west-over-her-shoulder-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=nun age=13 eyes=the-thin-smoke-far-behind-her-to-the-west
+at.nun: pos=990.8,-0.3 pose=standing-answering-looking-across-the-water face=farbank
 at.nunbowl: pos=990.8,-0.3 pose=held carried_by=nun
 at.revati_w: pos=993,0.5 pose=standing-at-the-water's-edge face=ford age=13
 at.bundle5: pos=993,0.5 pose=held carried_by=revati_w
@@ -877,11 +896,11 @@ caption_ref: p55
 beat: Crane-up: Revati and the nun crossing the wide ford eastward, small in the water; Kesi and Gauri on the near bank; Sakshi at the water's edge, right ear up; the widest sky of the season.
 job: air, and no promise; the one thing at a glance: two tiny figures in wide water under a huge sky
 at.revati_w: pos=1005,1 pose=wading-knee-deep-holding-the-shawl-close face=farbank age=13
-at.nun: pos=1006,0.2 pose=wading-ahead face=farbank
-at.nunbowl: pos=1006,0.2 pose=held carried_by=nun
+at.nun: pos=1008,-1 pose=wading-ahead face=farbank
+at.nunbowl: pos=1008,-1 pose=held carried_by=nun
 at.kesi: pos=995,0.3 pose=standing-on-the-bank-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=ford age=13
-at.gauri: pos=995.6,-0.6 pose=standing-on-the-bank face=ford age=11
-at.sakshi4: pos=997.2,-0.6 pose=standing-at-the-water's-edge-right-ear-up face=ford
+at.gauri: pos=992.5,1.5 pose=standing-on-the-bank face=ford age=11
+at.sakshi4: pos=997.5,-0.8 pose=standing-at-the-water's-edge-right-ear-up face=ford
 show: the open horizon east; nothing closes the sky
 caption_sha: 97d170e1
 
@@ -893,11 +912,12 @@ year: 0.4537
 sun: east
 light: early morning, the empty back court
 caption_ref: p56
-beat: Honest panel: the empty mortar in the back court, the pestles leaning against it; nobody.
+beat: Honest panel: the empty mortar in the back court, the three pestles leaning against it, Revati's too; nobody.
 job: recorded and invented, honestly; the ending stays open; the one thing at a glance: the empty mortar
 at.pestle: pos=mortar+-0.4,0.3 pose=leaning
 at.pestle2: pos=mortar+0.3,0.4 pose=leaning
 scene_note: no people and no animals; a still, plain image to carry text
+at.pestle3: pos=mortar+0,-0.4 pose=leaning
 caption_sha: 03dad134
 
 ## p57
@@ -908,7 +928,7 @@ light: morning, the dry crossroads
 caption_ref: p57
 beat: Honest panel: the dry crossroads, the dark patch where the water fell, the pot lying on its side; nobody.
 job: his reading, our honesty; the one thing at a glance: the dark stain in the dust
-at.pot5: pos=41,0 pose=tipped
+at.pot5: pos=41,0 pose=tipped state=empty
 show: the dark dried patch in the dust round the pot on its side
 scene_note: no people and no animals; a still, plain image to carry text
 caption_sha: 58e4b94a
@@ -934,6 +954,6 @@ light: morning on the ford, gold on the water
 caption_ref: p59
 beat: At dog height: Sakshi at the ford's edge looking east along the road over the water.
 job: hook into Season 2; the one thing at a glance: the dog's head turned east
-at.sakshi4: pos=998.5,-0.6 pose=standing-at-the-water's-edge-looking-east-scar-line-on-her-right-shoulder face=ford
+at.sakshi4: pos=998.5,-0.6 pose=standing-at-the-water's-edge-looking-east face=ford
 show: the road going on beyond the far bank to the east
 caption_sha: 7a096ce8

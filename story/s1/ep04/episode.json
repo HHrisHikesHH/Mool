@@ -51,5 +51,6 @@
  "world": [
   "story/s1/ep04/world",
   "story/s1/ep05/world"
- ]
+ ],
+ "strict_framing": true
 }

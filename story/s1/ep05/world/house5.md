@@ -159,12 +159,12 @@ shows: storedoor, mortar, innerdoor, well, servdoor
 ## station K3
 place: back5
 sees: both
-u: 7.1
-v: 2.3
+u: 7
+v: 1
 face: 90
 fov: 35
 height: low
-note: on the ground at the mortar's SOUTH rim, looking NORTH up past the stone rim to the two women pounding and the sky
+note: low on the ground just south of the mortar, looking NORTH up past its stone rim to the sky
 
 ## station KD
 place: back5
@@ -225,10 +225,10 @@ note: high on the road verge north-east of the crossroads, looking SOUTH-WEST: t
 ## station CC
 place: road5
 sees: both
-u: 41.2
-v: -1.2
-face: 84
-fov: 32
+u: 41.5
+v: -3.2
+face: 88
+fov: 30
 height: low
 note: at ground level just south of the pot on the crossroads, looking NORTH along the dust
 
@@ -411,11 +411,11 @@ note: in the inner passage door looking NORTH-EAST across the front court to the
 ## station MM
 place: madhuhouse
 sees: both
-u: 1.8
-v: -1.2
-face: 115
-fov: 30
-note: inside Madhu's one room, near the door, looking NORTH-WEST at the sleeping mat and the lamp niche
+u: 1.5
+v: -2.5
+face: 105
+fov: 40
+note: inside Madhu's one room, by the door, looking NORTH across the room to the sleeping mats and the lamp niche
 
 ## anchor farbank
 place: road5
@@ -426,11 +426,11 @@ note: the far (east) bank of the ford, the road climbing out of the water and on
 ## station CR
 place: road5
 sees: both
-u: 44.5
-v: -5
-face: 130
-fov: 25
-note: on the road verge south-east of the crossroads, looking NORTH-WEST at the girls standing apart; the town wall and the east gate far behind them
+u: 46
+v: -8
+face: 102
+fov: 28
+note: on the road verge south-east of the crossroads, looking NORTH across the road
 
 ## station TB
 place: back5
@@ -466,11 +466,11 @@ note: high above the fields south-east of the crossroads: a high three-quarter v
 ## station CG
 place: road5
 sees: both
-u: 48
-v: -3
-face: 180
-fov: 26
-note: on the road a few paces east of the crossroads, behind Revati, looking straight WEST down the road to the town wall and the east gate
+u: 48.6
+v: -2.0
+face: 186
+fov: 24
+note: on the road a few paces east of the crossroads, looking WEST down the road to the town wall and the east gate
 
 ## station FG
 place: road5
@@ -486,3 +486,78 @@ place: road5
 u: 600
 v: 3
 note: the dusty road running straight EAST across flat open fields of stubble, a few low trees far off, no buildings
+
+## station KC
+place: back5
+sees: both
+u: 4.4
+v: 2.6
+face: 15
+fov: 25
+note: close in the back court beside the mortar, looking EAST
+
+## station K2N
+place: back5
+sees: both
+u: 14
+v: -1.5
+face: 150
+fov: 30
+note: in the south-east part of the back court, looking WEST-NORTH-WEST across it toward the storeroom
+
+## station KM
+place: back5
+sees: both
+u: 16
+v: 2
+face: 145
+fov: 30
+note: in the back court near the servants' door, looking NORTH-WEST across the court at the inner doorway
+
+## station FB
+place: front5
+sees: both
+u: 9.3
+v: 12.6
+face: 18
+fov: 25
+height: low
+note: low by the lamp in the front court, looking NORTH-EAST, lamp from below
+
+## station FS
+place: front5
+sees: both
+u: 7.5
+v: 13
+face: 0
+fov: 35
+height: low
+note: low on the west side of the lamp in the front court, looking EAST across it
+
+## station CY
+place: road5
+sees: both
+u: 41
+v: 18
+face: 270
+fov: 25
+height: high
+note: high above the road north of the crossroads, looking SOUTH down at it
+
+## station CT
+place: road5
+sees: both
+u: 40.5
+v: -9
+face: 84
+fov: 25
+note: on the outer road just south of the crossroads, looking NORTH
+
+## station CS2
+place: road5
+sees: both
+u: 41.6
+v: -4.5
+face: 85
+fov: 20
+note: on the outer road close to the crossroads, looking NORTH, long lens

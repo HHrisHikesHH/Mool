@@ -478,7 +478,7 @@ note: just behind the girl at the corner of the last house, at her height, looki
 ## station CK
 place: ground
 sees: both
-u: 1
+u: 1.3
 v: -9
 face: 270
 fov: 25
@@ -487,7 +487,7 @@ note: close on the road just outside the gate, back to the gate, facing SOUTH to
 ## station CP
 place: ground
 sees: both
-u: -1
+u: -2.5
 v: -7.5
 face: 270
 fov: 25
@@ -617,10 +617,10 @@ note: high above the roofs south-east of the lane's mouth: a high three-quarter 
 ## station CF
 place: ground
 sees: both
-u: 0
+u: -0.5
 v: -6.5
 face: 270
-fov: 30
+fov: 40
 note: on the road just outside the gate, back to the gate, looking SOUTH at the faces of the people standing on the road
 
 ## station LM
@@ -640,3 +640,69 @@ v: -2.2
 face: 178
 fov: 35
 note: inside Madhu's one room, by the wall, looking WEST along the plank door to the lane: the door and whoever stands at it, side-on
+
+## station ON
+place: ground
+sees: both
+u: -42
+v: -149
+face: 30
+fov: 30
+height: low
+note: low on the burning ground by the water, looking NORTH-EAST along the bank
+
+## station HQ
+place: gatein
+sees: both
+u: -0.3
+v: 7
+face: 295
+fov: 45
+height: low
+note: low in the crowd just inside the gate, looking up at the herald's platform, with the open gateway in the same frame
+
+## station CBW
+place: gatein
+sees: both
+u: -2
+v: 11.4
+face: 90
+fov: 20
+note: close inside the crowd, looking NORTH, away from the gate, long lens
+
+## station MT
+place: gatein
+sees: both
+u: -0.5
+v: 16.5
+face: 135
+fov: 30
+note: inside the crowd near its back, looking NORTH-WEST at the faces of the people turned toward the herald
+
+## station LT
+place: lane4
+sees: both
+u: -16
+v: 0
+face: 180
+fov: 30
+note: in the middle of the lane, looking WEST down to the dead end against the town wall
+
+## station LSH
+place: lane4
+sees: both
+u: -22
+v: -1.4
+face: 90
+fov: 30
+height: low
+note: low and very close in the lane, near the dead end, looking NORTH across the lane
+
+## station X1
+place: ground
+sees: both
+u: 100
+v: -70
+face: 180
+fov: 45
+note: far out on the open ground EAST of the road, looking WEST: the burning ground, its smoke and the river bend at the LEFT, open ground, the town wall and its south gate at the RIGHT

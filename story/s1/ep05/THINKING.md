@@ -78,3 +78,6 @@ All invented, tagged so. [Recorded: plan §4]
 - **Gauri says goodbye (gap 2).** New p53 at the ford: Gauri presses a knot of parched grain into Revati's hands: "अम्मा ने भेजा है।" Tulsi's smuggled meal (p23) becomes her farewell; the four hands echo p14. Old p53-p58 are now p54-p59.
 - **Kesi has a reason and a future (gap 1).** p54: after "जहाँ सब बैठते हैं।" Kesi looks back west toward the smoke where her father is: "बाबा से पूछकर आऊँगी।" The nuns' own rule asks for a parent's yes, so she stays for now, by choice, and the door stays open for Season 2.
 - Prompt fixes from the critic: p06-p08 now carry back-court light; p30 recentred; p49 is seen from behind Revati.
+
+## v3.2: panel framing (image checker, 2026-12-23)
+Same tool changes as Ep 4 (see its THINKING.md). The back court was the main fault: the women stood one behind another from every camera. Each panel now places them round the mortar across its own camera's view. The crossroads scene (p43 to p50) was re-blocked so the household, the pot, Tulsi with Gauri, Revati apart and Kesi each read as a group; Kesi now joins the women's line on the road. The tipped pot is drawn EMPTY from p48 on; p15's long pole is its own prop; p16 allows the red of the bangles already in the bowl; p56 keeps all three pestles, Revati's too. Sakshi's scar is only named where its side faces the camera.
