@@ -17,7 +17,7 @@ def main():
     own = S.ROOT / 'story' / ep[:2] / f'ep{n}' / 'world' / 'sheets.md'   # an episode with its own world lists its own sheets
     ref = {i.split(' ', 1)[1]: b for i, b in S.parse_blocks(own if own.exists() else S.ROOT / 'story/world/sheets.md')}; one = lambda b, k: (b.get(k) or [''])[0]
     todo = {k: b for k, b in ref.items() if (gen / f'00-{k}.md').exists()}
-    groups = [(f'Round {r}: reference sheets' + (' (make these first)' if r == '1' else ' (after round 1 is approved)'), 'Send each sheet back to be checked before you go on. A panel made from an unapproved sheet is wasted work.',
+    groups = [(f'Round {r}: reference sheets' + (' (make these first)' if r == '1' else ' (each one as soon as the sheet it attaches is approved)'), 'Send each sheet back to be checked before you go on. A panel made from an unapproved sheet is wasted work.',
                [(k, one(b, 'title'), gen / f'00-{k}.md') for k, b in todo.items() if one(b, 'round') == r]) for r in sorted({one(b, 'round') for b in todo.values()})]
     P = lambda *st: [(f'{ep}-{s.id}', s.beat, gen / f'{ep}-{s.id}.md') for s in shots if s.status in st]
     groups += [('Panels to generate again, and new panels', 'New chat for each one. Start only when every sheet it attaches is approved.', P('reroll', 'new')),

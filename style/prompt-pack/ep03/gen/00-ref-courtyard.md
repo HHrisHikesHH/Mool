@@ -19,6 +19,8 @@ The sheet shows the SAME EMPTY PLACE in 3 pictures. It is one real place: every 
 
 PICTURE 1 (the large top view, the full width of the sheet: the whole yard at once). The camera is high in the far corner of the courtyard, looking back at the gate wall.
 THE PLACE: A bare packed-earth yard enclosed by the same tall plain plastered wall; no workshop, no bench, no lac, no tree inside.
+THE WALLS, from left to right (computed): from the LEFT edge to about 44%: the gate wall (the gate, and low at its foot the hole, are in this wall and in no other), running away from us toward the right; from about 45% to about 80%: a plain bare side wall with nothing in it and nothing against it; from about 81% to the RIGHT edge: the platform wall, OPPOSITE the gate wall (the low platform stands against its foot; no door, no hole), coming toward us as it goes right.
+The bare aisle CROSSES the picture sideways, from the end at the gate wall (about 34% across, farther from us) to the end at the altar and the platform (about 64% across, nearer to us); the rows of mats lie on both sides of it, one side beyond it and one side nearer to us.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - at the far LEFT edge (about 20% across), background: the dark crown of the neem showing ABOVE the top of the gate wall (the tree itself stands outside).
 - left of centre (about 24% across), background: the same single fist-sized hole, at ground level at the very foot of the gate wall, a small spot of white daylight in it.
@@ -30,6 +32,8 @@ WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed
 The heavy courtyard gate is SHUT.
 
 PICTURE 2 (lower row, first picture: looking at the platform). The camera is low among the mats, facing the platform; the gate wall is behind the camera.
+THE WALLS, from left to right (computed): from the LEFT edge to the RIGHT edge: the platform wall, OPPOSITE the gate wall (the low platform stands against its foot; no door, no hole).
+The bare aisle starts beside us and runs straight away from us to the end at the altar and the platform (about 52% across, near the centre).
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - near the centre (about 50% across), midground: a low earthen platform against the wall farthest from the gate.
 - spread across the ground from about 1% to about 99% across, foreground: rows of plain reed mats with a bare aisle down the middle; whoever sits on them faces the platform and has his back to the gate wall.
@@ -37,6 +41,7 @@ WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed
 - right of centre (about 68% across), midground: a small stack of round wooden sticks, each a foot and a half long, beside the platform.
 
 PICTURE 3 (lower row, second picture: looking at the gate wall). The camera is in the empty yard, facing the gate wall.
+THE WALLS, from left to right (computed): from the LEFT edge to the RIGHT edge: the gate wall (the gate, and low at its foot the hole, are in this wall and in no other).
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - near the centre (about 47% across), midground: the dark crown of the neem showing ABOVE the top of the gate wall (the tree itself stands outside).
 - near the centre (about 55% across), midground: the same single fist-sized hole, at ground level at the very foot of the gate wall, a small spot of white daylight in it.

@@ -88,6 +88,11 @@ def geography(world, d, fix):
     """The place as this camera sees it, from the plan. Shared with tools/build-sheets.py."""
     L = []; pl = world.places.get(d['station']['place'], {})
     if pl.get('look'): L.append('THE PLACE: ' + cap(pl['look']) + '.')
+    walls = S.wall_words(d['station'], pl.get('walls')) if d['anchors'] else []
+    if walls: L.append('THE WALLS, from left to right (computed): ' + '; '.join(walls) + '.')
+    if any(world.anchors[n]['extent'] for n, _ in d['anchors']):
+        a = S.aisle_words(d['station'], pl.get('aisle'), pl.get('aisle_ends'))
+        if a: L.append(a)
     if d['anchors']:
         L.append('WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):')
         for n, w in d['anchors']: L.append(f'- {w}: {S.anchor_look(world.anchors[n], fix)}.')
@@ -189,6 +194,10 @@ def side_rule(world, e, he, his):
     f = e['facing']; nm = cap(e['name'])
     near = f'the ear nearest to us is {his} upright RIGHT ear and the front foot nearest to us is plain BROWN; the folded LEFT ear and the pale LEFT foot are on the far side, hidden or barely seen'
     far = f'the ear nearest to us is {his} folded LEFT ear, hanging like a flap, and the front foot nearest to us is the PALE cream one; the upright RIGHT ear stands behind it'
+    if e.get('head'):
+        h = e['head'].upper(); feet = f'the pale LEFT front foot is on the near side' if f.startswith('frame-LEFT') else f'the pale LEFT front foot is on the far side, hardly seen' if f.startswith('frame-RIGHT') else f'the pale LEFT front foot is on the LEFT side of the picture' if f.upper().startswith('AWAY') else 'the pale LEFT front foot is on the RIGHT side of the picture'
+        ears = 'we see the face, so the folded LEFT ear is on the RIGHT side of the picture and the upright RIGHT ear on the left' if 'TOWARD' in h else 'the head is in profile to the right: the near ear is the upright RIGHT one' if h.startswith('FRAME-RIGHT') else 'the head is in profile to the left: the near ear is the folded LEFT one' if h.startswith('FRAME-LEFT') else 'the head is seen from behind: folded LEFT ear on the LEFT side of the picture, upright RIGHT ear on the right'
+        return f'MARKS IN THIS PICTURE: {nm}: the BODY faces {f.replace("camera", "viewer")} and {feet}. Only the HEAD is turned back: {ears}. The tail and hindquarters are toward us.' if 'away' in f.lower() else f'MARKS IN THIS PICTURE: {nm}: the BODY faces {f.replace("camera", "viewer")} and {feet}. Only the HEAD is turned: {ears}.'
     if e.get('through'): return f'MARKS IN THIS PICTURE: only {his} head is seen, through the opening, facing us: the folded LEFT ear is on the RIGHT side of the picture, the upright RIGHT ear on the left. {cap(his)} feet, tail and body are not seen.'
     if f.startswith('frame-RIGHT'): return f'MARKS IN THIS PICTURE: {nm} faces frame-RIGHT, so we see {his} RIGHT side: {near}.'
     if f.startswith('frame-LEFT'): return f'MARKS IN THIS PICTURE: {nm} faces frame-LEFT, so we see {his} LEFT side: {far}.'

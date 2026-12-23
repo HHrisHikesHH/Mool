@@ -18,6 +18,9 @@ def make(w, s):
     if s.status in ('keep', 'edit'): A('This is an EXISTING picture kept from before the plan. It gets no exemption: if a line below fails, set status: reroll in shots.md and rebuild the prompt.')
     A(f'Camera is where the plan puts it: {st["note"]}' + (f'; {s.camera}' if s.camera else ''))
     if s.montage: A('This picture is a montage or a macro without a place: only the blocking text below counts for the layout.')
+    pl = w.places.get(st['place'], {})
+    for x in (S.wall_words(st, pl.get('walls')) if d['anchors'] else []): A(f'Wall {x}')
+    if any(w.anchors[n]['extent'] for n, _ in d['anchors']) and S.aisle_words(st, pl.get('aisle'), pl.get('aisle_ends')): A(S.aisle_words(st, pl['aisle'], pl['aisle_ends']))
     for n, wd in d['anchors']: A(f'{S.where_label(w, n)} is {wd} and looks like this: {S.anchor_look(w.anchors[n], d["fix"])}')
     A('No other wall, opening, tree or building that contradicts this is in frame. Anything unlisted that appears (a second hole, a second gate, a tree on the wrong wall) fails.')
     for n, a in w.anchors.items():
@@ -38,7 +41,7 @@ def make(w, s):
     if len(ents) > 1: A('Left-to-right order is exactly: ' + ' < '.join(ents))
     if any(S.is_sakshi(w, e['id']) for e in d['ents']):
         sk = next(e for e in d['ents'] if S.is_sakshi(w, e['id']))
-        A(f'Sakshi faces {sk["facing"]}: marks on the NEAR side are correct (frame-RIGHT: near ear upright, near front foot brown; frame-LEFT: near ear folded, near front foot pale). Tail tip kinked.')
+        A(f'Sakshi faces {sk["facing"]}: marks on the NEAR side are correct (frame-RIGHT: near ear upright, near front foot brown; frame-LEFT: near ear folded, near front foot pale). Tail tip kinked.' + (f' Her HEAD is turned and faces {sk["head"]}: judge the ears by the head and the feet by the body.' if sk['head'] else ''))
     if d['off']:
         for k, v in d['off'].items(): A(f'{k} is NOT in the picture ({v}).')
     L += ['', '## Props and fixtures']

@@ -35,6 +35,10 @@ def kv(s):
             d['_'] = tok
     return d
 
+def parse_wall(s):
+    """'wall: u0,v0,u1,v1 | what it is' -> (four numbers, words)."""
+    a, _, b = s.partition('|'); return [float(x) for x in a.split(',')], b.strip()
+
 # ---------- world ----------
 class World:
     def __init__(self, root=ROOT / 'story' / 'world', extra=()):
@@ -48,7 +52,7 @@ class World:
             for bid, b in parse_blocks(f):
                 typ, _, name = bid.partition(' ')
                 one = lambda k, d='': (b.get(k) or [d])[0]
-                if typ == 'place': self.places[name] = {'era': one('era'), 'look': one('look'), 'note': one('note'), 'nosheet': one('nosheet')}
+                if typ == 'place': self.places[name] = {'era': one('era'), 'look': one('look'), 'note': one('note'), 'nosheet': one('nosheet'), 'walls': [parse_wall(x) for x in b.get('wall', [])], 'aisle': [float(x) for x in one('aisle').split('|')[0].split(',')] if one('aisle') else None, 'aisle_ends': [x.strip() for x in one('aisle').split('|')[1:]]}
                 elif typ == 'anchor': self.anchors[name] = {'look': one('look'), 'name': one('name'), 'show_if': one('show_if'), 'alts': {k[5:]: v[0] for k, v in b.items() if k.startswith('look@')}, 'hide': one('hide_geo'), 'extent': [float(x) for x in one('extent').split(',')] if one('extent') else None, 'r': float(one('occlude_r', 0)), 'place': one('place'), 'u': float(one('u', 0)), 'v': float(one('v', 0)), 'note': one('note')}
                 elif typ == 'station':
                     self.stations[name] = {'place': one('place'), 'u': float(one('u')), 'v': float(one('v')), 'face': float(one('face')),
@@ -120,6 +124,39 @@ def where_words(st, p):
         return h + ', ' + ('at the TOP of the picture' if y > 0.5 else 'upper half' if y > 0.15 else 'middle height' if y >= -0.15 else 'lower half' if y >= -0.5 else 'at the BOTTOM of the picture')
     d = 'foreground' if depth < 3 else 'midground' if depth < 8 else 'background'
     return f'{h}, {d}'
+
+def wall_words(st, walls):
+    """Which wall of an enclosed place fills which part of the picture, and which way it runs. Computed by looking along every column of the frame."""
+    if st.get('overhead') or not walls: return []
+    th = math.radians(st['face']); fw = (math.cos(th), math.sin(th)); rt = (math.sin(th), -math.cos(th)); t = math.tan(math.radians(st['fov'])); seen = []
+    for c in range(101):
+        k = (c / 50 - 1) * t; dx, dy = fw[0] + rt[0] * k, fw[1] + rt[1] * k; hit = None
+        for i, ((u0, v0, u1, v1), what) in enumerate(walls):
+            ex, ey = u1 - u0, v1 - v0; den = dx * ey - dy * ex
+            if abs(den) < 1e-9: continue
+            s = ((u0 - st['u']) * ey - (v0 - st['v']) * ex) / den; q = ((u0 - st['u']) * dy - (v0 - st['v']) * dx) / den
+            if s > 0.3 and -1e-6 <= q <= 1 + 1e-6 and (hit is None or s < hit[1]): hit = (i, s)
+        if hit is None: continue
+        if seen and seen[-1][0] == hit[0]: seen[-1][2] = c; seen[-1][4] = hit[1]
+        else: seen.append([hit[0], c, c, hit[1], hit[1]])
+    out = []
+    for i, a, b, da, db in seen:
+        if b - a < 4: continue
+        run = ', running away from us toward the right' if db > 1.6 * da else ', coming toward us as it goes right' if da > 1.6 * db else ''
+        out.append(f'from {"the LEFT edge" if a == 0 else f"about {a}%"} to {"the RIGHT edge" if b == 100 else f"about {b}%"}: {walls[i][1]}{run}')
+    return out
+
+def aisle_words(st, aisle, ends):
+    if not aisle or st.get('overhead'): return ''
+    a, b = (aisle[0], aisle[1]), (aisle[2], aisle[3]); da, db = project(st, a)[0], project(st, b)[0]; xa, xb = xnorm(st, a), xnorm(st, b); pct = lambda x: round((max(-1, min(1, x)) + 1) * 50)
+    side = lambda x: 'near the centre' if abs(x) <= 0.2 else 'on the LEFT' if x < 0 else 'on the RIGHT'
+    if da < 0.5 and db < 0.5: return ''
+    if da < 0.5 or db < 0.5: x, e = (xb, ends[1]) if da < 0.5 else (xa, ends[0]); return f'The bare aisle starts beside us and runs straight away from us to {e} (about {pct(x)}% across, {side(x)}).'
+    if abs(xa - xb) < 0.25 or max(da, db) > 2.5 * min(da, db):
+        (n, xn), (f, xf) = ((ends[1], xb), (ends[0], xa)) if da > db else ((ends[0], xa), (ends[1], xb))
+        return f'The bare aisle runs in DEPTH, from {n} close to us (about {pct(xn)}% across) to {f} far away (about {pct(xf)}% across); the rows of mats lie to the left and right of it.'
+    (x0, e0, d0), (x1, e1, d1) = sorted([(xa, ends[0], da), (xb, ends[1], db)]); far = lambda d, o: ', farther from us' if d > 1.25 * o else ', nearer to us' if o > 1.25 * d else ''
+    return f'The bare aisle CROSSES the picture sideways, from {e0} (about {pct(x0)}% across{far(d0, d1)}) to {e1} (about {pct(x1)}% across{far(d1, d0)}); the rows of mats lie on both sides of it, one side beyond it and one side nearer to us.'
 
 def spread_words(st, p, extent):
     """A thing that covers ground (rows of mats) is placed by its whole width, not by its centre. Returns (middle of what is seen, words)."""
@@ -288,6 +325,12 @@ def check(world, shots, strict_captions=True):
                 E(s, 'E_LAND_POSE', f'{e} comes down from the air and stands upright with no "plants" event (a thrown stick lies flat)')
             if e in world.props and d.get('pose') == 'lying' and p and p.pos.get(e, {}).get('pose') == 'air' and not any(ev['verb'] == 'lands' and ev['agent'] == e for ev in s.events):
                 E(s, 'E_LAND', f'{e} comes down from the air with no "event: {e} lands"')
+        # a held thing is in the holder's hand
+        for e, d in s.pos.items():
+            c = d.get('carried_by')
+            if c and e in s.present and c in s.present and not s.montage:
+                a, b = entity_xy(world, s, e), entity_xy(world, s, c)
+                if a and b and math.hypot(a[0] - b[0], a[1] - b[1]) > 0.9: E(s, 'E_HELD', f'{c} holds {e} but stands {math.hypot(a[0]-b[0], a[1]-b[1]):.1f} paces from it')
         # thrower must be present and positioned within reach
         for ev in s.events:
             if ev['verb'] == 'throws' and ev['agent'] not in s.present: E(s, 'E_AGENT', f'{ev["agent"]} throws but is not present')
@@ -381,7 +424,7 @@ def describe(world, shot):
         band, look = aged(c, 'look', age)
         ents.append({'name': c.get('name') or pr.get('name') or e, 'cover': f'{e}@{band}' if band is not None else e, 'id': e, 'x': xnorm(st, xy) or 0, 'where': where_words(st, xy), 'pose': pd.get('pose', ''), 'face': pd.get('face', ''),
                      'facing': facing_words(st, xy, tgt) if tgt else ('toward the camera' if pd.get('face') == 'camera' else 'away from the camera' if pd.get('face') == 'away' else ''),
-                     'eyes': pd.get('eyes', ''), 'through': pd.get('through', ''), 'age': age, 'look': look or pr.get('size', ''), 'kind': c.get('kind', 'prop' if e in world.props else ''), 'xy': xy,
+                     'eyes': pd.get('eyes', ''), 'through': pd.get('through', ''), 'head': facing_words(st, xy, resolve_pos(world, pd['head'])) if pd.get('head') and xy else '', 'age': age, 'look': look or pr.get('size', ''), 'kind': c.get('kind', 'prop' if e in world.props else ''), 'xy': xy,
                      'carried_by': pd.get('carried_by', ''), 'count': int(c.get('count', 1))})
     d['ents'] = sorted(ents, key=lambda z: z['x'])
     d['off'] = {e: shot.off[e] for e in shot.off}

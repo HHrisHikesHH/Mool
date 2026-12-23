@@ -35,7 +35,8 @@ name: the seated assembly
 group: yes
 crowd: yes
 nosheet: yes
-count: 22
+count: 21
+note: six elders in the row nearest the platform, fifteen pupils behind them (caption p05: fifteen boys)
 look: rows of white-clad men and boys seated cross-legged on the mats: grey-haired elders in the row nearest the platform, pupils with shaved heads and small topknots in the rows behind them; everyone seated, nobody standing
 
 ## cast seniors
@@ -205,6 +206,7 @@ look: three small brown pups, carried in the children's arms
 kind: dog
 marks: sakshi
 name: the dog by the grave
+note: NOT one long-lived dog. p51 to p59 span 35 years (year 24, 44, 59), so these are successive dogs of Sakshi's line, one after another keeping the same place; they carry the same marks, so one sheet serves all
 height_m: 0.58
 look: a grown male village dog of Sakshi's line, NOT Sakshi: short, plain, smooth brown coat all over (never long, fluffy or white-chested), deep chest, broad head, grey muzzle; LEFT ear folded and hanging, RIGHT ear up, pale cream LEFT front foot, kinked tail tip
 never: long fur, white chest, teats, pups

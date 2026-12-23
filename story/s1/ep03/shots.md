@@ -640,7 +640,7 @@ size: ms
 sun: none
 light: cold dawn from above, the small altar fire lighting the teacher from below in amber gold
 camera: 50mm, low among the mats
-blocking: Hari STANDS close to us and is cut by the frame: only his hip, his thin arm and his fist are in the picture, the knuckles white, a sliver of dark red showing between the fingers. Past him, sharp, the teacher sits on the platform behind the little altar, eyes closed, one hand lifted, beginning to chant. The boys seated between them are low dark backs. The wall behind the teacher is plain and has no hole.
+blocking: Hari STANDS close to us and is cut by the frame: only his hip, his thin arm and his fist are in the picture, the knuckles white, a sliver of dark red showing between the fingers. Past him, sharp, the teacher sits on the platform behind the little altar, eyes closed, one hand lifted, beginning to chant. The seated rows between them are low dark backs. The wall behind the teacher is plain and has no hole.
 beat: Vasudatta begins to chant; Hari's fist tightens on the lac.
 job: held breath; the one thing at a glance is a small white-knuckled fist against a calm singing man
 at.vasudatta: pos=platform pose=seated,-one-hand-raised,-chanting,-eyes-closed face=hari
@@ -706,13 +706,13 @@ size: ms
 sun: east
 light: cold dawn, a little sun now on the top of the wall
 camera: 35mm, low
-blocking: the teacher has come down from the platform and stands over Hari in the aisle, bending a little, his eyes only on the boy's mouth, one open hand held out between the boy and the elders as if to show there is nothing there. Hari stands straight, lips pressed shut, fist closed. Behind and around them the full rows still sit, faces turned to the two. The altar and the platform are on the side the teacher came from.
+blocking: the teacher has come down from the platform and stands over Hari in the aisle, bending a little, his eyes only on the boy's mouth, one open hand held out between the boy and the elders as if to show there is nothing there. Hari stands straight, lips pressed shut, fist closed. Behind and around them the full rows still sit facing the platform, only their heads turned to the two. The altar and the platform are on the side the teacher came from.
 beat: Vasudatta lies for him: the boy was silent.
 state.gate: open
 job: a lie told by an honest man; the one thing at a glance is a tall man bending over a shut mouth
 at.vasudatta: pos=mats+0,2 pose=standing,-bending-a-little,-one-open-hand-held-out face=hari eyes=the-boy's-mouth
 at.hari: pos=mats+0,0.9 pose=standing-straight,-lips-shut,-fist-closed face=vasudatta eyes=the-teacher age=11
-at.assembly: pos=mats+-1.5,0.3 pose=seated-in-rows face=hari
+at.assembly: pos=mats+-1.5,0.3 pose=seated-in-rows,-only-the-heads-turned-to-the-two face=platform
 caption_sha: 6f44164c
 
 ## p45
@@ -735,17 +735,18 @@ station: V
 size: ms
 light: cold morning, the sun now on the top of the wall
 camera: 35mm, eye level
-blocking: the eldest elder has risen from the row nearest the gate wall side of the aisle and stands with one arm stretched toward the open gate; he does not look at the boy. Hari stands small in the aisle, his fist open now, the lump in his palm. The teacher stands apart, looking at the floor. All others are still seated in their rows.
+blocking: the eldest elder has risen from the elders' row, the row nearest the platform, and stands at its place with one arm stretched out over the boy's head toward the open gate; he does not look at the boy. Hari stands small in the aisle, his fist open now, the lump in his palm. The teacher has stepped back to the altar and stands apart, looking at the floor. All others are still seated in their rows facing the platform; only their heads are turned to the old man.
 beat: The verdict: the boy goes home; the dog goes across the river.
 job: relief that curdles; the one thing at a glance is an old arm pointing at the gate
 state.gate: open
 enter: lac_lump from=his-closed-fist
-at.lac_lump: pos=mats+0.4,-0.2 pose=lying-in-his-open-palm carried_by=hari
+at.lac_lump: pos=mats+0.1,1.1 pose=lying-in-his-open-palm carried_by=hari
 enter: eldest from=assembly
-at.eldest: pos=mats+-0.8,-1 pose=standing,-one-arm-stretched-toward-the-gate face=gate_in eyes=the-gate
+at.eldest: pos=mats+-1.4,2.5 pose=standing,-one-arm-stretched-toward-the-gate face=gate_in eyes=the-gate
 at.hari: pose=standing,-one-hand-open face=eldest eyes=the-old-man
-at.vasudatta: pose=standing,-head-down face=away eyes=the-floor
-at.assembly: pose=seated-in-rows face=eldest
+event: vasudatta steps to=altar
+at.vasudatta: pos=mats+0.6,3.4 pose=standing,-head-down face=mats eyes=the-floor
+at.assembly: pose=seated-in-rows,-only-the-heads-turned-to-the-old-man face=platform
 caption_sha: 39bbc664
 
 ## p47
@@ -760,7 +761,7 @@ blocking: we see everybody's BACK except the dog's face. Four men in white with 
 beat: They drive her to the river; she looks back at her pups.
 job: a tearing apart; the one thing at a glance is one small dog between four raised sticks and the river
 event: sakshi runs to=river_end
-at.sakshi: pos=back_door+1.5,-3.5 pose=running-low-away-from-us,-head-turned-back face=river_end eyes=the-neem
+at.sakshi: pos=back_door+1.5,-3.5 pose=running-low-away-from-us,-head-turned-back face=river_end head=neem eyes=the-neem
 at.stick_men: pos=gate+-2.5,-3.8 pose=running-away-from-us,-sticks-raised face=sakshi
 at.pups: pos=den+0.1,-0.3 pose=standing-at-the-edge-of-the-hollow,-crying face=river_end count=4
 at.bhima: pos=workshop+3.0,1.6 pose=holding-the-boy-from-behind face=river_end

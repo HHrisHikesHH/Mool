@@ -4,24 +4,22 @@
 
 Open a prompt, attach the images in the order given, paste the whole block in a new ChatGPT chat, and save the result under the name given. `prompts.html` is the same list with copy buttons.
 
-## Round 1: reference sheets (make these first) (4)
+## Round 1: reference sheets (make these first) (2)
 
 Send each sheet back to be checked before you go on. A panel made from an unapproved sheet is wasted work.
 
 | Save as | What | Attach, in this order |
 |---|---|---|
-| [`ref-lane.png`](gen/00-ref-lane.md) | The lane, from outside (replaces ref-town2) | ref-town2, style-s1 |
 | [`ref-courtyard.png`](gen/00-ref-courtyard.md) | The teacher's courtyard, from inside | ref-town2, style-s1 |
-| [`ref-hari-pupil.png`](gen/00-ref-hari-pupil.md) | Hari at eleven, the pupil of twelve, and Bhima for height | ref-hari, ref-bhima, style-s1 |
 | [`ref-gravedog.png`](gen/00-ref-gravedog.md) | The dog by the grave (p51 to p59) | ref-sakshi, style-s1 |
 
-## Round 2: reference sheets (after round 1 is approved) (1)
+## Round 2: reference sheets (each one as soon as the sheet it attaches is approved) (1)
 
 Send each sheet back to be checked before you go on. A panel made from an unapproved sheet is wasted work.
 
 | Save as | What | Attach, in this order |
 |---|---|---|
-| [`ref-lane-after.png`](gen/00-ref-lane-after.md) | The lane after the hole is sealed (p51 to p59) | ref-lane, style-s1 (waits for ref-lane) |
+| [`ref-lane-after.png`](gen/00-ref-lane-after.md) | The lane after the hole is sealed (p51 to p59) | ref-lane, style-s1 |
 
 ## Panels to generate again, and new panels (27)
 
@@ -29,26 +27,26 @@ New chat for each one. Start only when every sheet it attaches is approved.
 
 | Save as | What | Attach, in this order |
 |---|---|---|
-| [`s1e03-p03.png`](gen/s1e03-p03.md) | Dawn. Hari lies on his belly with his eye at the hole in the teacher's wall, and beside him, in the hollow under the neem, Sakshi lies with her four pups. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 (waits for ref-lane, ref-hari-pupil) |
-| [`s1e03-p04.png`](gen/s1e03-p04.md) | Hari's eye at the hole. He is counting the beats of the chant. | ref-lane, ref-hari-pupil, style-s1 (waits for ref-lane, ref-hari-pupil) |
+| [`s1e03-p03.png`](gen/s1e03-p03.md) | Dawn. Hari lies on his belly with his eye at the hole in the teacher's wall, and beside him, in the hollow under the neem, Sakshi lies with her four pups. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 |
+| [`s1e03-p04.png`](gen/s1e03-p04.md) | Hari's eye at the hole. He is counting the beats of the chant. | ref-lane, ref-hari-pupil, style-s1 |
 | [`s1e03-p05.png`](gen/s1e03-p05.md) | What Hari sees: fifteen boys' backs and, far off, the teacher's raised hand. | ref-courtyard, ref-teacher, style-s1 (waits for ref-courtyard) |
-| [`s1e03-p08.png`](gen/s1e03-p08.md) | A pupil steps out of the open gate and finds Hari at the hole. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 (waits for ref-lane, ref-hari-pupil) |
-| [`s1e03-p09.png`](gen/s1e03-p09.md) | The pupil has thrown the stick; it hangs in the air between them. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 (waits for ref-lane, ref-hari-pupil) |
-| [`s1e03-p10.png`](gen/s1e03-p10.md) | The stick has landed a hand's width before Hari's knees; the pupil points: stay that far away. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 (waits for ref-lane, ref-hari-pupil) |
-| [`s1e03-p11.png`](gen/s1e03-p11.md) | Sakshi stands over the stick; the pupil backs away; Hari finds his father's chisel marks on it. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 (waits for ref-lane, ref-hari-pupil) |
-| [`s1e03-p22.png`](gen/s1e03-p22.md) | Vasudatta arrives, and knows the voice. | ref-square, ref-teacher, ref-hari-pupil, style-s1 (waits for ref-hari-pupil) |
+| [`s1e03-p08.png`](gen/s1e03-p08.md) | A pupil steps out of the open gate and finds Hari at the hole. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 |
+| [`s1e03-p09.png`](gen/s1e03-p09.md) | The pupil has thrown the stick; it hangs in the air between them. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 |
+| [`s1e03-p10.png`](gen/s1e03-p10.md) | The stick has landed a hand's width before Hari's knees; the pupil points: stay that far away. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 |
+| [`s1e03-p11.png`](gen/s1e03-p11.md) | Sakshi stands over the stick; the pupil backs away; Hari finds his father's chisel marks on it. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 |
+| [`s1e03-p22.png`](gen/s1e03-p22.md) | Vasudatta arrives, and knows the voice. | ref-square, ref-teacher, ref-hari-pupil, style-s1 |
 | [`s1e03-p23.png`](gen/s1e03-p23.md) | They do not argue with him. They drown him in one roar. | ref-sakshi, ref-square, ref-wanderer, style-s1 |
-| [`s1e03-p24.png`](gen/s1e03-p24.md) | He has been thrown out of the town; from the road he looks back at Hari. | ref-square, ref-wanderer, ref-hari-pupil, style-s1 (waits for ref-hari-pupil) |
-| [`s1e03-p37.png`](gen/s1e03-p37.md) | Hari walks through the gate for the first time, as the accused. | ref-courtyard, ref-hari-pupil, style-s1 (waits for ref-courtyard, ref-hari-pupil) |
-| [`s1e03-p38.png`](gen/s1e03-p38.md) | Everyone sits. He stands. | ref-courtyard, ref-teacher, ref-hari-pupil, style-s1 (waits for ref-courtyard, ref-hari-pupil) |
-| [`s1e03-p39.png`](gen/s1e03-p39.md) | Bhima is held at the gate; along the wall Sakshi has heard the chant begin. | ref-sakshi, ref-lane, ref-bhima, style-s1 (waits for ref-lane) |
+| [`s1e03-p24.png`](gen/s1e03-p24.md) | He has been thrown out of the town; from the road he looks back at Hari. | ref-square, ref-wanderer, ref-hari-pupil, style-s1 |
+| [`s1e03-p37.png`](gen/s1e03-p37.md) | Hari walks through the gate for the first time, as the accused. | ref-courtyard, ref-hari-pupil, style-s1 (waits for ref-courtyard) |
+| [`s1e03-p38.png`](gen/s1e03-p38.md) | Everyone sits. He stands. | ref-courtyard, ref-teacher, ref-hari-pupil, style-s1 (waits for ref-courtyard) |
+| [`s1e03-p39.png`](gen/s1e03-p39.md) | Bhima is held at the gate; along the wall Sakshi has heard the chant begin. | ref-sakshi, ref-lane, ref-bhima, style-s1 |
 | [`s1e03-p40.png`](gen/s1e03-p40.md) | Vasudatta begins to chant; Hari's fist tightens on the lac. | ref-courtyard, ref-teacher, style-s1 (waits for ref-courtyard) |
-| [`s1e03-p43.png`](gen/s1e03-p43.md) | Sakshi howls through the hole; every head turns; the chant breaks and Hari's note is lost in it. | ref-sakshi, ref-courtyard, ref-hari-pupil, style-s1 (waits for ref-courtyard, ref-hari-pupil) |
-| [`s1e03-p44.png`](gen/s1e03-p44.md) | Vasudatta lies for him: the boy was silent. | ref-courtyard, ref-hari-pupil, ref-teacher, style-s1 (waits for ref-courtyard, ref-hari-pupil) |
-| [`s1e03-p45.png`](gen/s1e03-p45.md) | What the lie cost them both. | ref-courtyard, ref-hari-pupil, ref-teacher, style-s1 (waits for ref-courtyard, ref-hari-pupil) |
-| [`s1e03-p46.png`](gen/s1e03-p46.md) | The verdict: the boy goes home; the dog goes across the river. | ref-courtyard, ref-hari-pupil, ref-teacher, style-s1 (waits for ref-courtyard, ref-hari-pupil) |
-| [`s1e03-p47.png`](gen/s1e03-p47.md) | They drive her to the river; she looks back at her pups. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 (waits for ref-lane, ref-hari-pupil) |
-| [`s1e03-p50.png`](gen/s1e03-p50.md) | Bhima seals the hole with a brick and lac; Hari plants the stick on her grave. | ref-lane-after, ref-sakshi, ref-hari-pupil, style-s1 (waits for ref-lane-after, ref-hari-pupil) |
+| [`s1e03-p43.png`](gen/s1e03-p43.md) | Sakshi howls through the hole; every head turns; the chant breaks and Hari's note is lost in it. | ref-sakshi, ref-courtyard, ref-hari-pupil, style-s1 (waits for ref-courtyard) |
+| [`s1e03-p44.png`](gen/s1e03-p44.md) | Vasudatta lies for him: the boy was silent. | ref-courtyard, ref-hari-pupil, ref-teacher, style-s1 (waits for ref-courtyard) |
+| [`s1e03-p45.png`](gen/s1e03-p45.md) | What the lie cost them both. | ref-courtyard, ref-hari-pupil, ref-teacher, style-s1 (waits for ref-courtyard) |
+| [`s1e03-p46.png`](gen/s1e03-p46.md) | The verdict: the boy goes home; the dog goes across the river. | ref-courtyard, ref-hari-pupil, ref-teacher, style-s1 (waits for ref-courtyard) |
+| [`s1e03-p47.png`](gen/s1e03-p47.md) | They drive her to the river; she looks back at her pups. | ref-sakshi, ref-lane, ref-hari-pupil, style-s1 |
+| [`s1e03-p50.png`](gen/s1e03-p50.md) | Bhima seals the hole with a brick and lac; Hari plants the stick on her grave. | ref-lane-after, ref-sakshi, ref-hari-pupil, style-s1 (waits for ref-lane-after) |
 | [`s1e03-p51.png`](gen/s1e03-p51.md) | Hari has grown up and never recited again. | ref-lane-after, ref-hari, ref-gravedog, style-s1 (waits for ref-lane-after, ref-gravedog) |
 | [`s1e03-p52.png`](gen/s1e03-p52.md) | Old Vasudatta touches the sealed brick from the inside. | ref-courtyard, ref-teacher, style-s1 (waits for ref-courtyard) |
 | [`s1e03-p53.png`](gen/s1e03-p53.md) | Hari's son holds a written leaf and cannot tell which way up it goes. | ref-lane-after, ref-gravedog, style-s1 (waits for ref-lane-after, ref-gravedog) |
