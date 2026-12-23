@@ -26,7 +26,7 @@ WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed
 - near the centre (about 58% across), background: the courtyard's heavy gate: two plank doors with iron studs between plain square posts, a plain lintel.
 - right of centre (about 67% across), midground: a small low earth mound under the neem, right beside that spot in the wall, with the short round stick standing upright in it.
 - right of centre (about 69% across), midground: ONE glossy dark lac-red brick set FLUSH INTO the wall at ground level where the hole was, the same size as the bricks around it, hardened red lac in its joints, touching the neem's root; it is part of the wall, never a box or an object standing in front of it.
-- right of centre (about 70% across), midground: the shallow scraped hollow under the neem's root, right beside the hole.
+- right of centre (about 70% across), midground: the shallow scraped hollow under the neem's root, right beside the red brick.
 - right of centre (about 73% across), midground: ONE large old neem tree growing against the foot of the wall, thick gnarled trunk, its crown spreading over the wall top.
 The heavy courtyard gate is SHUT.
 
@@ -34,7 +34,7 @@ PICTURE 2 (lower row, one wide picture: the brick, the mound and the stick, clos
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - left of centre (about 33% across), midground: ONE glossy dark lac-red brick set FLUSH INTO the wall at ground level where the hole was, the same size as the bricks around it, hardened red lac in its joints, touching the neem's root; it is part of the wall, never a box or an object standing in front of it.
 - near the centre (about 43% across), foreground: a small low earth mound under the neem, right beside that spot in the wall, with the short round stick standing upright in it.
-- near the centre (about 53% across), foreground: the shallow scraped hollow under the neem's root, right beside the hole.
+- near the centre (about 53% across), foreground: the shallow scraped hollow under the neem's root, right beside the red brick.
 - near the centre (about 60% across), midground: ONE large old neem tree growing against the foot of the wall, thick gnarled trunk, its crown spreading over the wall top.
 
 LIGHT: one soft, even light, so that every shape can be read; no deep shadow hides anything (this is a reference, not a scene).

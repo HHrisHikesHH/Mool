@@ -19,7 +19,7 @@ def make(w, s):
     A(f'Camera is where the plan puts it: {st["note"]}' + (f'; {s.camera}' if s.camera else ''))
     if s.montage: A('This picture is a montage or a macro without a place: only the blocking text below counts for the layout.')
     pl = w.places.get(st['place'], {})
-    for x in (S.wall_words(st, pl.get('walls')) if d['anchors'] else []): A(f'Wall {x}')
+    for x in (S.wall_words(st, pl.get('walls'), d['fix']) if d['anchors'] else []): A(f'Wall {x}')
     if any(w.anchors[n]['extent'] for n, _ in d['anchors']) and S.aisle_words(st, pl.get('aisle'), pl.get('aisle_ends')): A(S.aisle_words(st, pl['aisle'], pl['aisle_ends']))
     for n, wd in d['anchors']: A(f'{S.where_label(w, n)} is {wd} and looks like this: {S.anchor_look(w.anchors[n], d["fix"])}')
     A('No other wall, opening, tree or building that contradicts this is in frame. Anything unlisted that appears (a second hole, a second gate, a tree on the wrong wall) fails.')

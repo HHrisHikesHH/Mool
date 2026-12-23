@@ -850,7 +850,7 @@ year: 25
 sun: none
 light: the last dusk, almost dark; a little sky left above the wall
 camera: 50mm, eye level
-blocking: an empty yard, the mats rolled away. The teacher, eighty now, alone, has lowered himself on one knee at the foot of the gate wall, one hand flat on the wall to hold himself up; with the fingertips of the other he touches the one smooth red brick as one touches a sleeping child's forehead. The gate is shut. He listens. There is nothing to hear.
+blocking: an empty yard, the mats rolled away. The teacher, eighty now, alone, has lowered himself on one knee at the foot of the gate wall, one hand flat on the wall to hold himself up; with the fingertips of the other he touches the one smooth red brick as one touches a sleeping child's forehead. The attached courtyard picture shows a small white hole there; now that brick fills it and no hole is left anywhere. The gate is shut. He listens. There is nothing to hear.
 beat: Old Vasudatta touches the sealed brick from the inside.
 job: remorse nobody will ever witness; the one thing at a glance is an old hand on a red brick
 at.vasudatta: pos=hole_in+0.5,0.7 pose=on-one-knee,-fingertips-on-the-brick face=hole_in eyes=the-brick age=80

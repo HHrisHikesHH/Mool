@@ -88,7 +88,7 @@ def geography(world, d, fix):
     """The place as this camera sees it, from the plan. Shared with tools/build-sheets.py."""
     L = []; pl = world.places.get(d['station']['place'], {})
     if pl.get('look'): L.append('THE PLACE: ' + cap(pl['look']) + '.')
-    walls = S.wall_words(d['station'], pl.get('walls')) if d['anchors'] else []
+    walls = S.wall_words(d['station'], pl.get('walls'), fix) if d['anchors'] else []
     if walls: L.append('THE WALLS, from left to right (computed): ' + '; '.join(walls) + '.')
     if any(world.anchors[n]['extent'] for n, _ in d['anchors']):
         a = S.aisle_words(d['station'], pl.get('aisle'), pl.get('aisle_ends'))

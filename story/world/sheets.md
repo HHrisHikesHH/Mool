@@ -19,9 +19,10 @@ note: a new name on purpose, so the old sheet cannot be attached by mistake (sca
 ## sheet ref-courtyard
 file: style/prompt-pack/sheets/ep03/ref-courtyard.png
 covers: place:courtyard
-status: missing
+status: approved
 round: 1
 title: The teacher's courtyard, from inside
+made_with: a new chat with style/prompt-pack/layouts/ep03/layout-courtyard.png (tools/make-layout-courtyard.py, drawn from the plan) as Image 1 and the previous failed sheet as Image 2; text alone failed twice
 attach: ref-town2, style-s1
 view: E | the large top view, the full width of the sheet: the whole yard at once
 view: A | lower row, first picture: looking at the platform
@@ -55,7 +56,7 @@ note: scan rows 12-13
 ## sheet ref-gravedog
 file: style/prompt-pack/sheets/ep03/ref-gravedog.png
 covers: gravedog
-status: missing
+status: approved
 round: 1
 title: The dog by the grave (p51 to p59)
 attach: ref-sakshi, style-s1

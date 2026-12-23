@@ -11,7 +11,7 @@ look: a packed-earth lane along the outside of a tall, plain, windowless, plaste
 ## place courtyard
 era: s1
 look: a bare packed-earth yard enclosed by the same tall plain plastered wall; no workshop, no bench, no lac, no tree inside
-wall: -5,0,11,0 | the gate wall (the gate, and low at its foot the hole, are in this wall and in no other)
+wall: -5,0,11,0 | the gate wall (the gate, and low at its foot the hole, are in this wall and in no other) | wallhole=sealed: the gate wall (the gate, and low at its foot the ONE lac-red brick, are in this wall and in no other; there is no hole left in it)
 wall: -5,12,-5,0 | a plain bare side wall with nothing in it and nothing against it
 wall: 11,12,-5,12 | the platform wall, OPPOSITE the gate wall (the low platform stands against its foot; no door, no hole)
 wall: 11,0,11,12 | a plain bare side wall with nothing in it and nothing against it
@@ -75,6 +75,7 @@ place: lane
 u: 4.6
 v: -1.0
 look: the shallow scraped hollow under the neem's root, right beside the hole
+look@wallhole=sealed: the shallow scraped hollow under the neem's root, right beside the red brick
 note: where Sakshi and the pups live
 
 ## anchor grave

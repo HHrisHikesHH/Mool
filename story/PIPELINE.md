@@ -43,7 +43,7 @@
 - `status:` keep (picture stays, still needs QA), edit (one small edit, text in `edit:`), reroll, new. Only reroll and new get a full prompt.
 - `blocking:` what is seen, in plain words. **Never write left or right in it** (E_HANDED); name the place or person instead. `camera:` lens and angle.
 - `head=<anchor|entity>` on an `at.` line when an animal looks back over its body: the marks are then written for the body and the head separately.
-- An enclosed place has `wall: u0,v0,u1,v1 | what it is` lines and an `aisle:`; which wall fills which part of the picture is computed from them.
+- An enclosed place has `wall: u0,v0,u1,v1 | what it is | fixture=state: what it is then` lines and an `aisle:`; which wall fills which part of the picture is computed from them.
 - `montage: yes` (several scenes or a macro: no plan check), `backdrop: blur` (nothing of the place can be read), `source: moon`.
 - `look@30:` in cast.md gives the look from age 30 on; `look@fixture=state:` in a world file gives a place its look in that state; a fixture with `persist: yes` keeps its state across scenes.
 - `event: <agent> <verb> <object> [to=anchor]`: verbs: walks runs steps emerges turns crouches lies rises stands sits (movers); throws drops lifts carries sets plants hands picks lands places (props); opens shuts (fixtures). A prop moves, a pose changes or a door changes state ONLY through an event.
@@ -58,7 +58,9 @@ Sakshi's marks and the side rule are generated from her computed facing; the ext
 
 ## 6. Status (2026-12-23, Ep 3)
 Records for all 60 panels pass the checker. 27 panels are to be generated (25 again, 2 new), 16 get one small edit, 17 are kept. Prompts for all of them are built.
-**Sheets:** `ref-lane` and `ref-hari-pupil` are approved. `ref-courtyard` must be made again from the prompt rebuilt on 2026-12-23 (the first try put the platform on the wrong wall, because the prompt did not name the walls). `ref-gravedog` needs one edit. `ref-lane-after` can be made now. When a sheet passes: put the file in `style/prompt-pack/sheets/ep03/`, set `status: approved` in `sheets.md`, rebuild. Only then generate the panels that attach it.
+**Sheets:** `ref-lane`, `ref-hari-pupil`, `ref-courtyard` and `ref-gravedog` are approved. Only `ref-lane-after` is still to be made.
+**When words are not enough for a layout:** ref-courtyard failed twice from text (the platform kept landing on the wrong wall) and passed on the first try with a flat perspective drawing made from the plan: new chat, `style/prompt-pack/layouts/ep03/layout-courtyard.png` as Image 1 (layout only), the earlier sheet as Image 2. The drawing comes from `tools/make-layout-courtyard.py`. Do the same for any panel whose layout fails twice.
+ When a sheet passes: put the file in `style/prompt-pack/sheets/ep03/`, set `status: approved` in `sheets.md`, rebuild. Only then generate the panels that attach it.
 **No panel has a recorded QA pass yet.** All 60 files in `qa/` are open, the 17 kept pictures included. The kept ones were compared with the plan by eye on 2026-12-23; that look moved p38 and p45 to re-roll and p29, p34, p41 to one edit.
 **Kept with a known small flaw:** p15, fifth evening: both ears look pricked on a very small dog.
 **Reading the percentages:** they are aims. The order from edge to edge, which side a thing is on, what is near and what is far are strict; a landmark up to about 10% off is not a fault. Kept p36 is framed a little closer, so its trunk stands further out than the plan says; its order is right.

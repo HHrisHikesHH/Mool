@@ -36,8 +36,9 @@ def kv(s):
     return d
 
 def parse_wall(s):
-    """'wall: u0,v0,u1,v1 | what it is' -> (four numbers, words)."""
-    a, _, b = s.partition('|'); return [float(x) for x in a.split(',')], b.strip()
+    """'wall: u0,v0,u1,v1 | what it is | fixture=state: what it is in that state' -> (four numbers, words, {'fixture=state': words})."""
+    a, what, *alts = [x.strip() for x in s.split('|')]
+    return [float(x) for x in a.split(',')], what, {k.strip(): v.strip() for k, _, v in (x.partition(':') for x in alts)}
 
 # ---------- world ----------
 class World:
@@ -125,13 +126,13 @@ def where_words(st, p):
     d = 'foreground' if depth < 3 else 'midground' if depth < 8 else 'background'
     return f'{h}, {d}'
 
-def wall_words(st, walls):
+def wall_words(st, walls, fix=None):
     """Which wall of an enclosed place fills which part of the picture, and which way it runs. Computed by looking along every column of the frame."""
     if st.get('overhead') or not walls: return []
     th = math.radians(st['face']); fw = (math.cos(th), math.sin(th)); rt = (math.sin(th), -math.cos(th)); t = math.tan(math.radians(st['fov'])); seen = []
     for c in range(101):
         k = (c / 50 - 1) * t; dx, dy = fw[0] + rt[0] * k, fw[1] + rt[1] * k; hit = None
-        for i, ((u0, v0, u1, v1), what) in enumerate(walls):
+        for i, ((u0, v0, u1, v1), _, _) in enumerate(walls):
             ex, ey = u1 - u0, v1 - v0; den = dx * ey - dy * ex
             if abs(den) < 1e-9: continue
             s = ((u0 - st['u']) * ey - (v0 - st['v']) * ex) / den; q = ((u0 - st['u']) * dy - (v0 - st['v']) * dx) / den
@@ -139,11 +140,12 @@ def wall_words(st, walls):
         if hit is None: continue
         if seen and seen[-1][0] == hit[0]: seen[-1][2] = c; seen[-1][4] = hit[1]
         else: seen.append([hit[0], c, c, hit[1], hit[1]])
+    look = lambda w: next((v for k, v in w[2].items() if (fix or {}).get(k.partition('=')[0]) == k.partition('=')[2]), w[1])
     out = []
     for i, a, b, da, db in seen:
         if b - a < 4: continue
         run = ', running away from us toward the right' if db > 1.6 * da else ', coming toward us as it goes right' if da > 1.6 * db else ''
-        out.append(f'from {"the LEFT edge" if a == 0 else f"about {a}%"} to {"the RIGHT edge" if b == 100 else f"about {b}%"}: {walls[i][1]}{run}')
+        out.append(f'from {"the LEFT edge" if a == 0 else f"about {a}%"} to {"the RIGHT edge" if b == 100 else f"about {b}%"}: {look(walls[i])}{run}')
     return out
 
 def aisle_words(st, aisle, ends):
