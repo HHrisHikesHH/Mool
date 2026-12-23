@@ -73,6 +73,7 @@ def selftest(ep='s1e03'):
       ('p05: a character is on the wrong side of the wall (pupils placed in the lane)', edit('p05', 'at.pupils: pos=mats', 'at.pupils: pos=workshop'), 'E_HIDDEN'),
       ('a typed "on the left" in the blocking text can contradict the plan', edit('p10', 'size: ms', 'size: ms\nblocking: the pupil stands on the left'), 'E_HANDED'),
       ('image check p46: a held thing lies paces away from the hand that holds it', edit('p07', 'at.stick1: pos=workshop+0,-0.7 pose=held carried_by=bhima', 'at.stick1: pos=hole+-2,-3 pose=held carried_by=bhima'), 'E_HELD'),
+      ('someone the camera plainly sees is written off as out of the frame', edit('p10', 'size: ms', 'size: ms\noff.sakshi: outside the frame'), 'E_OFF_VISIBLE'),
       ('scan rows 18/43: the hole turns into a brick with nobody sealing it', edit('p10', 'size: ms', 'size: ms\nstate.wallhole: sealed'), 'E_FIXTURE'),
     ]
     bad = 0

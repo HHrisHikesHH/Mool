@@ -250,14 +250,14 @@ def entity_xy(world, shot, e):
     p = shot.pos.get(e, {}).get('pos')
     return resolve_pos(world, p) if p else None
 
-def visible_entities(world, shot):
+def visible_entities(world, shot, ignore_off=False):
     st = world.stations.get(shot.station)
     if not st: return []
     out = []
     for e in sorted(shot.present):
         xy = entity_xy(world, shot, e)
         thr = world.anchors.get(shot.pos.get(e, {}).get('through', ''))   # seen through an opening (the dog's head in the hole)
-        if xy and e not in shot.off and (shot.montage or (thr and visible(st, (thr['u'], thr['v']), on_wall=True)) or visible(st, xy, world=world)): out.append(e)
+        if xy and (ignore_off or e not in shot.off) and (shot.montage or (thr and visible(st, (thr['u'], thr['v']), on_wall=True)) or visible(st, xy, world=world)): out.append(e)
     return out
 
 def count_figures(world, shot, vis):
@@ -296,8 +296,11 @@ def check(world, shots, strict_captions=True):
         for e in sorted(s.present):
             xy = entity_xy(world, s, e)
             if xy and e not in vis and e not in s.off: E(s, 'E_HIDDEN', f'{e} is present at {s.pos[e]["pos"]} but station {s.station} cannot see it; say off.{e}: <where and why> or change the station')
+        seen = set(visible_entities(world, s, ignore_off=True)) if s.off and not s.montage and not s.blur else set()
         for e, why in s.off.items():
-            if e in vis: E(s, 'E_OFF_VISIBLE', f'{e} is declared off-frame ({why}) but station {s.station} sees it')
+            # a close shot crops what the station could see, so there only 'behind the camera' can be proved wrong; 'hidden: ...' names something the plan does not model (a crowd, a gate leaf)
+            if e in seen and not why.startswith('hidden:') and (s.size not in ('ecu', 'cu', 'mcu', 'ins') or 'behind the camera' in why):
+                E(s, 'E_OFF_VISIBLE', f'{e} is declared off-frame ({why}) but station {s.station} sees it {where_words(st, entity_xy(world, s, e))}; move it, make it part of the picture, or say off.{e}: hidden: <by what>')
         if p:
             # arrivals and exits
             for e in sorted(s.present - p.present):

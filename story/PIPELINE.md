@@ -39,7 +39,7 @@
 - `size:` ecu, cu, mcu, ms, ws. `year:` story year (p03 of Ep 3 = 0). `sun:` east/west/north/south and `light:` words.
 - `at.<who>: pos=<anchor or anchor+du,dv> pose=... face=<anchor|entity|camera|away> eyes=... age=... carried_by=...` (positions are in paces on the plan; v<0 is the lane, v>0 the courtyard).
 - `enter: <who> from=...` / `exit: <who> to=...`: required whenever someone appears or vanishes between panels.
-- `off.<who>: <where they are and why they are out of frame>`: required for anyone present but not visible.
+- `off.<who>: <where they are and why they are out of frame>`: required for anyone present but not visible. If the plan says a medium or wide shot would show them, that is an error (E_OFF_VISIBLE) unless the line starts with `hidden:` and names what hides them (a crowd, a gate leaf).
 - `status:` keep (picture stays, still needs QA), edit (one small edit, text in `edit:`), reroll, new. Only reroll and new get a full prompt.
 - `blocking:` what is seen, in plain words. **Never write left or right in it** (E_HANDED); name the place or person instead. `camera:` lens and angle.
 - `head=<anchor|entity>` on an `at.` line when an animal looks back over its body: the marks are then written for the body and the head separately.

@@ -210,7 +210,9 @@ enter: wanderer from=ghat_top
 event: hari turns
 at.wanderer: pos=step_low+1.2,0.3 pose=sitting,-laughing face=hari eyes=Hari
 at.hari: pos=step_low+0,0.2 pose=standing,-hands-behind-his-back face=wanderer eyes=the-man
-off.sakshi: lying higher up the steps, outside the frame
+event: sakshi walks
+at.sakshi: pos=step_low+4,6 pose=lying face=hari
+off.sakshi: lying on the steps behind the camera
 caption_sha: f7b8c779
 
 ## p14
@@ -501,7 +503,7 @@ blocking: the two men seated close; the test is explained
 beat: He explains the trap he must set, so that the boy can avoid it.
 job: two fathers and one way out; the one thing at a glance is two men not looking at the pot
 edit: Recolour the red cloth on the seat beside the teacher to undyed cream cotton. No red cloth anywhere.
-off.lac_pot: outside the frame
+off.lac_pot: hidden: only the brazier's bowl and flames show at the edge; the pot is lost in them
 caption_sha: 232e3c10
 
 ## p32
