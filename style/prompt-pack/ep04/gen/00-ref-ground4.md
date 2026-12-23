@@ -57,7 +57,7 @@ WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed
 The town's south gate (the two big leaves) is OPEN.
 The small wicket door in the gate is SHUT.
 
-PICTURE 5 (lower row, fourth picture: the SAME view as the third picture, many centuries earlier). The camera is far out on the open ground, long lens, looking WEST: the hut and the smoke at the river bend at the LEFT, open ground, the last house of the lane at the RIGHT.
+PICTURE 5 (lower row, fourth picture: the SAME view as PICTURE 4, many centuries earlier). The camera is far out on the open ground, long lens, looking WEST: the hut and the smoke at the river bend at the LEFT, open ground, the last house of the lane at the RIGHT.
 WHAT STANDS WHERE, from the LEFT edge of the picture to the RIGHT edge (computed from the plan of the place; obey it exactly):
 - left of centre (about 21% across), background: the same river at the same bend, south-west of the lane's end.
 - left of centre (about 23% across), background: a small pyre at the river bend with a thin column of grey smoke rising straight up.

@@ -34,7 +34,7 @@ view: TG | the large picture across the top, the full width of the sheet
 view: OG | lower row, first picture: the gate from the road outside, gate SHUT | sgate=shut
 view: O | lower row, second picture: the burning ground by the water
 view: X | lower row, third picture: far out on the open ground
-view: X0 | lower row, fourth picture: the SAME view as the third picture, many centuries earlier
+view: X0 | lower row, fourth picture: the SAME view as PICTURE 4, many centuries earlier
 extra: Picture 5 is the same ground in an older era: there is NO brick wall and NO gate yet, only the corner of the last house of a village lane where the wall will stand, and ONE reed hut by the river instead of three. The slope and the river bend in picture 5 match picture 4 exactly.
 
 ## sheet ref-gate4

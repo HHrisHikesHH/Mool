@@ -32,7 +32,7 @@ look: a single small room with rough mud walls and a beaten-earth floor: reed sl
 ## place market4
 era: s1-manu
 note: the market street at the centre of town: awnings on poles, stalls of grain and cloth, a water-seller with clay pots; the street runs north-south.
-look: a busy market street of trodden earth with cloth awnings on bamboo poles over low stalls of grain and cloth, low mud-brick shopfronts behind
+look: a market street of trodden earth with cloth awnings on bamboo poles over low stalls of grain and cloth, low mud-brick shopfronts behind
 
 ## place insert4
 era: s1-manu
