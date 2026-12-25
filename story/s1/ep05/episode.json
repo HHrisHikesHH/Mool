@@ -2,121 +2,81 @@
  "id": "s1e05",
  "season": 1,
  "episode": 5,
- "title": "दो तीर",
- "titleEn": "Two Arrows",
+ "title": "किसकी",
+ "titleEn": "Whose",
  "lang": "hi",
- "dates": "मनुस्मृति का समय (ओलिवेल: ईसा की दूसरी-तीसरी सदी); एपिसोड 4 के पाँच बरस बाद, वही क़स्बा",
- "status": "draft-v2-for-review",
+ "dates": "मनुस्मृति का समय (ओलिवेल: ईसा की दूसरी-तीसरी सदी); एपिसोड 4 का वही साल, वही क़स्बा; भिक्षुणी का गीत और मथुरा का लेख कुषाण काल के आसपास",
+ "status": "draft-v3-for-review",
  "sourcesPage": {
   "heading": "स्रोत और टिप्पणियाँ",
   "notes": [
-   "गौरी, रेवती, श्रुतदेव, भवदत्त, तुलसी, माधु, केसी, क़स्बा, खिड़की और सारे संवाद हमारी रचना हैं (invented)। ‘पहली रोटी’, लाख और ‘साक्षी’ पिछले एपिसोडों से आई कथा की डोर हैं, कोई ऐतिहासिक दावा नहीं।",
-   "स्त्रियों के विधान मनुस्मृति के हैं (ब्यूलर, 1886): ब्याह की उम्र 9.94; स्त्री के लिए मंत्र नहीं 9.18; रक्षा और स्वतंत्र न होना 9.3, 5.147–148; पति देवता 5.154; विधवा का कंद-फल, दूसरे पुरुष का नाम तक नहीं, मरने तक संयम 5.157–158; शूद्र को धर्म समझाने वाला नरक में 4.80–81; पत्नी, पुत्र, दास की संपत्ति नहीं 8.416 (पृ. 326)। ये विधान हैं: उनमें लिखा है कि क्या किया जाए, यह नहीं कि किसी घर में कब किया गया। हिंदी भावानुवाद हमारा है।",
-   "गार्गी और मैत्रेयी बृहदारण्यक उपनिषद से हैं (मैक्स मूलर, SBE 15, 1884): जनक की सभा 3.1.1–2 (पृ. 121); गार्गी के प्रश्न और चेतावनी 3.6.1 (पृ. 130–131); ‘दो तीर’ 3.8.1–2 (पृ. 136) और अंत 3.8.12 (पृ. 139); मैत्रेयी 2.4.1–3 (पृ. 108–109)। ग्रंथ गार्गी की चुप्पी का कारण नहीं देता: उसे हार, आदर या चतुराई, अलग-अलग पढ़ा गया है। हम नहीं चुनते।",
-   "द्रौपदी की सभा महाभारत (सभा पर्व) की परंपरा है, इतिहास नहीं। संस्कृत पाठ पुणे के आलोचनात्मक संस्करण (सभापर्व, सं. फ़्रैंकलिन एजर्टन, BORI 1944) से पढ़ा: द्रौपदी का प्रश्न 2.60.7; भीष्म, ‘धर्म की सूक्ष्मता के कारण मैं ठीक उत्तर नहीं दे सकता’ 2.60.40; विकर्ण 2.61.12–24 और राजाओं की चुप्पी 2.61.17; कर्ण, ‘तीन के पास धन नहीं: दास, शिष्य और अस्वतंत्र स्त्री’ 2.63.1। अंग्रेज़ी में गांगुली का अनुवाद (1883–96, प्रचलित पाठ) Sections LXVI–LXX, पृ. 126–137; वहाँ कर्ण की सूची ‘slave, son, wife’ है। सीता और ऋग्वेद 8.33.17 इस कथा में नहीं लिए गए।",
-   "आंबेडकर, ‘Castes in India’ (1916), Writings and Speeches खंड 1, पृ. 11: बंद जाति के सामने पति खो चुकी स्त्री के लिए दो ‘उपाय’, चिता पर जलाना या उम्र भर का वैधव्य। यह उनका तर्क है कि जाति अपने भीतर ब्याह से कैसे बँधी रहती है; कथा का ‘हिसाब’ उसी तर्क पर बना है और उसी नाम से बताया गया है। कथा में किसी को जलाया नहीं जाता।",
-   "आंबेडकर, खंड 3, पृ. 431–432 (‘Woman and the Counter-Revolution’): स्त्रियों से वेद का अधिकार लिया गया; और गार्गी, मैत्रेयी जैसे संवाद ‘मनु से पहले’ स्त्रियों की विद्या का प्रमाण हैं। यह उनका पढ़ना है। उनकी सूची में शंकराचार्य-विद्याधरी भी है, जो मनु के बहुत बाद के हैं, इसलिए हम केवल गार्गी और मैत्रेयी लेते हैं। आंबेडकर 8.416 को ‘IX. 416’ छापते हैं; ब्यूलर में यह 8.416 है, और हम वही देते हैं।",
-   "मनुस्मृति की तारीख़: ओलिवेल ईसा की दूसरी-तीसरी सदी रखते हैं; बाबासाहेब ने इसे 185 ई.पू. के बाद का माना (खंड 3, पृ. 240)। तारीख़ का पूरा नोट एपिसोड 4 में है।"
+   "रेवती, सोमदत्त, श्रुतदेव, भवदत्त, सुभद्रा, भिक्षुणी, तुलसी, गौरी, केसी, मधु, घर, क़स्बा और सारे संवाद हमारी रचना हैं (invented)। तुलसी, गौरी, केसी और साक्षी एपिसोड 4 से आई कथा की डोर हैं, कोई ऐतिहासिक दावा नहीं।",
+   "घर में सुनाई गई पंक्तियाँ मनुस्मृति की हैं (ब्यूलर, ‘The Laws of Manu’, ऑक्सफ़र्ड 1886): 9.94 बारह की कन्या से तीस का वर; 2.67 विवाह ही स्त्री का संस्कार; 5.147 और 5.148 और 9.3 स्त्री कभी स्वतंत्र नहीं; 5.154 पति देवता; 5.157–158 विधवा के लिए कंद-फल और संयम (‘at her pleasure’); 9.18 स्त्रियों के लिए मंत्र नहीं; 5.89–90 पाखंडी पंथ की स्त्रियों को जलांजलि नहीं; 11.183–184 बहिष्कृत के लिए जल की क्रिया और दासी का पाँव से घड़ा उलटना; 5.92 द्विजों के शव किस फाटक से। हिंदी भावानुवाद हमारे हैं।",
+   "उलटे घड़े की क्रिया मनुस्मृति में बहिष्कृत (पतित) के लिए है। उसका एक विधवा पर, जो भिक्षुणी के साथ जाना चाहती है, लगाया जाना हमारी रचना है। मनुस्मृति में विधवा को जलाने का विधान हमें नहीं मिलता; बाबासाहेब का हिसाब (‘Castes in India’, 1916, Writings and Speeches खंड 1, पृ. 11) उनकी अपनी पढ़त है, मनु का पाठ नहीं।",
+   "द्रौपदी का प्रश्न और ‘धर्म सूक्ष्म है’ महाभारत सभापर्व 2.60 (संशोधित संस्करण, एडगर्टन 1944; गंगुली अनुवाद, सेक्शन LXVI, पृ. 126, 129) से हैं: यह परंपरा की कथा है। गार्गी का प्रसंग बृहदारण्यक उपनिषद् III.6.1 और III.8.1–2 (मैक्स मूलर, SBE 15, 1884, पृ. 130–131, 136) से है। बाबासाहेब ने खंड 3, पृ. 431–432 पर स्त्रियों की स्वतंत्रता और गार्गी-मैत्रेयी की बात रखी है; वह उनकी पढ़त है।",
+   "भिक्षुणी का गीत थेरीगाथा 1.11 (मुत्ता) से है। मथुरा के कुषाण-कालीन लेख में भिक्षुणी बुद्धमित्रा का नाम ‘त्रिपिटक जानने वाली’ है (Epigraphia Indica खंड 8, 1905–06, पृ. 182); हम उस लेख के साल को ईस्वी में नहीं बदलते। भिक्षुणियों का माँ-बाप या पति की अनुमति वाला नियम भिक्खुनी पाचित्तिय 80 में है।",
+   "कबीर की पंक्तियाँ श्री गुरु ग्रंथ साहिब, अंग 324 में हैं; उनके सटीक साल परंपरा के हैं, इसलिए हम केवल ‘हज़ार बरस से भी बाद’ कहते हैं। ‘Some closed the door: others found it closed against them’ बाबासाहेब की 1917 की ‘Castes in India’ (Indian Antiquary XLVI, पृ. 91) में है।",
+   "उमा चक्रवर्ती (EPW 28(14), 1993, पृ. 579) का तर्क है कि ब्राह्मणवादी पितृसत्ता में जाति की शुद्धता स्त्री की शुद्धता पर टिकी है। यह उनकी पढ़त है।"
   ],
   "refs": [
    {
     "id": "manu-buhler1886",
-    "loc": "IX.94 (‘A man, aged thirty years, shall marry a maiden of twelve...’)",
-    "url": "https://sacred-texts.com/hin/manu/manu09.htm"
-   },
-   {
-    "id": "manu-buhler1886",
-    "loc": "IX.18 (‘For women no (sacramental) rite (is performed) with sacred texts’)",
-    "url": "https://sacred-texts.com/hin/manu/manu09.htm"
-   },
-   {
-    "id": "manu-buhler1886",
-    "loc": "IX.3 (‘Her father protects (her) in childhood...’); V.147–148",
-    "url": "https://sacred-texts.com/hin/manu/manu09.htm"
-   },
-   {
-    "id": "manu-buhler1886",
-    "loc": "V.154 (‘a husband must be constantly worshipped as a god by a faithful wife’)",
-    "url": "https://sacred-texts.com/hin/manu/manu05.htm"
-   },
-   {
-    "id": "manu-buhler1886",
-    "loc": "V.157–158 (‘let her emaciate her body by (living on) pure flowers, roots, and fruit’; ‘she must never even mention the name of another man’; ‘Until death let her be patient’)",
-    "url": "https://sacred-texts.com/hin/manu/manu05.htm"
-   },
-   {
-    "id": "manu-buhler1886",
-    "loc": "IV.80–81 (‘he who explains the sacred law (to a Sudra)... will sink together with that (man) into the hell (called) Asamvrita’)",
-    "url": "https://sacred-texts.com/hin/manu/manu04.htm"
-   },
-   {
-    "id": "manu-buhler1886",
-    "loc": "VIII.416 (‘A wife, a son, and a slave, these three are declared to have no property’), पृ. 326",
-    "url": "https://sacred-texts.com/hin/manu/manu08.htm"
-   },
-   {
-    "id": "bu-muller1884",
-    "loc": "बृहदारण्यक III, 1, 1–2 (जनक की हज़ार गायें, ‘Drive them away, my dear’), पृ. 121",
-    "url": "https://sacred-texts.com/hin/sbe15/sbe15064.htm"
-   },
-   {
-    "id": "bu-muller1884",
-    "loc": "बृहदारण्यक III, 6, 1 (‘Do not ask too much, lest thy head should fall off’; ‘After that Gârgî Vâkaknavî held her peace’), पृ. 130–131",
-    "url": "https://sacred-texts.com/hin/sbe15/sbe15069.htm"
-   },
-   {
-    "id": "bu-muller1884",
-    "loc": "बृहदारण्यक III, 8, 1–2 (‘I shall ask him two questions’; योद्धा-पुत्र और ‘two pointed foe-piercing arrows’), पृ. 136; III, 8, 12 (‘you may consider it a great thing, if you get off by bowing before him’; ‘held her peace’), पृ. 139",
-    "url": "https://sacred-texts.com/hin/sbe15/sbe15071.htm"
-   },
-   {
-    "id": "bu-muller1884",
-    "loc": "बृहदारण्यक II, 4, 1–3 (‘if this whole earth, full of wealth, belonged to me’; ‘What should I do with that by which I do not become immortal?’), पृ. 108–109",
-    "url": "https://sacred-texts.com/hin/sbe15/sbe15061.htm"
+    "loc": "II.67; V.89–90; V.92; V.147–148; V.154; V.157–158; IX.3; IX.18; IX.94; XI.183–184",
+    "url": "https://sacred-texts.com/hin/manu.htm"
    },
    {
     "id": "mbh-ce-sabha",
-    "loc": "2.60.7 (‘किं नु पूर्वं पराजैषीर् आत्मानं मां नु भारत’), 2.60.22 (दुःशासन ‘जग्राह केशेषु’), 2.60.40 (भीष्म: ‘न धर्मसौक्ष्म्यात् सुभगे विवेक्तुं शक्नोमि ते प्रश्नम् इमं यथावत्’)",
-    "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
-   },
-   {
-    "id": "mbh-ce-sabha",
-    "loc": "2.61.12 (विकर्ण बोलता है), 2.61.17 (राजा ‘साधु या असाधु’ कुछ नहीं बोले), 2.61.23–24 (‘जितेन पूर्वं चानेन पाण्डवेन कृतः पणः’; ‘मन्ये न विजिताम् इमाम्’), 2.61.26 (कर्ण क्रोध में)",
-    "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
-   },
-   {
-    "id": "mbh-ce-sabha",
-    "loc": "2.63.1 (कर्ण: ‘त्रयः किलेमे अधना भवन्ति दासः शिष्यश् चास्वतन्त्रा च नारी’)",
-    "url": "https://sanskritdocuments.org/mirrors/mahabharata/mahabharata-bori.html"
+    "loc": "2.60.7, 2.60.22, 2.60.40"
    },
    {
     "id": "mbh-ganguli",
-    "loc": "सभा पर्व, Section LXVI: ‘whom he hath lost first, himself, or me’ (पृ. 126), ‘seized the queen by her locks’ (पृ. 128), ‘morality is subtle’ (पृ. 129)",
-    "url": "https://sacred-texts.com/hin/m02/m02066.htm"
+    "loc": "Sabha Parva, सेक्शन LXVI, पृ. 126–129"
    },
    {
-    "id": "mbh-ganguli",
-    "loc": "सभा पर्व, Section LXVII (पृ. 130–135): विकर्ण, ‘having first lost himself offered her as a stake… I regard Draupadi as not won’; राजा चुप; कर्ण की फटकार",
-    "url": "https://sacred-texts.com/hin/m02/m02067.htm"
-   },
-   {
-    "id": "mbh-ganguli",
-    "loc": "सभा पर्व, Section LXX, पृ. 137: ‘the slave, the son, and the wife are always dependent. They cannot earn wealth, for whatever they earn belongeth to their master’",
-    "url": "https://sacred-texts.com/hin/m02/m02070.htm"
-   },
-   {
-    "id": "chakravarti1993",
-    "loc": "पृ. 579: ‘The purity of women has a centrality in brahmanical patriarchy, as we shall see, because the purity of caste is contingent upon it.’"
+    "id": "bu-muller1884",
+    "loc": "बृहदारण्यक III.6.1, पृ. 130–131; III.8.1–2, पृ. 136"
    },
    {
     "id": "baws1",
-    "loc": "Castes in India (1916), पृ. 11: ‘First: burn her on the funeral pyre of her deceased husband and get rid of her.’ / ‘The second remedy is to enforce widowhood on her for the rest of her life.’"
+    "loc": "‘Castes in India’, पृ. 11"
    },
    {
     "id": "baws3",
-    "loc": "Revolution and Counter-Revolution, ‘Woman and the Counter-Revolution’, पृ. 431 (‘Women have no knowledge of religion because they have no right to know the Vedas’) और पृ. 432 (गार्गी, मैत्रेयी: ‘Indian women in pre-Manu's time could rise to the highest pinnacle of learning and education’)"
+    "loc": "‘Woman and the Counter-Revolution’, पृ. 431–432"
+   },
+   {
+    "id": "chakravarti1993",
+    "loc": "पृ. 579"
+   },
+   {
+    "id": "thig-thanissaro",
+    "loc": "थेरीगाथा 1.11",
+    "url": "https://www.accesstoinsight.org/tipitaka/kn/thig/thig.01.00x.than.html"
+   },
+   {
+    "id": "ei8",
+    "loc": "Epigraphia Indica VIII, पृ. 182"
+   },
+   {
+    "id": "bhikkhuni-pati-thanissaro",
+    "loc": "पाचित्तिय 80",
+    "url": "https://www.accesstoinsight.org/tipitaka/vin/sv/bhikkhuni-pati"
+   },
+   {
+    "id": "sggs-kabir",
+    "loc": "अंग 324, राग गौड़ी, कबीर"
+   },
+   {
+    "id": "ambedkar-castes1917",
+    "loc": "Indian Antiquary XLVI (मई 1917), पृ. 91",
+    "url": "https://www.gutenberg.org/ebooks/63231"
    }
   ]
  },
- "sourcesAudited": true
+ "sourcesAudited": true,
+ "world": [
+  "story/s1/ep04/world",
+  "story/s1/ep05/world"
+ ],
+ "strict_framing": true
 }

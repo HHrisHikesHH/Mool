@@ -312,3 +312,16 @@ Duplicates of p01 and p07 were in the folder; the versions already in the app st
 | [s1e03-p03](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/app/public/art/s1e03/p03.webp) ([prompt](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p03.md)) | EDIT | Hari peeps where the hole is not | Edit: "Edit this image. Keep the lane, the wall, the gate, the neem, the workshop, Sakshi with her four pups and the dawn light exactly. Change only Hari: he lies on his belly with his head right at the single small dark fist-sized hole at the foot of the wall, touching the neem's left root, between the neem and the gate; one eye an inch from the opening, looking in, one hand flat in the dust beside it. His face must be AT the hole, not on bare wall beside it. Do not add a second hole. Change nothing else." |
 | [s1e03-p04](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/app/public/art/s1e03/p04.webp) ([prompt](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p04.md)) | REPLACE | The current picture is an ear-to-wall hearing picture on a bark-like surface with a perfectly round knothole; inconsistent with p03's peeping | Re-roll from the new s1e03-p04.md |
 | [s1e03-p05](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/app/public/art/s1e03/p05.webp) ([prompt](https://github.com/HHrisHikesHH/Mool/raw/ep3-hole-sequence/style/prompt-pack/ep03/s1e03-p05.md)) | FAIL (user review) | Cave-like opening, eye-level view looking at the far wall, no gate at the left edge, fewer than fifteen boys, neem foliage inside | Re-roll from the updated s1e03-p05.md |
+
+### Ep 3, plan-based review of all 60 pictures (2026-12-23)
+The live list is generated: [`style/prompt-pack/ep03/README.md`](../../style/prompt-pack/ep03/README.md). It replaces every open Ep 3 row above. Newly found among the pictures that were going to stay:
+
+| Id | Verdict | Problem |
+|---|---|---|
+| s1e03-p38 | RE-ROLL | Sixteen pupils with full hair instead of fifteen with shaved heads and topknots; the sticks are as long as planks |
+| s1e03-p45 | RE-ROLL | Teacher and boy have swapped sides against p44 (same camera) |
+| s1e03-p29 | ONE EDIT | The dog faces right but her near front foot is the pale one |
+| s1e03-p34 | ONE EDIT | Bhima has lost his headband |
+| s1e03-p41 | ONE EDIT | Orange-red flames; red is for lac only |
+
+**2026-12-25:** all Ep 3 rows above are closed. All 60 Ep 3 pictures passed QA and are in the app (`story/s1/ep03/versions.md`).

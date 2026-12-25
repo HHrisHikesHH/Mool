@@ -1,12 +1,18 @@
 #!/usr/bin/env python3
 """Gate for tools/ingest-art.py. Usage: ingest-gate.py <ep e.g. s1e03> <panel e.g. p09> <png file> [--replace "reason"] [--strict]
 A panel that has a shot record may be ingested only if: its QA file says 'verdict: pass', has no open or failed line, and records this exact file's sha1.
-It also logs the version in story/s1/epNN/versions.md and refuses to replace a live image unless --replace "reason" is given.
+It also logs the version in story/s1/epNN/versions.md, sets the record's status to live, and refuses to replace a live image unless --replace "reason" is given.
 Panels without a record (episodes not yet converted) pass with a warning, or fail with --strict."""
 import hashlib, re, sys, datetime
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import shotlib as S, shotcheck as C
+
+def mark_live(sp, pid):
+    """The record says so itself, so no list can go on asking for a finished picture. The used-up edit text goes with it (git keeps it)."""
+    t = sp.read_text(encoding='utf-8'); m = re.search(r'## %s\n.*?(?=\n## |\Z)' % re.escape(pid), t, re.S); b = re.sub(r'^edit: .*\n?', '', m.group(0), flags=re.M)
+    b = re.sub(r'^status: .*$', 'status: live', b, flags=re.M) if re.search(r'^status:', b, re.M) else b.replace('\n', '\nstatus: live\n', 1)
+    sp.write_text(t[:m.start()] + b + t[m.end():], encoding='utf-8')
 
 def main():
     a = sys.argv[1:]; replace = None
@@ -15,7 +21,7 @@ def main():
     ep, pid, f = a[0], a[1], Path(a[2]); sp, pp = C.paths(ep)
     if not sp.exists():
         print(f'gate: {ep} has no shots.md (legacy episode): not gated'); return 0
-    w = S.World(); shots = {s.id: s for s in S.load_episode(w, sp, pp)}
+    w = C.world(ep); shots = {s.id: s for s in S.load_episode(w, sp, pp)}
     sha = hashlib.sha1(f.read_bytes()).hexdigest()
     if pid not in shots:
         print(f'gate: {pid} has no shot record yet: {"REFUSED (--strict)" if strict else "passing with a warning; write the record, run shotcheck and QA"}'); return 1 if strict else 0
@@ -34,5 +40,6 @@ def main():
     n = 1 + sum(1 for r in rows if r.startswith(f'| {pid} |'))
     for i in live: rows[i] = rows[i].replace('| live |', '| superseded |')
     rows.append(f'| {pid} | v{n} | {sha} | {datetime.date.today()} | live | {replace or "first approved image"} |')
-    vf.write_text('\n'.join(rows) + '\n', encoding='utf-8'); print(f'gate OK: {pid} v{n} logged'); return 0
+    vf.write_text('\n'.join(rows) + '\n', encoding='utf-8')
+    mark_live(sp, pid); print(f'gate OK: {pid} v{n} logged'); return 0
 sys.exit(main())

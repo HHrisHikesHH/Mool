@@ -60,7 +60,7 @@
   "url": "https://gutenberg.org/files/34125/34125-h/34125-h.htm"
  },
  "manu-buhler1886": {
-  "citation": "G. Bühler (tr.), The Laws of Manu (Sacred Books of the East 25, Oxford: Clarendon Press, 1886): VIII.270–272 p. 302; VIII.413–416 p. 326; X.51–54 p. 414 (pages as printed; page numbers cross-checked in the BAWS research thread, 2026-12-13; verse wording read on sacred-texts.com, which reproduces this translation)",
+  "citation": "G. Bühler (tr.), The Laws of Manu (Sacred Books of the East 25, Oxford: Clarendon Press, 1886): VIII.270–272 p. 302; VIII.413–416 p. 326; X.51–54 p. 414; also cited by verse: V.85, V.92, VIII.20, X.55, X.129 ; II.67, V.89–90, V.147–148, V.154, V.157–158, IX.3, IX.18, IX.94, XI.183–184 (verse wording read on sacred-texts.com) (pages as printed; page numbers cross-checked in the BAWS research thread, 2026-12-13; verse wording read on sacred-texts.com, which reproduces this translation)",
   "kind": "primary-translation",
   "status": "read-cited-pages",
   "url": "https://sacred-texts.com/hin/manu.htm"
@@ -179,6 +179,41 @@
   "citation": "Kisari Mohan Ganguli (tr.), The Mahabharata of Krishna-Dwaipayana Vyasa, Book 12: Santi Parva (Rajadharmanusasana Parva), Section XXXIX, p. 82 (Calcutta: Bharata Press 1883-1896); Sanskrit 12.39.22-36; translation of the vulgate text",
   "kind": "primary-translation",
   "url": "https://sacred-texts.com/book/the-mahabharata-book-12-santi-parva/section-xxxix",
+  "status": "read-cited-pages"
+ },
+ "baws12": {
+  "citation": "Dr. Babasaheb Ambedkar: Writings and Speeches, Vol. 12 (Education Department, Govt. of Maharashtra, 1st ed. 1993; reprinted by Dr. Ambedkar Foundation 2014/2020): 'Waiting for a Visa', p. 663",
+  "kind": "scholarly-primary-author",
+  "url": "https://drambedkarwritings.gov.in/",
+  "status": "read-cited-pages"
+ },
+ "thig-thanissaro": {
+  "citation": "Therīgāthā 1.11 (Muttā): Pali ed. H. Oldenberg and R. Pischel (Pali Text Society, London 1883); tr. Ṭhānissaro Bhikkhu (1994), accesstoinsight.org",
+  "kind": "primary-translation",
+  "url": "https://www.accesstoinsight.org/tipitaka/kn/thig/thig.01.00x.than.html",
+  "status": "read-cited-pages"
+ },
+ "ei8": {
+  "citation": "Epigraphia Indica, vol. VIII (1905–06), ed. E. Hultzsch (Calcutta: Superintendent, Government Printing): Mathura Bodhisattva-image inscription of the year 33 (Huviṣka), p. 182 (the nun Buddhamitrā 'who knows the Tripiṭaka')",
+  "kind": "inscription",
+  "status": "read-cited-pages"
+ },
+ "bhikkhuni-pati-thanissaro": {
+  "citation": "Bhikkhunī Pāṭimokkha, Pācittiya 80, tr. Ṭhānissaro Bhikkhu, accesstoinsight.org (cross-reference Mahāvagga I.54.6)",
+  "kind": "primary-translation",
+  "url": "https://www.accesstoinsight.org/tipitaka/vin/sv/bhikkhuni-pati",
+  "status": "read-cited-pages"
+ },
+ "sggs-kabir": {
+  "citation": "Śrī Guru Granth Sāhib (standard 1,430-page recension), Ang 324, Rāg Gauṛī, Kabīr, shabad 7",
+  "kind": "primary-text",
+  "url": "https://www.srigurugranthsahib.org/",
+  "status": "read-cited-pages"
+ },
+ "ambedkar-castes1917": {
+  "citation": "B. R. Ambedkar, 'Castes in India: Their Mechanism, Genesis and Development', The Indian Antiquary XLVI (May 1917), pp. 81–95; cited p. 91 (Project Gutenberg #63231 keeps the original page markers)",
+  "kind": "scholarly-primary-author",
+  "url": "https://www.gutenberg.org/ebooks/63231",
   "status": "read-cited-pages"
  }
 }

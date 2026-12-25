@@ -5,6 +5,8 @@ the Hindi pages.json, episode.json, images.json. Single source of truth for Ep 3
 Plan: story/s1/ep03/PLAN-v4.md.  Run:  python3 tools/build-ep03v4-pack.py
 WARNING: it rewrites pages.json / images.json / the prompt folder. Do NOT run it after panels are ingested or after hand-edits to the text.
 """
+import sys as _sys
+if '--legacy' not in _sys.argv: _sys.exit('Superseded: Ep 3 prompts are built from story/world and shots.md (see story/PIPELINE.md). This script would overwrite pages.json.')
 import importlib.util
 import json
 import shutil
