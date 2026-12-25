@@ -189,7 +189,7 @@ h1, h2, h3 { font-family: var(--f-disp); font-weight: 400; line-height: 1.3; mar
 .cap.v-record { font-style: italic; } .cap.v-refrain, .cap.v-chant { font-family: var(--f-disp); font-weight: 700; text-align: center; }
 [data-season="4"] .cap { border-bottom: 0; }
 .bubs { position: absolute; left: 3.2cqw; right: 3.2cqw; top: 9cqh; display: flex; flex-direction: column; gap: 1.8cqh; z-index: 2; pointer-events: none; }
-.bub { position: relative; margin: 0; max-width: 40cqw; padding: .4em 1em .5em; background: var(--bub-bg); color: var(--bub-ink); border: var(--bub-bd); border-radius: var(--bub-r); font-family: var(--f-speech); font-size: .86em; line-height: 1.4; text-align: center; box-shadow: 2px 3px 0 rgba(0,0,0,.35); animation: popin .5s both; animation-delay: var(--d, 0s); }
+.bub { position: relative; margin: 0; max-width: 40cqw; padding: .5em 2em .7em; background: var(--bub-bg); color: var(--bub-ink); border: var(--bub-bd); border-radius: var(--bub-r); font-family: var(--f-speech); font-size: .86em; line-height: 1.4; text-align: center; box-shadow: 2px 3px 0 rgba(0,0,0,.35); animation: popin .5s both; animation-delay: var(--d, 0s); }
 .bub b { display: block; font: 700 .6em/1.2 var(--f-disp); letter-spacing: .06em; color: var(--bub-who); }
 .bub.br { align-self: flex-end; } .bub.bl { align-self: flex-start; }
 .bub::after { content: ''; position: absolute; bottom: -.5em; width: .8em; height: .8em; background: var(--bub-bg); border: var(--bub-bd); border-top: 0; border-left: 0; transform: rotate(45deg) skew(8deg, 8deg); }

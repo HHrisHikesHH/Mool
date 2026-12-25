@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { SOURCES, epsOf, type Ep, type Page, type SourceRef } from './content';
-import { Panel, isSilent, usePanelWindow } from './Panel';
+import { Panel, isBlackSilence, usePanelWindow } from './Panel';
 import { Sheet } from './Sheet';
 import { Overlay } from './Overlay';
 import { SizeControl } from './SizeControl';
@@ -32,11 +32,11 @@ export function Reader({ ep, theme, preview }: { ep: Ep; theme: number; preview?
     addEventListener('keydown', f); return () => removeEventListener('keydown', f);
   }, [to, i, sheet]);
   void posKey;
-  usePanelWindow(ep.artDir, ep.pages, i, preview);
+  usePanelWindow(ep.artDir, ep.pages, ep.images, i, preview);
 
   const nextEp = epsOf(ep.season).find((e) => e.episode === ep.episode + 1);
   const meta = page ? ep.images[page.image] : undefined;
-  const silent = page ? isSilent(page) : false;
+  const silent = page ? isBlackSilence(page, meta) : false;
 
   // Press and hold (mouse or touch) hides captions and bubbles so the painting shows clean; release brings them back.
   const [hidden, setHidden] = useState(false);
