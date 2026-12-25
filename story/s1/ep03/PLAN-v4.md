@@ -1,5 +1,7 @@
 # Ep 3 plan v4: The Leftover Sound (for approval, nothing written yet)
 
+> **2026-12-25:** the captions of p07, p10, p14, p27, p51, p53, p54 and p56 to p59 were changed after the critic's read. `pages.json` is the text; the reasons are in `THINKING.md`. The words below are the plan as approved earlier.
+
 Status: Opus story plan, 2026-12-15. Supersedes `PLAN-v3.md` (the user found v3 better but not yet worthy of the vision in `HANDOFF.md` §1). After approval a Sonnet session writes the Hindi **from this file only**; the lines marked **LOCKED** are final and must be used word for word. Images come after the text is approved.
 
 Title (recommended): **बची हुई आवाज़ / The Leftover Sound**. Alternatives: **जूठन**, **कान, ज़ुबान, देह**.

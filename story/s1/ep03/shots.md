@@ -106,7 +106,7 @@ job: pride of skill; the one thing at a glance is a pair of hands that know thei
 at.bhima: pos=brazier+-0.8,0.3 pose=carving,-only-his-hands-in-frame face=stick1
 at.stick1: pos=brazier+-0.6,0.2 pose=held carried_by=bhima
 at.clay_cart: pos=shelf pose=standing
-caption_sha: fbea68e5
+caption_sha: e9e75fd9
 
 ## p08
 scene: new
@@ -161,7 +161,7 @@ at.stick1: pos=hole+-0.8,-1.0 pose=lying
 at.pupil1: pos=gate+1.4,-1.2 pose=standing,-one-stiff-arm-pointing face=hari eyes=Hari
 at.hari: pos=hole+0,-0.5 pose=sitting-on-the-ground,-back-to-the-wall,-knees-drawn-up face=camera eyes=the-stick
 at.sakshi: pose=standing,-hackles-rising face=pupil1
-caption_sha: 9521ac2b
+caption_sha: e9bccc2a
 
 ## p11
 status: live
@@ -226,7 +226,7 @@ event: sakshi steps
 at.wanderer: pos=mud+0.6,0 pose=kneeling face=hari eyes=the-hands
 at.hari: pos=mud+0,-0.3 pose=kneeling face=wanderer eyes=the-hands
 at.sakshi: pos=mud+1.4,0.3 pose=lying face=hari
-caption_sha: aa1e7a2c
+caption_sha: 2228529f
 
 ## p15
 scene: new
@@ -426,7 +426,7 @@ station: S
 size: cu
 camera: 85mm, eye level
 blocking: Radha holds Hari against her too hard, her eyes wide over his head
-beat: Radha holds him too hard: what is theirs is theirs. It is written.
+beat: Radha holds him too hard: what is theirs is theirs. So it has been said.
 job: love that has learned fear; the one thing at a glance is the grip of her arms
 enter: hari from=house
 event: radha steps
@@ -434,7 +434,7 @@ at.radha: pos=brazier+-0.8,-0.6 pose=kneeling,-holding-the-boy face=hari eyes=no
 at.hari: pos=brazier+-0.9,-0.5 pose=held-against-her-shoulder face=radha age=11
 off.bhima: at the brazier, outside the frame
 off.lac_pot: outside the frame
-caption_sha: e50708c8
+caption_sha: 5d911cda
 
 ## p28
 status: live
@@ -827,7 +827,7 @@ at.hari: pos=workshop+1.4,0.3 pose=standing-at-the-brazier,-back-turned face=wor
 at.lac_pot: pos=workshop+0.8,0.1 pose=standing
 at.gravestick: pos=grave pose=standing
 at.gravedog: pos=grave+-0.7,-0.5 pose=lying face=hari
-caption_sha: 2593276b
+caption_sha: 36eb07a2
 
 ## p52
 scene: new
@@ -860,7 +860,7 @@ at.hari_son: pos=workshop+1.8,0.8 pose=sitting-on-the-step,-turning-the-leaf fac
 at.palmleaf: pos=workshop+2.1,1.1 pose=held carried_by=hari_son
 at.gravestick: pos=grave pose=standing
 at.gravedog: pos=grave+-0.7,-0.5 pose=lying-asleep face=hari_son
-caption_sha: 5a4af8b7
+caption_sha: 71fa5231
 
 ## p54
 scene: new
@@ -880,7 +880,7 @@ at.palmleaf: pos=workshop+1.6,2.7 pose=held carried_by=creditor
 at.grandson: pos=workshop+2.5,2.8 pose=standing,-hands-behind-his-back,-head-down face=creditor eyes=the-ground age=20
 at.gravestick: pos=grave pose=standing
 at.gravedog: pos=grave+-0.7,-0.5 pose=lying face=creditor
-caption_sha: 2aab254c
+caption_sha: 287c04b1
 
 ## p55
 scene: new
@@ -909,13 +909,13 @@ sun: west
 light: gold dusk, the wall glowing
 camera: 35mm, lower than usual, at the child's height
 blocking: old Hari sits on the workshop step, hands hanging between his knees. His granddaughter stands beside him, one hand on his shoulder, the other arm stretched out and sloping DOWN, her finger in line with the red brick at the foot of the wall across the lane; she is looking at the wall, he is looking at HER, and for the first time in the story of his grown life his face has opened a little.
-beat: The girl asks why they do not go over there. Ask who wrote it, he says.
+beat: The girl asks why they do not go over there. Ask who said it, he says.
 job: a spark after a long dark; the one thing at a glance is a child's arm pointing at the wall
 at.hari: pos=workshop+2.0,0.8 pose=sitting-on-the-step face=granddaughter eyes=the-girl age=70
 at.granddaughter: pos=workshop+2.6,1.4 pose=standing,-one-arm-pointing-across-the-lane face=hole eyes=the-brick age=7
 at.gravestick: pos=grave pose=standing
 at.gravedog: pos=grave+-0.7,-0.5 pose=lying,-head-up face=granddaughter
-caption_sha: 9f5de7f3
+caption_sha: a22d65a7
 
 ## p57
 scene: new
@@ -929,7 +929,7 @@ camera: 85mm, only a hand
 blocking: a scribe's hand copying a palm-leaf
 beat: The rule was copied, again and again.
 job: cold clarity; the one thing at a glance is a hand that copies
-caption_sha: 961e43d9
+caption_sha: 1627f0e3
 
 ## p58
 scene: new
@@ -941,12 +941,12 @@ sun: west
 light: late side light
 camera: 100mm
 blocking: the red brick in the plaster, grass at its foot, the neem's root at the edge
-beat: The brick.
-job: silence; the one thing at a glance is one red brick
+beat: The brick, and the one plain fact: no record shows the lac was ever poured.
+job: a cold fact said quietly; the one thing at a glance is one red brick
 note: the grave and its stick are behind the camera here
 off.gravestick: behind the camera
 at.gravestick: pos=grave+-0.4,-0.6 pose=standing
-caption_sha: 97d170e1
+caption_sha: 8e6e004a
 
 ## p59
 scene: new
@@ -962,7 +962,7 @@ beat: The same lane, at dusk, and the question is handed to the reader.
 job: grief that stands up; the one thing at a glance is a small red brick that still burns
 at.gravestick: pos=grave pose=standing
 at.gravedog: pos=grave+-0.7,-0.5 pose=lying,-head-up face=camera
-caption_sha: ecd08b88
+caption_sha: 8967a687
 
 ## p60
 scene: new

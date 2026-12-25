@@ -85,7 +85,7 @@ At dawn Punna stacks the pyre with Madhu's wood. The son gives the fire: the sti
 | Ep 3 fact | Where in Ep 3 | Used in Ep 4 |
 |---|---|---|
 | Hari is 70 and his granddaughter 7 in the same year | `CONTINUITY.md` years table; p56 | Prologue p01-p05 happens that year, at dusk |
-| The granddaughter asked "लिखा है क्या?" and was told "पूछ, किसने लिखा" | p56 (L) | She asks the boy "किसने कहा?" (p04). Nothing has been written about him yet; she asks who *said* |
+| The granddaughter asked "कहा गया है क्या?" and was told "पूछ, किसने कहा" | p56 (L) | She asks the boy the same question, "किसने कहा?" (p04) |
 | The last panel: a thin young female dog, LEFT ear folded, at the bend of the lane, walks toward far smoke | p60 text and image | p01 continues p60's frame; same dog |
 | The lane: workshop LEFT, teacher's wall RIGHT, neem, glossy red lac brick flush in the wall, short śamyā upright on the grave under the neem; the river lies at the lane's FAR end | `CONTINUITY.md`; p47 (she runs down the lane toward the river at its far end); scan rows 17, 18, 42, 43 | p01 shot from behind the dog at the far bend looking AWAY from the lane toward the river and the smoke; if the near lane shows, it obeys the map (brick flush, the size of a brick; stick from elbow to fingertip) |
 | The town has a gate and a mud wall already (the wanderer was pushed out of it) | p24; ledger "plank gate in a mud wall" | v2's "no wall yet" was wrong. Prologue shows the last houses at the river end of the lane; the old mud wall is off-frame left. The match cut shows the later brick wall with a southern gate |
