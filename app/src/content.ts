@@ -1,8 +1,9 @@
 /** Optional per-line placement set in the admin page: x,y = top-left as % of the frame; tail = bubble tail side. */
 export interface Layout { x?: number; y?: number; tail?: 'left' | 'right' }
+/** focus: which part of a tall painting a wide screen keeps, 0 = top, 50 = middle (default), 100 = bottom. */
 export interface Page {
   id: string; scene: string; kind: 'scene' | 'silence' | 'find' | 'source' | 'reveal';
-  text: string[]; voices?: string[]; who?: string[]; layout?: (Layout | null)[]; brief?: string; image: string; tags: string[]; sources: (string | SourceRef)[]; note?: string;
+  text: string[]; voices?: string[]; who?: string[]; layout?: (Layout | null)[]; focus?: number; brief?: string; image: string; tags: string[]; sources: (string | SourceRef)[]; note?: string;
 }
 export interface Episode {
   id: string; season: number; episode: number; title: string; titleEn: string; dates: string; status: string;
