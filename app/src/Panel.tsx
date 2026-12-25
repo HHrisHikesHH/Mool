@@ -118,12 +118,14 @@ export function Panel({ dir, page, meta, season, showcase }: { dir: string; page
   const { src: blob, failed } = useImage(real ? srcs[0] : null, real);
   useEffect(() => { if (real && !blob && !failed) { setCurrentLoading(1); return () => setCurrentLoading(-1); } }, [real, blob, failed]);
   useEffect(() => { if (failed) setI(1); }, [failed]);
+  const y = page.focus == null ? undefined : `${page.focus}%`;
+  const style = y ? { objectPosition: `50% ${y}`, transformOrigin: `50% ${y}` } : undefined;
   if (i >= srcs.length) return <Stand page={page} season={season} real={meta?.kind === 'real'} />;
   return (
     <>
-      {real && !blob && <img className="panel-img panel-lq" src={lqOf(srcs[0])} alt="" draggable={false} onError={(e) => (e.currentTarget.style.display = 'none')} />}
-      {real ? (blob && <img className="panel-img" src={blob} alt="" draggable={false} />)
-        : <img key={i} className="panel-img" src={srcs[i]} alt="" draggable={false} onError={() => setI(i + 1)} />}
+      {real && !blob && <img className="panel-img panel-lq" style={style} src={lqOf(srcs[0])} alt="" draggable={false} onError={(e) => (e.currentTarget.style.display = 'none')} />}
+      {real ? (blob && <img className="panel-img" style={style} src={blob} alt="" draggable={false} />)
+        : <img key={i} className="panel-img" style={style} src={srcs[i]} alt="" draggable={false} onError={() => setI(i + 1)} />}
     </>
   );
 }

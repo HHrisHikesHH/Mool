@@ -1,4 +1,4 @@
-import { memo, useLayoutEffect, useRef, useState } from 'react';
+import { memo, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Layout, Page } from './content';
 
 export const isSpeech = (v?: string) => v === 'people' || v === 'sakshi';
@@ -42,6 +42,22 @@ export function Overlay({ page, hidden, edit }: { page: Page; hidden?: boolean; 
   const [more, setMore] = useState(false);
   const menu = useRef<HTMLDivElement>(null);
   const [ctl, setCtl] = useState<{ left: number; top: number } | null>(null);
+
+  // A placed caption or bubble that would run past the frame is moved back inside it. `translate` is separate from the
+  // entrance animation's `transform`, and offsetLeft/offsetWidth ignore both, so this can run at any time.
+  const keepInside = () => {
+    const box = root.current; if (!box) return;
+    for (const el of [...box.querySelectorAll('.free-item')] as HTMLElement[]) {
+      const dx = Math.min(0, box.clientWidth * 0.99 - el.offsetLeft - el.offsetWidth), dy = Math.min(0, box.clientHeight * 0.97 - el.offsetTop - el.offsetHeight);
+      el.style.translate = dx || dy ? `${dx}px ${dy}px` : '';
+    }
+  };
+  useLayoutEffect(keepInside);
+  useEffect(() => {
+    const ro = new ResizeObserver(keepInside); ro.observe(root.current!);
+    document.fonts?.ready.then(keepInside);
+    return () => ro.disconnect();
+  }, []);
 
   // Context-menu behaviour: sit beside the selected line, but always stay fully inside the screen (flip left/up, then clamp).
   useLayoutEffect(() => {
