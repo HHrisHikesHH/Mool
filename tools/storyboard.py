@@ -60,7 +60,7 @@ def main():
     cells = []
     for s in shots:
         cap = ' / '.join(s.page['text']) if s.page and s.page.get('text') else '(silence)'
-        pic = '<i>no map: montage or macro</i>' if s.montage else svg(w, s); tag = {'keep': '#3a7d3a', 'edit': '#b8860b', 'reroll': '#b03030', 'new': '#6a3fa0'}.get(s.status, '#555')
+        pic = '<i>no map: montage or macro</i>' if s.montage else svg(w, s); tag = {'keep': '#3a7d3a', 'live': '#3a7d3a', 'edit': '#b8860b', 'reroll': '#b03030', 'new': '#6a3fa0'}.get(s.status, '#555')
         cells.append(f'<div style="display:inline-block;vertical-align:top;margin:8px;max-width:420px"><b>{s.id}</b> <span style="background:{tag};color:#fff;padding:0 5px">{s.status}</span> station {s.station} ({html.escape(st_place(w, s))}), {s.size}, year {s.year:g}<br>{pic}<br><small><b>beat:</b> {html.escape(s.beat)}<br><b>blocking:</b> {html.escape(s.blocking)}<br><b>caption:</b> {html.escape(cap)}</small></div>')
     out = sp.parent / 'storyboard.html'
     out.write_text('<!doctype html><meta charset="utf-8"><title>storyboard</title><body style="font-family:sans-serif"><h2>Top-down map per panel (north = the wall; camera in red, yellow = field of view; faded = present but out of frame)</h2>' + '\n'.join(cells), encoding='utf-8')

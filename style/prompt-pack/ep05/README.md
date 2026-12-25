@@ -87,7 +87,3 @@ New chat for each one. Start only when every sheet it attaches is approved.
 | [`s1e05-p57.png`](gen/s1e05-p57.md) | Honest panel: the dry crossroads, the dark patch where the water fell, the pot lying on its side; nobody. | ref-road5, style-s1 (waits for ref-road5) |
 | [`s1e05-p58.png`](gen/s1e05-p58.md) | The road east in full morning, empty, to the horizon. | ref-road5, style-s1 (waits for ref-road5) |
 | [`s1e05-p59.png`](gen/s1e05-p59.md) | At dog height: Sakshi at the ford's edge looking east along the road over the water. | ref-sakshi4, ref-road5, style-s1 (waits for ref-road5) |
-
-## Kept as they are (0)
-
-. They still have to pass the new check (`story/s1/ep05/qa/`); one that fails moves to the list above.

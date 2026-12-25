@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build image prompts from the shot records ONLY. Never hand-edit a generated prompt: edit shots.md / the world files and rebuild.
   python3 tools/build-prompt.py s1e03 [p09 ...] [--allow-pending]   -> style/prompt-pack/ep03/gen/s1e03-pNN.md
-What is built follows the record's status: reroll / new = a full prompt; edit = the one small edit; keep = nothing.
+What is built follows the record's status: reroll / new = a full prompt; edit = the one small edit; keep and live = nothing.
 Fails if a sheet is not approved (unless --allow-pending), if more than 4 attachments are needed, or if the records do not check."""
 import sys, re
 from pathlib import Path
@@ -255,8 +255,9 @@ def main():
     for s in shots:
         if only and s.id not in only: continue
         f = out / f'{ep}-{s.id}.md'
-        if s.status == 'keep':
+        if s.status in ('keep', 'live'):
             if f.exists(): f.unlink()   # a picture that stays needs no prompt
+            if only: print(f'{s.id}: status {s.status}, nothing to build (to make it again, set status: reroll in shots.md first)')
             continue
         text, errs = build(w, s, allow)
         if errs: rc = 1; print(f'{s.id}: NOT BUILT: ' + '; '.join(errs)); continue

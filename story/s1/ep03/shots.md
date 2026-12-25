@@ -4,7 +4,7 @@
 
 ## p01
 scene: new
-status: keep
+status: live
 station: M
 size: ecu
 year: 0
@@ -18,7 +18,7 @@ caption_sha: a8742045
 
 ## p02
 scene: new
-status: edit
+status: live
 station: T
 size: ews
 sun: east
@@ -27,12 +27,11 @@ camera: 24mm, low
 blocking: the small river town at dawn; one tall plain wall stands higher than the houses with the dark crown of a neem over it
 beat: The town still sleeps; only the teacher's courtyard is awake.
 job: an old, large quiet; the one thing at a glance is the tall wall with the tree
-edit: Recolour the small red cloth hanging on the middle house to pale undyed cream, so that no red is left anywhere in the picture.
 caption_sha: 8268c47a
 
 ## p03
 scene: new
-status: reroll
+status: live
 station: F
 size: ws
 sun: east
@@ -47,7 +46,7 @@ at.pups: pos=den+0.1,-0.3 pose=tumbling-over-her count=4
 caption_sha: f1d3d8f5
 
 ## p04
-status: reroll
+status: live
 station: N
 size: ecu
 light: low dawn sun raking along the plaster
@@ -61,7 +60,7 @@ off.pups: with her, outside this close crop
 caption_sha: 2c3d8357
 
 ## p05
-status: reroll
+status: live
 station: H
 size: ws
 light: pale early sun falling into the yard from the east, long soft shadows of the boys on the earth
@@ -80,7 +79,7 @@ caption_sha: de98fce5
 
 ## p06
 scene: new
-status: edit
+status: live
 station: D
 size: ws
 sun: west
@@ -89,14 +88,13 @@ camera: 35mm, eye level
 blocking: a small shut back door in the long plain wall; on the ground beside it what has been put out; Radha bends for it, face half in shade
 beat: At dusk Radha takes what the courtyard has thrown away.
 job: quiet humiliation that has become routine; the one thing at a glance is a bent back at a shut door
-edit: Change only the contents of the basket: instead of white flowers it holds lumps of leftover rice on used, torn leaf plates.
 at.radha: pos=back_door+0.8,-0.9 pose=bending-down face=basket
 at.basket: pos=back_door+0.3,-0.6 pose=standing
 caption_sha: 5047c908
 
 ## p07
 scene: new
-status: edit
+status: live
 station: S
 size: ins
 sun: none
@@ -105,7 +103,6 @@ camera: 85mm, eye level, no faces
 blocking: only a carpenter's big calloused hands carving a round stick with a chisel, pale curls falling; behind, out of focus on the shelf, the small mended toy cart
 beat: Bhima carves the measuring stick for the altar.
 job: pride of skill; the one thing at a glance is a pair of hands that know their work
-edit: Make the round wooden stick thinner, about as thick as the carpenter's thumb, not a club. Keep its length and the chisel marks.
 at.bhima: pos=brazier+-0.8,0.3 pose=carving,-only-his-hands-in-frame face=stick1
 at.stick1: pos=brazier+-0.6,0.2 pose=held carried_by=bhima
 at.clay_cart: pos=shelf pose=standing
@@ -113,7 +110,7 @@ caption_sha: fbea68e5
 
 ## p08
 scene: new
-status: reroll
+status: live
 station: W
 size: ws
 sun: east
@@ -132,7 +129,7 @@ at.pups: pos=den+0.2,-0.3 pose=asleep-against-her count=4
 caption_sha: 97d170e1
 
 ## p09
-status: reroll
+status: live
 station: U
 size: ws
 camera: 24mm, low to the ground, a slight tilt of the horizon, a speed-ramp frozen frame
@@ -148,7 +145,7 @@ at.pups: pose=huddled-against-her
 caption_sha: 97d170e1
 
 ## p10
-status: reroll
+status: live
 station: W
 size: ms
 light: clear morning sun, dust still hanging where the stick fell
@@ -167,7 +164,7 @@ at.sakshi: pose=standing,-hackles-rising face=pupil1
 caption_sha: 9521ac2b
 
 ## p11
-status: reroll
+status: live
 station: W
 size: ms
 camera: 35mm at the dog's height
@@ -184,7 +181,7 @@ caption_sha: eda46c93
 
 ## p12
 scene: new
-status: keep
+status: live
 station: GA
 size: ews
 sun: west
@@ -199,7 +196,7 @@ note: the four pups are left asleep in the den for the evening
 caption_sha: a22772c4
 
 ## p13
-status: keep
+status: live
 station: GM
 size: ms
 camera: 35mm, eye level
@@ -216,7 +213,7 @@ off.sakshi: lying on the steps behind the camera
 caption_sha: f7b8c779
 
 ## p14
-status: keep
+status: live
 station: GC
 size: cu
 camera: 50mm, at the water's edge
@@ -234,7 +231,7 @@ caption_sha: aa1e7a2c
 ## p15
 scene: new
 montage: yes
-status: keep
+status: live
 station: GA
 size: ews
 sun: west
@@ -250,7 +247,7 @@ caption_sha: bf9fc37c
 
 ## p16
 scene: new
-status: edit
+status: live
 station: QA
 size: ews
 sun: east
@@ -259,13 +256,12 @@ camera: 24mm, slightly raised
 blocking: market day; the hair-blanket man stands on the stone step speaking with one open hand, everyone turned to him
 beat: On market day he says it aloud, to everyone.
 job: a dangerous good humour; the one thing at a glance is one man standing above a listening crowd
-edit: Change only the white-clad seated figures at the front of the crowd: make them ordinary townspeople in dull undyed brown and grey cloth with hair on their heads, so that no pupil in white is present yet.
 at.wanderer: pos=stone_step pose=standing,-one-hand-open face=camera
 at.crowd: pos=stone_step+0,-5 pose=standing-and-sitting-all-round face=stone_step
 caption_sha: c6eb38fb
 
 ## p17
-status: keep
+status: live
 station: QL
 size: ms
 light: hard sun
@@ -280,7 +276,7 @@ at.wanderer: pose=standing,-speaking face=camera
 caption_sha: e4456812
 
 ## p18
-status: keep
+status: live
 station: QM
 size: ms
 camera: 50mm, eye level, two-shot
@@ -294,7 +290,7 @@ at.wanderer: pose=standing,-laughing,-one-open-hand face=senior1
 caption_sha: d3a9f3be
 
 ## p19
-status: keep
+status: live
 station: QO
 size: ews
 light: hard noon sun, short black shadows
@@ -311,7 +307,7 @@ at.crowd: pos=stone_step+0,4.2 pose=standing-in-a-ring face=stone_step
 caption_sha: 97d170e1
 
 ## p20
-status: edit
+status: live
 station: QL
 size: splash
 light: one shaft of hard sun on the boy
@@ -321,7 +317,6 @@ beat: Hari recites; every face turns to him.
 job: triumph with the fall already in it; the one thing at a glance is the boy in the light
 event: hari steps
 event: sakshi steps
-edit: Remove the four small pups completely and leave bare dust where they stood. The grown dog stays.
 at.hari: pos=stone_step+-0.6,-1 pose=standing,-chest-out,-reciting face=camera eyes=the-sky
 at.sakshi: pos=stone_step+1.4,-1.2 pose=standing face=hari
 caption_sha: 5ca0aa78
@@ -329,7 +324,7 @@ caption_sha: 5ca0aa78
 ## p21
 scene: new
 montage: yes
-status: keep
+status: live
 station: QM
 size: ecu
 light: hard sun
@@ -344,7 +339,7 @@ caption_sha: 97d170e1
 
 ## p22
 scene: new
-status: reroll
+status: live
 station: QE
 size: ms
 light: hard sun from high above, the awnings bright behind him
@@ -360,7 +355,7 @@ caption_sha: 241ef4c1
 
 ## p23
 scene: new
-status: reroll
+status: live
 station: QW
 size: ws
 light: hard sun in a thick dust haze
@@ -377,7 +372,7 @@ caption_sha: da86232f
 
 ## p24
 scene: new
-status: reroll
+status: live
 station: QG
 size: ws
 sun: west
@@ -393,7 +388,7 @@ caption_sha: 3cc7802f
 
 ## p25
 scene: new
-status: edit
+status: live
 station: F
 size: ws
 sun: west
@@ -402,7 +397,6 @@ camera: 35mm, eye level
 blocking: Bhima drags Hari by the wrist to the workshop, where two men in white wait on the step; Sakshi follows, ears back
 beat: Bhima drags Hari home; the elders' men are already there.
 job: the bill has come; the one thing at a glance is a father's grip on a thin wrist
-edit: Remove the four small pups walking in a line behind the dog and leave empty lane where they were. The grown dog stays.
 at.bhima: pos=workshop+1.5,2.6 pose=walking,-dragging-the-boy face=workshop
 at.hari: pos=workshop+2.2,3 pose=pulled-by-the-wrist face=sakshi age=11
 at.gate_men: pos=workshop+1.3,0.9 pose=standing-on-the-step face=bhima
@@ -412,7 +406,7 @@ caption_sha: cad30a41
 
 ## p26
 scene: new
-status: edit
+status: live
 station: S
 size: ms
 sun: none
@@ -421,21 +415,19 @@ camera: 35mm, low
 blocking: Bhima sits with his back to us before the brazier; Radha stands apart, one hand at her mouth
 beat: Bhima keeps the fire in all night and never looks at the pot.
 job: a house holding its breath; the one thing at a glance is a father's back
-edit: Recolour the glow and the flames of the brazier from red to amber gold, and put a small black clay pot of dark-red lac on the coals. The lac in the pot is the only red.
 at.bhima: pos=brazier+-0.9,0.2 pose=sitting,-back-to-us face=brazier
 at.radha: pos=brazier+0.2,-1.2 pose=standing face=bhima
 at.lac_pot: pos=brazier pose=standing
 caption_sha: a1414527
 
 ## p27
-status: edit
+status: live
 station: S
 size: cu
 camera: 85mm, eye level
 blocking: Radha holds Hari against her too hard, her eyes wide over his head
 beat: Radha holds him too hard: what is theirs is theirs. It is written.
 job: love that has learned fear; the one thing at a glance is the grip of her arms
-edit: Recolour the brazier flame and its glow on the skin from red-orange to amber gold. No red.
 enter: hari from=house
 event: radha steps
 at.radha: pos=brazier+-0.8,-0.6 pose=kneeling,-holding-the-boy face=hari eyes=nothing
@@ -445,14 +437,13 @@ off.lac_pot: outside the frame
 caption_sha: e50708c8
 
 ## p28
-status: edit
+status: live
 station: S
 size: cu
 camera: 85mm, eye level, two-shot
 blocking: Bhima bends to his son, listening; the boy's lips just open
 beat: Bhima asks to hear it once. It is beautiful. That is the fear.
 job: pride that hurts; the one thing at a glance is a father listening
-edit: Recolour the brazier flame and its glow from red-orange to amber gold. No red.
 event: bhima turns
 at.bhima: pos=brazier+-0.7,0 pose=bending-close face=hari eyes=the-boy's-mouth
 at.hari: pose=sitting,-reciting-softly face=bhima
@@ -461,8 +452,7 @@ caption_sha: 622f7018
 
 ## p29
 scene: new
-status: edit
-edit: The dog faces right. Her front foot nearest to us must be plain brown, and her other front foot, on the far side, pale cream. Change only the colour of these two front feet.
+status: live
 station: SD
 size: ws
 sun: none
@@ -479,7 +469,7 @@ caption_sha: 97d170e1
 
 ## p30
 scene: new
-status: edit
+status: live
 station: S
 size: ms
 sun: none
@@ -488,26 +478,24 @@ camera: 85mm, the lac in focus behind the head
 blocking: Vasudatta recites the law to Bhima quietly, as a text; the pot glows behind his head
 beat: Vasudatta says the law aloud, word by word.
 job: horror in a gentle voice; the one thing at a glance is a kind face in front of a boiling pot
-edit: Recolour the brazier flame from red-orange to amber gold; only the lac in the pot stays dark red.
 at.vasudatta: pos=brazier+-0.9,-0.4 pose=sitting face=bhima
 at.bhima: pos=brazier+-1.5,0.3 pose=sitting face=vasudatta
 at.lac_pot: pos=brazier pose=standing
 caption_sha: 9bb7dc0a
 
 ## p31
-status: edit
+status: live
 station: S
 size: ms
 camera: 50mm, two-shot
 blocking: the two men seated close; the test is explained
 beat: He explains the trap he must set, so that the boy can avoid it.
 job: two fathers and one way out; the one thing at a glance is two men not looking at the pot
-edit: Recolour the red cloth on the seat beside the teacher to undyed cream cotton. No red cloth anywhere.
 off.lac_pot: hidden: only the brazier's bowl and flames show at the edge; the pot is lost in them
 caption_sha: 232e3c10
 
 ## p32
-status: keep
+status: live
 station: S
 size: cu
 camera: 85mm, eye level
@@ -523,7 +511,7 @@ caption_sha: 82bb076f
 
 ## p33
 scene: new
-status: keep
+status: live
 station: SD
 size: cu
 sun: none
@@ -538,8 +526,7 @@ caption_sha: 9deb1dba
 
 ## p34
 scene: new
-status: edit
-edit: Give the father his plain undyed cloth headband, tied round the forehead over his curly hair, exactly as plain and rough as his wrap.
+status: live
 station: S
 size: ins
 sun: none
@@ -555,7 +542,7 @@ caption_sha: e4603831
 
 ## p35
 scene: new
-status: keep
+status: live
 station: N2
 size: cu
 sun: west
@@ -571,7 +558,7 @@ at.pups: pos=den+0.1,-0.5 pose=three-nursing,-the-smallest-asleep-on-his-foot co
 caption_sha: 15d6a03a
 
 ## p36
-status: keep
+status: live
 station: F
 size: ews
 camera: 24mm, eye level
@@ -584,7 +571,7 @@ caption_sha: 97d170e1
 
 ## p37
 scene: new
-status: reroll
+status: live
 station: E
 size: ws
 sun: east
@@ -599,7 +586,7 @@ caption_sha: 435b9caa
 
 ## p38
 scene: new
-status: reroll
+status: live
 station: OC
 size: ews
 sun: none
@@ -617,7 +604,7 @@ caption_sha: 01eea3ef
 
 ## p39
 scene: new
-status: reroll
+status: live
 station: GS
 size: ms
 sun: east
@@ -636,7 +623,7 @@ caption_sha: 97d170e1
 
 ## p40
 scene: new
-status: reroll
+status: live
 station: A
 size: ms
 sun: none
@@ -653,8 +640,7 @@ caption_sha: 295fd401
 
 ## p41
 scene: new
-status: edit
-edit: Recolour the flames and their glow on the skin from orange-red to pale amber gold. No red.
+status: live
 station: M
 size: ecu
 sun: none
@@ -668,7 +654,7 @@ caption_sha: 97d170e1
 
 ## p42
 scene: new
-status: keep
+status: live
 station: M
 size: ecu
 sun: none
@@ -683,7 +669,7 @@ caption_sha: 687612e6
 
 ## p43
 scene: new
-status: reroll
+status: live
 station: I2
 size: splash
 sun: none
@@ -702,7 +688,7 @@ caption_sha: 434a7d9c
 
 ## p44
 scene: new
-status: reroll
+status: live
 station: V
 size: ms
 sun: east
@@ -718,7 +704,7 @@ at.assembly: pos=mats+-1.5,0.3 pose=seated-in-rows,-only-the-heads-turned-to-the
 caption_sha: 6f44164c
 
 ## p45
-status: reroll
+status: live
 station: V
 size: cu
 camera: 85mm, two-shot
@@ -732,7 +718,7 @@ at.hari: pose=standing face=vasudatta eyes=the-teacher
 caption_sha: 97d170e1
 
 ## p46
-status: reroll
+status: live
 station: V
 size: ms
 light: cold morning, the sun now on the top of the wall
@@ -753,7 +739,7 @@ caption_sha: 39bbc664
 
 ## p47
 scene: new
-status: reroll
+status: live
 station: F
 size: ws
 sun: south
@@ -772,7 +758,7 @@ caption_sha: 97d170e1
 
 ## p48
 scene: new
-status: keep
+status: live
 station: GR
 size: ews
 sun: none
@@ -787,7 +773,7 @@ caption_sha: 9192489c
 
 ## p49
 scene: new
-status: keep
+status: live
 station: N2
 size: ms
 sun: east
@@ -802,7 +788,7 @@ caption_sha: 85d69340
 
 ## p50
 scene: new
-status: reroll
+status: live
 station: F
 size: ws
 sun: none
@@ -827,7 +813,7 @@ caption_sha: 97d170e1
 
 ## p51
 scene: new
-status: reroll
+status: live
 station: F
 size: ws
 year: 24
@@ -845,7 +831,7 @@ caption_sha: 2593276b
 
 ## p52
 scene: new
-status: new
+status: live
 station: J
 size: ms
 year: 25
@@ -860,7 +846,7 @@ caption_sha: 97d170e1
 
 ## p53
 scene: new
-status: reroll
+status: live
 station: F
 size: ws
 year: 44
@@ -879,7 +865,7 @@ caption_sha: 5a4af8b7
 ## p54
 scene: new
 state.trade: poor
-status: reroll
+status: live
 station: F
 size: ws
 year: 59
@@ -899,7 +885,7 @@ caption_sha: 2aab254c
 ## p55
 scene: new
 state.trade: half
-status: new
+status: live
 station: F
 size: ws
 year: 59
@@ -915,7 +901,7 @@ caption_sha: c99d5063
 
 ## p56
 scene: new
-status: reroll
+status: live
 station: F
 size: ms
 year: 59
@@ -933,7 +919,7 @@ caption_sha: 9f5de7f3
 
 ## p57
 scene: new
-status: keep
+status: live
 station: M
 size: ins
 year: 59
@@ -947,7 +933,7 @@ caption_sha: 961e43d9
 
 ## p58
 scene: new
-status: edit
+status: live
 station: B
 size: ecu
 year: 59
@@ -957,7 +943,6 @@ camera: 100mm
 blocking: the red brick in the plaster, grass at its foot, the neem's root at the edge
 beat: The brick.
 job: silence; the one thing at a glance is one red brick
-edit: Remove the tall wooden pole beside the brick completely and show plain plastered wall in its place. The red brick, the grass and the root stay.
 note: the grave and its stick are behind the camera here
 off.gravestick: behind the camera
 at.gravestick: pos=grave+-0.4,-0.6 pose=standing
@@ -965,7 +950,7 @@ caption_sha: 97d170e1
 
 ## p59
 scene: new
-status: reroll
+status: live
 station: F
 size: ws
 year: 59
@@ -981,7 +966,7 @@ caption_sha: ecd08b88
 
 ## p60
 scene: new
-status: edit
+status: live
 station: T
 size: ws
 year: 59
@@ -991,6 +976,5 @@ camera: 35mm, dog height
 blocking: a thin young dog at the bend of the lane, seen from behind, looking at far smoke
 beat: A thin dog stops at the bend and goes toward the smoke.
 job: the story walks on; the one thing at a glance is a folded ear against the smoke
-edit: Seen from behind, the dog's front foot under her upright ear must be plain brown, and the front foot under her folded ear pale cream. Change only the colour of these two front feet.
 at.thindog: pos=0.3,-20 pose=standing,-seen-from-behind face=away
 caption_sha: 33c3f7dc

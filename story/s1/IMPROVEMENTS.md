@@ -323,3 +323,5 @@ The live list is generated: [`style/prompt-pack/ep03/README.md`](../../style/pro
 | s1e03-p29 | ONE EDIT | The dog faces right but her near front foot is the pale one |
 | s1e03-p34 | ONE EDIT | Bhima has lost his headband |
 | s1e03-p41 | ONE EDIT | Orange-red flames; red is for lac only |
+
+**2026-12-25:** all Ep 3 rows above are closed. All 60 Ep 3 pictures passed QA and are in the app (`story/s1/ep03/versions.md`).

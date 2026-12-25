@@ -89,7 +89,3 @@ New chat for each one. Start only when every sheet it attaches is approved.
 | [`s1e04-p57.png`](gen/s1e04-p57.md) | About two centuries later at a larger city's gate: a monk seen from behind watches a man in grey walk in through the gate ahead of him, striking two pieces of wood together; inside the gateway people turn and step away from him; a folded-ear dog at the man's heel. | ref-sakshi4, style-s1 (waits for ref-sakshi4) |
 | [`s1e04-p58.png`](gen/s1e04-p58.md) | Dusk on the burning ground: the cooled pyre platform; the huts; Kesi sitting in Bhuri's shawl; Sakshi lying against her, mud on her right shoulder. | ref-sakshi4, ref-ground4, ref-cast4, style-s1 (waits for ref-sakshi4, ref-ground4, ref-cast4) |
 | [`s1e04-p59.png`](gen/s1e04-p59.md) | A few days later, in the north quarter: wedding drums; Tulsi with a pestle on her shoulder at the narrow servants' door of a big house; far inside on the carved inner doorframe, a child's wrist in thin lac-red bangles. | ref-house5, ref-cast4, style-s1 (waits for ref-cast4) |
-
-## Kept as they are (0)
-
-. They still have to pass the new check (`story/s1/ep04/qa/`); one that fails moves to the list above.

@@ -15,7 +15,7 @@ def make(w, s):
     d = S.describe(w, s); st = d['station']; L = []
     A = lambda t: L.append(f'- [ ] {t}')
     L += [f'# QA {s.id} (station {s.station}, {s.size})', '', 'verdict: open', 'reviewer: ', 'image_file: ', 'image_sha1: ', '', '## Geography (this picture against the plan)']
-    if s.status in ('keep', 'edit'): A('This is an EXISTING picture kept from before the plan. It gets no exemption: if a line below fails, set status: reroll in shots.md and rebuild the prompt.')
+    if s.status in ('keep', 'edit', 'live'): A('This is an EXISTING picture kept from before the plan. It gets no exemption: if a line below fails, set status: reroll in shots.md and rebuild the prompt.')
     A(f'Camera is where the plan puts it: {st["note"]}' + (f'; {s.camera}' if s.camera else ''))
     if s.montage: A('This picture is a montage or a macro without a place: only the blocking text below counts for the layout.')
     pl = w.places.get(st['place'], {})

@@ -40,7 +40,7 @@
 - `at.<who>: pos=<anchor or anchor+du,dv> pose=... face=<anchor|entity|camera|away> eyes=... age=... carried_by=...` (positions are in paces on the plan; v<0 is the lane, v>0 the courtyard).
 - `enter: <who> from=...` / `exit: <who> to=...`: required whenever someone appears or vanishes between panels.
 - `off.<who>: <where they are and why they are out of frame>`: required for anyone present but not visible. If the plan says a medium or wide shot would show them, that is an error (E_OFF_VISIBLE) unless the line starts with `hidden:` and names what hides them (a crowd, a gate leaf).
-- `status:` keep (picture stays, still needs QA), edit (one small edit, text in `edit:`), reroll, new. Only reroll and new get a full prompt.
+- `status:` keep (picture stays, still needs QA), edit (one small edit, text in `edit:`), reroll, new, live. Only reroll and new get a full prompt. `live` = checked and in the app; tools/ingest-gate.py sets it, nobody types it. To replace a live picture set `reroll` and say why in `versions.md` with `--replace`.
 - `blocking:` what is seen, in plain words. **Never write left or right in it** (E_HANDED); name the place or person instead. `camera:` lens and angle.
 - `head=<anchor|entity>` on an `at.` line when an animal looks back over its body: the marks are then written for the body and the head separately.
 - An enclosed place has `wall: u0,v0,u1,v1 | what it is | fixture=state: what it is then` lines and an `aisle:`; which wall fills which part of the picture is computed from them.
@@ -56,12 +56,10 @@ E_STATION, E_ANCHOR, E_ENTITY, E_NOPOS, E_HIDDEN (present but the camera cannot 
 ## 5. Rules that stay (from HANDOFF.md section 2.4 and the standing image rules)
 Sakshi's marks and the side rule are generated from her computed facing; the extras count is computed; red only on lac; no text in images; 19.5:9 crop-safe middle 70 percent; one calm text area; the panel job line. Text edits to captions never silently change a beat (E_CAPTION).
 
-## 6. Status (2026-12-23, Ep 3)
-Records for all 60 panels pass the checker. 27 panels are to be generated (25 again, 2 new), 16 get one small edit, 17 are kept. Prompts for all of them are built.
-**Sheets:** `ref-lane`, `ref-hari-pupil`, `ref-courtyard` and `ref-gravedog` are approved. Only `ref-lane-after` is still to be made.
-**When words are not enough for a layout:** ref-courtyard failed twice from text (the platform kept landing on the wrong wall) and passed on the first try with a flat perspective drawing made from the plan: new chat, `style/prompt-pack/layouts/ep03/layout-courtyard.png` as Image 1 (layout only), the earlier sheet as Image 2. The drawing comes from `tools/make-layout-courtyard.py`. Do the same for any panel whose layout fails twice.
- When a sheet passes: put the file in `style/prompt-pack/sheets/ep03/`, set `status: approved` in `sheets.md`, rebuild. Only then generate the panels that attach it.
-**No panel has a recorded QA pass yet.** All 60 files in `qa/` are open, the 17 kept pictures included. The kept ones were compared with the plan by eye on 2026-12-23; that look moved p38 and p45 to re-roll and p29, p34, p41 to one edit.
+## 6. Status (2026-12-25, Ep 3)
+**Ep 3 is finished:** all 60 pictures passed QA (`story/s1/ep03/qa/`), are logged in `versions.md` and are in the app; every record is `live`. All sheets are approved and in the repo.
+**A new sheet:** when it passes, put the file in `style/prompt-pack/sheets/epNN/`, set `status: approved` in `sheets.md`, rebuild. Only then generate the panels that attach it.
+**When words are not enough for a layout:** ref-courtyard failed twice from text (the platform kept landing on the wrong wall) and passed on the first try with a flat perspective drawing made from the plan: new chat, `style/prompt-pack/layouts/ep03/layout-courtyard.png` as Image 1 (layout only), the earlier sheet as Image 2. The drawing comes from `tools/make-layout-courtyard.py`. Do the same for any panel whose layout fails twice. The drawings for the p05 and p38 re-rolls are in the same folder.
 **Kept with a known small flaw:** p15, fifth evening: both ears look pricked on a very small dog.
 **Reading the percentages:** they are aims. The order from edge to edge, which side a thing is on, what is near and what is far are strict; a landmark up to about 10% off is not a fault. Kept p36 is framed a little closer, so its trunk stands further out than the plan says; its order is right.
 **Camera F** stands at (7.5, -8.1) facing 149.5, fitted on 2026-12-23 to the old lane sheet's top view, so sheet and text agree (gate about 58% across, hole 69%, neem 73%). An anchor that covers ground (the mats) has `extent: u0,u1,v0,v1` and is placed by its whole width. Light is geography too: dawn sun is EAST, which at station W is frame-RIGHT.
