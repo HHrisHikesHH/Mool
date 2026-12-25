@@ -290,6 +290,16 @@
    "kind": "ai",
    "status": "ready",
    "alt": ""
+  },
+  "p52": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
+  },
+  "p55": {
+   "kind": "ai",
+   "status": "ready",
+   "alt": ""
   }
  }
 }

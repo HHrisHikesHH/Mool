@@ -32,7 +32,7 @@ extra: From the attached old sheet copy ONLY the materials: the plaster of the w
 ## sheet ref-lane-after
 file: style/prompt-pack/sheets/ep03/ref-lane-after.png
 covers: place:lane@sealed
-status: missing
+status: approved
 round: 2
 title: The lane after the hole is sealed (p51 to p59)
 attach: ref-lane, style-s1
