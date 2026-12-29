@@ -799,7 +799,7 @@ caption_ref: p56
 beat: An empty timber hall: a tied palm-leaf bundle on a low wooden stand in a shaft of dusty light.
 job: the trap is in the text itself; the one thing at a glance: the bundle alone in the light
 at.palmleaf: pos=standpost pose=standing
-caption_sha: 65f8b6e9
+caption_sha: 1375a01e
 
 ## p57
 scene: new
@@ -831,7 +831,7 @@ beat: Dusk on the burning ground: the cooled pyre platform; the huts; Kesi sitti
 job: the ring back to the opening; a name kept; the one thing at a glance: a girl in a dead woman's shawl, the dog against her
 at.kesi: pos=pyre+5,3 pose=sitting-in-bhuri's-shawl-a-plain-black-iron-ring-too-big-for-her-thin-RIGHT-wrist face=pyre age=12
 at.sakshi4: pos=pyre+5.8,2.6 pose=lying-against-her-mud-on-her-RIGHT-shoulder face=-26.8,-141.2
-caption_sha: d83238a1
+caption_sha: 45450730
 
 ## p59
 scene: new

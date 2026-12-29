@@ -920,7 +920,7 @@ at.pestle: pos=mortar+-0.4,0.3 pose=leaning
 at.pestle2: pos=mortar+0.3,0.4 pose=leaning
 scene_note: no people and no animals; a still, plain image to carry text
 at.pestle3: pos=mortar+0,-0.4 pose=leaning
-caption_sha: 03dad134
+caption_sha: a16dbbf3
 
 ## p57
 scene: new
@@ -933,7 +933,7 @@ job: his reading, our honesty; the one thing at a glance: the dark stain in the 
 at.pot5: pos=41,0 pose=tipped state=empty
 show: the dark dried patch in the dust round the pot on its side
 scene_note: no people and no animals; a still, plain image to carry text
-caption_sha: 58e4b94a
+caption_sha: e96ba2d2
 
 ## p58
 scene: new
@@ -945,7 +945,7 @@ beat: The road east in full morning, empty, to the horizon.
 job: the season's thesis: built, so it can be unbuilt; the one thing at a glance: one empty road and the open sky
 show: the road running straight east to the horizon, empty
 scene_note: no people and no animals
-caption_sha: c6dc22f3
+caption_sha: d1a557a1
 
 ## p59
 scene: new
